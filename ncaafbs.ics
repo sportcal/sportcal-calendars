@@ -5,47 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NCAA Division I FBS
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261128-j2@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:NCAA DIVISION I FBS | J2
-DESCRIPTION:01:30 Texas A&M Aggies - Texas Longhorns\n01:30 Wisconsin Badge
- rs - Minnesota Golden Gophers\n03:00 Utah Utes - West Virginia Mountaineer
- s\n18:00 Ball State Cardinals - Central Michigan Chippewas\n18:00 Charlott
- e 49ers - Navy Midshipmen\n18:00 Georgia Southern Eagles - Louisiana Tech 
- Bulldogs\n18:00 Kentucky Wildcats - Louisville Cardinals\n18:00 Miami Hurr
- icanes - Boston College Eagles\n18:00 North Carolina Tar Heels - NC State 
- Wolfpack\n18:00 Ohio State Buckeyes - Michigan Wolverines\n18:00 Syracuse 
- Orange - Notre Dame Fighting Irish\n18:00 Wyoming Cowboys - UConn Huskies\
- n18:30 Northwestern Wildcats - Illinois Fighting Illini\n18:45 Arkansas Ra
- zorbacks - LSU Tigers\n19:00 East Carolina Pirates - Florida Atlantic Owls
- \n19:00 Old Dominion Monarchs - Southern Miss Golden Eagles\n19:00 UL Monr
- oe Warhawks - Marshall Thundering Herd\n19:00 Western Kentucky Hilltoppers
-  - Kennesaw State Owls\n20:00 Colorado Buffaloes - UCF Knights\n20:00 Flor
- ida International Panthers - Sam Houston Bearkats\n20:00 Georgia State Pan
- thers - Louisiana Ragin' Cajuns\n20:00 Iowa State Cyclones - Kansas State 
- Wildcats\n20:00 James Madison Dukes - Coastal Carolina Chanticleers\n20:00
-  Middle Tennessee Blue Raiders - New Mexico State Aggies\n20:00 Missouri S
- tate Bears - Liberty Flames\n20:00 Rice Owls - Army Black Knights\n21:00 A
- rkansas State Red Wolves - Troy Trojans\n21:00 Clemson Tigers - South Caro
- lina Gamecocks\n21:00 Virginia Tech Hokies - Virginia Cavaliers\n21:30 BYU
-  Cougars - Cincinnati Bearcats\n21:30 Bowling Green Falcons - UMass Minute
- men\n21:30 Delaware Blue Hens - Jacksonville State Gamecocks\n21:30 Georgi
- a Bulldogs - Georgia Tech Yellow Jackets\n21:30 Maryland Terrapins - Penn 
- State Nittany Lions\n21:30 Northern Illinois Huskies - UTEP Miners\n21:30 
- South Florida Bulls - Tulane Green Wave\n21:30 Stanford Cardinal - SMU Mus
- tangs\n21:30 UCLA Bruins - USC Trojans\n21:30 Wake Forest Demon Deacons - 
- Duke Blue Devils\n22:00 North Texas Mean Green - UAB Blazers\n22:15 Missou
- ri Tigers - Oklahoma Sooners\n22:15 Rutgers Scarlet Knights - Michigan Sta
- te Spartans
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-dia-20261129-j2@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261129-j3@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:NCAA DIVISION I FBS | J2
+SUMMARY:NCAA DIVISION I FBS | J3
 DESCRIPTION:00:00 Colorado State Rams - Boise State Broncos\n00:15 Oklahoma
   State Cowboys - Kansas Jayhawks\n00:30 Washington State Cougars - San Die
  go State Aztecs\n01:00 Indiana Hoosiers - Purdue Boilermakers\n01:00 Vande
@@ -58,598 +22,237 @@ DESCRIPTION:00:00 Colorado State Rams - Boise State Broncos\n00:15 Oklahoma
  ento State Hornets
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261205-j1@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:NCAA DIVISION I FBS | J1
-DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
- erminar
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaafbs-dia-20261205-j3@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:NCAA DIVISION I FBS | J3
-DESCRIPTION:01:00 Liberty Flames - Jacksonville State Gamecocks\n02:00 Bois
- e State Broncos - San Diego State Aztecs\n02:00 Utah Utes - Texas Tech Red
-  Raiders\n18:00 Buffalo Bulls - Toledo Rockets\n18:00 Miami Hurricanes - W
- ake Forest Demon Deacons
+DESCRIPTION:18:00 Buffalo Bulls - Toledo Rockets
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261206-j5@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261205-j4@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:NCAA DIVISION I FBS | J4
+DESCRIPTION:Partits per determinar\n01:00 Georgia Southern Eagles - Louisia
+ na Tech Bulldogs\n01:00 Liberty Flames - Jacksonville State Gamecocks\n02:
+ 00 Boise State Broncos - San Diego State Aztecs\n02:00 Utah Utes - Texas T
+ ech Red Raiders\n18:00 Miami Hurricanes - Wake Forest Demon Deacons\n22:00
+  Georgia Bulldogs - Texas Longhorns
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-dia-20261206-j4@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:NCAA DIVISION I FBS | J5
-DESCRIPTION:Partits per determinar\nPartits per determinar
+SUMMARY:NCAA DIVISION I FBS | J4
+DESCRIPTION:02:00 UCLA Bruins - Indiana Hoosiers\n02:00 UTSA Roadrunners - 
+ North Texas Mean Green
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261215-j9@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261212-j2@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:NCAA DIVISION I FBS | J2
+DESCRIPTION:Partits per determinar
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-dia-20261212-j3@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:NCAA DIVISION I FBS | J3
+DESCRIPTION:21:00 Army Black Knights - Navy Midshipmen
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-dia-20261215-j4@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:NCAA DIVISION I FBS | J9
+SUMMARY:NCAA DIVISION I FBS | J4
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261216-j11@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261216-j6@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:NCAA DIVISION I FBS | J11
+SUMMARY:NCAA DIVISION I FBS | J6
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261218-j15@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261218-j10@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:NCAA DIVISION I FBS | J15
+SUMMARY:NCAA DIVISION I FBS | J10
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261219-j19@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261219-j14@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:NCAA DIVISION I FBS | J19
+SUMMARY:NCAA DIVISION I FBS | J14
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261220-j25@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261220-j20@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:NCAA DIVISION I FBS | J25
+SUMMARY:NCAA DIVISION I FBS | J20
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261221-j27@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261221-j22@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:NCAA DIVISION I FBS | J27
+SUMMARY:NCAA DIVISION I FBS | J22
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261223-j31@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261222-j26@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:NCAA DIVISION I FBS | J26
+DESCRIPTION:Partits per determinar\nPartits per determinar
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-dia-20261223-j30@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:NCAA DIVISION I FBS | J31
-DESCRIPTION:Partits per determinar\nPartits per determinar
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-dia-20261224-j35@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:NCAA DIVISION I FBS | J35
+SUMMARY:NCAA DIVISION I FBS | J30
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261225-j41@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261224-j36@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:NCAA DIVISION I FBS | J36
+DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
+ erminar
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-dia-20261225-j42@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:NCAA DIVISION I FBS | J41
+SUMMARY:NCAA DIVISION I FBS | J42
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261226-j43@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261226-j44@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:NCAA DIVISION I FBS | J43
+SUMMARY:NCAA DIVISION I FBS | J44
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261227-j51@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261227-j52@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:NCAA DIVISION I FBS | J51
+SUMMARY:NCAA DIVISION I FBS | J52
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261228-j53@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261228-j54@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:NCAA DIVISION I FBS | J53
+SUMMARY:NCAA DIVISION I FBS | J54
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261229-j57@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261229-j58@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:NCAA DIVISION I FBS | J57
+SUMMARY:NCAA DIVISION I FBS | J58
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261230-j61@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261230-j62@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:NCAA DIVISION I FBS | J61
+SUMMARY:NCAA DIVISION I FBS | J62
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20261231-j67@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20261231-j68@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:NCAA DIVISION I FBS | J67
-DESCRIPTION:Partits per determinar
+SUMMARY:NCAA DIVISION I FBS | J68
+DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
+ erminar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20270101-j69@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20270101-j76@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:NCAA DIVISION I FBS | J69
+SUMMARY:NCAA DIVISION I FBS | J76
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
- erminar
+ erminar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20270102-j75@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20270102-j84@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:NCAA DIVISION I FBS | J75
+SUMMARY:NCAA DIVISION I FBS | J84
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20270103-j81@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20270103-j90@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:NCAA DIVISION I FBS | J81
+SUMMARY:NCAA DIVISION I FBS | J90
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20270115-j83@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20270115-j92@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:NCAA DIVISION I FBS | J83
+SUMMARY:NCAA DIVISION I FBS | J92
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20270116-j85@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20270116-j94@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:NCAA DIVISION I FBS | J85
+SUMMARY:NCAA DIVISION I FBS | J94
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaafbs-dia-20270126-j87@sportcal
-DTSTAMP:20261128T085844Z
+UID:ncaafbs-dia-20270126-j96@sportcal
+DTSTAMP:20261129T081838Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:NCAA DIVISION I FBS | J87
+SUMMARY:NCAA DIVISION I FBS | J96
 DESCRIPTION:Partits per determinar
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-texas-a-m-aggies-texas-longhorns@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T003000Z
-DTEND:20261128T021500Z
-SUMMARY:Texas A&M Aggies - Texas Longhorns
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Kyle Field\, College Station\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-wisconsin-badgers-minnesota-golden-gophers@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T003000Z
-DTEND:20261128T021500Z
-SUMMARY:Wisconsin Badgers - Minnesota Golden Gophers
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Camp Randall Stadium\, Madison\, WI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-utah-utes-west-virginia-mountaineers@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T020000Z
-DTEND:20261128T034500Z
-SUMMARY:Utah Utes - West Virginia Mountaineers
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-ball-state-cardinals-central-michigan-chippewas@sportc
- al
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Ball State Cardinals - Central Michigan Chippewas
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Scheumann Stadium\, Muncie\, IN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-charlotte-49ers-navy-midshipmen@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Charlotte 49ers - Navy Midshipmen
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Jerry Richardson Stadium\, Charlotte\, NC
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-georgia-southern-eagles-louisiana-tech-bulldogs@sportc
- al
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Georgia Southern Eagles - Louisiana Tech Bulldogs
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-kentucky-wildcats-louisville-cardinals@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Kentucky Wildcats - Louisville Cardinals
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Kroger Field\, Lexington\, KY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-miami-hurricanes-boston-college-eagles@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Miami Hurricanes - Boston College Eagles
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-north-carolina-tar-heels-nc-state-wolfpack@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:North Carolina Tar Heels - NC State Wolfpack
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Kenan Stadium\, Chapel Hill\, NC
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-ohio-state-buckeyes-michigan-wolverines@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Ohio State Buckeyes - Michigan Wolverines
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Ohio Stadium\, Columbus\, OH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-syracuse-orange-notre-dame-fighting-irish@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Syracuse Orange - Notre Dame Fighting Irish
-DESCRIPTION:NCAA Division I FBS
-LOCATION:JMA Wireless Dome\, Syracuse\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-wyoming-cowboys-uconn-huskies@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T170000Z
-DTEND:20261128T184500Z
-SUMMARY:Wyoming Cowboys - UConn Huskies
-DESCRIPTION:NCAA Division I FBS
-LOCATION:War Memorial Stadium\, Laramie\, WY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-northwestern-wildcats-illinois-fighting-illini@sportca
- l
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T173000Z
-DTEND:20261128T191500Z
-SUMMARY:Northwestern Wildcats - Illinois Fighting Illini
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Ryan Field\, Evanston\, IL
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-arkansas-razorbacks-lsu-tigers@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T174500Z
-DTEND:20261128T193000Z
-SUMMARY:Arkansas Razorbacks - LSU Tigers
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Donald W. Reynolds Razorback Stadium\, Fayetteville\, AR
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-east-carolina-pirates-florida-atlantic-owls@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T180000Z
-DTEND:20261128T194500Z
-SUMMARY:East Carolina Pirates - Florida Atlantic Owls
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Dowdy-Ficklen Stadium\, Greenville\, NC
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-old-dominion-monarchs-southern-miss-golden-eagles@spor
- tcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T180000Z
-DTEND:20261128T194500Z
-SUMMARY:Old Dominion Monarchs - Southern Miss Golden Eagles
-DESCRIPTION:NCAA Division I FBS
-LOCATION:S.B. Ballard Stadium\, Norfolk\, VA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-ul-monroe-warhawks-marshall-thundering-herd@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T180000Z
-DTEND:20261128T194500Z
-SUMMARY:UL Monroe Warhawks - Marshall Thundering Herd
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Malone Stadium\, Monroe\, LA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-western-kentucky-hilltoppers-kennesaw-state-owls@sport
- cal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T180000Z
-DTEND:20261128T194500Z
-SUMMARY:Western Kentucky Hilltoppers - Kennesaw State Owls
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Houchens Industries-L.T. Smith Stadium\, Bowling Green\, KY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-colorado-buffaloes-ucf-knights@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:Colorado Buffaloes - UCF Knights
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Folsom Field\, Boulder\, CO
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-florida-international-panthers-sam-houston-bearkats@sp
- ortcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:Florida International Panthers - Sam Houston Bearkats
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Pitbull Stadium\, Miami\, FL
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-georgia-state-panthers-louisiana-ragin-cajuns@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:Georgia State Panthers - Louisiana Ragin' Cajuns
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Center Parc Stadium\, Atlanta\, GA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-iowa-state-cyclones-kansas-state-wildcats@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:Iowa State Cyclones - Kansas State Wildcats
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Jack Trice Stadium\, Ames\, IA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-james-madison-dukes-coastal-carolina-chanticleers@spor
- tcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:James Madison Dukes - Coastal Carolina Chanticleers
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Bridgeforth Stadium\, Harrisonburg\, VA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-middle-tennessee-blue-raiders-new-mexico-state-aggies@
- sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:Middle Tennessee Blue Raiders - New Mexico State Aggies
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Johnny "Red" Floyd Stadium\, Murfreesboro\, TN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-missouri-state-bears-liberty-flames@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:Missouri State Bears - Liberty Flames
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Robert W. Plaster Stadium\, Springfield\, MO
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-rice-owls-army-black-knights@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T190000Z
-DTEND:20261128T204500Z
-SUMMARY:Rice Owls - Army Black Knights
-DESCRIPTION:NCAA Division I FBS
-LOCATION:First Community Stadium\, Houston\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-arkansas-state-red-wolves-troy-trojans@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T200000Z
-DTEND:20261128T214500Z
-SUMMARY:Arkansas State Red Wolves - Troy Trojans
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Centennial Bank Stadium\, Jonesboro\, AR
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-clemson-tigers-south-carolina-gamecocks@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T200000Z
-DTEND:20261128T214500Z
-SUMMARY:Clemson Tigers - South Carolina Gamecocks
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-virginia-tech-hokies-virginia-cavaliers@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T200000Z
-DTEND:20261128T214500Z
-SUMMARY:Virginia Tech Hokies - Virginia Cavaliers
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Lane Stadium\, Blacksburg\, VA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-byu-cougars-cincinnati-bearcats@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:BYU Cougars - Cincinnati Bearcats
-DESCRIPTION:NCAA Division I FBS
-LOCATION:LaVell Edwards Stadium\, Provo\, UT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-bowling-green-falcons-umass-minutemen@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:Bowling Green Falcons - UMass Minutemen
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Doyt L. Perry Stadium\, Bowling Green\, OH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-delaware-blue-hens-jacksonville-state-gamecocks@sportc
- al
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:Delaware Blue Hens - Jacksonville State Gamecocks
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Delaware Stadium\, Newark\, DE
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-georgia-bulldogs-georgia-tech-yellow-jackets@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:Georgia Bulldogs - Georgia Tech Yellow Jackets
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Sanford Stadium\, Athens\, GA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-maryland-terrapins-penn-state-nittany-lions@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:Maryland Terrapins - Penn State Nittany Lions
-DESCRIPTION:NCAA Division I FBS
-LOCATION:SECU Stadium\, College Park\, MD
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-northern-illinois-huskies-utep-miners@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:Northern Illinois Huskies - UTEP Miners
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Huskie Stadium\, Dekalb\, IL
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-south-florida-bulls-tulane-green-wave@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:South Florida Bulls - Tulane Green Wave
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Raymond James Stadium\, Tampa\, FL
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-stanford-cardinal-smu-mustangs@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:Stanford Cardinal - SMU Mustangs
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Stanford Stadium\, Stanford\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-ucla-bruins-usc-trojans@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:UCLA Bruins - USC Trojans
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Rose Bowl\, Pasadena\, CA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-wake-forest-demon-deacons-duke-blue-devils@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T203000Z
-DTEND:20261128T221500Z
-SUMMARY:Wake Forest Demon Deacons - Duke Blue Devils
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Allegacy Federal Credit Union Stadium\, Winston-Salem\, NC
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-north-texas-mean-green-uab-blazers@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T210000Z
-DTEND:20261128T224500Z
-SUMMARY:North Texas Mean Green - UAB Blazers
-DESCRIPTION:NCAA Division I FBS
-LOCATION:DATCU Stadium\, Denton\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-missouri-tigers-oklahoma-sooners@sportcal
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T211500Z
-DTEND:20261128T230000Z
-SUMMARY:Missouri Tigers - Oklahoma Sooners
-DESCRIPTION:NCAA Division I FBS
-LOCATION:Memorial Stadium\, Columbia\, MO
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaafbs-20261128-rutgers-scarlet-knights-michigan-state-spartans@sportc
- al
-DTSTAMP:20261128T085844Z
-DTSTART:20261128T211500Z
-DTEND:20261128T230000Z
-SUMMARY:Rutgers Scarlet Knights - Michigan State Spartans
-DESCRIPTION:NCAA Division I FBS
-LOCATION:SHI Stadium\, Piscataway\, NJ
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-colorado-state-rams-boise-state-broncos@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261128T230000Z
 DTEND:20261129T004500Z
 SUMMARY:Colorado State Rams - Boise State Broncos
@@ -658,7 +261,7 @@ LOCATION:Canvas Stadium\, Fort Collins\, CO
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-oklahoma-state-cowboys-kansas-jayhawks@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261128T231500Z
 DTEND:20261129T010000Z
 SUMMARY:Oklahoma State Cowboys - Kansas Jayhawks
@@ -668,7 +271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-washington-state-cougars-san-diego-state-aztecs@sportc
  al
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261128T233000Z
 DTEND:20261129T011500Z
 SUMMARY:Washington State Cougars - San Diego State Aztecs
@@ -677,7 +280,7 @@ LOCATION:Martin Stadium\, Pullman\, WA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-indiana-hoosiers-purdue-boilermakers@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T000000Z
 DTEND:20261129T014500Z
 SUMMARY:Indiana Hoosiers - Purdue Boilermakers
@@ -686,7 +289,7 @@ LOCATION:Memorial Stadium (Bloomington\, IN)\, Bloomington\, IN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-vanderbilt-commodores-tennessee-volunteers@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T000000Z
 DTEND:20261129T014500Z
 SUMMARY:Vanderbilt Commodores - Tennessee Volunteers
@@ -695,7 +298,7 @@ LOCATION:FirstBank Stadium\, Nashville\, TN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-alabama-crimson-tide-auburn-tigers@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T003000Z
 DTEND:20261129T021500Z
 SUMMARY:Alabama Crimson Tide - Auburn Tigers
@@ -704,7 +307,7 @@ LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-california-golden-bears-pittsburgh-panthers@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T003000Z
 DTEND:20261129T021500Z
 SUMMARY:California Golden Bears - Pittsburgh Panthers
@@ -713,7 +316,7 @@ LOCATION:California Memorial Stadium\, Berkeley\, CA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-oregon-ducks-washington-huskies@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T003000Z
 DTEND:20261129T021500Z
 SUMMARY:Oregon Ducks - Washington Huskies
@@ -722,7 +325,7 @@ LOCATION:Autzen Stadium\, Eugene\, OR
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-arizona-wildcats-arizona-state-sun-devils@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T020000Z
 DTEND:20261129T034500Z
 SUMMARY:Arizona Wildcats - Arizona State Sun Devils
@@ -731,7 +334,7 @@ LOCATION:Casino Del Sol Stadium\, Tucson\, AZ
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-unlv-rebels-nevada-wolf-pack@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T020000Z
 DTEND:20261129T034500Z
 SUMMARY:UNLV Rebels - Nevada Wolf Pack
@@ -740,7 +343,7 @@ LOCATION:Allegiant Stadium\, Las Vegas\, NV
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-houston-cougars-baylor-bears@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T023000Z
 DTEND:20261129T041500Z
 SUMMARY:Houston Cougars - Baylor Bears
@@ -749,7 +352,7 @@ LOCATION:TDECU Stadium\, Houston\, TX
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-utah-state-aggies-texas-state-bobcats@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T023000Z
 DTEND:20261129T041500Z
 SUMMARY:Utah State Aggies - Texas State Bobcats
@@ -758,7 +361,7 @@ LOCATION:Maverik Stadium\, Logan\, UT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-fresno-state-bulldogs-oregon-state-beavers@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T030000Z
 DTEND:20261129T044500Z
 SUMMARY:Fresno State Bulldogs - Oregon State Beavers
@@ -768,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261129-hawai-i-rainbow-warriors-sacramento-state-hornets@spor
  tcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261129T040000Z
 DTEND:20261129T054500Z
 SUMMARY:Hawai'i Rainbow Warriors - Sacramento State Hornets
@@ -776,8 +379,18 @@ DESCRIPTION:NCAA Division I FBS
 LOCATION:Clarence T.C. Ching Athletics Complex\, Honolulu\, HI
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaafbs-20261205-georgia-southern-eagles-louisiana-tech-bulldogs@sportc
+ al
+DTSTAMP:20261129T081838Z
+DTSTART:20261205T000000Z
+DTEND:20261205T014500Z
+SUMMARY:Georgia Southern Eagles - Louisiana Tech Bulldogs
+DESCRIPTION:NCAA Division I FBS
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA
+END:VEVENT
+BEGIN:VEVENT
 UID:ncaafbs-20261205-liberty-flames-jacksonville-state-gamecocks@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261205T000000Z
 DTEND:20261205T014500Z
 SUMMARY:Liberty Flames - Jacksonville State Gamecocks
@@ -786,7 +399,7 @@ LOCATION:Williams Stadium (VA)\, Lynchburg\, VA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261205-boise-state-broncos-san-diego-state-aztecs@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261205T010000Z
 DTEND:20261205T024500Z
 SUMMARY:Boise State Broncos - San Diego State Aztecs
@@ -795,7 +408,7 @@ LOCATION:Albertsons Stadium\, Boise\, ID
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261205-utah-utes-texas-tech-red-raiders@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261205T010000Z
 DTEND:20261205T024500Z
 SUMMARY:Utah Utes - Texas Tech Red Raiders
@@ -804,7 +417,7 @@ LOCATION:AT&T Stadium\, Arlington\, TX
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261205-buffalo-bulls-toledo-rockets@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261205T170000Z
 DTEND:20261205T184500Z
 SUMMARY:Buffalo Bulls - Toledo Rockets
@@ -813,11 +426,47 @@ LOCATION:Ford Field\, Detroit\, MI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaafbs-20261205-miami-hurricanes-wake-forest-demon-deacons@sportcal
-DTSTAMP:20261128T085844Z
+DTSTAMP:20261129T081838Z
 DTSTART:20261205T170000Z
 DTEND:20261205T184500Z
 SUMMARY:Miami Hurricanes - Wake Forest Demon Deacons
 DESCRIPTION:NCAA Division I FBS
 LOCATION:Bank of America Stadium\, Charlotte\, NC
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-20261205-georgia-bulldogs-texas-longhorns@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART:20261205T210000Z
+DTEND:20261205T224500Z
+SUMMARY:Georgia Bulldogs - Texas Longhorns
+DESCRIPTION:NCAA Division I FBS
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-20261206-ucla-bruins-indiana-hoosiers@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART:20261206T010000Z
+DTEND:20261206T024500Z
+SUMMARY:UCLA Bruins - Indiana Hoosiers
+DESCRIPTION:NCAA Division I FBS
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-20261206-utsa-roadrunners-north-texas-mean-green@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART:20261206T010000Z
+DTEND:20261206T024500Z
+SUMMARY:UTSA Roadrunners - North Texas Mean Green
+DESCRIPTION:NCAA Division I FBS
+LOCATION:Alamodome\, San Antonio\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaafbs-20261212-army-black-knights-navy-midshipmen@sportcal
+DTSTAMP:20261129T081838Z
+DTSTART:20261212T200000Z
+DTEND:20261212T214500Z
+SUMMARY:Army Black Knights - Navy Midshipmen
+DESCRIPTION:NCAA Division I FBS
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
 END:VEVENT
 END:VCALENDAR
