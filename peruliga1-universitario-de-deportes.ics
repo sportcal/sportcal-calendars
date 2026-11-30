@@ -5,39 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Universitario de Deportes · Liga 1
 BEGIN:VEVENT
-UID:peruliga1-20261129-sport-huancayo-universitario-de-deportes-dia@sportca
- l
-DTSTAMP:20261129T081838Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:UNIVERSITARIO DE DEPORTES | Liga 1 | J2 | ✈️ | Sport Huancayo 
- 🇵🇪
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Liga 1\nEstadi: Estadio Huancay
- o\, Huancayo
-END:VEVENT
-BEGIN:VEVENT
-UID:peruliga1-20261129-sport-huancayo-universitario-de-deportes@sportcal
-DTSTAMP:20261129T081838Z
-DTSTART:20261129T200000Z
-DTEND:20261129T214500Z
-SUMMARY:Sport Huancayo - Universitario de Deportes
-DESCRIPTION:Liga 1
-LOCATION:Estadio Huancayo\, Huancayo
-END:VEVENT
-BEGIN:VEVENT
 UID:peruliga1-20261205-universitario-de-deportes-sport-huancayo-dia@sportca
  l
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261130T090352Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:UNIVERSITARIO DE DEPORTES | Liga 1 | J3 | 🏟️ | Sport Huancayo 
+SUMMARY:UNIVERSITARIO DE DEPORTES | Liga 1 | J2 | 🏟️ | Sport Huancayo 
  🇵🇪
 DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Liga 1\nEstadi: Estadio Monumen
  tal de Lima\, Lima
 END:VEVENT
 BEGIN:VEVENT
 UID:peruliga1-20261205-universitario-de-deportes-sport-huancayo@sportcal
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261130T090352Z
 DTSTART:20261205T013000Z
 DTEND:20261205T031500Z
 SUMMARY:Universitario de Deportes - Sport Huancayo

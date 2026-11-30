@@ -5,24 +5,24 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:American University Eagles · NCAA WVB
 BEGIN:VEVENT
-UID:ncaavbw-20261122-american-university-eagles-lehigh-mountain-hawks-dia@s
- portcal
-DTSTAMP:20261122T083356Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:AMERICAN UNIVERSITY EAGLES | NCAA WVB | J4 | 🏟️ | Lehigh Mount
- ain Hawks 🇺🇸
-DESCRIPTION:Inici: 22:00 (Europe/Madrid) · NCAA Division I Women Volleybal
- l\nEstadi: Meltzer Center\, Washington\, District of Columbia
+UID:ncaavbw-20261205-purdue-boilermakers-american-university-eagles-dia@spo
+ rtcal
+DTSTAMP:20261130T090352Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:AMERICAN UNIVERSITY EAGLES | NCAA WVB | J3 | ✈️ | Purdue Boiler
+ makers 🇺🇸
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · NCAA Division I Women Volleybal
+ l\nEstadi: Holloway Gymnasium\, West Lafayette\, Indiana
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaavbw-20261122-american-university-eagles-lehigh-mountain-hawks@sport
- cal
-DTSTAMP:20261122T083356Z
-DTSTART:20261122T210000Z
-DTEND:20261122T224500Z
-SUMMARY:American University Eagles - Lehigh Mountain Hawks
+UID:ncaavbw-20261205-purdue-boilermakers-american-university-eagles@sportca
+ l
+DTSTAMP:20261130T090352Z
+DTSTART:20261205T000000Z
+DTEND:20261205T014500Z
+SUMMARY:Purdue Boilermakers - American University Eagles
 DESCRIPTION:NCAA Division I Women Volleyball
-LOCATION:Meltzer Center\, Washington\, District of Columbia
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
 END:VEVENT
 END:VCALENDAR
