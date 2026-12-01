@@ -6,39 +6,47 @@ METHOD:PUBLISH
 X-WR-CALNAME:Segunda Federación Grupo 1
 BEGIN:VEVENT
 UID:segfed-g1-dia-20261205-j14@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J14
-DESCRIPTION:TBD Real Oviedo Vetusta - CD Basconia
+DESCRIPTION:TBD Real Oviedo Vetusta - CD Basconia\nTBD UD Llanera - Atléti
+ co Astorga
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20261206-j14@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J14
 DESCRIPTION:TBD Club Marino de Luanco - SD Amorebieta\nTBD Coruxo FC - SD E
  ibar B\nTBD Deportivo Alavés B - Bergantiños FC\nTBD Gimnástica de Torr
  elavega - SD Compostela\nTBD Rayo Cantabria - Arosa SC\nTBD SD Gernika - C
- lub Portugalete\nTBD Sestao River - Ourense CF\nTBD UD Llanera - Atlético
-  Astorga
+ lub Portugalete\nTBD Sestao River - Ourense CF
+END:VEVENT
+BEGIN:VEVENT
+UID:segfed-g1-dia-20261212-j15@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:SEGUNDA FEDERACIÓN G1 | J15
+DESCRIPTION:TBD CD Basconia - SD Gernika
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20261213-j15@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J15
 DESCRIPTION:TBD Arosa SC - Gimnástica de Torrelavega\nTBD Atlético Astorg
- a - Coruxo FC\nTBD Bergantiños FC - Club Marino de Luanco\nTBD CD Basconi
- a - SD Gernika\nTBD Club Portugalete - UD Llanera\nTBD Ourense CF - Deport
- ivo Alavés B\nTBD SD Amorebieta - Real Oviedo Vetusta\nTBD SD Compostela 
- - Rayo Cantabria\nTBD SD Eibar B - Sestao River
+ a - Coruxo FC\nTBD Bergantiños FC - Club Marino de Luanco\nTBD Club Portu
+ galete - UD Llanera\nTBD Ourense CF - Deportivo Alavés B\nTBD SD Amorebie
+ ta - Real Oviedo Vetusta\nTBD SD Compostela - Rayo Cantabria\nTBD SD Eibar
+  B - Sestao River
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20261219-j16@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J16
@@ -46,7 +54,7 @@ DESCRIPTION:TBD SD Gernika - SD Compostela
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20261220-j16@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J16
@@ -58,7 +66,7 @@ DESCRIPTION:TBD Atlético Astorga - Gimnástica de Torrelavega\nTBD Club Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270110-j17@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J17
@@ -70,7 +78,7 @@ DESCRIPTION:TBD Arosa SC - Coruxo FC\nTBD Bergantiños FC - Atlético Astor
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270117-j18@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J18
@@ -82,7 +90,7 @@ DESCRIPTION:TBD Bergantiños FC - SD Eibar B\nTBD CD Basconia - Rayo Cantab
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270124-j19@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J19
@@ -94,7 +102,7 @@ DESCRIPTION:TBD Arosa SC - Sestao River\nTBD Atlético Astorga - CD Basconi
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270131-j20@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J20
@@ -106,7 +114,7 @@ DESCRIPTION:TBD Bergantiños FC - Arosa SC\nTBD CD Basconia - Ourense CF\nT
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270206-j21@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J21
@@ -118,7 +126,7 @@ DESCRIPTION:TBD Atlético Astorga - Sestao River\nTBD Club Marino de Luanco
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270214-j22@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J22
@@ -130,7 +138,7 @@ DESCRIPTION:TBD Arosa SC - Club Portugalete\nTBD Bergantiños FC - SD Compo
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270221-j23@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J23
@@ -142,7 +150,7 @@ DESCRIPTION:TBD Atlético Astorga - Rayo Cantabria\nTBD Club Marino de Luan
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270228-j24@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J24
@@ -154,7 +162,7 @@ DESCRIPTION:TBD Arosa SC - Ourense CF\nTBD Bergantiños FC - SD Gernika\nTB
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270307-j25@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J25
@@ -166,7 +174,7 @@ DESCRIPTION:TBD Atlético Astorga - SD Compostela\nTBD Club Marino de Luanc
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270314-j26@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J26
@@ -178,7 +186,7 @@ DESCRIPTION:TBD Arosa SC - Rayo Cantabria\nTBD CD Basconia - Real Oviedo Ve
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270321-j27@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J27
@@ -190,7 +198,7 @@ DESCRIPTION:TBD Atlético Astorga - Real Oviedo Vetusta\nTBD Bergantiños F
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270328-j28@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J28
@@ -202,7 +210,7 @@ DESCRIPTION:TBD Arosa SC - Atlético Astorga\nTBD CD Basconia - Gimnástica
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270404-j29@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J29
@@ -214,7 +222,7 @@ DESCRIPTION:TBD Arosa SC - Club Marino de Luanco\nTBD Bergantiños FC - UD
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270411-j30@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J30
@@ -226,7 +234,7 @@ DESCRIPTION:TBD Atlético Astorga - Bergantiños FC\nTBD CD Basconia - SD C
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270418-j31@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J31
@@ -238,7 +246,7 @@ DESCRIPTION:TBD Arosa SC - SD Amorebieta\nTBD Bergantiños FC - Rayo Cantab
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270425-j32@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J32
@@ -250,7 +258,7 @@ DESCRIPTION:TBD Atlético Astorga - UD Llanera\nTBD CD Basconia - Berganti
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270502-j33@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J33
@@ -262,7 +270,7 @@ DESCRIPTION:TBD Arosa SC - CD Basconia\nTBD Bergantiños FC - Gimnástica d
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-dia-20270509-j34@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SEGUNDA FEDERACIÓN G1 | J34
@@ -274,7 +282,7 @@ DESCRIPTION:TBD Atlético Astorga - SD Eibar B\nTBD CD Basconia - Coruxo FC
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261205-real-oviedo-vetusta-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Real Oviedo Vetusta - CD Basconia · TBD
@@ -282,8 +290,17 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Segunda Federación Grupo 1
 END:VEVENT
 BEGIN:VEVENT
+UID:segfed-g1-20261205-ud-llanera-atletico-astorga@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:UD Llanera - Atlético Astorga · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Segunda Federación Grupo 1
+END:VEVENT
+BEGIN:VEVENT
 UID:segfed-g1-20261206-club-marino-de-luanco-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Club Marino de Luanco - SD Amorebieta · TBD
@@ -292,7 +309,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261206-coruxo-fc-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Coruxo FC - SD Eibar B · TBD
@@ -301,7 +318,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261206-deportivo-alaves-b-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Deportivo Alavés B - Bergantiños FC · TBD
@@ -310,7 +327,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261206-gimnastica-de-torrelavega-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Gimnástica de Torrelavega - SD Compostela · TBD
@@ -319,7 +336,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261206-rayo-cantabria-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Rayo Cantabria - Arosa SC · TBD
@@ -328,7 +345,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261206-sd-gernika-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SD Gernika - Club Portugalete · TBD
@@ -337,7 +354,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261206-sestao-river-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Sestao River - Ourense CF · TBD
@@ -345,17 +362,17 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Segunda Federación Grupo 1
 END:VEVENT
 BEGIN:VEVENT
-UID:segfed-g1-20261206-ud-llanera-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:UD Llanera - Atlético Astorga · TBD
+UID:segfed-g1-20261212-cd-basconia-sd-gernika@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CD Basconia - SD Gernika · TBD
 DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Segunda Federación Grupo 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261213-arosa-sc-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Arosa SC - Gimnástica de Torrelavega · TBD
@@ -364,7 +381,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261213-atletico-astorga-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Atlético Astorga - Coruxo FC · TBD
@@ -373,7 +390,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261213-bergantinos-fc-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Bergantiños FC - Club Marino de Luanco · TBD
@@ -381,17 +398,8 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Segunda Federación Grupo 1
 END:VEVENT
 BEGIN:VEVENT
-UID:segfed-g1-20261213-cd-basconia-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:CD Basconia - SD Gernika · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · Segunda Federación Grupo 1
-END:VEVENT
-BEGIN:VEVENT
 UID:segfed-g1-20261213-club-portugalete-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Club Portugalete - UD Llanera · TBD
@@ -400,7 +408,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261213-ourense-cf-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Ourense CF - Deportivo Alavés B · TBD
@@ -409,7 +417,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261213-sd-amorebieta-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SD Amorebieta - Real Oviedo Vetusta · TBD
@@ -418,7 +426,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261213-sd-compostela-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SD Compostela - Rayo Cantabria · TBD
@@ -427,7 +435,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261213-sd-eibar-b-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SD Eibar B - Sestao River · TBD
@@ -436,7 +444,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261219-sd-gernika-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SD Gernika - SD Compostela · TBD
@@ -445,7 +453,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-atletico-astorga-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Atlético Astorga - Gimnástica de Torrelavega · TBD
@@ -454,7 +462,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-club-marino-de-luanco-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Club Marino de Luanco - Arosa SC · TBD
@@ -463,7 +471,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-coruxo-fc-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Coruxo FC - CD Basconia · TBD
@@ -472,7 +480,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-deportivo-alaves-b-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deportivo Alavés B - SD Amorebieta · TBD
@@ -481,7 +489,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-rayo-cantabria-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Rayo Cantabria - Bergantiños FC · TBD
@@ -490,7 +498,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-real-oviedo-vetusta-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Real Oviedo Vetusta - Ourense CF · TBD
@@ -499,7 +507,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-sestao-river-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Sestao River - Club Portugalete · TBD
@@ -508,7 +516,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20261220-ud-llanera-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:UD Llanera - SD Eibar B · TBD
@@ -517,7 +525,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-arosa-sc-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Arosa SC - Coruxo FC · TBD
@@ -526,7 +534,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-bergantinos-fc-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Bergantiños FC - Atlético Astorga · TBD
@@ -535,7 +543,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-club-portugalete-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Club Portugalete - Real Oviedo Vetusta · TBD
@@ -544,7 +552,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-deportivo-alaves-b-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deportivo Alavés B - Club Marino de Luanco · TBD
@@ -553,7 +561,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-gimnastica-de-torrelavega-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Gimnástica de Torrelavega - CD Basconia · TBD
@@ -562,7 +570,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-ourense-cf-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Ourense CF - Rayo Cantabria · TBD
@@ -571,7 +579,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-sd-amorebieta-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SD Amorebieta - SD Compostela · TBD
@@ -580,7 +588,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-sd-eibar-b-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SD Eibar B - SD Gernika · TBD
@@ -589,7 +597,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270110-sestao-river-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Sestao River - UD Llanera · TBD
@@ -598,7 +606,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-bergantinos-fc-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Bergantiños FC - SD Eibar B · TBD
@@ -607,7 +615,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-cd-basconia-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CD Basconia - Rayo Cantabria · TBD
@@ -616,7 +624,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-club-marino-de-luanco-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Club Marino de Luanco - UD Llanera · TBD
@@ -625,7 +633,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-coruxo-fc-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Coruxo FC - Club Portugalete · TBD
@@ -634,7 +642,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-gimnastica-de-torrelavega-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Gimnástica de Torrelavega - SD Amorebieta · TBD
@@ -643,7 +651,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-ourense-cf-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ourense CF - Atlético Astorga · TBD
@@ -652,7 +660,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-real-oviedo-vetusta-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Real Oviedo Vetusta - Sestao River · TBD
@@ -661,7 +669,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-sd-compostela-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SD Compostela - Arosa SC · TBD
@@ -670,7 +678,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270117-sd-gernika-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SD Gernika - Deportivo Alavés B · TBD
@@ -679,7 +687,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-arosa-sc-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Arosa SC - Sestao River · TBD
@@ -688,7 +696,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-atletico-astorga-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Atlético Astorga - CD Basconia · TBD
@@ -697,7 +705,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-club-portugalete-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Club Portugalete - Bergantiños FC · TBD
@@ -706,7 +714,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-coruxo-fc-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Coruxo FC - Ourense CF · TBD
@@ -716,7 +724,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-deportivo-alaves-b-gimnastica-de-torrelavega@sportca
  l
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Deportivo Alavés B - Gimnástica de Torrelavega · TBD
@@ -725,7 +733,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-rayo-cantabria-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Rayo Cantabria - Club Marino de Luanco · TBD
@@ -734,7 +742,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-real-oviedo-vetusta-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Real Oviedo Vetusta - SD Compostela · TBD
@@ -743,7 +751,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-sd-eibar-b-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SD Eibar B - SD Amorebieta · TBD
@@ -752,7 +760,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270124-ud-llanera-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:UD Llanera - SD Gernika · TBD
@@ -761,7 +769,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-bergantinos-fc-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Bergantiños FC - Arosa SC · TBD
@@ -770,7 +778,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-cd-basconia-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CD Basconia - Ourense CF · TBD
@@ -779,7 +787,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-club-marino-de-luanco-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Club Marino de Luanco - Atlético Astorga · TBD
@@ -789,7 +797,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-gimnastica-de-torrelavega-real-oviedo-vetusta@sportc
  al
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gimnástica de Torrelavega - Real Oviedo Vetusta · TBD
@@ -798,7 +806,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-sd-amorebieta-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SD Amorebieta - Rayo Cantabria · TBD
@@ -807,7 +815,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-sd-compostela-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SD Compostela - Club Portugalete · TBD
@@ -816,7 +824,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-sd-eibar-b-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SD Eibar B - Deportivo Alavés B · TBD
@@ -825,7 +833,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-sestao-river-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Sestao River - SD Gernika · TBD
@@ -834,7 +842,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270131-ud-llanera-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:UD Llanera - Coruxo FC · TBD
@@ -843,7 +851,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-atletico-astorga-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Atlético Astorga - Sestao River · TBD
@@ -852,7 +860,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-club-marino-de-luanco-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Club Marino de Luanco - SD Eibar B · TBD
@@ -861,7 +869,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-club-portugalete-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Club Portugalete - Gimnástica de Torrelavega · TBD
@@ -870,7 +878,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-coruxo-fc-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Coruxo FC - SD Amorebieta · TBD
@@ -879,7 +887,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-deportivo-alaves-b-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Deportivo Alavés B - CD Basconia · TBD
@@ -888,7 +896,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-ourense-cf-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Ourense CF - SD Compostela · TBD
@@ -897,7 +905,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-rayo-cantabria-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Rayo Cantabria - UD Llanera · TBD
@@ -906,7 +914,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-real-oviedo-vetusta-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Real Oviedo Vetusta - Bergantiños FC · TBD
@@ -915,7 +923,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270206-sd-gernika-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SD Gernika - Arosa SC · TBD
@@ -924,7 +932,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-arosa-sc-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Arosa SC - Club Portugalete · TBD
@@ -933,7 +941,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-bergantinos-fc-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Bergantiños FC - SD Compostela · TBD
@@ -942,7 +950,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-cd-basconia-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CD Basconia - Club Marino de Luanco · TBD
@@ -951,7 +959,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-gimnastica-de-torrelavega-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Gimnástica de Torrelavega - SD Eibar B · TBD
@@ -960,7 +968,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-rayo-cantabria-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Rayo Cantabria - Deportivo Alavés B · TBD
@@ -969,7 +977,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-sd-amorebieta-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SD Amorebieta - Atlético Astorga · TBD
@@ -978,7 +986,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-sd-gernika-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SD Gernika - Ourense CF · TBD
@@ -987,7 +995,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-sestao-river-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Sestao River - Coruxo FC · TBD
@@ -996,7 +1004,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270214-ud-llanera-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:UD Llanera - Real Oviedo Vetusta · TBD
@@ -1005,7 +1013,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-atletico-astorga-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Atlético Astorga - Rayo Cantabria · TBD
@@ -1014,7 +1022,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-club-marino-de-luanco-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Club Marino de Luanco - SD Gernika · TBD
@@ -1023,7 +1031,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-club-portugalete-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Club Portugalete - CD Basconia · TBD
@@ -1032,7 +1040,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-coruxo-fc-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Coruxo FC - Bergantiños FC · TBD
@@ -1041,7 +1049,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-deportivo-alaves-b-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Deportivo Alavés B - Sestao River · TBD
@@ -1050,7 +1058,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-ourense-cf-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Ourense CF - UD Llanera · TBD
@@ -1059,7 +1067,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-real-oviedo-vetusta-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Real Oviedo Vetusta - SD Amorebieta · TBD
@@ -1068,7 +1076,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-sd-compostela-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SD Compostela - Gimnástica de Torrelavega · TBD
@@ -1077,7 +1085,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270221-sd-eibar-b-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SD Eibar B - Arosa SC · TBD
@@ -1086,7 +1094,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-arosa-sc-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Arosa SC - Ourense CF · TBD
@@ -1095,7 +1103,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-bergantinos-fc-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Bergantiños FC - SD Gernika · TBD
@@ -1104,7 +1112,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-cd-basconia-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CD Basconia - SD Eibar B · TBD
@@ -1113,7 +1121,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-gimnastica-de-torrelavega-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Gimnástica de Torrelavega - Atlético Astorga · TBD
@@ -1122,7 +1130,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-rayo-cantabria-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Rayo Cantabria - Real Oviedo Vetusta · TBD
@@ -1131,7 +1139,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-sd-amorebieta-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SD Amorebieta - Deportivo Alavés B · TBD
@@ -1140,7 +1148,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-sd-compostela-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SD Compostela - Coruxo FC · TBD
@@ -1149,7 +1157,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-sestao-river-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Sestao River - Club Marino de Luanco · TBD
@@ -1158,7 +1166,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270228-ud-llanera-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:UD Llanera - Club Portugalete · TBD
@@ -1167,7 +1175,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-atletico-astorga-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Atlético Astorga - SD Compostela · TBD
@@ -1177,7 +1185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-club-marino-de-luanco-gimnastica-de-torrelavega@spor
  tcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Club Marino de Luanco - Gimnástica de Torrelavega · TBD
@@ -1186,7 +1194,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-club-portugalete-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Club Portugalete - Sestao River · TBD
@@ -1195,7 +1203,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-ourense-cf-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Ourense CF - Bergantiños FC · TBD
@@ -1204,7 +1212,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-real-oviedo-vetusta-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Real Oviedo Vetusta - Deportivo Alavés B · TBD
@@ -1213,7 +1221,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-sd-amorebieta-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SD Amorebieta - CD Basconia · TBD
@@ -1222,7 +1230,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-sd-eibar-b-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SD Eibar B - Rayo Cantabria · TBD
@@ -1231,7 +1239,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-sd-gernika-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SD Gernika - Coruxo FC · TBD
@@ -1240,7 +1248,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270307-ud-llanera-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:UD Llanera - Arosa SC · TBD
@@ -1249,7 +1257,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-arosa-sc-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Arosa SC - Rayo Cantabria · TBD
@@ -1258,7 +1266,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-cd-basconia-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CD Basconia - Real Oviedo Vetusta · TBD
@@ -1267,7 +1275,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-club-portugalete-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Club Portugalete - SD Gernika · TBD
@@ -1276,7 +1284,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-coruxo-fc-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Coruxo FC - Club Marino de Luanco · TBD
@@ -1285,7 +1293,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-deportivo-alaves-b-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Deportivo Alavés B - Atlético Astorga · TBD
@@ -1294,7 +1302,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-gimnastica-de-torrelavega-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Gimnástica de Torrelavega - Ourense CF · TBD
@@ -1303,7 +1311,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-sd-compostela-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SD Compostela - SD Amorebieta · TBD
@@ -1312,7 +1320,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-sd-eibar-b-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SD Eibar B - UD Llanera · TBD
@@ -1321,7 +1329,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270314-sestao-river-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Sestao River - Bergantiños FC · TBD
@@ -1330,7 +1338,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-atletico-astorga-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Atlético Astorga - Real Oviedo Vetusta · TBD
@@ -1339,7 +1347,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-bergantinos-fc-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Bergantiños FC - Deportivo Alavés B · TBD
@@ -1348,7 +1356,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-club-marino-de-luanco-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Club Marino de Luanco - Club Portugalete · TBD
@@ -1357,7 +1365,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-coruxo-fc-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Coruxo FC - Arosa SC · TBD
@@ -1366,7 +1374,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-ourense-cf-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Ourense CF - SD Amorebieta · TBD
@@ -1375,7 +1383,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-rayo-cantabria-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Rayo Cantabria - SD Compostela · TBD
@@ -1384,7 +1392,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-sd-gernika-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SD Gernika - CD Basconia · TBD
@@ -1393,7 +1401,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-sestao-river-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Sestao River - SD Eibar B · TBD
@@ -1402,7 +1410,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270321-ud-llanera-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:UD Llanera - Gimnástica de Torrelavega · TBD
@@ -1411,7 +1419,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-arosa-sc-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Arosa SC - Atlético Astorga · TBD
@@ -1420,7 +1428,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-cd-basconia-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:CD Basconia - Gimnástica de Torrelavega · TBD
@@ -1429,7 +1437,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-club-marino-de-luanco-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Club Marino de Luanco - Bergantiños FC · TBD
@@ -1438,7 +1446,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-deportivo-alaves-b-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Deportivo Alavés B - Ourense CF · TBD
@@ -1447,7 +1455,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-rayo-cantabria-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Rayo Cantabria - Coruxo FC · TBD
@@ -1456,7 +1464,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-real-oviedo-vetusta-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Real Oviedo Vetusta - SD Gernika · TBD
@@ -1465,7 +1473,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-sd-amorebieta-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SD Amorebieta - Sestao River · TBD
@@ -1474,7 +1482,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-sd-compostela-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SD Compostela - UD Llanera · TBD
@@ -1483,7 +1491,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270328-sd-eibar-b-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SD Eibar B - Club Portugalete · TBD
@@ -1492,7 +1500,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-arosa-sc-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Arosa SC - Club Marino de Luanco · TBD
@@ -1501,7 +1509,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-bergantinos-fc-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Bergantiños FC - UD Llanera · TBD
@@ -1510,7 +1518,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-club-portugalete-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Club Portugalete - SD Amorebieta · TBD
@@ -1519,7 +1527,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-coruxo-fc-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Coruxo FC - Atlético Astorga · TBD
@@ -1528,7 +1536,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-gimnastica-de-torrelavega-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Gimnástica de Torrelavega - Rayo Cantabria · TBD
@@ -1537,7 +1545,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-ourense-cf-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Ourense CF - Real Oviedo Vetusta · TBD
@@ -1546,7 +1554,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-sd-compostela-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SD Compostela - Deportivo Alavés B · TBD
@@ -1555,7 +1563,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-sd-gernika-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SD Gernika - SD Eibar B · TBD
@@ -1564,7 +1572,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270404-sestao-river-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sestao River - CD Basconia · TBD
@@ -1573,7 +1581,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-atletico-astorga-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Atlético Astorga - Bergantiños FC · TBD
@@ -1582,7 +1590,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-cd-basconia-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CD Basconia - SD Compostela · TBD
@@ -1591,7 +1599,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-deportivo-alaves-b-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Deportivo Alavés B - Club Portugalete · TBD
@@ -1600,7 +1608,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-gimnastica-de-torrelavega-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Gimnástica de Torrelavega - Arosa SC · TBD
@@ -1609,7 +1617,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-rayo-cantabria-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Rayo Cantabria - Ourense CF · TBD
@@ -1618,7 +1626,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-real-oviedo-vetusta-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Real Oviedo Vetusta - Club Marino de Luanco · TBD
@@ -1627,7 +1635,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-sd-amorebieta-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SD Amorebieta - SD Gernika · TBD
@@ -1636,7 +1644,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-sd-eibar-b-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SD Eibar B - Coruxo FC · TBD
@@ -1645,7 +1653,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270411-ud-llanera-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:UD Llanera - Sestao River · TBD
@@ -1654,7 +1662,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-arosa-sc-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Arosa SC - SD Amorebieta · TBD
@@ -1663,7 +1671,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-bergantinos-fc-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Bergantiños FC - Rayo Cantabria · TBD
@@ -1672,7 +1680,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-club-marino-de-luanco-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Club Marino de Luanco - Deportivo Alavés B · TBD
@@ -1681,7 +1689,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-club-portugalete-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Club Portugalete - Atlético Astorga · TBD
@@ -1690,7 +1698,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-coruxo-fc-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Coruxo FC - Real Oviedo Vetusta · TBD
@@ -1699,7 +1707,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-sd-eibar-b-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SD Eibar B - Ourense CF · TBD
@@ -1708,7 +1716,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-sd-gernika-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SD Gernika - Gimnástica de Torrelavega · TBD
@@ -1717,7 +1725,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-sestao-river-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Sestao River - SD Compostela · TBD
@@ -1726,7 +1734,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270418-ud-llanera-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:UD Llanera - CD Basconia · TBD
@@ -1735,7 +1743,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-atletico-astorga-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Atlético Astorga - UD Llanera · TBD
@@ -1744,7 +1752,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-cd-basconia-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CD Basconia - Bergantiños FC · TBD
@@ -1753,7 +1761,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-deportivo-alaves-b-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Deportivo Alavés B - Arosa SC · TBD
@@ -1762,7 +1770,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-gimnastica-de-torrelavega-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Gimnástica de Torrelavega - Coruxo FC · TBD
@@ -1771,7 +1779,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-ourense-cf-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Ourense CF - Sestao River · TBD
@@ -1780,7 +1788,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-rayo-cantabria-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Rayo Cantabria - SD Gernika · TBD
@@ -1789,7 +1797,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-real-oviedo-vetusta-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Real Oviedo Vetusta - Club Portugalete · TBD
@@ -1798,7 +1806,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-sd-amorebieta-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SD Amorebieta - Club Marino de Luanco · TBD
@@ -1807,7 +1815,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270425-sd-compostela-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SD Compostela - SD Eibar B · TBD
@@ -1816,7 +1824,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-arosa-sc-cd-basconia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Arosa SC - CD Basconia · TBD
@@ -1825,7 +1833,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-bergantinos-fc-gimnastica-de-torrelavega@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Bergantiños FC - Gimnástica de Torrelavega · TBD
@@ -1834,7 +1842,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-club-marino-de-luanco-sd-compostela@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Club Marino de Luanco - SD Compostela · TBD
@@ -1843,7 +1851,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-club-portugalete-ourense-cf@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Club Portugalete - Ourense CF · TBD
@@ -1852,7 +1860,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-coruxo-fc-deportivo-alaves-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Coruxo FC - Deportivo Alavés B · TBD
@@ -1861,7 +1869,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-sd-eibar-b-real-oviedo-vetusta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SD Eibar B - Real Oviedo Vetusta · TBD
@@ -1870,7 +1878,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-sd-gernika-atletico-astorga@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SD Gernika - Atlético Astorga · TBD
@@ -1879,7 +1887,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-sestao-river-rayo-cantabria@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Sestao River - Rayo Cantabria · TBD
@@ -1888,7 +1896,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270502-ud-llanera-sd-amorebieta@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:UD Llanera - SD Amorebieta · TBD
@@ -1897,7 +1905,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-atletico-astorga-sd-eibar-b@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Atlético Astorga - SD Eibar B · TBD
@@ -1906,7 +1914,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-cd-basconia-coruxo-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:CD Basconia - Coruxo FC · TBD
@@ -1915,7 +1923,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-deportivo-alaves-b-ud-llanera@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Deportivo Alavés B - UD Llanera · TBD
@@ -1924,7 +1932,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-gimnastica-de-torrelavega-sestao-river@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Gimnástica de Torrelavega - Sestao River · TBD
@@ -1933,7 +1941,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-ourense-cf-club-marino-de-luanco@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Ourense CF - Club Marino de Luanco · TBD
@@ -1942,7 +1950,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-rayo-cantabria-club-portugalete@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Rayo Cantabria - Club Portugalete · TBD
@@ -1951,7 +1959,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-real-oviedo-vetusta-arosa-sc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Real Oviedo Vetusta - Arosa SC · TBD
@@ -1960,7 +1968,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-sd-amorebieta-bergantinos-fc@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SD Amorebieta - Bergantiños FC · TBD
@@ -1969,7 +1977,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:segfed-g1-20270509-sd-compostela-sd-gernika@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SD Compostela - SD Gernika · TBD

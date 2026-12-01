@@ -5,93 +5,98 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Miami Marlins · MLB
 BEGIN:VEVENT
-UID:mlb-20270330-miami-marlins-philadelphia-phillies-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
-SUMMARY:MIAMI MARLINS | MLB | J1 | 🏟️ | Philadelphia Phillies 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270330-miami-marlins-philadelphia-phillies@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
-SUMMARY:Miami Marlins - Philadelphia Phillies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270331-miami-marlins-philadelphia-phillies-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:MIAMI MARLINS | MLB | J2 | 🏟️ | Philadelphia Phillies 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J1 | 🏟️ | Philadelphia Phillies 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270331-miami-marlins-philadelphia-phillies@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270330T224000Z
+DTEND:20270331T002500Z
+SUMMARY:Miami Marlins - Philadelphia Phillies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270331-miami-marlins-philadelphia-phillies-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Miami Marlins - Philadelphia Phillies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J1 | 🏟️ | Philadelphia Phillies 🇺🇸
+DESCRIPTION:Inici: 18:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270402-arizona-diamondbacks-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
-SUMMARY:MIAMI MARLINS | MLB | J3 | ✈️ | Arizona Diamondbacks 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270402-arizona-diamondbacks-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
-SUMMARY:Arizona Diamondbacks - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+UID:mlb-20270331-miami-marlins-philadelphia-phillies@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270331T164000Z
+DTEND:20270331T182500Z
+SUMMARY:Miami Marlins - Philadelphia Phillies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270403-arizona-diamondbacks-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:MIAMI MARLINS | MLB | J4 | ✈️ | Arizona Diamondbacks 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J3 | ✈️ | Arizona Diamondbacks 🇺🇸
+DESCRIPTION:Inici: 03:40 (Europe/Madrid) · MLB\nEstadi: Chase Field\, Phoe
+ nix\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270403-arizona-diamondbacks-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-SUMMARY:Arizona Diamondbacks - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270403T014000Z
+DTEND:20270403T032500Z
+SUMMARY:Arizona Diamondbacks - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:Chase Field\, Phoenix\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270404-arizona-diamondbacks-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:MIAMI MARLINS | MLB | J5 | ✈️ | Arizona Diamondbacks 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J4 | ✈️ | Arizona Diamondbacks 🇺🇸
+DESCRIPTION:Inici: 02:10 (Europe/Madrid) · MLB\nEstadi: Chase Field\, Phoe
+ nix\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270404-arizona-diamondbacks-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270404T001000Z
+DTEND:20270404T015500Z
+SUMMARY:Arizona Diamondbacks - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:Chase Field\, Phoenix\, Arizona
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270404-arizona-diamondbacks-miami-marlins-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:Arizona Diamondbacks - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J4 | ✈️ | Arizona Diamondbacks 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: Chase Field\, Phoe
+ nix\, Arizona
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270404-arizona-diamondbacks-miami-marlins@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270404T201000Z
+DTEND:20270404T215500Z
+SUMMARY:Arizona Diamondbacks - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:Chase Field\, Phoenix\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270406-colorado-rockies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:MIAMI MARLINS | MLB | J7 | ✈️ | Colorado Rockies 🇺🇸
@@ -100,7 +105,7 @@ DESCRIPTION:Inici: 02:40 (Europe/Madrid) · MLB\nEstadi: Coors Field\, Denv
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270406-colorado-rockies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270406T004000Z
 DTEND:20270406T022500Z
 SUMMARY:Colorado Rockies - Miami Marlins
@@ -109,7 +114,7 @@ LOCATION:Coors Field\, Denver\, Colorado
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270407-colorado-rockies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:MIAMI MARLINS | MLB | J8 | ✈️ | Colorado Rockies 🇺🇸
@@ -118,7 +123,7 @@ DESCRIPTION:Inici: 02:40 (Europe/Madrid) · MLB\nEstadi: Coors Field\, Denv
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270407-colorado-rockies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270407T004000Z
 DTEND:20270407T022500Z
 SUMMARY:Colorado Rockies - Miami Marlins
@@ -127,7 +132,7 @@ LOCATION:Coors Field\, Denver\, Colorado
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270407-colorado-rockies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:MIAMI MARLINS | MLB | J8 | ✈️ | Colorado Rockies 🇺🇸
@@ -136,7 +141,7 @@ DESCRIPTION:Inici: 21:10 (Europe/Madrid) · MLB\nEstadi: Coors Field\, Denv
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270407-colorado-rockies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270407T191000Z
 DTEND:20270407T205500Z
 SUMMARY:Colorado Rockies - Miami Marlins
@@ -144,110 +149,116 @@ DESCRIPTION:MLB
 LOCATION:Coors Field\, Denver\, Colorado
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270409-miami-marlins-atlanta-braves-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
-SUMMARY:MIAMI MARLINS | MLB | J9 | 🏟️ | Atlanta Braves 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270409-miami-marlins-atlanta-braves@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
-SUMMARY:Miami Marlins - Atlanta Braves · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270410-miami-marlins-atlanta-braves-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:MIAMI MARLINS | MLB | J10 | 🏟️ | Atlanta Braves 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270410-miami-marlins-atlanta-braves@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270409T231000Z
+DTEND:20270410T005500Z
+SUMMARY:Miami Marlins - Atlanta Braves
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270410-miami-marlins-atlanta-braves-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:Miami Marlins - Atlanta Braves · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J10 | 🏟️ | Atlanta Braves 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270410-miami-marlins-atlanta-braves@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270410T201000Z
+DTEND:20270410T215500Z
+SUMMARY:Miami Marlins - Atlanta Braves
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270411-miami-marlins-atlanta-braves-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:MIAMI MARLINS | MLB | J11 | 🏟️ | Atlanta Braves 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270411-miami-marlins-atlanta-braves@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-SUMMARY:Miami Marlins - Atlanta Braves · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270413-miami-marlins-arizona-diamondbacks-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
-SUMMARY:MIAMI MARLINS | MLB | J12 | 🏟️ | Arizona Diamondbacks 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270413-miami-marlins-arizona-diamondbacks@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
-SUMMARY:Miami Marlins - Arizona Diamondbacks · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270411T174000Z
+DTEND:20270411T192500Z
+SUMMARY:Miami Marlins - Atlanta Braves
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270414-miami-marlins-arizona-diamondbacks-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:MIAMI MARLINS | MLB | J13 | 🏟️ | Arizona Diamondbacks 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J12 | 🏟️ | Arizona Diamondbacks 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270414-miami-marlins-arizona-diamondbacks@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
-SUMMARY:Miami Marlins - Arizona Diamondbacks · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270413T224000Z
+DTEND:20270414T002500Z
+SUMMARY:Miami Marlins - Arizona Diamondbacks
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270415-miami-marlins-arizona-diamondbacks-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:MIAMI MARLINS | MLB | J14 | 🏟️ | Arizona Diamondbacks 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J13 | 🏟️ | Arizona Diamondbacks 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270415-miami-marlins-arizona-diamondbacks@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270414T224000Z
+DTEND:20270415T002500Z
+SUMMARY:Miami Marlins - Arizona Diamondbacks
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270415-miami-marlins-arizona-diamondbacks-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:Miami Marlins - Arizona Diamondbacks · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J13 | 🏟️ | Arizona Diamondbacks 🇺🇸
+DESCRIPTION:Inici: 18:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270415-miami-marlins-arizona-diamondbacks@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270415T164000Z
+DTEND:20270415T182500Z
+SUMMARY:Miami Marlins - Arizona Diamondbacks
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270417-atlanta-braves-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:MIAMI MARLINS | MLB | J17 | ✈️ | Atlanta Braves 🇺🇸
@@ -256,7 +267,7 @@ DESCRIPTION:Inici: 01:15 (Europe/Madrid) · MLB\nEstadi: Truist Park\, Atla
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270417-atlanta-braves-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270416T231500Z
 DTEND:20270417T010000Z
 SUMMARY:Atlanta Braves - Miami Marlins
@@ -265,7 +276,7 @@ LOCATION:Truist Park\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270418-atlanta-braves-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:MIAMI MARLINS | MLB | J18 | ✈️ | Atlanta Braves 🇺🇸
@@ -274,7 +285,7 @@ DESCRIPTION:Inici: 01:15 (Europe/Madrid) · MLB\nEstadi: Truist Park\, Atla
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270418-atlanta-braves-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270417T231500Z
 DTEND:20270418T010000Z
 SUMMARY:Atlanta Braves - Miami Marlins
@@ -283,7 +294,7 @@ LOCATION:Truist Park\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270418-atlanta-braves-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:MIAMI MARLINS | MLB | J18 | ✈️ | Atlanta Braves 🇺🇸
@@ -292,7 +303,7 @@ DESCRIPTION:Inici: 19:35 (Europe/Madrid) · MLB\nEstadi: Truist Park\, Atla
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270418-atlanta-braves-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270418T173500Z
 DTEND:20270418T192000Z
 SUMMARY:Atlanta Braves - Miami Marlins
@@ -300,59 +311,62 @@ DESCRIPTION:MLB
 LOCATION:Truist Park\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270419-miami-marlins-cincinnati-reds-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
-SUMMARY:MIAMI MARLINS | MLB | J18 | 🏟️ | Cincinnati Reds 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270419-miami-marlins-cincinnati-reds@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
-SUMMARY:Miami Marlins - Cincinnati Reds · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270420-miami-marlins-cincinnati-reds-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
-SUMMARY:MIAMI MARLINS | MLB | J19 | 🏟️ | Cincinnati Reds 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J20 | 🏟️ | Cincinnati Reds 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270420-miami-marlins-cincinnati-reds@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
-SUMMARY:Miami Marlins - Cincinnati Reds · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270419T224000Z
+DTEND:20270420T002500Z
+SUMMARY:Miami Marlins - Cincinnati Reds
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270421-miami-marlins-cincinnati-reds-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:MIAMI MARLINS | MLB | J20 | 🏟️ | Cincinnati Reds 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J21 | 🏟️ | Cincinnati Reds 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270421-miami-marlins-cincinnati-reds@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270420T224000Z
+DTEND:20270421T002500Z
+SUMMARY:Miami Marlins - Cincinnati Reds
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270421-miami-marlins-cincinnati-reds-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:Miami Marlins - Cincinnati Reds · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J21 | 🏟️ | Cincinnati Reds 🇺🇸
+DESCRIPTION:Inici: 18:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270421-miami-marlins-cincinnati-reds@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270421T164000Z
+DTEND:20270421T182500Z
+SUMMARY:Miami Marlins - Cincinnati Reds
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270424-baltimore-orioles-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:MIAMI MARLINS | MLB | J22 | ✈️ | Baltimore Orioles 🇺🇸
@@ -361,7 +375,7 @@ DESCRIPTION:Inici: 01:05 (Europe/Madrid) · MLB\nEstadi: Oriole Park at Cam
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270424-baltimore-orioles-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270423T230500Z
 DTEND:20270424T005000Z
 SUMMARY:Baltimore Orioles - Miami Marlins
@@ -370,7 +384,7 @@ LOCATION:Oriole Park at Camden Yards\, Baltimore\, Maryland
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270424-baltimore-orioles-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:MIAMI MARLINS | MLB | J22 | ✈️ | Baltimore Orioles 🇺🇸
@@ -379,7 +393,7 @@ DESCRIPTION:Inici: 22:05 (Europe/Madrid) · MLB\nEstadi: Oriole Park at Cam
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270424-baltimore-orioles-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270424T200500Z
 DTEND:20270424T215000Z
 SUMMARY:Baltimore Orioles - Miami Marlins
@@ -388,7 +402,7 @@ LOCATION:Oriole Park at Camden Yards\, Baltimore\, Maryland
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270425-baltimore-orioles-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:MIAMI MARLINS | MLB | J23 | ✈️ | Baltimore Orioles 🇺🇸
@@ -397,7 +411,7 @@ DESCRIPTION:Inici: 19:35 (Europe/Madrid) · MLB\nEstadi: Oriole Park at Cam
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270425-baltimore-orioles-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270425T173500Z
 DTEND:20270425T192000Z
 SUMMARY:Baltimore Orioles - Miami Marlins
@@ -406,16 +420,16 @@ LOCATION:Oriole Park at Camden Yards\, Baltimore\, Maryland
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270427-cincinnati-reds-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
-SUMMARY:MIAMI MARLINS | MLB | J25 | ✈️ | Cincinnati Reds 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J26 | ✈️ | Cincinnati Reds 🇺🇸
 DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: Great American Bal
  l Park\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270427-cincinnati-reds-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270426T224000Z
 DTEND:20270427T002500Z
 SUMMARY:Cincinnati Reds - Miami Marlins
@@ -424,16 +438,16 @@ LOCATION:Great American Ball Park\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270428-cincinnati-reds-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
-SUMMARY:MIAMI MARLINS | MLB | J26 | ✈️ | Cincinnati Reds 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J27 | ✈️ | Cincinnati Reds 🇺🇸
 DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: Great American Bal
  l Park\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270428-cincinnati-reds-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270427T224000Z
 DTEND:20270428T002500Z
 SUMMARY:Cincinnati Reds - Miami Marlins
@@ -442,16 +456,16 @@ LOCATION:Great American Ball Park\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270428-cincinnati-reds-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
-SUMMARY:MIAMI MARLINS | MLB | J26 | ✈️ | Cincinnati Reds 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J27 | ✈️ | Cincinnati Reds 🇺🇸
 DESCRIPTION:Inici: 23:40 (Europe/Madrid) · MLB\nEstadi: Great American Bal
  l Park\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270428-cincinnati-reds-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270428T214000Z
 DTEND:20270428T232500Z
 SUMMARY:Cincinnati Reds - Miami Marlins
@@ -459,178 +473,188 @@ DESCRIPTION:MLB
 LOCATION:Great American Ball Park\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270430-miami-marlins-houston-astros-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:MIAMI MARLINS | MLB | J27 | 🏟️ | Houston Astros 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270430-miami-marlins-houston-astros@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:Miami Marlins - Houston Astros · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270501-miami-marlins-houston-astros-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:MIAMI MARLINS | MLB | J28 | 🏟️ | Houston Astros 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J27 | 🏟️ | Houston Astros 🇺🇸
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270501-miami-marlins-houston-astros@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270430T231000Z
+DTEND:20270501T005500Z
+SUMMARY:Miami Marlins - Houston Astros
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270501-miami-marlins-houston-astros-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:Miami Marlins - Houston Astros · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J27 | 🏟️ | Houston Astros 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270501-miami-marlins-houston-astros@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270501T201000Z
+DTEND:20270501T215500Z
+SUMMARY:Miami Marlins - Houston Astros
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270502-miami-marlins-houston-astros-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:MIAMI MARLINS | MLB | J29 | 🏟️ | Houston Astros 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270502-miami-marlins-houston-astros@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
-SUMMARY:Miami Marlins - Houston Astros · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270503-miami-marlins-washington-nationals-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
-SUMMARY:MIAMI MARLINS | MLB | J32 | 🏟️ | Washington Nationals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270503-miami-marlins-washington-nationals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
-SUMMARY:Miami Marlins - Washington Nationals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270502T174000Z
+DTEND:20270502T192500Z
+SUMMARY:Miami Marlins - Houston Astros
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270504-miami-marlins-washington-nationals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-SUMMARY:MIAMI MARLINS | MLB | J33 | 🏟️ | Washington Nationals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J32 | 🏟️ | Washington Nationals 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270504-miami-marlins-washington-nationals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
-SUMMARY:Miami Marlins - Washington Nationals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270503T224000Z
+DTEND:20270504T002500Z
+SUMMARY:Miami Marlins - Washington Nationals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270505-miami-marlins-washington-nationals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
-SUMMARY:MIAMI MARLINS | MLB | J34 | 🏟️ | Washington Nationals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J33 | 🏟️ | Washington Nationals 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270505-miami-marlins-washington-nationals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-SUMMARY:Miami Marlins - Washington Nationals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270504T224000Z
+DTEND:20270505T002500Z
+SUMMARY:Miami Marlins - Washington Nationals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270506-miami-marlins-washington-nationals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
-SUMMARY:MIAMI MARLINS | MLB | J34 | 🏟️ | Washington Nationals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J33 | 🏟️ | Washington Nationals 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270506-miami-marlins-washington-nationals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270506
-DTEND;VALUE=DATE:20270507
-SUMMARY:Miami Marlins - Washington Nationals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270505T224000Z
+DTEND:20270506T002500Z
+SUMMARY:Miami Marlins - Washington Nationals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270507-miami-marlins-new-york-yankees-dia@sportcal
-DTSTAMP:20261130T090352Z
+UID:mlb-20270507-miami-marlins-washington-nationals-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
-SUMMARY:MIAMI MARLINS | MLB | J35 | 🏟️ | New York Yankees 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J34 | 🏟️ | Washington Nationals 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270507-miami-marlins-new-york-yankees@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270507
-DTEND;VALUE=DATE:20270508
-SUMMARY:Miami Marlins - New York Yankees · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+UID:mlb-20270507-miami-marlins-washington-nationals@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270506T224000Z
+DTEND:20270507T002500Z
+SUMMARY:Miami Marlins - Washington Nationals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270508-miami-marlins-new-york-yankees-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:MIAMI MARLINS | MLB | J36 | 🏟️ | New York Yankees 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J35 | 🏟️ | New York Yankees 🇺🇸
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270508-miami-marlins-new-york-yankees@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270507T231000Z
+DTEND:20270508T005500Z
+SUMMARY:Miami Marlins - New York Yankees
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270508-miami-marlins-new-york-yankees-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:Miami Marlins - New York Yankees · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J35 | 🏟️ | New York Yankees 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270508-miami-marlins-new-york-yankees@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270508T201000Z
+DTEND:20270508T215500Z
+SUMMARY:Miami Marlins - New York Yankees
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270509-miami-marlins-new-york-yankees-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:MIAMI MARLINS | MLB | J37 | 🏟️ | New York Yankees 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J36 | 🏟️ | New York Yankees 🇺🇸
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270509-miami-marlins-new-york-yankees@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
-SUMMARY:Miami Marlins - New York Yankees · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270509T174000Z
+DTEND:20270509T192500Z
+SUMMARY:Miami Marlins - New York Yankees
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270511-chicago-cubs-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:MIAMI MARLINS | MLB | J37 | ✈️ | Chicago Cubs 🇺🇸
@@ -638,7 +662,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270511-chicago-cubs-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Chicago Cubs - Miami Marlins · TBD
@@ -647,7 +671,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270512-chicago-cubs-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:MIAMI MARLINS | MLB | J38 | ✈️ | Chicago Cubs 🇺🇸
@@ -655,7 +679,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270512-chicago-cubs-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Chicago Cubs - Miami Marlins · TBD
@@ -664,7 +688,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270513-chicago-cubs-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:MIAMI MARLINS | MLB | J39 | ✈️ | Chicago Cubs 🇺🇸
@@ -672,7 +696,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270513-chicago-cubs-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Chicago Cubs - Miami Marlins · TBD
@@ -681,15 +705,15 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270514-chicago-white-sox-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
-SUMMARY:MIAMI MARLINS | MLB | J40 | ✈️ | Chicago White Sox 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J41 | ✈️ | Chicago White Sox 🇺🇸
 DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270514-chicago-white-sox-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Chicago White Sox - Miami Marlins · TBD
@@ -698,7 +722,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270515-chicago-white-sox-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:MIAMI MARLINS | MLB | J41 | ✈️ | Chicago White Sox 🇺🇸
@@ -706,7 +730,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270515-chicago-white-sox-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Chicago White Sox - Miami Marlins · TBD
@@ -715,7 +739,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270516-chicago-white-sox-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:MIAMI MARLINS | MLB | J42 | ✈️ | Chicago White Sox 🇺🇸
@@ -723,7 +747,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270516-chicago-white-sox-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Chicago White Sox - Miami Marlins · TBD
@@ -732,16 +756,16 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270518-philadelphia-phillies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
-SUMMARY:MIAMI MARLINS | MLB | J44 | ✈️ | Philadelphia Phillies 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J45 | ✈️ | Philadelphia Phillies 🇺🇸
 DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: Citizens Bank Park
  \, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270518-philadelphia-phillies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270517T224000Z
 DTEND:20270518T002500Z
 SUMMARY:Philadelphia Phillies - Miami Marlins
@@ -750,16 +774,16 @@ LOCATION:Citizens Bank Park\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270519-philadelphia-phillies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-SUMMARY:MIAMI MARLINS | MLB | J45 | ✈️ | Philadelphia Phillies 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J46 | ✈️ | Philadelphia Phillies 🇺🇸
 DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: Citizens Bank Park
  \, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270519-philadelphia-phillies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270518T224000Z
 DTEND:20270519T002500Z
 SUMMARY:Philadelphia Phillies - Miami Marlins
@@ -768,16 +792,16 @@ LOCATION:Citizens Bank Park\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270519-philadelphia-phillies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
-SUMMARY:MIAMI MARLINS | MLB | J45 | ✈️ | Philadelphia Phillies 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J46 | ✈️ | Philadelphia Phillies 🇺🇸
 DESCRIPTION:Inici: 19:35 (Europe/Madrid) · MLB\nEstadi: Citizens Bank Park
  \, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270519-philadelphia-phillies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270519T173500Z
 DTEND:20270519T192000Z
 SUMMARY:Philadelphia Phillies - Miami Marlins
@@ -785,110 +809,116 @@ DESCRIPTION:MLB
 LOCATION:Citizens Bank Park\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270521-miami-marlins-milwaukee-brewers-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
-SUMMARY:MIAMI MARLINS | MLB | J47 | 🏟️ | Milwaukee Brewers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270521-miami-marlins-milwaukee-brewers@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270522
-SUMMARY:Miami Marlins - Milwaukee Brewers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270522-miami-marlins-milwaukee-brewers-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:MIAMI MARLINS | MLB | J48 | 🏟️ | Milwaukee Brewers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270522-miami-marlins-milwaukee-brewers@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270521T231000Z
+DTEND:20270522T005500Z
+SUMMARY:Miami Marlins - Milwaukee Brewers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270522-miami-marlins-milwaukee-brewers-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-SUMMARY:Miami Marlins - Milwaukee Brewers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J48 | 🏟️ | Milwaukee Brewers 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270522-miami-marlins-milwaukee-brewers@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270522T201000Z
+DTEND:20270522T215500Z
+SUMMARY:Miami Marlins - Milwaukee Brewers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270523-miami-marlins-milwaukee-brewers-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:MIAMI MARLINS | MLB | J49 | 🏟️ | Milwaukee Brewers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270523-miami-marlins-milwaukee-brewers@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
-SUMMARY:Miami Marlins - Milwaukee Brewers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270524-miami-marlins-detroit-tigers-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
-SUMMARY:MIAMI MARLINS | MLB | J49 | 🏟️ | Detroit Tigers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270524-miami-marlins-detroit-tigers@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
-SUMMARY:Miami Marlins - Detroit Tigers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270523T174000Z
+DTEND:20270523T192500Z
+SUMMARY:Miami Marlins - Milwaukee Brewers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270525-miami-marlins-detroit-tigers-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
-SUMMARY:MIAMI MARLINS | MLB | J50 | 🏟️ | Detroit Tigers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J49 | 🏟️ | Detroit Tigers 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270525-miami-marlins-detroit-tigers@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270526
-SUMMARY:Miami Marlins - Detroit Tigers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270524T224000Z
+DTEND:20270525T002500Z
+SUMMARY:Miami Marlins - Detroit Tigers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270526-miami-marlins-detroit-tigers-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
-SUMMARY:MIAMI MARLINS | MLB | J51 | 🏟️ | Detroit Tigers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J50 | 🏟️ | Detroit Tigers 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270526-miami-marlins-detroit-tigers@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270525T224000Z
+DTEND:20270526T002500Z
+SUMMARY:Miami Marlins - Detroit Tigers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270526-miami-marlins-detroit-tigers-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
-SUMMARY:Miami Marlins - Detroit Tigers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J50 | 🏟️ | Detroit Tigers 🇺🇸
+DESCRIPTION:Inici: 18:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270526-miami-marlins-detroit-tigers@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270526T164000Z
+DTEND:20270526T182500Z
+SUMMARY:Miami Marlins - Detroit Tigers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270529-washington-nationals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:MIAMI MARLINS | MLB | J53 | ✈️ | Washington Nationals 🇺🇸
@@ -897,7 +927,7 @@ DESCRIPTION:Inici: 01:05 (Europe/Madrid) · MLB\nEstadi: Nationals Park\, W
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270529-washington-nationals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270528T230500Z
 DTEND:20270529T005000Z
 SUMMARY:Washington Nationals - Miami Marlins
@@ -906,7 +936,7 @@ LOCATION:Nationals Park\, Washington\, District of Columbia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270529-washington-nationals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:MIAMI MARLINS | MLB | J53 | ✈️ | Washington Nationals 🇺🇸
@@ -915,7 +945,7 @@ DESCRIPTION:Inici: 22:05 (Europe/Madrid) · MLB\nEstadi: Nationals Park\, W
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270529-washington-nationals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270529T200500Z
 DTEND:20270529T215000Z
 SUMMARY:Washington Nationals - Miami Marlins
@@ -924,7 +954,7 @@ LOCATION:Nationals Park\, Washington\, District of Columbia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270530-washington-nationals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:MIAMI MARLINS | MLB | J54 | ✈️ | Washington Nationals 🇺🇸
@@ -933,7 +963,7 @@ DESCRIPTION:Inici: 19:35 (Europe/Madrid) · MLB\nEstadi: Nationals Park\, W
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270530-washington-nationals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270530T173500Z
 DTEND:20270530T192000Z
 SUMMARY:Washington Nationals - Miami Marlins
@@ -941,59 +971,62 @@ DESCRIPTION:MLB
 LOCATION:Nationals Park\, Washington\, District of Columbia
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270531-miami-marlins-chicago-cubs-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
-SUMMARY:MIAMI MARLINS | MLB | J56 | 🏟️ | Chicago Cubs 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270531-miami-marlins-chicago-cubs@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
-SUMMARY:Miami Marlins - Chicago Cubs · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270601-miami-marlins-chicago-cubs-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
-SUMMARY:MIAMI MARLINS | MLB | J57 | 🏟️ | Chicago Cubs 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J56 | 🏟️ | Chicago Cubs 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270601-miami-marlins-chicago-cubs@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-SUMMARY:Miami Marlins - Chicago Cubs · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270531T224000Z
+DTEND:20270601T002500Z
+SUMMARY:Miami Marlins - Chicago Cubs
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270602-miami-marlins-chicago-cubs-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
-SUMMARY:MIAMI MARLINS | MLB | J58 | 🏟️ | Chicago Cubs 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J57 | 🏟️ | Chicago Cubs 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270602-miami-marlins-chicago-cubs@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270601T224000Z
+DTEND:20270602T002500Z
+SUMMARY:Miami Marlins - Chicago Cubs
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270602-miami-marlins-chicago-cubs-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
-SUMMARY:Miami Marlins - Chicago Cubs · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J57 | 🏟️ | Chicago Cubs 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270602-miami-marlins-chicago-cubs@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270602T201000Z
+DTEND:20270602T215500Z
+SUMMARY:Miami Marlins - Chicago Cubs
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270604-new-york-mets-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:MIAMI MARLINS | MLB | J60 | ✈️ | New York Mets 🇺🇸
@@ -1002,7 +1035,7 @@ DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: Citi Field\, Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270604-new-york-mets-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270603T231000Z
 DTEND:20270604T005500Z
 SUMMARY:New York Mets - Miami Marlins
@@ -1011,7 +1044,7 @@ LOCATION:Citi Field\, Queens\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270605-new-york-mets-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:MIAMI MARLINS | MLB | J61 | ✈️ | New York Mets 🇺🇸
@@ -1020,7 +1053,7 @@ DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: Citi Field\, Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270605-new-york-mets-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270604T231000Z
 DTEND:20270605T005500Z
 SUMMARY:New York Mets - Miami Marlins
@@ -1029,7 +1062,7 @@ LOCATION:Citi Field\, Queens\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270605-new-york-mets-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:MIAMI MARLINS | MLB | J61 | ✈️ | New York Mets 🇺🇸
@@ -1038,7 +1071,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: Citi Field\, Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270605-new-york-mets-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270605T201000Z
 DTEND:20270605T215500Z
 SUMMARY:New York Mets - Miami Marlins
@@ -1047,7 +1080,7 @@ LOCATION:Citi Field\, Queens\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270606-new-york-mets-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:MIAMI MARLINS | MLB | J62 | ✈️ | New York Mets 🇺🇸
@@ -1056,7 +1089,7 @@ DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: Citi Field\, Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270606-new-york-mets-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270606T174000Z
 DTEND:20270606T192500Z
 SUMMARY:New York Mets - Miami Marlins
@@ -1065,7 +1098,7 @@ LOCATION:Citi Field\, Queens\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270608-boston-red-sox-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:MIAMI MARLINS | MLB | J64 | ✈️ | Boston Red Sox 🇺🇸
@@ -1073,7 +1106,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270608-boston-red-sox-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Boston Red Sox - Miami Marlins · TBD
@@ -1082,7 +1115,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270609-boston-red-sox-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:MIAMI MARLINS | MLB | J65 | ✈️ | Boston Red Sox 🇺🇸
@@ -1090,7 +1123,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270609-boston-red-sox-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Boston Red Sox - Miami Marlins · TBD
@@ -1099,15 +1132,15 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270610-boston-red-sox-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-SUMMARY:MIAMI MARLINS | MLB | J65 | ✈️ | Boston Red Sox 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J64 | ✈️ | Boston Red Sox 🇺🇸
 DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270610-boston-red-sox-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Boston Red Sox - Miami Marlins · TBD
@@ -1115,110 +1148,116 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · MLB
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270611-miami-marlins-san-diego-padres-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
-SUMMARY:MIAMI MARLINS | MLB | J65 | 🏟️ | San Diego Padres 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270611-miami-marlins-san-diego-padres@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270611
-DTEND;VALUE=DATE:20270612
-SUMMARY:Miami Marlins - San Diego Padres · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270612-miami-marlins-san-diego-padres-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:MIAMI MARLINS | MLB | J66 | 🏟️ | San Diego Padres 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J65 | 🏟️ | San Diego Padres 🇺🇸
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270612-miami-marlins-san-diego-padres@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270611T231000Z
+DTEND:20270612T005500Z
+SUMMARY:Miami Marlins - San Diego Padres
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270612-miami-marlins-san-diego-padres-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:Miami Marlins - San Diego Padres · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J65 | 🏟️ | San Diego Padres 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270612-miami-marlins-san-diego-padres@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270612T201000Z
+DTEND:20270612T215500Z
+SUMMARY:Miami Marlins - San Diego Padres
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270613-miami-marlins-san-diego-padres-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:MIAMI MARLINS | MLB | J67 | 🏟️ | San Diego Padres 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270613-miami-marlins-san-diego-padres@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
-SUMMARY:Miami Marlins - San Diego Padres · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270614-miami-marlins-toronto-blue-jays-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
-SUMMARY:MIAMI MARLINS | MLB | J68 | 🏟️ | Toronto Blue Jays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270614-miami-marlins-toronto-blue-jays@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
-SUMMARY:Miami Marlins - Toronto Blue Jays · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270613T174000Z
+DTEND:20270613T192500Z
+SUMMARY:Miami Marlins - San Diego Padres
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270615-miami-marlins-toronto-blue-jays-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
-SUMMARY:MIAMI MARLINS | MLB | J69 | 🏟️ | Toronto Blue Jays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J68 | 🏟️ | Toronto Blue Jays 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270615-miami-marlins-toronto-blue-jays@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270615
-DTEND;VALUE=DATE:20270616
-SUMMARY:Miami Marlins - Toronto Blue Jays · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270614T224000Z
+DTEND:20270615T002500Z
+SUMMARY:Miami Marlins - Toronto Blue Jays
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270616-miami-marlins-toronto-blue-jays-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-SUMMARY:MIAMI MARLINS | MLB | J70 | 🏟️ | Toronto Blue Jays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J69 | 🏟️ | Toronto Blue Jays 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270616-miami-marlins-toronto-blue-jays@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270615T224000Z
+DTEND:20270616T002500Z
+SUMMARY:Miami Marlins - Toronto Blue Jays
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270616-miami-marlins-toronto-blue-jays-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-SUMMARY:Miami Marlins - Toronto Blue Jays · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J69 | 🏟️ | Toronto Blue Jays 🇺🇸
+DESCRIPTION:Inici: 18:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270616-miami-marlins-toronto-blue-jays@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270616T164000Z
+DTEND:20270616T182500Z
+SUMMARY:Miami Marlins - Toronto Blue Jays
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270618-los-angeles-dodgers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:MIAMI MARLINS | MLB | J72 | ✈️ | Los Angeles Dodgers 🇺🇸
@@ -1226,7 +1265,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270618-los-angeles-dodgers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:Los Angeles Dodgers - Miami Marlins · TBD
@@ -1235,7 +1274,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270619-los-angeles-dodgers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:MIAMI MARLINS | MLB | J73 | ✈️ | Los Angeles Dodgers 🇺🇸
@@ -1243,7 +1282,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270619-los-angeles-dodgers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Los Angeles Dodgers - Miami Marlins · TBD
@@ -1252,7 +1291,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270620-los-angeles-dodgers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:MIAMI MARLINS | MLB | J74 | ✈️ | Los Angeles Dodgers 🇺🇸
@@ -1260,7 +1299,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270620-los-angeles-dodgers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Los Angeles Dodgers - Miami Marlins · TBD
@@ -1268,238 +1307,251 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · MLB
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270621-seattle-mariners-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270621
-DTEND;VALUE=DATE:20270622
-SUMMARY:MIAMI MARLINS | MLB | J75 | ✈️ | Seattle Mariners 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270621-seattle-mariners-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270621
-DTEND;VALUE=DATE:20270622
-SUMMARY:Seattle Mariners - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270622-seattle-mariners-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:MIAMI MARLINS | MLB | J76 | ✈️ | Seattle Mariners 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 03:40 (Europe/Madrid) · MLB\nEstadi: T-Mobile Park\, Se
+ attle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270622-seattle-mariners-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270622
-DTEND;VALUE=DATE:20270623
-SUMMARY:Seattle Mariners - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270622T014000Z
+DTEND:20270622T032500Z
+SUMMARY:Seattle Mariners - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:T-Mobile Park\, Seattle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270623-seattle-mariners-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:MIAMI MARLINS | MLB | J77 | ✈️ | Seattle Mariners 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 03:40 (Europe/Madrid) · MLB\nEstadi: T-Mobile Park\, Se
+ attle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270623-seattle-mariners-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270623T014000Z
+DTEND:20270623T032500Z
+SUMMARY:Seattle Mariners - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:T-Mobile Park\, Seattle\, Washington
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270623-seattle-mariners-miami-marlins-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
-SUMMARY:Seattle Mariners - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J77 | ✈️ | Seattle Mariners 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: T-Mobile Park\, Se
+ attle\, Washington
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270625-miami-marlins-los-angeles-dodgers-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
-SUMMARY:MIAMI MARLINS | MLB | J78 | 🏟️ | Los Angeles Dodgers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270625-miami-marlins-los-angeles-dodgers@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
-SUMMARY:Miami Marlins - Los Angeles Dodgers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+UID:mlb-20270623-seattle-mariners-miami-marlins@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270623T201000Z
+DTEND:20270623T215500Z
+SUMMARY:Seattle Mariners - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:T-Mobile Park\, Seattle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270626-miami-marlins-los-angeles-dodgers-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:MIAMI MARLINS | MLB | J79 | 🏟️ | Los Angeles Dodgers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270626-miami-marlins-los-angeles-dodgers@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270625T231000Z
+DTEND:20270626T005500Z
+SUMMARY:Miami Marlins - Los Angeles Dodgers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270626-miami-marlins-los-angeles-dodgers-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
-SUMMARY:Miami Marlins - Los Angeles Dodgers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J79 | 🏟️ | Los Angeles Dodgers 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270626-miami-marlins-los-angeles-dodgers@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270626T201000Z
+DTEND:20270626T215500Z
+SUMMARY:Miami Marlins - Los Angeles Dodgers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270627-miami-marlins-los-angeles-dodgers-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:MIAMI MARLINS | MLB | J80 | 🏟️ | Los Angeles Dodgers 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270627-miami-marlins-los-angeles-dodgers@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270627
-DTEND;VALUE=DATE:20270628
-SUMMARY:Miami Marlins - Los Angeles Dodgers · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270628-miami-marlins-st-louis-cardinals-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270628
-DTEND;VALUE=DATE:20270629
-SUMMARY:MIAMI MARLINS | MLB | J81 | 🏟️ | St. Louis Cardinals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270628-miami-marlins-st-louis-cardinals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270628
-DTEND;VALUE=DATE:20270629
-SUMMARY:Miami Marlins - St. Louis Cardinals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270627T174000Z
+DTEND:20270627T192500Z
+SUMMARY:Miami Marlins - Los Angeles Dodgers
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270629-miami-marlins-st-louis-cardinals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:MIAMI MARLINS | MLB | J82 | 🏟️ | St. Louis Cardinals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270629-miami-marlins-st-louis-cardinals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270629
-DTEND;VALUE=DATE:20270630
-SUMMARY:Miami Marlins - St. Louis Cardinals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270628T224000Z
+DTEND:20270629T002500Z
+SUMMARY:Miami Marlins - St. Louis Cardinals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270630-miami-marlins-st-louis-cardinals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:MIAMI MARLINS | MLB | J83 | 🏟️ | St. Louis Cardinals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270630-miami-marlins-st-louis-cardinals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
-SUMMARY:Miami Marlins - St. Louis Cardinals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270629T224000Z
+DTEND:20270630T002500Z
+SUMMARY:Miami Marlins - St. Louis Cardinals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270701-miami-marlins-pittsburgh-pirates-dia@sportcal
-DTSTAMP:20261130T090352Z
+UID:mlb-20270701-miami-marlins-st-louis-cardinals-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:MIAMI MARLINS | MLB | J85 | 🏟️ | Pittsburgh Pirates 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J84 | 🏟️ | St. Louis Cardinals 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270701-miami-marlins-pittsburgh-pirates@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270701
-DTEND;VALUE=DATE:20270702
-SUMMARY:Miami Marlins - Pittsburgh Pirates · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+UID:mlb-20270701-miami-marlins-st-louis-cardinals@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270630T224000Z
+DTEND:20270701T002500Z
+SUMMARY:Miami Marlins - St. Louis Cardinals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270702-miami-marlins-pittsburgh-pirates-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270703
 SUMMARY:MIAMI MARLINS | MLB | J84 | 🏟️ | Pittsburgh Pirates 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270702-miami-marlins-pittsburgh-pirates@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270702
-DTEND;VALUE=DATE:20270703
-SUMMARY:Miami Marlins - Pittsburgh Pirates · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270701T224000Z
+DTEND:20270702T002500Z
+SUMMARY:Miami Marlins - Pittsburgh Pirates
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270703-miami-marlins-pittsburgh-pirates-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:MIAMI MARLINS | MLB | J85 | 🏟️ | Pittsburgh Pirates 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270703-miami-marlins-pittsburgh-pirates@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270702T231000Z
+DTEND:20270703T005500Z
+SUMMARY:Miami Marlins - Pittsburgh Pirates
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270703-miami-marlins-pittsburgh-pirates-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
-SUMMARY:Miami Marlins - Pittsburgh Pirates · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J85 | 🏟️ | Pittsburgh Pirates 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270703-miami-marlins-pittsburgh-pirates@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270703T201000Z
+DTEND:20270703T215500Z
+SUMMARY:Miami Marlins - Pittsburgh Pirates
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270704-miami-marlins-pittsburgh-pirates-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:MIAMI MARLINS | MLB | J86 | 🏟️ | Pittsburgh Pirates 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270704-miami-marlins-pittsburgh-pirates@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270704
-DTEND;VALUE=DATE:20270705
-SUMMARY:Miami Marlins - Pittsburgh Pirates · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270704T174000Z
+DTEND:20270704T192500Z
+SUMMARY:Miami Marlins - Pittsburgh Pirates
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270707-new-york-mets-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
-SUMMARY:MIAMI MARLINS | MLB | J89 | ✈️ | New York Mets 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J88 | ✈️ | New York Mets 🇺🇸
 DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: Citi Field\, Queen
  s\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270707-new-york-mets-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270706T231000Z
 DTEND:20270707T005500Z
 SUMMARY:New York Mets - Miami Marlins
@@ -1508,16 +1560,16 @@ LOCATION:Citi Field\, Queens\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270708-new-york-mets-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
-SUMMARY:MIAMI MARLINS | MLB | J90 | ✈️ | New York Mets 🇺🇸
+SUMMARY:MIAMI MARLINS | MLB | J89 | ✈️ | New York Mets 🇺🇸
 DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: Citi Field\, Queen
  s\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270708-new-york-mets-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270707T231000Z
 DTEND:20270708T005500Z
 SUMMARY:New York Mets - Miami Marlins
@@ -1525,25 +1577,8 @@ DESCRIPTION:MLB
 LOCATION:Citi Field\, Queens\, New York
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270709-pittsburgh-pirates-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270710
-SUMMARY:MIAMI MARLINS | MLB | J91 | ✈️ | Pittsburgh Pirates 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270709-pittsburgh-pirates-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270709
-DTEND;VALUE=DATE:20270710
-SUMMARY:Pittsburgh Pirates - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270709-new-york-mets-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:MIAMI MARLINS | MLB | J91 | ✈️ | New York Mets 🇺🇸
@@ -1552,7 +1587,7 @@ DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: Citi Field\, Queen
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270709-new-york-mets-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270708T231000Z
 DTEND:20270709T005500Z
 SUMMARY:New York Mets - Miami Marlins
@@ -1561,143 +1596,169 @@ LOCATION:Citi Field\, Queens\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270710-pittsburgh-pirates-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
-SUMMARY:MIAMI MARLINS | MLB | J92 | ✈️ | Pittsburgh Pirates 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J91 | ✈️ | Pittsburgh Pirates 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: PNC Park\, Pittsbu
+ rgh\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270710-pittsburgh-pirates-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270709T224000Z
+DTEND:20270710T002500Z
+SUMMARY:Pittsburgh Pirates - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270710-pittsburgh-pirates-miami-marlins-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
-SUMMARY:Pittsburgh Pirates - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J91 | ✈️ | Pittsburgh Pirates 🇺🇸
+DESCRIPTION:Inici: 22:05 (Europe/Madrid) · MLB\nEstadi: PNC Park\, Pittsbu
+ rgh\, Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270710-pittsburgh-pirates-miami-marlins@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270710T200500Z
+DTEND:20270710T215000Z
+SUMMARY:Pittsburgh Pirates - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270711-pittsburgh-pirates-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
-SUMMARY:MIAMI MARLINS | MLB | J93 | ✈️ | Pittsburgh Pirates 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J92 | ✈️ | Pittsburgh Pirates 🇺🇸
+DESCRIPTION:Inici: 19:35 (Europe/Madrid) · MLB\nEstadi: PNC Park\, Pittsbu
+ rgh\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270711-pittsburgh-pirates-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270711
-DTEND;VALUE=DATE:20270712
-SUMMARY:Pittsburgh Pirates - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270716-miami-marlins-tampa-bay-rays-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270716
-DTEND;VALUE=DATE:20270717
-SUMMARY:MIAMI MARLINS | MLB | J94 | 🏟️ | Tampa Bay Rays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270716-miami-marlins-tampa-bay-rays@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270716
-DTEND;VALUE=DATE:20270717
-SUMMARY:Miami Marlins - Tampa Bay Rays · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270711T173500Z
+DTEND:20270711T192000Z
+SUMMARY:Pittsburgh Pirates - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:PNC Park\, Pittsburgh\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270717-miami-marlins-tampa-bay-rays-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:MIAMI MARLINS | MLB | J94 | 🏟️ | Tampa Bay Rays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270717-miami-marlins-tampa-bay-rays@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270716T231000Z
+DTEND:20270717T005500Z
+SUMMARY:Miami Marlins - Tampa Bay Rays
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270717-miami-marlins-tampa-bay-rays-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
-SUMMARY:Miami Marlins - Tampa Bay Rays · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J94 | 🏟️ | Tampa Bay Rays 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270717-miami-marlins-tampa-bay-rays@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270717T201000Z
+DTEND:20270717T215500Z
+SUMMARY:Miami Marlins - Tampa Bay Rays
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270718-miami-marlins-tampa-bay-rays-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:MIAMI MARLINS | MLB | J95 | 🏟️ | Tampa Bay Rays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270718-miami-marlins-tampa-bay-rays@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270718
-DTEND;VALUE=DATE:20270719
-SUMMARY:Miami Marlins - Tampa Bay Rays · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270719-miami-marlins-washington-nationals-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
-SUMMARY:MIAMI MARLINS | MLB | J96 | 🏟️ | Washington Nationals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270719-miami-marlins-washington-nationals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
-SUMMARY:Miami Marlins - Washington Nationals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270718T174000Z
+DTEND:20270718T192500Z
+SUMMARY:Miami Marlins - Tampa Bay Rays
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270720-miami-marlins-washington-nationals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
-SUMMARY:MIAMI MARLINS | MLB | J97 | 🏟️ | Washington Nationals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J96 | 🏟️ | Washington Nationals 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270720-miami-marlins-washington-nationals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270720
-DTEND;VALUE=DATE:20270721
-SUMMARY:Miami Marlins - Washington Nationals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270719T224000Z
+DTEND:20270720T002500Z
+SUMMARY:Miami Marlins - Washington Nationals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270721-miami-marlins-washington-nationals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
-SUMMARY:MIAMI MARLINS | MLB | J98 | 🏟️ | Washington Nationals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J97 | 🏟️ | Washington Nationals 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270721-miami-marlins-washington-nationals@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270720T224000Z
+DTEND:20270721T002500Z
+SUMMARY:Miami Marlins - Washington Nationals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270721-miami-marlins-washington-nationals-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
-SUMMARY:Miami Marlins - Washington Nationals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J97 | 🏟️ | Washington Nationals 🇺🇸
+DESCRIPTION:Inici: 18:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270721-miami-marlins-washington-nationals@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270721T161000Z
+DTEND:20270721T175500Z
+SUMMARY:Miami Marlins - Washington Nationals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270723-milwaukee-brewers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:MIAMI MARLINS | MLB | J100 | ✈️ | Milwaukee Brewers 🇺🇸
@@ -1706,7 +1767,7 @@ DESCRIPTION:Inici: 01:40 (Europe/Madrid) · MLB\nEstadi: American Family Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270723-milwaukee-brewers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270722T234000Z
 DTEND:20270723T012500Z
 SUMMARY:Milwaukee Brewers - Miami Marlins
@@ -1715,7 +1776,7 @@ LOCATION:American Family Field\, Milwaukee\, Wisconsin
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270724-milwaukee-brewers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:MIAMI MARLINS | MLB | J101 | ✈️ | Milwaukee Brewers 🇺🇸
@@ -1724,7 +1785,7 @@ DESCRIPTION:Inici: 01:40 (Europe/Madrid) · MLB\nEstadi: American Family Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270724-milwaukee-brewers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270723T234000Z
 DTEND:20270724T012500Z
 SUMMARY:Milwaukee Brewers - Miami Marlins
@@ -1733,7 +1794,7 @@ LOCATION:American Family Field\, Milwaukee\, Wisconsin
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270725-milwaukee-brewers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:MIAMI MARLINS | MLB | J102 | ✈️ | Milwaukee Brewers 🇺🇸
@@ -1742,7 +1803,7 @@ DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: American Family Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270725-milwaukee-brewers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270724T231000Z
 DTEND:20270725T005500Z
 SUMMARY:Milwaukee Brewers - Miami Marlins
@@ -1751,7 +1812,7 @@ LOCATION:American Family Field\, Milwaukee\, Wisconsin
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270725-milwaukee-brewers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:MIAMI MARLINS | MLB | J102 | ✈️ | Milwaukee Brewers 🇺🇸
@@ -1760,7 +1821,7 @@ DESCRIPTION:Inici: 20:10 (Europe/Madrid) · MLB\nEstadi: American Family Fi
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270725-milwaukee-brewers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270725T181000Z
 DTEND:20270725T195500Z
 SUMMARY:Milwaukee Brewers - Miami Marlins
@@ -1769,7 +1830,7 @@ LOCATION:American Family Field\, Milwaukee\, Wisconsin
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270726-cleveland-guardians-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:MIAMI MARLINS | MLB | J103 | ✈️ | Cleveland Guardians 🇺🇸
@@ -1777,7 +1838,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270726-cleveland-guardians-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Cleveland Guardians - Miami Marlins · TBD
@@ -1786,7 +1847,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270727-cleveland-guardians-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:MIAMI MARLINS | MLB | J104 | ✈️ | Cleveland Guardians 🇺🇸
@@ -1794,7 +1855,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270727-cleveland-guardians-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270728
 SUMMARY:Cleveland Guardians - Miami Marlins · TBD
@@ -1803,7 +1864,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270728-cleveland-guardians-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:MIAMI MARLINS | MLB | J105 | ✈️ | Cleveland Guardians 🇺🇸
@@ -1811,7 +1872,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270728-cleveland-guardians-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Cleveland Guardians - Miami Marlins · TBD
@@ -1819,113 +1880,119 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · MLB
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270730-miami-marlins-philadelphia-phillies-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270730
-DTEND;VALUE=DATE:20270731
-SUMMARY:MIAMI MARLINS | MLB | J106 | 🏟️ | Philadelphia Phillies 🇺
- 🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270730-miami-marlins-philadelphia-phillies@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270730
-DTEND;VALUE=DATE:20270731
-SUMMARY:Miami Marlins - Philadelphia Phillies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270731-miami-marlins-philadelphia-phillies-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
-SUMMARY:MIAMI MARLINS | MLB | J107 | 🏟️ | Philadelphia Phillies 🇺
+SUMMARY:MIAMI MARLINS | MLB | J106 | 🏟️ | Philadelphia Phillies 🇺
  🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270731-miami-marlins-philadelphia-phillies@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270730T231000Z
+DTEND:20270731T005500Z
+SUMMARY:Miami Marlins - Philadelphia Phillies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270731-miami-marlins-philadelphia-phillies-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
-SUMMARY:Miami Marlins - Philadelphia Phillies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J106 | 🏟️ | Philadelphia Phillies 🇺
+ 🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270731-miami-marlins-philadelphia-phillies@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270731T201000Z
+DTEND:20270731T215500Z
+SUMMARY:Miami Marlins - Philadelphia Phillies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270801-miami-marlins-philadelphia-phillies-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:MIAMI MARLINS | MLB | J108 | 🏟️ | Philadelphia Phillies 🇺
  🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270801-miami-marlins-philadelphia-phillies@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270801
-DTEND;VALUE=DATE:20270802
-SUMMARY:Miami Marlins - Philadelphia Phillies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270803-miami-marlins-athletics-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270803
-DTEND;VALUE=DATE:20270804
-SUMMARY:MIAMI MARLINS | MLB | J110 | 🏟️ | Athletics 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270803-miami-marlins-athletics@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270803
-DTEND;VALUE=DATE:20270804
-SUMMARY:Miami Marlins - Athletics · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270801T174000Z
+DTEND:20270801T192500Z
+SUMMARY:Miami Marlins - Philadelphia Phillies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270804-miami-marlins-athletics-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:MIAMI MARLINS | MLB | J111 | 🏟️ | Athletics 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270804-miami-marlins-athletics@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270804
-DTEND;VALUE=DATE:20270805
-SUMMARY:Miami Marlins - Athletics · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270803T224000Z
+DTEND:20270804T002500Z
+SUMMARY:Miami Marlins - Athletics
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270805-miami-marlins-athletics-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
 SUMMARY:MIAMI MARLINS | MLB | J112 | 🏟️ | Athletics 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270805-miami-marlins-athletics@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270804T224000Z
+DTEND:20270805T002500Z
+SUMMARY:Miami Marlins - Athletics
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270805-miami-marlins-athletics-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270806
-SUMMARY:Miami Marlins - Athletics · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J112 | 🏟️ | Athletics 🇺🇸
+DESCRIPTION:Inici: 18:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270805-miami-marlins-athletics@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270805T161000Z
+DTEND:20270805T175500Z
+SUMMARY:Miami Marlins - Athletics
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270807-san-diego-padres-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 SUMMARY:MIAMI MARLINS | MLB | J112 | ✈️ | San Diego Padres 🇺🇸
@@ -1934,7 +2001,7 @@ DESCRIPTION:Inici: 03:40 (Europe/Madrid) · MLB\nEstadi: Petco Park\, San D
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270807-san-diego-padres-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270807T014000Z
 DTEND:20270807T032500Z
 SUMMARY:San Diego Padres - Miami Marlins
@@ -1943,7 +2010,7 @@ LOCATION:Petco Park\, San Diego\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270808-san-diego-padres-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:MIAMI MARLINS | MLB | J113 | ✈️ | San Diego Padres 🇺🇸
@@ -1952,7 +2019,7 @@ DESCRIPTION:Inici: 02:40 (Europe/Madrid) · MLB\nEstadi: Petco Park\, San D
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270808-san-diego-padres-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270808T004000Z
 DTEND:20270808T022500Z
 SUMMARY:San Diego Padres - Miami Marlins
@@ -1961,7 +2028,7 @@ LOCATION:Petco Park\, San Diego\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270808-san-diego-padres-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:MIAMI MARLINS | MLB | J113 | ✈️ | San Diego Padres 🇺🇸
@@ -1970,7 +2037,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: Petco Park\, San D
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270808-san-diego-padres-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270808T201000Z
 DTEND:20270808T215500Z
 SUMMARY:San Diego Padres - Miami Marlins
@@ -1979,43 +2046,43 @@ LOCATION:Petco Park\, San Diego\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270810-los-angeles-angels-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270811
 SUMMARY:MIAMI MARLINS | MLB | J116 | ✈️ | Los Angeles Angels 🇺🇸
-DESCRIPTION:Inici: 00:38 (Europe/Madrid) · MLB\nEstadi: Angel Stadium\, An
+DESCRIPTION:Inici: 03:38 (Europe/Madrid) · MLB\nEstadi: Angel Stadium\, An
  aheim\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270810-los-angeles-angels-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART:20270809T223800Z
-DTEND:20270810T002300Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270810T013800Z
+DTEND:20270810T032300Z
 SUMMARY:Los Angeles Angels - Miami Marlins
 DESCRIPTION:MLB
 LOCATION:Angel Stadium\, Anaheim\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270811-los-angeles-angels-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:MIAMI MARLINS | MLB | J117 | ✈️ | Los Angeles Angels 🇺🇸
-DESCRIPTION:Inici: 00:38 (Europe/Madrid) · MLB\nEstadi: Angel Stadium\, An
+DESCRIPTION:Inici: 03:38 (Europe/Madrid) · MLB\nEstadi: Angel Stadium\, An
  aheim\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270811-los-angeles-angels-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART:20270810T223800Z
-DTEND:20270811T002300Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270811T013800Z
+DTEND:20270811T032300Z
 SUMMARY:Los Angeles Angels - Miami Marlins
 DESCRIPTION:MLB
 LOCATION:Angel Stadium\, Anaheim\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270811-los-angeles-angels-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:MIAMI MARLINS | MLB | J117 | ✈️ | Los Angeles Angels 🇺🇸
@@ -2024,7 +2091,7 @@ DESCRIPTION:Inici: 22:07 (Europe/Madrid) · MLB\nEstadi: Angel Stadium\, An
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270811-los-angeles-angels-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270811T200700Z
 DTEND:20270811T215200Z
 SUMMARY:Los Angeles Angels - Miami Marlins
@@ -2032,130 +2099,137 @@ DESCRIPTION:MLB
 LOCATION:Angel Stadium\, Anaheim\, California
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270813-miami-marlins-san-francisco-giants-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270814
-SUMMARY:MIAMI MARLINS | MLB | J119 | 🏟️ | San Francisco Giants 🇺
- 🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270813-miami-marlins-san-francisco-giants@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270813
-DTEND;VALUE=DATE:20270814
-SUMMARY:Miami Marlins - San Francisco Giants · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270814-miami-marlins-san-francisco-giants-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:MIAMI MARLINS | MLB | J120 | 🏟️ | San Francisco Giants 🇺
  🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270814-miami-marlins-san-francisco-giants@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270813T231000Z
+DTEND:20270814T005500Z
+SUMMARY:Miami Marlins - San Francisco Giants
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270814-miami-marlins-san-francisco-giants-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
-SUMMARY:Miami Marlins - San Francisco Giants · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J120 | 🏟️ | San Francisco Giants 🇺
+ 🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270814-miami-marlins-san-francisco-giants@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270814T201000Z
+DTEND:20270814T215500Z
+SUMMARY:Miami Marlins - San Francisco Giants
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270815-miami-marlins-san-francisco-giants-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:MIAMI MARLINS | MLB | J121 | 🏟️ | San Francisco Giants 🇺
  🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270815-miami-marlins-san-francisco-giants@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
-SUMMARY:Miami Marlins - San Francisco Giants · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270816-miami-marlins-atlanta-braves-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270816
-DTEND;VALUE=DATE:20270817
-SUMMARY:MIAMI MARLINS | MLB | J121 | 🏟️ | Atlanta Braves 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270816-miami-marlins-atlanta-braves@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270816
-DTEND;VALUE=DATE:20270817
-SUMMARY:Miami Marlins - Atlanta Braves · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270815T174000Z
+DTEND:20270815T192500Z
+SUMMARY:Miami Marlins - San Francisco Giants
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270817-miami-marlins-atlanta-braves-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:MIAMI MARLINS | MLB | J122 | 🏟️ | Atlanta Braves 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270817-miami-marlins-atlanta-braves@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270817
-DTEND;VALUE=DATE:20270818
-SUMMARY:Miami Marlins - Atlanta Braves · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270816T224000Z
+DTEND:20270817T002500Z
+SUMMARY:Miami Marlins - Atlanta Braves
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270818-miami-marlins-atlanta-braves-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
-SUMMARY:MIAMI MARLINS | MLB | J123 | 🏟️ | Atlanta Braves 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J122 | 🏟️ | Atlanta Braves 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270818-miami-marlins-atlanta-braves@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270819
-SUMMARY:Miami Marlins - Atlanta Braves · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270817T224000Z
+DTEND:20270818T002500Z
+SUMMARY:Miami Marlins - Atlanta Braves
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270819-miami-marlins-atlanta-braves-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
 SUMMARY:MIAMI MARLINS | MLB | J125 | 🏟️ | Atlanta Braves 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270819-miami-marlins-atlanta-braves@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270818T224000Z
+DTEND:20270819T002500Z
+SUMMARY:Miami Marlins - Atlanta Braves
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270819-miami-marlins-atlanta-braves-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
-SUMMARY:Miami Marlins - Atlanta Braves · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J125 | 🏟️ | Atlanta Braves 🇺🇸
+DESCRIPTION:Inici: 19:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270819-miami-marlins-atlanta-braves@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270819T171000Z
+DTEND:20270819T185500Z
+SUMMARY:Miami Marlins - Atlanta Braves
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270820-san-francisco-giants-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:MIAMI MARLINS | MLB | J126 | ✈️ | San Francisco Giants 🇺🇸
@@ -2163,7 +2237,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270820-san-francisco-giants-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:San Francisco Giants - Miami Marlins · TBD
@@ -2172,7 +2246,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270821-san-francisco-giants-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:MIAMI MARLINS | MLB | J127 | ✈️ | San Francisco Giants 🇺🇸
@@ -2180,7 +2254,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270821-san-francisco-giants-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:San Francisco Giants - Miami Marlins · TBD
@@ -2189,7 +2263,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270822-san-francisco-giants-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:MIAMI MARLINS | MLB | J128 | ✈️ | San Francisco Giants 🇺🇸
@@ -2197,7 +2271,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270822-san-francisco-giants-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:San Francisco Giants - Miami Marlins · TBD
@@ -2206,7 +2280,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270824-st-louis-cardinals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:MIAMI MARLINS | MLB | J128 | ✈️ | St. Louis Cardinals 🇺🇸
@@ -2215,7 +2289,7 @@ DESCRIPTION:Inici: 01:45 (Europe/Madrid) · MLB\nEstadi: Busch Stadium\, St
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270824-st-louis-cardinals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270823T234500Z
 DTEND:20270824T013000Z
 SUMMARY:St. Louis Cardinals - Miami Marlins
@@ -2224,7 +2298,7 @@ LOCATION:Busch Stadium\, St. Louis\, Missouri
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270825-st-louis-cardinals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:MIAMI MARLINS | MLB | J129 | ✈️ | St. Louis Cardinals 🇺🇸
@@ -2233,7 +2307,7 @@ DESCRIPTION:Inici: 01:45 (Europe/Madrid) · MLB\nEstadi: Busch Stadium\, St
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270825-st-louis-cardinals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270824T234500Z
 DTEND:20270825T013000Z
 SUMMARY:St. Louis Cardinals - Miami Marlins
@@ -2242,7 +2316,7 @@ LOCATION:Busch Stadium\, St. Louis\, Missouri
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270826-st-louis-cardinals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
 SUMMARY:MIAMI MARLINS | MLB | J130 | ✈️ | St. Louis Cardinals 🇺🇸
@@ -2251,7 +2325,7 @@ DESCRIPTION:Inici: 01:45 (Europe/Madrid) · MLB\nEstadi: Busch Stadium\, St
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270826-st-louis-cardinals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270825T234500Z
 DTEND:20270826T013000Z
 SUMMARY:St. Louis Cardinals - Miami Marlins
@@ -2259,110 +2333,116 @@ DESCRIPTION:MLB
 LOCATION:Busch Stadium\, St. Louis\, Missouri
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270827-miami-marlins-kansas-city-royals-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
-SUMMARY:MIAMI MARLINS | MLB | J131 | 🏟️ | Kansas City Royals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270827-miami-marlins-kansas-city-royals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270827
-DTEND;VALUE=DATE:20270828
-SUMMARY:Miami Marlins - Kansas City Royals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270828-miami-marlins-kansas-city-royals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
-SUMMARY:MIAMI MARLINS | MLB | J132 | 🏟️ | Kansas City Royals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J131 | 🏟️ | Kansas City Royals 🇺🇸
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270828-miami-marlins-kansas-city-royals@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270827T231000Z
+DTEND:20270828T005500Z
+SUMMARY:Miami Marlins - Kansas City Royals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270828-miami-marlins-kansas-city-royals-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
-SUMMARY:Miami Marlins - Kansas City Royals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J131 | 🏟️ | Kansas City Royals 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270828-miami-marlins-kansas-city-royals@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270828T201000Z
+DTEND:20270828T215500Z
+SUMMARY:Miami Marlins - Kansas City Royals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270829-miami-marlins-kansas-city-royals-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:MIAMI MARLINS | MLB | J133 | 🏟️ | Kansas City Royals 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270829-miami-marlins-kansas-city-royals@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
-SUMMARY:Miami Marlins - Kansas City Royals · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270831-miami-marlins-new-york-mets-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
-SUMMARY:MIAMI MARLINS | MLB | J134 | 🏟️ | New York Mets 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270831-miami-marlins-new-york-mets@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270831
-DTEND;VALUE=DATE:20270901
-SUMMARY:Miami Marlins - New York Mets · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270829T174000Z
+DTEND:20270829T192500Z
+SUMMARY:Miami Marlins - Kansas City Royals
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270901-miami-marlins-new-york-mets-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
-SUMMARY:MIAMI MARLINS | MLB | J135 | 🏟️ | New York Mets 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J134 | 🏟️ | New York Mets 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270901-miami-marlins-new-york-mets@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
-SUMMARY:Miami Marlins - New York Mets · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270831T224000Z
+DTEND:20270901T002500Z
+SUMMARY:Miami Marlins - New York Mets
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270902-miami-marlins-new-york-mets-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
-SUMMARY:MIAMI MARLINS | MLB | J136 | 🏟️ | New York Mets 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J135 | 🏟️ | New York Mets 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270902-miami-marlins-new-york-mets@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270901T224000Z
+DTEND:20270902T002500Z
+SUMMARY:Miami Marlins - New York Mets
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270902-miami-marlins-new-york-mets-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
-SUMMARY:Miami Marlins - New York Mets · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J135 | 🏟️ | New York Mets 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270902-miami-marlins-new-york-mets@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270902T201000Z
+DTEND:20270902T215500Z
+SUMMARY:Miami Marlins - New York Mets
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270904-washington-nationals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:MIAMI MARLINS | MLB | J137 | ✈️ | Washington Nationals 🇺🇸
@@ -2371,7 +2451,7 @@ DESCRIPTION:Inici: 01:05 (Europe/Madrid) · MLB\nEstadi: Nationals Park\, W
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270904-washington-nationals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270903T230500Z
 DTEND:20270904T005000Z
 SUMMARY:Washington Nationals - Miami Marlins
@@ -2380,7 +2460,7 @@ LOCATION:Nationals Park\, Washington\, District of Columbia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270904-washington-nationals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:MIAMI MARLINS | MLB | J137 | ✈️ | Washington Nationals 🇺🇸
@@ -2389,7 +2469,7 @@ DESCRIPTION:Inici: 22:05 (Europe/Madrid) · MLB\nEstadi: Nationals Park\, W
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270904-washington-nationals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270904T200500Z
 DTEND:20270904T215000Z
 SUMMARY:Washington Nationals - Miami Marlins
@@ -2398,7 +2478,7 @@ LOCATION:Nationals Park\, Washington\, District of Columbia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270905-washington-nationals-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:MIAMI MARLINS | MLB | J139 | ✈️ | Washington Nationals 🇺🇸
@@ -2407,7 +2487,7 @@ DESCRIPTION:Inici: 19:35 (Europe/Madrid) · MLB\nEstadi: Nationals Park\, W
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270905-washington-nationals-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270905T173500Z
 DTEND:20270905T192000Z
 SUMMARY:Washington Nationals - Miami Marlins
@@ -2416,7 +2496,7 @@ LOCATION:Nationals Park\, Washington\, District of Columbia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270906-philadelphia-phillies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:MIAMI MARLINS | MLB | J140 | ✈️ | Philadelphia Phillies 🇺
@@ -2425,7 +2505,7 @@ DESCRIPTION:Hora pendent de confirmació · MLB
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270906-philadelphia-phillies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Philadelphia Phillies - Miami Marlins · TBD
@@ -2434,7 +2514,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270908-philadelphia-phillies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:MIAMI MARLINS | MLB | J141 | ✈️ | Philadelphia Phillies 🇺
@@ -2444,7 +2524,7 @@ DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: Citizens Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270908-philadelphia-phillies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270907T224000Z
 DTEND:20270908T002500Z
 SUMMARY:Philadelphia Phillies - Miami Marlins
@@ -2453,7 +2533,7 @@ LOCATION:Citizens Bank Park\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270909-philadelphia-phillies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:MIAMI MARLINS | MLB | J142 | ✈️ | Philadelphia Phillies 🇺
@@ -2463,7 +2543,7 @@ DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: Citizens Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270909-philadelphia-phillies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270908T224000Z
 DTEND:20270909T002500Z
 SUMMARY:Philadelphia Phillies - Miami Marlins
@@ -2472,7 +2552,7 @@ LOCATION:Citizens Bank Park\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270909-philadelphia-phillies-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:MIAMI MARLINS | MLB | J142 | ✈️ | Philadelphia Phillies 🇺
@@ -2482,7 +2562,7 @@ DESCRIPTION:Inici: 19:05 (Europe/Madrid) · MLB\nEstadi: Citizens Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270909-philadelphia-phillies-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270909T170500Z
 DTEND:20270909T185000Z
 SUMMARY:Philadelphia Phillies - Miami Marlins
@@ -2490,161 +2570,170 @@ DESCRIPTION:MLB
 LOCATION:Citizens Bank Park\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270910-tampa-bay-rays-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-SUMMARY:MIAMI MARLINS | MLB | J144 | ✈️ | Tampa Bay Rays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270910-tampa-bay-rays-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270910
-DTEND;VALUE=DATE:20270911
-SUMMARY:Tampa Bay Rays - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-20270911-tampa-bay-rays-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
-SUMMARY:MIAMI MARLINS | MLB | J145 | ✈️ | Tampa Bay Rays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J144 | ✈️ | Tampa Bay Rays 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: Tropicana Field\, 
+ St. Petersburg\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270911-tampa-bay-rays-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270910T224000Z
+DTEND:20270911T002500Z
+SUMMARY:Tampa Bay Rays - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:Tropicana Field\, St. Petersburg\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270911-tampa-bay-rays-miami-marlins-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
-SUMMARY:Tampa Bay Rays - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J144 | ✈️ | Tampa Bay Rays 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: Tropicana Field\, 
+ St. Petersburg\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270911-tampa-bay-rays-miami-marlins@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270911T201000Z
+DTEND:20270911T215500Z
+SUMMARY:Tampa Bay Rays - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:Tropicana Field\, St. Petersburg\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270912-tampa-bay-rays-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:MIAMI MARLINS | MLB | J146 | ✈️ | Tampa Bay Rays 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: Tropicana Field\, 
+ St. Petersburg\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270912-tampa-bay-rays-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270912
-DTEND;VALUE=DATE:20270913
-SUMMARY:Tampa Bay Rays - Miami Marlins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270914-miami-marlins-colorado-rockies-dia@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
-SUMMARY:MIAMI MARLINS | MLB | J147 | 🏟️ | Colorado Rockies 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-20270914-miami-marlins-colorado-rockies@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
-SUMMARY:Miami Marlins - Colorado Rockies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270912T174000Z
+DTEND:20270912T192500Z
+SUMMARY:Tampa Bay Rays - Miami Marlins
+DESCRIPTION:MLB
+LOCATION:Tropicana Field\, St. Petersburg\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270915-miami-marlins-colorado-rockies-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-SUMMARY:MIAMI MARLINS | MLB | J148 | 🏟️ | Colorado Rockies 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J147 | 🏟️ | Colorado Rockies 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270915-miami-marlins-colorado-rockies@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
-SUMMARY:Miami Marlins - Colorado Rockies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270914T224000Z
+DTEND:20270915T002500Z
+SUMMARY:Miami Marlins - Colorado Rockies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270916-miami-marlins-colorado-rockies-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270917
-SUMMARY:MIAMI MARLINS | MLB | J149 | 🏟️ | Colorado Rockies 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J148 | 🏟️ | Colorado Rockies 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270916-miami-marlins-colorado-rockies@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
-SUMMARY:Miami Marlins - Colorado Rockies · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270915T224000Z
+DTEND:20270916T002500Z
+SUMMARY:Miami Marlins - Colorado Rockies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270917-miami-marlins-minnesota-twins-dia@sportcal
-DTSTAMP:20261130T090352Z
+UID:mlb-20270917-miami-marlins-colorado-rockies-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
-SUMMARY:MIAMI MARLINS | MLB | J150 | 🏟️ | Minnesota Twins 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J149 | 🏟️ | Colorado Rockies 🇺🇸
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-20270917-miami-marlins-minnesota-twins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270917
-DTEND;VALUE=DATE:20270918
-SUMMARY:Miami Marlins - Minnesota Twins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+UID:mlb-20270917-miami-marlins-colorado-rockies@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270916T224000Z
+DTEND:20270917T002500Z
+SUMMARY:Miami Marlins - Colorado Rockies
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270918-miami-marlins-minnesota-twins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
-SUMMARY:MIAMI MARLINS | MLB | J151 | 🏟️ | Minnesota Twins 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+SUMMARY:MIAMI MARLINS | MLB | J150 | 🏟️ | Minnesota Twins 🇺🇸
+DESCRIPTION:Inici: 01:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270918-miami-marlins-minnesota-twins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
+DTSTART:20270917T231000Z
+DTEND:20270918T005500Z
+SUMMARY:Miami Marlins - Minnesota Twins
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270918-miami-marlins-minnesota-twins-dia@sportcal
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
-SUMMARY:Miami Marlins - Minnesota Twins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+SUMMARY:MIAMI MARLINS | MLB | J150 | 🏟️ | Minnesota Twins 🇺🇸
+DESCRIPTION:Inici: 22:10 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-20270918-miami-marlins-minnesota-twins@sportcal
+DTSTAMP:20261201T090334Z
+DTSTART:20270918T201000Z
+DTEND:20270918T215500Z
+SUMMARY:Miami Marlins - Minnesota Twins
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270919-miami-marlins-minnesota-twins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:MIAMI MARLINS | MLB | J152 | 🏟️ | Minnesota Twins 🇺🇸
-DESCRIPTION:Hora pendent de confirmació · MLB
+DESCRIPTION:Inici: 19:40 (Europe/Madrid) · MLB\nEstadi: loanDepot park\, M
+ iami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270919-miami-marlins-minnesota-twins@sportcal
-DTSTAMP:20261130T090352Z
-DTSTART;VALUE=DATE:20270919
-DTEND;VALUE=DATE:20270920
-SUMMARY:Miami Marlins - Minnesota Twins · TBD
-DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
- al. · MLB
+DTSTAMP:20261201T090334Z
+DTSTART:20270919T174000Z
+DTEND:20270919T192500Z
+SUMMARY:Miami Marlins - Minnesota Twins
+DESCRIPTION:MLB
+LOCATION:loanDepot park\, Miami\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270922-texas-rangers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:MIAMI MARLINS | MLB | J153 | ✈️ | Texas Rangers 🇺🇸
@@ -2653,7 +2742,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · MLB\nEstadi: Globe Life Field\,
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270922-texas-rangers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270922T001000Z
 DTEND:20270922T015500Z
 SUMMARY:Texas Rangers - Miami Marlins
@@ -2662,7 +2751,7 @@ LOCATION:Globe Life Field\, Arlington\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270923-texas-rangers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:MIAMI MARLINS | MLB | J154 | ✈️ | Texas Rangers 🇺🇸
@@ -2671,7 +2760,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · MLB\nEstadi: Globe Life Field\,
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270923-texas-rangers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270923T001000Z
 DTEND:20270923T015500Z
 SUMMARY:Texas Rangers - Miami Marlins
@@ -2680,7 +2769,7 @@ LOCATION:Globe Life Field\, Arlington\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270923-texas-rangers-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:MIAMI MARLINS | MLB | J154 | ✈️ | Texas Rangers 🇺🇸
@@ -2689,7 +2778,7 @@ DESCRIPTION:Inici: 20:40 (Europe/Madrid) · MLB\nEstadi: Globe Life Field\,
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270923-texas-rangers-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270923T184000Z
 DTEND:20270923T202500Z
 SUMMARY:Texas Rangers - Miami Marlins
@@ -2698,7 +2787,7 @@ LOCATION:Globe Life Field\, Arlington\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270925-atlanta-braves-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:MIAMI MARLINS | MLB | J156 | ✈️ | Atlanta Braves 🇺🇸
@@ -2707,7 +2796,7 @@ DESCRIPTION:Inici: 01:15 (Europe/Madrid) · MLB\nEstadi: Truist Park\, Atla
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270925-atlanta-braves-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270924T231500Z
 DTEND:20270925T010000Z
 SUMMARY:Atlanta Braves - Miami Marlins
@@ -2716,7 +2805,7 @@ LOCATION:Truist Park\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270926-atlanta-braves-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:MIAMI MARLINS | MLB | J157 | ✈️ | Atlanta Braves 🇺🇸
@@ -2725,7 +2814,7 @@ DESCRIPTION:Inici: 01:15 (Europe/Madrid) · MLB\nEstadi: Truist Park\, Atla
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270926-atlanta-braves-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270925T231500Z
 DTEND:20270926T010000Z
 SUMMARY:Atlanta Braves - Miami Marlins
@@ -2734,7 +2823,7 @@ LOCATION:Truist Park\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270926-atlanta-braves-miami-marlins-dia@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:MIAMI MARLINS | MLB | J157 | ✈️ | Atlanta Braves 🇺🇸
@@ -2743,7 +2832,7 @@ DESCRIPTION:Inici: 21:10 (Europe/Madrid) · MLB\nEstadi: Truist Park\, Atla
 END:VEVENT
 BEGIN:VEVENT
 UID:mlb-20270926-atlanta-braves-miami-marlins@sportcal
-DTSTAMP:20261130T090352Z
+DTSTAMP:20261201T090334Z
 DTSTART:20270926T191000Z
 DTEND:20270926T205500Z
 SUMMARY:Atlanta Braves - Miami Marlins
