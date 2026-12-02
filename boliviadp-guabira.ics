@@ -5,22 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Guabirá · División Profesional
 BEGIN:VEVENT
-UID:boliviadp-20261201-real-tomayapo-guabira-dia@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GUABIRÁ | División Profesional | J3 | ✈️ | Real Tomayapo 🇧
- 🇴
-DESCRIPTION:Inici: 22:15 (Europe/Madrid) · División Profesional\nEstadi: 
- Estadio IV Centenário\, Tarija
+UID:boliviadp-20261206-guabira-abb-dia@sportcal
+DTSTAMP:20261202T081734Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:GUABIRÁ | División Profesional | J4 | 🏟️ | ABB 🇧🇴
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · División Profesional\nEstadi: 
+ Estadio Gilberto Parada\, Montero
 END:VEVENT
 BEGIN:VEVENT
-UID:boliviadp-20261201-real-tomayapo-guabira@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261201T211500Z
-DTEND:20261201T230000Z
-SUMMARY:Real Tomayapo - Guabirá
+UID:boliviadp-20261206-guabira-abb@sportcal
+DTSTAMP:20261202T081734Z
+DTSTART:20261206T200000Z
+DTEND:20261206T214500Z
+SUMMARY:Guabirá - ABB
 DESCRIPTION:División Profesional
-LOCATION:Estadio IV Centenário\, Tarija
+LOCATION:Estadio Gilberto Parada\, Montero
 END:VEVENT
 END:VCALENDAR

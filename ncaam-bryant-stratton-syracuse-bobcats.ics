@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bryant & Stratton-Syracuse Bobcats · NCAA
+BEGIN:VEVENT
+UID:ncaam-20261210-cornell-big-red-bryant-stratton-syracuse-bobcats-dia@spo
+ rtcal
+DTSTAMP:20261202T081734Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:BRYANT & STRATTON-SYRACUSE BOBCATS | NCAA | J8 | ✈️ | Cornell B
+ ig Red 🇺🇸
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · NCAA Division I\nEstadi: Newman
+  Arena\, Ithaca\, NY
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaam-20261210-cornell-big-red-bryant-stratton-syracuse-bobcats@sportca
+ l
+DTSTAMP:20261202T081734Z
+DTSTART:20261210T000000Z
+DTEND:20261210T014500Z
+SUMMARY:Cornell Big Red - Bryant & Stratton-Syracuse Bobcats
+DESCRIPTION:NCAA Division I
+LOCATION:Newman Arena\, Ithaca\, NY
+END:VEVENT
+END:VCALENDAR

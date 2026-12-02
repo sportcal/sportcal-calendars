@@ -5,21 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ABB · División Profesional
 BEGIN:VEVENT
-UID:boliviadp-20261201-real-oruro-abb-dia@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ABB | División Profesional | J3 | ✈️ | Real Oruro 🇧🇴
-DESCRIPTION:Inici: 20:00 (Europe/Madrid) · División Profesional\nEstadi: 
- Estadio Jesús Bermúdez\, Oruro
+UID:boliviadp-20261206-guabira-abb-dia@sportcal
+DTSTAMP:20261202T081734Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:ABB | División Profesional | J4 | ✈️ | Guabirá 🇧🇴
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · División Profesional\nEstadi: 
+ Estadio Gilberto Parada\, Montero
 END:VEVENT
 BEGIN:VEVENT
-UID:boliviadp-20261201-real-oruro-abb@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261201T190000Z
-DTEND:20261201T204500Z
-SUMMARY:Real Oruro - ABB
+UID:boliviadp-20261206-guabira-abb@sportcal
+DTSTAMP:20261202T081734Z
+DTSTART:20261206T200000Z
+DTEND:20261206T214500Z
+SUMMARY:Guabirá - ABB
 DESCRIPTION:División Profesional
-LOCATION:Estadio Jesús Bermúdez\, Oruro
+LOCATION:Estadio Gilberto Parada\, Montero
 END:VEVENT
 END:VCALENDAR

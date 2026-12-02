@@ -5,45 +5,26 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NCAA Division I Women Soccer
 BEGIN:VEVENT
-UID:ncaasoccerw-dia-20261201-j2@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:NCAA DIVISION I WOMEN SOCCER | J2
-DESCRIPTION:00:00 Michigan State Spartans - Kansas Jayhawks\n00:00 North Ca
- rolina Tar Heels - Stanford Cardinal\n00:00 Notre Dame Fighting Irish - Ut
- ah State Aggies\n00:00 Ohio State Buckeyes - Purdue Boilermakers\n00:00 Wa
- ke Forest Demon Deacons - Texas Tech Red Raiders\n01:00 Vanderbilt Commodo
- res - Florida State Seminoles\n02:00 Baylor Bears - Colorado Buffaloes
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaasoccerw-dia-20261205-j3@sportcal
-DTSTAMP:20261201T090334Z
+UID:ncaasoccerw-dia-20261205-j4@sportcal
+DTSTAMP:20261202T081734Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:NCAA DIVISION I WOMEN SOCCER | J3
+SUMMARY:NCAA DIVISION I WOMEN SOCCER | J4
 DESCRIPTION:20:00 Duke Blue Devils - Stanford Cardinal\n23:00 Vanderbilt Co
  mmodores - Baylor Bears
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaasoccerw-dia-20261206-j3@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:NCAA DIVISION I WOMEN SOCCER | J3
-DESCRIPTION:01:00 Notre Dame Fighting Irish - Kansas Jayhawks
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaasoccerw-dia-20261206-j4@sportcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:NCAA DIVISION I WOMEN SOCCER | J4
-DESCRIPTION:00:30 Wake Forest Demon Deacons - Purdue Boilermakers
+DESCRIPTION:00:30 Wake Forest Demon Deacons - Purdue Boilermakers\n01:00 No
+ tre Dame Fighting Irish - Kansas Jayhawks
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaasoccerw-dia-20261210-j1@sportcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:NCAA DIVISION I WOMEN SOCCER | J1
@@ -51,7 +32,7 @@ DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaasoccerw-dia-20261213-j5@sportcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:NCAA DIVISION I WOMEN SOCCER | J5
@@ -59,82 +40,15 @@ DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaasoccerw-dia-20261230-j2@sportcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:NCAA DIVISION I WOMEN SOCCER | J2
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaasoccerw-20261201-michigan-state-spartans-kansas-jayhawks@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261130T230000Z
-DTEND:20261201T004500Z
-SUMMARY:Michigan State Spartans - Kansas Jayhawks
-DESCRIPTION:NCAA Division I Women Soccer
-LOCATION:DeMartin Stadium\, East Lansing
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaasoccerw-20261201-north-carolina-tar-heels-stanford-cardinal@sportca
- l
-DTSTAMP:20261201T090334Z
-DTSTART:20261130T230000Z
-DTEND:20261201T004500Z
-SUMMARY:North Carolina Tar Heels - Stanford Cardinal
-DESCRIPTION:NCAA Division I Women Soccer
-LOCATION:Dorrance Field\, Chapel Hill\, North Carolina
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaasoccerw-20261201-notre-dame-fighting-irish-utah-state-aggies@sportc
- al
-DTSTAMP:20261201T090334Z
-DTSTART:20261130T230000Z
-DTEND:20261201T004500Z
-SUMMARY:Notre Dame Fighting Irish - Utah State Aggies
-DESCRIPTION:NCAA Division I Women Soccer
-LOCATION:Alumni Stadium\, Notre Dame\, Indiana
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaasoccerw-20261201-ohio-state-buckeyes-purdue-boilermakers@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261130T230000Z
-DTEND:20261201T004500Z
-SUMMARY:Ohio State Buckeyes - Purdue Boilermakers
-DESCRIPTION:NCAA Division I Women Soccer
-LOCATION:Jesse Owens Memorial Stadium\, Columbus\, Ohio
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaasoccerw-20261201-wake-forest-demon-deacons-texas-tech-red-raiders@s
- portcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261130T230000Z
-DTEND:20261201T004500Z
-SUMMARY:Wake Forest Demon Deacons - Texas Tech Red Raiders
-DESCRIPTION:NCAA Division I Women Soccer
-LOCATION:Spry Stadium\, Winston-Salem
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaasoccerw-20261201-vanderbilt-commodores-florida-state-seminoles@spor
- tcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261201T000000Z
-DTEND:20261201T014500Z
-SUMMARY:Vanderbilt Commodores - Florida State Seminoles
-DESCRIPTION:NCAA Division I Women Soccer
-LOCATION:Vanderbilt Soccer/Lacrosse Complex\, Nashville\, Tennessee
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaasoccerw-20261201-baylor-bears-colorado-buffaloes@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261201T010000Z
-DTEND:20261201T024500Z
-SUMMARY:Baylor Bears - Colorado Buffaloes
-DESCRIPTION:NCAA Division I Women Soccer
-LOCATION:Betty Lou Mays Field\, Waco
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaasoccerw-20261205-duke-blue-devils-stanford-cardinal@sportcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART:20261205T190000Z
 DTEND:20261205T204500Z
 SUMMARY:Duke Blue Devils - Stanford Cardinal
@@ -143,7 +57,7 @@ LOCATION:Freeman Field at Koskinen Stadium\, Durham\, New Hampshire
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaasoccerw-20261205-vanderbilt-commodores-baylor-bears@sportcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART:20261205T220000Z
 DTEND:20261205T234500Z
 SUMMARY:Vanderbilt Commodores - Baylor Bears
@@ -153,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaasoccerw-20261206-wake-forest-demon-deacons-purdue-boilermakers@spor
  tcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART:20261205T233000Z
 DTEND:20261206T011500Z
 SUMMARY:Wake Forest Demon Deacons - Purdue Boilermakers
@@ -162,7 +76,7 @@ LOCATION:Spry Stadium\, Winston-Salem
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaasoccerw-20261206-notre-dame-fighting-irish-kansas-jayhawks@sportcal
-DTSTAMP:20261201T090334Z
+DTSTAMP:20261202T081734Z
 DTSTART:20261206T000000Z
 DTEND:20261206T014500Z
 SUMMARY:Notre Dame Fighting Irish - Kansas Jayhawks
