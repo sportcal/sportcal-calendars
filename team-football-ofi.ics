@@ -1,0 +1,309 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OFI · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Greek Cup\, Super Leag
+ ue.
+X-SPORTCAL-COMBINED:europa,greekcup,greeksl
+BEGIN:VEVENT
+UID:greekcup-20261202-ofi-volos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:OFI | Greek Cup | League phase | 🏟️ | Volos 🇬🇷
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Greek Cup\nEstadi: Pankritio St
+ adium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-ofi-volos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:OFI - Volos
+DESCRIPTION:Greek Cup
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261206-ofi-iraklis-1908-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:OFI | Super League | J13 | 🏟️ | Iraklis 1908 🇬🇷
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261206-ofi-iraklis-1908@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261206T160000Z
+DTEND:20261206T174500Z
+SUMMARY:OFI - Iraklis 1908
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-benfica-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:OFI | Europa League | J6 | ✈️ | Benfica 🇵🇹
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-benfica-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261210T200000Z
+DTEND:20261210T214500Z
+SUMMARY:Benfica - OFI
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261214-kifisia-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:OFI | Super League | J14 | ✈️ | Kifisia 🇬🇷
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261214-kifisia-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261214T170000Z
+DTEND:20261214T184500Z
+SUMMARY:Kifisia - OFI
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261220-ofi-kalamata-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:OFI | Super League | J15 | 🏟️ | Kalamata 🇬🇷
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261220-ofi-kalamata@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261220T163000Z
+DTEND:20261220T181500Z
+SUMMARY:OFI - Kalamata
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270109-levadiakos-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:OFI | Super League | J16 | ✈️ | Levadiakos 🇬🇷
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270109-levadiakos-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Levadiakos - OFI
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270116-ofi-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:OFI | Super League | J17 | 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270116-ofi-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:OFI - Panathinaikos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-sk-sturm-graz-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:OFI | Europa League | J7 | ✈️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-sk-sturm-graz-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270121T174500Z
+DTEND:20270121T193000Z
+SUMMARY:SK Sturm Graz - OFI
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270123-volos-nfc-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:OFI | Super League | J18 | ✈️ | Volos NFC 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270123-volos-nfc-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Volos NFC - OFI · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-ofi-lech-poznan-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:OFI | Europa League | J8 | 🏟️ | Lech Poznań 🇵🇱
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-ofi-lech-poznan@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270128T200000Z
+DTEND:20270128T214500Z
+SUMMARY:OFI - Lech Poznań
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270130-ofi-aek-athene-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:OFI | Super League | J19 | 🏟️ | AEK Athene 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270130-ofi-aek-athene@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:OFI - AEK Athene · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270206-iraklis-1908-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:OFI | Super League | J20 | ✈️ | Iraklis 1908 🇬🇷
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270206-iraklis-1908-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270206T000000Z
+DTEND:20270206T014500Z
+SUMMARY:Iraklis 1908 - OFI
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270213-ofi-aris-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:OFI | Super League | J21 | 🏟️ | Aris 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270213-ofi-aris@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:OFI - Aris · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270220-atromitos-athens-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:OFI | Super League | J22 | ✈️ | Atromitos Athens 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270220-atromitos-athens-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Atromitos Athens - OFI · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270227-asteras-tripolis-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:OFI | Super League | J23 | ✈️ | Asteras Tripolis 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270227-asteras-tripolis-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Asteras Tripolis - OFI · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270306-ofi-panetolikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:OFI | Super League | J24 | 🏟️ | Panetolikos 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270306-ofi-panetolikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:OFI - Panetolikos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270313-paok-salonika-ofi-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:OFI | Super League | J25 | ✈️ | PAOK Salonika 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270313-paok-salonika-ofi@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:PAOK Salonika - OFI · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270320-ofi-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:OFI | Super League | J26 | 🏟️ | Olympiakos Piraeus 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270320-ofi-olympiakos-piraeus@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:OFI - Olympiakos Piraeus · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+END:VCALENDAR

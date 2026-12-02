@@ -1,0 +1,500 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Como · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Champions\, Coppa Italia\, Serie A.
+X-SPORTCAL-COMBINED:champions,coppa,seriea
+BEGIN:VEVENT
+UID:coppa-20261202-como-cremonese-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:COMO | Coppa Italia | Round of 16 | 🏟️ | Cremonese 🇮🇹
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Coppa Italia\nEstadi: Stadio Gi
+ useppe Sinigaglia\, Como
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20261202-como-cremonese@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261202T200000Z
+DTEND:20261202T214500Z
+SUMMARY:Como - Cremonese
+DESCRIPTION:Coppa Italia
+LOCATION:Stadio Giuseppe Sinigaglia\, Como
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20261206-ac-monza-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:COMO | Serie A | J14 | ✈️ | AC Monza 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20261206-ac-monza-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:AC Monza - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261209-real-betis-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:COMO | Champions | J6 | ✈️ | Real Betis 🇪🇸
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261209-real-betis-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261209T174500Z
+DTEND:20261209T193000Z
+SUMMARY:Real Betis - Como
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20261213-como-bologna-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:COMO | Serie A | J15 | 🏟️ | Bologna 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20261213-como-bologna@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Como - Bologna · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20261220-ac-milan-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:COMO | Serie A | J16 | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20261220-ac-milan-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:AC Milan - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270103-como-lecce-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:COMO | Serie A | J17 | 🏟️ | Lecce 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270103-como-lecce@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Como - Lecce · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270106-atalanta-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:COMO | Serie A | J18 | ✈️ | Atalanta 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270106-atalanta-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Atalanta - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270110-como-s-s-lazio-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:COMO | Serie A | J19 | 🏟️ | S.S. Lazio 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270110-como-s-s-lazio@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Como - S.S. Lazio · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270117-cagliari-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:COMO | Serie A | J20 | ✈️ | Cagliari 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270117-cagliari-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Cagliari - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270120-como-paris-saint-germain-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:COMO | Champions | J7 | 🏟️ | Paris Saint-Germain 🇫🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270120-como-paris-saint-germain@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270120T200000Z
+DTEND:20270120T214500Z
+SUMMARY:Como - Paris Saint-Germain
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270124-como-napoli-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:COMO | Serie A | J21 | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270124-como-napoli@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Como - Napoli · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270127-fc-barcelona-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:COMO | Champions | J8 | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270127-fc-barcelona-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270127T200000Z
+DTEND:20270127T214500Z
+SUMMARY:FC Barcelona - Como
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270131-us-sassuolo-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:COMO | Serie A | J22 | ✈️ | US Sassuolo 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270131-us-sassuolo-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:US Sassuolo - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270207-como-ac-monza-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:COMO | Serie A | J23 | 🏟️ | AC Monza 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270207-como-ac-monza@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Como - AC Monza · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270214-bologna-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:COMO | Serie A | J24 | ✈️ | Bologna 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270214-bologna-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Bologna - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270221-como-torino-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:COMO | Serie A | J25 | 🏟️ | Torino 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270221-como-torino@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Como - Torino · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270228-como-ac-milan-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:COMO | Serie A | J26 | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270228-como-ac-milan@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Como - AC Milan · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270307-lecce-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:COMO | Serie A | J27 | ✈️ | Lecce 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270307-lecce-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Lecce - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270314-como-udinese-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:COMO | Serie A | J28 | 🏟️ | Udinese 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270314-como-udinese@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Como - Udinese · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270321-juventus-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:COMO | Serie A | J29 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270321-juventus-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Juventus - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270404-como-fiorentina-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:COMO | Serie A | J30 | 🏟️ | Fiorentina 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270404-como-fiorentina@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Como - Fiorentina · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270411-parma-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:COMO | Serie A | J31 | ✈️ | Parma 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270411-parma-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Parma - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270418-como-frosinone-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:COMO | Serie A | J32 | 🏟️ | Frosinone 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270418-como-frosinone@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Como - Frosinone · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270425-s-s-lazio-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:COMO | Serie A | J33 | ✈️ | S.S. Lazio 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270425-s-s-lazio-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:S.S. Lazio - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270502-como-inter-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:COMO | Serie A | J34 | 🏟️ | Inter 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270502-como-inter@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Como - Inter · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270509-venezia-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:COMO | Serie A | J35 | ✈️ | Venezia 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270509-venezia-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Venezia - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270516-como-atalanta-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:COMO | Serie A | J36 | 🏟️ | Atalanta 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270516-como-atalanta@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Como - Atalanta · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270523-as-roma-como-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:COMO | Serie A | J37 | ✈️ | AS Roma 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270523-as-roma-como@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:AS Roma - Como · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270530-como-fc-genoa-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:COMO | Serie A | J38 | 🏟️ | FC Genoa 🇮🇹
+DESCRIPTION:Hora pendent de confirmació · Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20270530-como-fc-genoa@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Como - FC Genoa · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Serie A
+END:VEVENT
+END:VCALENDAR

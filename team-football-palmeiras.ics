@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Palmeiras · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Brasileirão\, Copa do Brasil\, Libert
+ adores.
+X-SPORTCAL-COMBINED:brasileirao,copadobrasil,libertadores
+BEGIN:VEVENT
+UID:libertadores-20261128-palmeiras-estudiantes-dia@sportcal
+DTSTAMP:20261128T085844Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:PALMEIRAS | Libertadores | 🏟️ | Estudiantes
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Centenario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20261128-palmeiras-estudiantes@sportcal
+DTSTAMP:20261128T085844Z
+DTSTART:20261128T200000Z
+DTEND:20261128T214500Z
+SUMMARY:Palmeiras - Estudiantes
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-20261203-palmeiras-coritiba-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:PALMEIRAS | Brasileirão | J34 | 🏟️ | Coritiba 🇧🇷
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Brasileirão Série A\nEstadi: 
+ Allianz Parque
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-20261203-palmeiras-coritiba@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261203T003000Z
+DTEND:20261203T021500Z
+SUMMARY:Palmeiras - Coritiba
+DESCRIPTION:Brasileirão Série A
+LOCATION:Allianz Parque
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PALMEIRAS | Copa do Brasil | Final | ✈️ | Grêmio 🇧🇷
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
+ o Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261206T190000Z
+DTEND:20261206T204500Z
+SUMMARY:Grêmio - Palmeiras
+DESCRIPTION:Copa do Brasil
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+END:VCALENDAR

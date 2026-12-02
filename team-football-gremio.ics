@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grêmio · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Brasileirão\, Copa do Brasil.
+X-SPORTCAL-COMBINED:brasileirao,copadobrasil
+BEGIN:VEVENT
+UID:brasileirao-20261203-gremio-mirassol-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:GRÊMIO | Brasileirão | J34 | 🏟️ | Mirassol 🇧🇷
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Brasileirão Série A\nEstadi: 
+ Arena do Grêmio
+END:VEVENT
+BEGIN:VEVENT
+UID:brasileirao-20261203-gremio-mirassol@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261203T003000Z
+DTEND:20261203T021500Z
+SUMMARY:Grêmio - Mirassol
+DESCRIPTION:Brasileirão Série A
+LOCATION:Arena do Grêmio
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:GRÊMIO | Copa do Brasil | Final | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
+ o Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261206T190000Z
+DTEND:20261206T204500Z
+SUMMARY:Grêmio - Palmeiras
+DESCRIPTION:Copa do Brasil
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,302 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panathinaikos · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Conference League\, Greek Cup\, Super 
+ League.
+X-SPORTCAL-COMBINED:conference,greekcup,greeksl
+BEGIN:VEVENT
+UID:greekcup-20261202-olympiacos-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PANATHINAIKOS | Greek Cup | League phase | ✈️ | Olympiacos 🇬
+ 🇷
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Greek Cup\nEstadi: Karaiskakis 
+ Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-olympiacos-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:Olympiacos - Panathinaikos
+DESCRIPTION:Greek Cup
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261206-panathinaikos-aris-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PANATHINAIKOS | Super League | J13 | 🏟️ | Aris 🇬🇷
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261206-panathinaikos-aris@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261206T153000Z
+DTEND:20261206T171500Z
+SUMMARY:Panathinaikos - Aris
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261210-sc-freiburg-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PANATHINAIKOS | Conference League | J5 | ✈️ | SC Freiburg 🇩
+ 🇪
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261210-sc-freiburg-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261210T174500Z
+DTEND:20261210T193000Z
+SUMMARY:SC Freiburg - Panathinaikos
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261213-paok-salonika-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:PANATHINAIKOS | Super League | J14 | ✈️ | PAOK Salonika 🇬
+ 🇷
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261213-paok-salonika-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261213T173000Z
+DTEND:20261213T191500Z
+SUMMARY:PAOK Salonika - Panathinaikos
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261217-panathinaikos-brighton-hove-albion-fc-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:PANATHINAIKOS | Conference League | J6 | 🏟️ | Brighton & Hove 
+ Albion FC 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261217-panathinaikos-brighton-hove-albion-fc@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261217T200000Z
+DTEND:20261217T214500Z
+SUMMARY:Panathinaikos - Brighton & Hove Albion FC
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261220-panathinaikos-iraklis-1908-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:PANATHINAIKOS | Super League | J15 | 🏟️ | Iraklis 1908 🇬
+ 🇷
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20261220-panathinaikos-iraklis-1908@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261220T153000Z
+DTEND:20261220T171500Z
+SUMMARY:Panathinaikos - Iraklis 1908
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270110-asteras-tripolis-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:PANATHINAIKOS | Super League | J16 | ✈️ | Asteras Tripolis 🇬
+ 🇷
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270110-asteras-tripolis-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270110T150000Z
+DTEND:20270110T164500Z
+SUMMARY:Asteras Tripolis - Panathinaikos
+DESCRIPTION:Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270116-ofi-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:PANATHINAIKOS | Super League | J17 | ✈️ | OFI 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270116-ofi-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:OFI - Panathinaikos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270123-panathinaikos-atromitos-athens-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:PANATHINAIKOS | Super League | J18 | 🏟️ | Atromitos Athens 
+ 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270123-panathinaikos-atromitos-athens@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Panathinaikos - Atromitos Athens · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270130-panathinaikos-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:PANATHINAIKOS | Super League | J19 | 🏟️ | Olympiakos Piraeus 
+ 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270130-panathinaikos-olympiakos-piraeus@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Panathinaikos - Olympiakos Piraeus · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270206-aris-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:PANATHINAIKOS | Super League | J20 | ✈️ | Aris 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270206-aris-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Aris - Panathinaikos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270213-panathinaikos-kalamata-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:PANATHINAIKOS | Super League | J21 | 🏟️ | Kalamata 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270213-panathinaikos-kalamata@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Panathinaikos - Kalamata · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270220-panetolikos-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:PANATHINAIKOS | Super League | J22 | ✈️ | Panetolikos 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270220-panetolikos-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Panetolikos - Panathinaikos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270227-panathinaikos-volos-nfc-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:PANATHINAIKOS | Super League | J23 | 🏟️ | Volos NFC 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270227-panathinaikos-volos-nfc@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Panathinaikos - Volos NFC · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270306-kifisia-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:PANATHINAIKOS | Super League | J24 | ✈️ | Kifisia 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270306-kifisia-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Kifisia - Panathinaikos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270313-panathinaikos-levadiakos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:PANATHINAIKOS | Super League | J25 | 🏟️ | Levadiakos 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270313-panathinaikos-levadiakos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Panathinaikos - Levadiakos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270320-aek-athene-panathinaikos-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:PANATHINAIKOS | Super League | J26 | ✈️ | AEK Athene 🇬🇷
+DESCRIPTION:Hora pendent de confirmació · Super League Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:greeksl-20270320-aek-athene-panathinaikos@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:AEK Athene - Panathinaikos · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Super League Greece
+END:VEVENT
+END:VCALENDAR

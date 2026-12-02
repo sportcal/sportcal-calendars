@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:La Equidad · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Primera A\, Copa Colombia.
+X-SPORTCAL-COMBINED:colombia,copacolombia
+BEGIN:VEVENT
+UID:copacolombia-20261111-la-equidad-america-de-cali-cc@sportcal
+DTSTAMP:20261111T075251Z
+DTSTART:20261110T233000Z
+DTEND:20261111T011500Z
+SUMMARY:La Equidad - América de Cali [CC]
+DESCRIPTION:Copa Colombia
+END:VEVENT
+BEGIN:VEVENT
+UID:copacolombia-20261111-la-equidad-america-de-cali-cc-dia@sportcal
+DTSTAMP:20261111T075251Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:LA EQUIDAD | Copa Colombia | 🏟️ | América de Cali [CC] 🇨
+ 🇴
+DESCRIPTION:Inici: 00:30 (Europe/Madrid) · Copa Colombia
+END:VEVENT
+BEGIN:VEVENT
+UID:colombia-20261114-la-equidad-santa-fe-dia@sportcal
+DTSTAMP:20261113T230656Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:LA EQUIDAD | Primera A | J19 | 🏟️ | Santa Fe 🇨🇴
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Categoría Primera A
+END:VEVENT
+BEGIN:VEVENT
+UID:colombia-20261114-la-equidad-santa-fe@sportcal
+DTSTAMP:20261113T230656Z
+DTSTART:20261114T013000Z
+DTEND:20261114T031500Z
+SUMMARY:La Equidad - Santa Fe
+DESCRIPTION:Categoría Primera A
+END:VEVENT
+END:VCALENDAR

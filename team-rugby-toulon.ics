@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toulon · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Challenge Cup\, Top 14.
+X-SPORTCAL-COMBINED:challengecup,top14
+BEGIN:VEVENT
+UID:top14-20261206-toulon-bordeaux-begles-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:TOULON | Top 14 | J2 | 🏟️ | Bordeaux Bègles 🇫🇷
+DESCRIPTION:Inici: 21:05 (Europe/Madrid) · Top 14\nEstadi: Stade Mayol\, T
+ oulon\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20261206-toulon-bordeaux-begles@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261206T200500Z
+DTEND:20261206T215000Z
+SUMMARY:Toulon - Bordeaux Bègles
+DESCRIPTION:Top 14
+LOCATION:Stade Mayol\, Toulon\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:challengecup-20261212-toulon-black-lion-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:TOULON | Challenge Cup | Round 2 | 🏟️ | Black Lion
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · European Rugby Challenge Cup\nE
+ stadi: Stade Mayol\, Toulon
+END:VEVENT
+BEGIN:VEVENT
+UID:challengecup-20261212-toulon-black-lion@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261212T200000Z
+DTEND:20261212T214500Z
+SUMMARY:Toulon - Black Lion
+DESCRIPTION:European Rugby Challenge Cup
+LOCATION:Stade Mayol\, Toulon
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20261219-lyon-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:TOULON | Top 14 | J3 | ✈️ | Lyon 🇫🇷
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · Top 14\nEstadi: Matmut Stadium 
+ de Gerland\, Lyon\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20261219-lyon-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261219T133000Z
+DTEND:20261219T151500Z
+SUMMARY:Lyon - Toulon
+DESCRIPTION:Top 14
+LOCATION:Matmut Stadium de Gerland\, Lyon\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20261227-toulouse-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:TOULON | Top 14 | J4 | ✈️ | Toulouse 🇫🇷
+DESCRIPTION:Inici: 21:05 (Europe/Madrid) · Top 14\nEstadi: Stadium de Toul
+ ouse\, Toulouse\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20261227-toulouse-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20261227T200500Z
+DTEND:20261227T215000Z
+SUMMARY:Toulouse - Toulon
+DESCRIPTION:Top 14
+LOCATION:Stadium de Toulouse\, Toulouse\, France
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270102-toulon-montpellier-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:TOULON | Top 14 | J5 | 🏟️ | Montpellier 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270102-toulon-montpellier@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Toulon - Montpellier · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:challengecup-20270109-toulon-ospreys-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:TOULON | Challenge Cup | Round 3 | 🏟️ | Ospreys
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · European Rugby Challenge Cup\nE
+ stadi: Stade Mayol\, Toulon
+END:VEVENT
+BEGIN:VEVENT
+UID:challengecup-20270109-toulon-ospreys@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270109T130000Z
+DTEND:20270109T144500Z
+SUMMARY:Toulon - Ospreys
+DESCRIPTION:European Rugby Challenge Cup
+LOCATION:Stade Mayol\, Toulon
+END:VEVENT
+BEGIN:VEVENT
+UID:challengecup-20270115-harlequins-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TOULON | Challenge Cup | Round 4 | ✈️ | Harlequins
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · European Rugby Challenge Cup\nE
+ stadi: Twickenham Stoop\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:challengecup-20270115-harlequins-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART:20270115T200000Z
+DTEND:20270115T214500Z
+SUMMARY:Harlequins - Toulon
+DESCRIPTION:European Rugby Challenge Cup
+LOCATION:Twickenham Stoop\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270123-toulon-bayonne-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TOULON | Top 14 | J6 | 🏟️ | Bayonne 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270123-toulon-bayonne@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Toulon - Bayonne · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270130-la-rochelle-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:TOULON | Top 14 | J7 | ✈️ | La Rochelle 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270130-la-rochelle-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:La Rochelle - Toulon · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270220-toulon-clermont-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:TOULON | Top 14 | J8 | 🏟️ | Clermont 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270220-toulon-clermont@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Toulon - Clermont · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270227-bordeaux-begles-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:TOULON | Top 14 | J9 | ✈️ | Bordeaux Bègles 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270227-bordeaux-begles-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Bordeaux Bègles - Toulon · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270320-toulon-lyon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:TOULON | Top 14 | J10 | 🏟️ | Lyon 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270320-toulon-lyon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Toulon - Lyon · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270327-racing-92-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:TOULON | Top 14 | J11 | ✈️ | Racing 92 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270327-racing-92-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Racing 92 - Toulon · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270417-toulon-toulouse-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:TOULON | Top 14 | J12 | 🏟️ | Toulouse 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270417-toulon-toulouse@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Toulon - Toulouse · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270424-vannes-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:TOULON | Top 14 | J13 | ✈️ | Vannes 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270424-vannes-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Vannes - Toulon · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270508-toulon-castres-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:TOULON | Top 14 | J14 | 🏟️ | Castres 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270508-toulon-castres@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Toulon - Castres · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270515-stade-francais-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:TOULON | Top 14 | J15 | ✈️ | Stade Français 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270515-stade-francais-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Stade Français - Toulon · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270529-toulon-perpignan-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:TOULON | Top 14 | J16 | 🏟️ | Perpignan 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270529-toulon-perpignan@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Toulon - Perpignan · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270605-pau-toulon-dia@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:TOULON | Top 14 | J17 | ✈️ | Pau 🇫🇷
+DESCRIPTION:Hora pendent de confirmació · Top 14
+END:VEVENT
+BEGIN:VEVENT
+UID:top14-20270605-pau-toulon@sportcal
+DTSTAMP:20261202T212502Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Pau - Toulon · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Top 14
+END:VEVENT
+END:VCALENDAR
