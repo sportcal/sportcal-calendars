@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kasımpaşa · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261203-bitlis-1916-kas-mpasa-dia@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:KASIMPAŞA | Turkish Cup | Fourth round | ✈️ | Bitlis 1916 🇹
+ 🇷
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · Turkish Cup\nEstadi: Eren\, Bit
+ lis
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-bitlis-1916-kas-mpasa@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART:20261203T100000Z
+DTEND:20261203T114500Z
+SUMMARY:Bitlis 1916 - Kasımpaşa
+DESCRIPTION:Turkish Cup
+LOCATION:Eren\, Bitlis
+END:VEVENT
+END:VCALENDAR

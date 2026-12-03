@@ -4,20 +4,23 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Yunnan Yukun · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:chinesecup-20261206-shanghai-sipg-yunnan-yukun-dia@sportcal
-DTSTAMP:20261203T093736Z
+UID:chinesecup-20261206-shanghai-port-yunnan-yukun-dia@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:YUNNAN YUKUN | FA Cup | ✈️ | Shanghai SIPG 🇨🇳
-DESCRIPTION:Inici: 12:00 (Europe/Madrid) · Chinese FA Cup
+SUMMARY:YUNNAN YUKUN | FA Cup | Final | ✈️ | Shanghai Port 🇨🇳
+DESCRIPTION:Hora pendent de confirmació · Chinese FA Cup
 END:VEVENT
 BEGIN:VEVENT
-UID:chinesecup-20261206-shanghai-sipg-yunnan-yukun@sportcal
-DTSTAMP:20261203T093736Z
-DTSTART:20261206T110000Z
-DTEND:20261206T124500Z
-SUMMARY:Shanghai SIPG - Yunnan Yukun
-DESCRIPTION:Chinese FA Cup
+UID:chinesecup-20261206-shanghai-port-yunnan-yukun@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Shanghai Port - Yunnan Yukun · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Chinese FA Cup
 END:VEVENT
 END:VCALENDAR

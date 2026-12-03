@@ -4,20 +4,25 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rochefort · Belgian Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
 UID:bekervanbelgie-20261206-rochefort-kv-mechelen-dia@sportcal
-DTSTAMP:20261203T093736Z
+DTSTAMP:20261203T122836Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:ROCHEFORT | Belgian Cup | 🏟️ | KV Mechelen 🇧🇪
-DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Belgian Cup
+SUMMARY:ROCHEFORT | Belgian Cup | Eighth round | 🏟️ | KV Mechelen 🇧
+ 🇪
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Belgian Cup\nEstadi: Stade du P
+ arc des Roches\, Rochefort
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261206-rochefort-kv-mechelen@sportcal
-DTSTAMP:20261203T093736Z
+DTSTAMP:20261203T122836Z
 DTSTART:20261206T123000Z
 DTEND:20261206T141500Z
 SUMMARY:Rochefort - KV Mechelen
 DESCRIPTION:Belgian Cup
+LOCATION:Stade du Parc des Roches\, Rochefort
 END:VEVENT
 END:VCALENDAR

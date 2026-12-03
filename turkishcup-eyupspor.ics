@@ -4,20 +4,25 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Eyüpspor · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:turkishcup-20261203-eyupspor-mus-menderesspor-tc-dia@sportcal
-DTSTAMP:20261203T093736Z
+UID:turkishcup-20261203-eyupspor-musspor-dia@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:EYÜPSPOR | Turkish Cup | 🏟️ | Muş Menderesspor [TC] 🇹🇷
-DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Turkish Cup
+SUMMARY:EYÜPSPOR | Turkish Cup | Fourth round | 🏟️ | Muşspor 🇹
+ 🇷
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Turkish Cup\nEstadi: Esenyurt N
+ ecmi Kadıoğlu\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
-UID:turkishcup-20261203-eyupspor-mus-menderesspor-tc@sportcal
-DTSTAMP:20261203T093736Z
+UID:turkishcup-20261203-eyupspor-musspor@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART:20261203T123000Z
 DTEND:20261203T141500Z
-SUMMARY:Eyüpspor - Muş Menderesspor [TC]
+SUMMARY:Eyüpspor - Muşspor
 DESCRIPTION:Turkish Cup
+LOCATION:Esenyurt Necmi Kadıoğlu\, İstanbul
 END:VEVENT
 END:VCALENDAR

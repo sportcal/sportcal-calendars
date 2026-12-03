@@ -4,45 +4,61 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Polish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:pucharpolski-dia-20261203-j2@sportcal
-DTSTAMP:20261203T093736Z
+UID:pucharpolski-dia-20261203-round-of-16@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:POLISH CUP
-DESCRIPTION:12:00 Górnik Łęczna - Wisła Płock\n17:00 Nieciecza - Jagie
- llonia Białystok
+SUMMARY:POLISH CUP | Round of 16
+DESCRIPTION:12:00 Górnik Łęczna - Wisła Płock\n17:00 Bruk-Bet Termalic
+ a Nieciecza - Jagiellonia Białystok
 END:VEVENT
 BEGIN:VEVENT
-UID:pucharpolski-dia-20261209-j3@sportcal
-DTSTAMP:20261203T093736Z
+UID:pucharpolski-dia-20261209-round-of-16@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:POLISH CUP
-DESCRIPTION:12:00 Siarka Tarnobrzeg - Stal Rzeszów
+SUMMARY:POLISH CUP | Round of 16
+DESCRIPTION:12:00 Siarka Tarnobrzeg - Stal Rzeszów\n15:00 Avia Świdnik - 
+ Górnik Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261203-gornik-eczna-wis-a-p-ock@sportcal
-DTSTAMP:20261203T093736Z
+DTSTAMP:20261203T122836Z
 DTSTART:20261203T110000Z
 DTEND:20261203T124500Z
 SUMMARY:Górnik Łęczna - Wisła Płock
 DESCRIPTION:Polish Cup
+LOCATION:Stadion Miejski\, Łęczna
 END:VEVENT
 BEGIN:VEVENT
-UID:pucharpolski-20261203-nieciecza-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261203T093736Z
+UID:pucharpolski-20261203-bruk-bet-termalica-nieciecza-jagiellonia-bia-ysto
+ k@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART:20261203T160000Z
 DTEND:20261203T174500Z
-SUMMARY:Nieciecza - Jagiellonia Białystok
+SUMMARY:Bruk-Bet Termalica Nieciecza - Jagiellonia Białystok
 DESCRIPTION:Polish Cup
+LOCATION:Stadion Sportowy Bruk-Bet Termalica\, Nieciecza
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261209-siarka-tarnobrzeg-stal-rzeszow@sportcal
-DTSTAMP:20261203T093736Z
+DTSTAMP:20261203T122836Z
 DTSTART:20261209T110000Z
 DTEND:20261209T124500Z
 SUMMARY:Siarka Tarnobrzeg - Stal Rzeszów
 DESCRIPTION:Polish Cup
+LOCATION:Stadion Miejski\, Tarnobrzeg
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261209-avia-swidnik-gornik-zabrze@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART:20261209T140000Z
+DTEND:20261209T154500Z
+SUMMARY:Avia Świdnik - Górnik Zabrze
+DESCRIPTION:Polish Cup
+LOCATION:Stadion Miejski\, Świdnik
 END:VEVENT
 END:VCALENDAR

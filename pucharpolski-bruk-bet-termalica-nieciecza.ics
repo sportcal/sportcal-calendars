@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bruk-Bet Termalica Nieciecza · Polish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20261203-bruk-bet-termalica-nieciecza-jagiellonia-bia-ysto
+ k-dia@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:BRUK-BET TERMALICA NIECIECZA | Polish Cup | Round of 16 | 🏟️ |
+  Jagiellonia Białystok 🇵🇱
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Polish Cup\nEstadi: Stadion Spo
+ rtowy Bruk-Bet Termalica\, Nieciecza
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261203-bruk-bet-termalica-nieciecza-jagiellonia-bia-ysto
+ k@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART:20261203T160000Z
+DTEND:20261203T174500Z
+SUMMARY:Bruk-Bet Termalica Nieciecza - Jagiellonia Białystok
+DESCRIPTION:Polish Cup
+LOCATION:Stadion Sportowy Bruk-Bet Termalica\, Nieciecza
+END:VEVENT
+END:VCALENDAR

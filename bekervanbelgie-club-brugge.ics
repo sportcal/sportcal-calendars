@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Club Brugge · Belgian Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261204-club-brugge-beveren-dia@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:CLUB BRUGGE | Belgian Cup | Eighth round | 🏟️ | Beveren 🇧
+ 🇪
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Belgian Cup\nEstadi: Jan Breyde
+ l Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261204-club-brugge-beveren@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART:20261204T193000Z
+DTEND:20261204T211500Z
+SUMMARY:Club Brugge - Beveren
+DESCRIPTION:Belgian Cup
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+END:VCALENDAR

@@ -4,20 +4,25 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Górnik Zabrze · Polish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:pucharpolski-20261201-avia-swidnik-gornik-zabrze-dia@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GÓRNIK ZABRZE | Polish Cup | ✈️ | Avia Świdnik 🇵🇱
-DESCRIPTION:Inici: 12:00 (Europe/Madrid) · Polish Cup
+UID:pucharpolski-20261209-avia-swidnik-gornik-zabrze-dia@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:GÓRNIK ZABRZE | Polish Cup | Round of 16 | ✈️ | Avia Świdnik 
+ 🇵🇱
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · Polish Cup\nEstadi: Stadion Mie
+ jski\, Świdnik
 END:VEVENT
 BEGIN:VEVENT
-UID:pucharpolski-20261201-avia-swidnik-gornik-zabrze@sportcal
-DTSTAMP:20261201T090334Z
-DTSTART:20261201T110000Z
-DTEND:20261201T124500Z
+UID:pucharpolski-20261209-avia-swidnik-gornik-zabrze@sportcal
+DTSTAMP:20261203T122836Z
+DTSTART:20261209T140000Z
+DTEND:20261209T154500Z
 SUMMARY:Avia Świdnik - Górnik Zabrze
 DESCRIPTION:Polish Cup
+LOCATION:Stadion Miejski\, Świdnik
 END:VEVENT
 END:VCALENDAR

@@ -4,20 +4,24 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ajax · KNVB Beker
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:beker-20261203-ajax-fc-den-bosch-beker-dia@sportcal
-DTSTAMP:20261203T093736Z
+UID:beker-20261203-ajax-den-bosch-dia@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:AJAX | KNVB Beker | 🏟️ | FC Den Bosch [Beker] 🇳🇱
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · KNVB Beker
+SUMMARY:AJAX | KNVB Beker | Second round | 🏟️ | Den Bosch 🇳🇱
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · KNVB Beker\nEstadi: Johan Cruyf
+ f Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261203-ajax-fc-den-bosch-beker@sportcal
-DTSTAMP:20261203T093736Z
+UID:beker-20261203-ajax-den-bosch@sportcal
+DTSTAMP:20261203T122836Z
 DTSTART:20261203T200000Z
 DTEND:20261203T214500Z
-SUMMARY:Ajax - FC Den Bosch [Beker]
+SUMMARY:Ajax - Den Bosch
 DESCRIPTION:KNVB Beker
+LOCATION:Johan Cruyff Arena\, Amsterdam
 END:VEVENT
 END:VCALENDAR
