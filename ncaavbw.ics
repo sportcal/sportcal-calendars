@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NCAA Division I Women Volleyball
 BEGIN:VEVENT
-UID:ncaavbw-dia-20261203-j5@sportcal
-DTSTAMP:20261203T023742Z
+UID:ncaavbw-dia-20261203-j4@sportcal
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J5
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J4
 DESCRIPTION:22:00 Marquette Golden Eagles - Bowling Green Falcons\n22:00 Mi
  chigan State Spartans - Dayton Flyers\n22:00 Washington Huskies - Toledo R
  ockets\n22:30 North Carolina Tar Heels - Wright State Raiders\n23:30 Creig
@@ -18,125 +18,129 @@ DESCRIPTION:22:00 Marquette Golden Eagles - Bowling Green Falcons\n22:00 Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-dia-20261204-j1@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J1
 DESCRIPTION:Partits per determinar\n00:00 Texas A&M Aggies - Loyola Marymou
- nt Lions\n00:00 UCLA Bruins - Colorado State Rams\n01:00 Louisville Cardin
- als - Southeast Missouri State Redhawks\n01:00 Missouri Tigers - Hawai'i R
- ainbow Wahine\n01:00 Pittsburgh Panthers - Coppin State Eagles\n01:00 Tenn
- essee Volunteers - Winthrop Eagles\n02:00 Nebraska Cornhuskers - Fairleigh
-  Dickinson Knights\n02:00 Wisconsin Badgers - New Hampshire Wildcats\n03:0
- 0 BYU Cougars - Utah Tech Trailblazers\n04:00 Oregon Ducks - Cal Poly Must
- angs\n22:30 Baylor Bears - Eastern Kentucky Colonels\n22:30 Stanford Cardi
- nal - Georgia Southern Eagles\n23:00 Indiana Hoosiers - Lipscomb Bisons\n2
- 3:00 Minnesota Golden Gophers - Georgia Bulldogs\n23:30 Texas Longhorns - 
- Pepperdine Waves
+ nt Lions\n00:00 UCLA Bruins - Colorado State Rams\n01:00 Missouri Tigers -
+  Hawai'i Rainbow Wahine\n01:00 Pittsburgh Panthers - Coppin State Eagles\n
+ 01:00 Tennessee Volunteers - Winthrop Eagles\n02:00 Nebraska Cornhuskers -
+  Fairleigh Dickinson Knights\n02:00 Wisconsin Badgers - New Hampshire Wild
+ cats\n04:00 Oregon Ducks - Cal Poly Mustangs\n22:30 Baylor Bears - Eastern
+  Kentucky Colonels\n22:30 Stanford Cardinal - Georgia Southern Eagles\n23:
+ 00 Indiana Hoosiers - Lipscomb Bisons\n23:00 Minnesota Golden Gophers - Ge
+ orgia Bulldogs\n23:30 Texas Longhorns - Pepperdine Waves
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaavbw-dia-20261204-j4@sportcal
+DTSTAMP:20261203T093736Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J4
+DESCRIPTION:23:00 Western Kentucky Lady Toppers - Yale Bulldogs
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-dia-20261204-j5@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J5
-DESCRIPTION:23:00 Illinois Fighting Illini - Colorado Buffaloes\n23:00 West
- ern Kentucky Lady Toppers - Yale Bulldogs
+DESCRIPTION:01:00 Kentucky Wildcats - Furman Paladins\n23:00 Illinois Fight
+ ing Illini - Colorado Buffaloes
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-dia-20261204-j6@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J6
-DESCRIPTION:01:00 Kentucky Wildcats - Furman Paladins\n02:00 Arizona State 
- Sun Devils - San Diego Toreros
+DESCRIPTION:01:00 Louisville Cardinals - Southeast Missouri State Redhawks\
+ n02:00 Arizona State Sun Devils - San Diego Toreros\n03:00 BYU Cougars - U
+ tah Tech Trailblazers
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-dia-20261205-j3@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J3
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar\nPartits per determinar\nPartits per determinar\nPartits per deter
- minar\nPartits per determinar\nPartits per determinar\nPartits per determi
- nar\nPartits per determinar\n01:00 Florida Gators - Florida A&M Rattlers\n
- 01:00 Purdue Boilermakers - American University Eagles\n01:30 Kansas Jayha
- wks - Tulsa Golden Hurricane\n02:00 SMU Mustangs - Incarnate Word Cardinal
- s\n02:00 TCU Horned Frogs - Towson Tigers
+ minar\nPartits per determinar\nPartits per determinar\n01:00 Florida Gator
+ s - Florida A&M Rattlers\n01:00 Purdue Boilermakers - American University 
+ Eagles\n01:30 Penn State Nittany Lions - Fairfield Stags\n02:00 SMU Mustan
+ gs - Incarnate Word Cardinals\n02:00 TCU Horned Frogs - Towson Tigers
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaavbw-dia-20261205-j4@sportcal
+DTSTAMP:20261203T093736Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J4
+DESCRIPTION:02:00 Vanderbilt Commodores - Belmont Bruins
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-dia-20261205-j5@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J5
-DESCRIPTION:01:30 Penn State Nittany Lions - Fairfield Stags\n02:00 Vanderb
- ilt Commodores - Belmont Bruins
+DESCRIPTION:01:30 Kansas Jayhawks - Tulsa Golden Hurricane
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaavbw-dia-20261206-j23@sportcal
-DTSTAMP:20261203T023742Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J23
-DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
- erminar\nPartits per determinar\nPartits per determinar
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaavbw-dia-20261210-j33@sportcal
-DTSTAMP:20261203T023742Z
+UID:ncaavbw-dia-20261210-j19@sportcal
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J33
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J19
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaavbw-dia-20261211-j41@sportcal
-DTSTAMP:20261203T023742Z
+UID:ncaavbw-dia-20261211-j27@sportcal
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J41
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J27
 DESCRIPTION:Partits per determinar\nPartits per determinar\nPartits per det
  erminar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaavbw-dia-20261212-j49@sportcal
-DTSTAMP:20261203T023742Z
+UID:ncaavbw-dia-20261212-j35@sportcal
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J49
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J35
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaavbw-dia-20261213-j53@sportcal
-DTSTAMP:20261203T023742Z
+UID:ncaavbw-dia-20261213-j39@sportcal
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J53
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J39
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaavbw-dia-20261217-j57@sportcal
-DTSTAMP:20261203T023742Z
+UID:ncaavbw-dia-20261217-j43@sportcal
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J57
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J43
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaavbw-dia-20261220-j61@sportcal
-DTSTAMP:20261203T023742Z
+UID:ncaavbw-dia-20261220-j47@sportcal
+DTSTAMP:20261203T093736Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J61
+SUMMARY:NCAA DIVISION I WOMEN VOLLEYBALL | J47
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261203-marquette-golden-eagles-bowling-green-falcons@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T210000Z
 DTEND:20261203T224500Z
 SUMMARY:Marquette Golden Eagles - Bowling Green Falcons
@@ -145,7 +149,7 @@ LOCATION:L&N Federal Credit Union Arena\, Louisville\, Kentucky
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261203-michigan-state-spartans-dayton-flyers@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T210000Z
 DTEND:20261203T224500Z
 SUMMARY:Michigan State Spartans - Dayton Flyers
@@ -155,7 +159,7 @@ LOCATION:Victory Heights Arena and Sports Performance Center\, Pittsburgh\,
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261203-washington-huskies-toledo-rockets@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T210000Z
 DTEND:20261203T224500Z
 SUMMARY:Washington Huskies - Toledo Rockets
@@ -164,7 +168,7 @@ LOCATION:Memorial Coliseum (KY)\, Lexington\, Kentucky
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261203-north-carolina-tar-heels-wright-state-raiders@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T213000Z
 DTEND:20261203T231500Z
 SUMMARY:North Carolina Tar Heels - Wright State Raiders
@@ -173,7 +177,7 @@ LOCATION:Food City Center\, Knoxville\, Tennessee
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261203-creighton-bluejays-ball-state-cardinals@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T223000Z
 DTEND:20261204T001500Z
 SUMMARY:Creighton Bluejays - Ball State Cardinals
@@ -183,7 +187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261203-miami-hurricanes-south-dakota-state-jackrabbits@sportc
  al
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T223000Z
 DTEND:20261204T001500Z
 SUMMARY:Miami Hurricanes - South Dakota State Jackrabbits
@@ -192,7 +196,7 @@ LOCATION:Bob Devaney Center\, Lincoln\, Nebraska
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-texas-a-m-aggies-loyola-marymount-lions@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T230000Z
 DTEND:20261204T004500Z
 SUMMARY:Texas A&M Aggies - Loyola Marymount Lions
@@ -201,7 +205,7 @@ LOCATION:George Albert Smith Fieldhouse\, Provo\, Utah
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-ucla-bruins-colorado-state-rams@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261203T230000Z
 DTEND:20261204T004500Z
 SUMMARY:UCLA Bruins - Colorado State Rams
@@ -210,7 +214,7 @@ LOCATION:Desert Financial Arena\, Tempe\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-kentucky-wildcats-furman-paladins@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T000000Z
 DTEND:20261204T014500Z
 SUMMARY:Kentucky Wildcats - Furman Paladins
@@ -220,7 +224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-louisville-cardinals-southeast-missouri-state-redhawks
  @sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T000000Z
 DTEND:20261204T014500Z
 SUMMARY:Louisville Cardinals - Southeast Missouri State Redhawks
@@ -229,7 +233,7 @@ LOCATION:L&N Federal Credit Union Arena\, Louisville\, Kentucky
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-missouri-tigers-hawai-i-rainbow-wahine@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T000000Z
 DTEND:20261204T014500Z
 SUMMARY:Missouri Tigers - Hawai'i Rainbow Wahine
@@ -238,7 +242,7 @@ LOCATION:Matthew Knight Arena\, Eugene\, Oregon
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-pittsburgh-panthers-coppin-state-eagles@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T000000Z
 DTEND:20261204T014500Z
 SUMMARY:Pittsburgh Panthers - Coppin State Eagles
@@ -248,7 +252,7 @@ LOCATION:Victory Heights Arena and Sports Performance Center\, Pittsburgh\,
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-tennessee-volunteers-winthrop-eagles@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T000000Z
 DTEND:20261204T014500Z
 SUMMARY:Tennessee Volunteers - Winthrop Eagles
@@ -257,7 +261,7 @@ LOCATION:Food City Center\, Knoxville\, Tennessee
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-arizona-state-sun-devils-san-diego-toreros@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T010000Z
 DTEND:20261204T024500Z
 SUMMARY:Arizona State Sun Devils - San Diego Toreros
@@ -267,7 +271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-nebraska-cornhuskers-fairleigh-dickinson-knights@sport
  cal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T010000Z
 DTEND:20261204T024500Z
 SUMMARY:Nebraska Cornhuskers - Fairleigh Dickinson Knights
@@ -276,7 +280,7 @@ LOCATION:Bob Devaney Center\, Lincoln\, Nebraska
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-wisconsin-badgers-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T010000Z
 DTEND:20261204T024500Z
 SUMMARY:Wisconsin Badgers - New Hampshire Wildcats
@@ -285,7 +289,7 @@ LOCATION:UW Field House\, Madison\, Wisconsin
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-byu-cougars-utah-tech-trailblazers@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T020000Z
 DTEND:20261204T034500Z
 SUMMARY:BYU Cougars - Utah Tech Trailblazers
@@ -294,7 +298,7 @@ LOCATION:George Albert Smith Fieldhouse\, Provo\, Utah
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-oregon-ducks-cal-poly-mustangs@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T030000Z
 DTEND:20261204T044500Z
 SUMMARY:Oregon Ducks - Cal Poly Mustangs
@@ -303,7 +307,7 @@ LOCATION:Matthew Knight Arena\, Eugene\, Oregon
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-baylor-bears-eastern-kentucky-colonels@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T213000Z
 DTEND:20261204T231500Z
 SUMMARY:Baylor Bears - Eastern Kentucky Colonels
@@ -312,7 +316,7 @@ LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-stanford-cardinal-georgia-southern-eagles@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T213000Z
 DTEND:20261204T231500Z
 SUMMARY:Stanford Cardinal - Georgia Southern Eagles
@@ -321,16 +325,16 @@ LOCATION:Stephen C. O'Connell Center\, Gainesville\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-illinois-fighting-illini-colorado-buffaloes@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T220000Z
 DTEND:20261204T234500Z
 SUMMARY:Illinois Fighting Illini - Colorado Buffaloes
 DESCRIPTION:NCAA Division I Women Volleyball
-LOCATION:Moody Coliseum (Dallas)\, Dallas\, Texas
+LOCATION:Moody Coliseum\, Dallas\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-indiana-hoosiers-lipscomb-bisons@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T220000Z
 DTEND:20261204T234500Z
 SUMMARY:Indiana Hoosiers - Lipscomb Bisons
@@ -339,7 +343,7 @@ LOCATION:Memorial Gymnasium (TN)\, Nashville\, Tennessee
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-minnesota-golden-gophers-georgia-bulldogs@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T220000Z
 DTEND:20261204T234500Z
 SUMMARY:Minnesota Golden Gophers - Georgia Bulldogs
@@ -348,7 +352,7 @@ LOCATION:Horejsi Family Athletics Center\, Lawrence\, Kansas
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-western-kentucky-lady-toppers-yale-bulldogs@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T220000Z
 DTEND:20261204T234500Z
 SUMMARY:Western Kentucky Lady Toppers - Yale Bulldogs
@@ -357,7 +361,7 @@ LOCATION:Rec Hall\, University Park\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261204-texas-longhorns-pepperdine-waves@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261204T223000Z
 DTEND:20261205T001500Z
 SUMMARY:Texas Longhorns - Pepperdine Waves
@@ -366,7 +370,7 @@ LOCATION:Ed and Rae Schollmaier Arena\, Fort Worth\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-florida-gators-florida-a-m-rattlers@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261205T000000Z
 DTEND:20261205T014500Z
 SUMMARY:Florida Gators - Florida A&M Rattlers
@@ -376,7 +380,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-purdue-boilermakers-american-university-eagles@sportca
  l
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261205T000000Z
 DTEND:20261205T014500Z
 SUMMARY:Purdue Boilermakers - American University Eagles
@@ -385,7 +389,7 @@ LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-kansas-jayhawks-tulsa-golden-hurricane@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261205T003000Z
 DTEND:20261205T021500Z
 SUMMARY:Kansas Jayhawks - Tulsa Golden Hurricane
@@ -394,7 +398,7 @@ LOCATION:Horejsi Family Volleyball Arena\, Lawrence\, Kansas
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-penn-state-nittany-lions-fairfield-stags@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261205T003000Z
 DTEND:20261205T021500Z
 SUMMARY:Penn State Nittany Lions - Fairfield Stags
@@ -403,16 +407,16 @@ LOCATION:Rec Hall\, University Park\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-smu-mustangs-incarnate-word-cardinals@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261205T010000Z
 DTEND:20261205T024500Z
 SUMMARY:SMU Mustangs - Incarnate Word Cardinals
 DESCRIPTION:NCAA Division I Women Volleyball
-LOCATION:Moody Coliseum (Dallas)\, Dallas\, Texas
+LOCATION:Moody Coliseum\, Dallas\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-tcu-horned-frogs-towson-tigers@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261205T010000Z
 DTEND:20261205T024500Z
 SUMMARY:TCU Horned Frogs - Towson Tigers
@@ -421,7 +425,7 @@ LOCATION:Ed and Rae Schollmaier Arena\, Fort Worth\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-vanderbilt-commodores-belmont-bruins@sportcal
-DTSTAMP:20261203T023742Z
+DTSTAMP:20261203T093736Z
 DTSTART:20261205T010000Z
 DTEND:20261205T024500Z
 SUMMARY:Vanderbilt Commodores - Belmont Bruins
