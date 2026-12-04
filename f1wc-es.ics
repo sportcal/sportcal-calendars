@@ -1,0 +1,526 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Formula 1
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:f1wc-20261204-abu-dhabi-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:F1 | R23/23 | Entrenamientos Libres Etihad Airways Abu Dhabi Grand 
+ Prix 🇦🇪
+DESCRIPTION:Entrenamientos Libres Etihad Airways Abu Dhabi Grand Prix\\nYas
+  Marina Circuit · Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20261205-abu-dhabi-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:F1 | R23/23 | Clasificación Etihad Airways Abu Dhabi Grand Prix 
+ 🇦🇪
+DESCRIPTION:Clasificación Etihad Airways Abu Dhabi Grand Prix\\nYas Marina
+  Circuit · Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20261206-abu-dhabi-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:F1 | R23/23 | Etihad Airways Abu Dhabi Grand Prix 🇦🇪
+DESCRIPTION:Etihad Airways Abu Dhabi Grand Prix\\nYas Marina Circuit · For
+ mula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20261204-abu-dhabi-gp-fp1@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART:20261204T093000Z
+DTEND:20261204T103000Z
+SUMMARY:F1: Entrenamientos Libres 1 Etihad Airways Abu Dhabi Grand Prix 
+ 🇦🇪
+DESCRIPTION:Abu Dhabi GP · Free Practice 1 · Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20261204-abu-dhabi-gp-fp2@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART:20261204T130000Z
+DTEND:20261204T140000Z
+SUMMARY:F1: Entrenamientos Libres 2 Etihad Airways Abu Dhabi Grand Prix 
+ 🇦🇪
+DESCRIPTION:Abu Dhabi GP · Free Practice 2 · Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20261205-abu-dhabi-gp-fp3@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART:20261205T103000Z
+DTEND:20261205T113000Z
+SUMMARY:F1: Entrenamientos Libres 3 Etihad Airways Abu Dhabi Grand Prix 
+ 🇦🇪
+DESCRIPTION:Abu Dhabi GP · Free Practice 3 · Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20261205-abu-dhabi-gp-q@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART:20261205T140000Z
+DTEND:20261205T150000Z
+SUMMARY:F1: Clasificación Etihad Airways Abu Dhabi Grand Prix 🇦🇪
+DESCRIPTION:Abu Dhabi GP · Qualifying · Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20261206-abu-dhabi-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART:20261206T130000Z
+DTEND:20261206T144500Z
+SUMMARY:F1: Gran Premio Etihad Airways Abu Dhabi Grand Prix 🇦🇪
+DESCRIPTION:Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270314-bahrain-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:F1 | R01/24 | Bahrain Grand Prix 🇧🇭
+DESCRIPTION:Bahrain Grand Prix\\nBahrain International Circuit · Formula 1
+LOCATION:Bahrain International Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270314-bahrain-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:F1: Gran Premio Bahrain Grand Prix 🇧🇭 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270321-saudi-arabian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:F1 | R02/24 | Saudi Arabian Grand Prix 🇸🇦
+DESCRIPTION:Saudi Arabian Grand Prix\\nJeddah Corniche Circuit · Formula 1
+LOCATION:Jeddah Corniche Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270321-saudi-arabian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:F1: Gran Premio Saudi Arabian Grand Prix 🇸🇦 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270404-australian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:F1 | R03/24 | Australian Grand Prix 🇦🇺
+DESCRIPTION:Australian Grand Prix\\nAlbert Park Circuit · Formula 1
+LOCATION:Albert Park Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270404-australian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:F1: Gran Premio Australian Grand Prix 🇦🇺 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270411-japanese-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:F1 | R04/24 | Japanese Grand Prix 🇯🇵
+DESCRIPTION:Japanese Grand Prix\\nSuzuka International Racing Course · For
+ mula 1
+LOCATION:Suzuka International Racing Course
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270411-japanese-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:F1: Gran Premio Japanese Grand Prix 🇯🇵 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270418-chinese-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:F1 | R05/24 | Chinese Grand Prix 🇨🇳
+DESCRIPTION:Chinese Grand Prix\\nShanghai International Circuit · Formula 
+ 1
+LOCATION:Shanghai International Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270418-chinese-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:F1: Gran Premio Chinese Grand Prix 🇨🇳 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270502-miami-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:F1 | R06/24 | Miami Grand Prix 🇺🇸
+DESCRIPTION:Miami Grand Prix\\nMiami International Autodrome · Formula 1
+LOCATION:Miami International Autodrome
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270502-miami-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:F1: Gran Premio Miami Grand Prix 🇺🇸 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270523-canadian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:F1 | R07/24 | Canadian Grand Prix 🇨🇦
+DESCRIPTION:Canadian Grand Prix\\nCircuit Gilles Villeneuve · Formula 1
+LOCATION:Circuit Gilles Villeneuve
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270523-canadian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:F1: Gran Premio Canadian Grand Prix 🇨🇦 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270606-monaco-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:F1 | R08/24 | Monaco Grand Prix 🇲🇨
+DESCRIPTION:Monaco Grand Prix\\nCircuit de Monaco · Formula 1
+LOCATION:Circuit de Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270606-monaco-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:F1: Gran Premio Monaco Grand Prix 🇲🇨 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270620-portuguese-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:F1 | R09/24 | Portuguese Grand Prix 🇵🇹
+DESCRIPTION:Portuguese Grand Prix\\nAutódromo Internacional do Algarve · 
+ Formula 1
+LOCATION:Autódromo Internacional do Algarve
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270620-portuguese-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:F1: Gran Premio Portuguese Grand Prix 🇵🇹 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270704-british-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:F1 | R10/24 | British Grand Prix 🇬🇧
+DESCRIPTION:British Grand Prix\\nSilverstone Circuit · Formula 1
+LOCATION:Silverstone Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270704-british-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:F1: Gran Premio British Grand Prix 🇬🇧 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270711-austrian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:F1 | R11/24 | Austrian Grand Prix 🇦🇹
+DESCRIPTION:Austrian Grand Prix\\nRed Bull Ring · Formula 1
+LOCATION:Red Bull Ring
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270711-austrian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:F1: Gran Premio Austrian Grand Prix 🇦🇹 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270725-belgian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:F1 | R12/24 | Belgian Grand Prix 🇧🇪
+DESCRIPTION:Belgian Grand Prix\\nCircuit de Spa-Francorchamps · Formula 1
+LOCATION:Circuit de Spa-Francorchamps
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270725-belgian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:F1: Gran Premio Belgian Grand Prix 🇧🇪 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270801-hungarian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:F1 | R13/24 | Hungarian Grand Prix 🇭🇺
+DESCRIPTION:Hungarian Grand Prix\\nHungaroring · Formula 1
+LOCATION:Hungaroring
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270801-hungarian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:F1: Gran Premio Hungarian Grand Prix 🇭🇺 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270905-italian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:F1 | R14/24 | Italian Grand Prix 🇮🇹
+DESCRIPTION:Italian Grand Prix\\nAutodromo Nazionale di Monza · Formula 1
+LOCATION:Autodromo Nazionale di Monza
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270905-italian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:F1: Gran Premio Italian Grand Prix 🇮🇹 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270912-spanish-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:F1 | R15/24 | Spanish Grand Prix 🇪🇸
+DESCRIPTION:Spanish Grand Prix\\nMadring · Formula 1
+LOCATION:Madring
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270912-spanish-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:F1: Gran Premio Spanish Grand Prix 🇪🇸 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270926-azerbaijan-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:F1 | R16/24 | Azerbaijan Grand Prix 🇦🇿
+DESCRIPTION:Azerbaijan Grand Prix\\nBaku City Circuit · Formula 1
+LOCATION:Baku City Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20270926-azerbaijan-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:F1: Gran Premio Azerbaijan Grand Prix 🇦🇿 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271003-turkish-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:F1 | R17/24 | Turkish Grand Prix 🇹🇷
+DESCRIPTION:Turkish Grand Prix\\nIstanbul Park · Formula 1
+LOCATION:Istanbul Park
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271003-turkish-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:F1: Gran Premio Turkish Grand Prix 🇹🇷 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271010-singapore-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:F1 | R18/24 | Singapore Grand Prix 🇸🇬
+DESCRIPTION:Singapore Grand Prix\\nMarina Bay Street Circuit · Formula 1
+LOCATION:Marina Bay Street Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271010-singapore-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:F1: Gran Premio Singapore Grand Prix 🇸🇬 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271024-united-states-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:F1 | R19/24 | United States Grand Prix 🇺🇸
+DESCRIPTION:United States Grand Prix\\nCircuit of the Americas · Formula 1
+LOCATION:Circuit of the Americas
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271024-united-states-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:F1: Gran Premio United States Grand Prix 🇺🇸 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271031-mexican-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:F1 | R20/24 | Mexico City Grand Prix 🇲🇽
+DESCRIPTION:Mexico City Grand Prix\\nAutódromo Hermanos Rodríguez · Form
+ ula 1
+LOCATION:Autódromo Hermanos Rodríguez
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271031-mexican-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:F1: Gran Premio Mexico City Grand Prix 🇲🇽 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271107-brazilian-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:F1 | R21/24 | São Paulo Grand Prix 🇧🇷
+DESCRIPTION:São Paulo Grand Prix\\nAutódromo José Carlos Pace · Formula
+  1
+LOCATION:Autódromo José Carlos Pace
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271107-brazilian-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:F1: Gran Premio São Paulo Grand Prix 🇧🇷 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271120-las-vegas-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:F1 | R22/24 | Las Vegas Grand Prix 🇺🇸
+DESCRIPTION:Las Vegas Grand Prix\\nLas Vegas Strip Circuit · Formula 1
+LOCATION:Las Vegas Strip Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271120-las-vegas-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:F1: Gran Premio Las Vegas Grand Prix 🇺🇸 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271205-qatar-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:F1 | R23/24 | Qatar Grand Prix 🇶🇦
+DESCRIPTION:Qatar Grand Prix\\nLusail International Circuit · Formula 1
+LOCATION:Lusail International Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271205-qatar-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:F1: Gran Premio Qatar Grand Prix 🇶🇦 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271212-abu-dhabi-gp-dia@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:F1 | R24/24 | Abu Dhabi Grand Prix 🇦🇪
+DESCRIPTION:Abu Dhabi Grand Prix\\nYas Marina Circuit · Formula 1
+LOCATION:Yas Marina Circuit
+END:VEVENT
+BEGIN:VEVENT
+UID:f1wc-20271212-abu-dhabi-gp@sportcal
+DTSTAMP:20261204T140305Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:F1: Gran Premio Abu Dhabi Grand Prix 🇦🇪 · TBD
+DESCRIPTION:Pendent de confirmació: l\\u2019hora d\\u2019inici encara no 
+ és oficial. · Formula 1
+END:VEVENT
+END:VCALENDAR

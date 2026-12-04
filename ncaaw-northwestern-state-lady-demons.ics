@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Northwestern State Lady Demons · NCAA W
 BEGIN:VEVENT
 UID:ncaaw-20261206-northwestern-state-lady-demons-lsu-tigers-dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J4 | 🏟️ | LSU Tigers
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J6 | 🏟️ | LSU Tigers
   🇺🇸
 DESCRIPTION:Inici: 21:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261206-northwestern-state-lady-demons-lsu-tigers@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20261206T200000Z
 DTEND:20261206T214500Z
 SUMMARY:Northwestern State Lady Demons - LSU Tigers
@@ -26,10 +26,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261211-northwestern-state-lady-demons-jackson-state-lady-tigers
  -dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J5 | 🏟️ | Jackson St
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J8 | 🏟️ | Jackson St
  ate Lady Tigers 🇺🇸
 DESCRIPTION:Inici: 19:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
@@ -37,7 +37,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261211-northwestern-state-lady-demons-jackson-state-lady-tigers
  @sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20261211T180000Z
 DTEND:20261211T194500Z
 SUMMARY:Northwestern State Lady Demons - Jackson State Lady Tigers
@@ -47,18 +47,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261218-southeastern-louisiana-lady-lions-northwestern-state-lad
  y-demons-dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J7 | ✈️ | Southeaster
- n Louisiana Lady Lions 🇺🇸
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J10 | ✈️ | Southeaste
+ rn Louisiana Lady Lions 🇺🇸
 DESCRIPTION:Inici: 01:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  University Center\, Hammond\, LA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261218-southeastern-louisiana-lady-lions-northwestern-state-lad
  y-demons@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20261218T000000Z
 DTEND:20261218T014500Z
 SUMMARY:Southeastern Louisiana Lady Lions - Northwestern State Lady Demons
@@ -66,19 +66,39 @@ DESCRIPTION:NCAA Division I Women
 LOCATION:University Center\, Hammond\, LA
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaaw-20261219-northwestern-state-lady-demons-mcneese-cowgirls-dia@spor
+ tcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J9 | 🏟️ | McNeese Co
+ wgirls 🇺🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20261219-northwestern-state-lady-demons-mcneese-cowgirls@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20261219T190000Z
+DTEND:20261219T204500Z
+SUMMARY:Northwestern State Lady Demons - McNeese Cowgirls
+DESCRIPTION:NCAA Division I Women
+LOCATION:Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
 UID:ncaaw-20261222-lamar-cardinals-northwestern-state-lady-demons-dia@sport
  cal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J6 | ✈️ | Lamar Cardi
- nals 🇺🇸
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J10 | ✈️ | Lamar Card
+ inals 🇺🇸
 DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Montagne Center\, Beaumont\, TX
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261222-lamar-cardinals-northwestern-state-lady-demons@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20261222T003000Z
 DTEND:20261222T021500Z
 SUMMARY:Lamar Cardinals - Northwestern State Lady Demons
@@ -88,18 +108,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261231-nicholls-colonels-northwestern-state-lady-demons-dia@spo
  rtcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J9 | ✈️ | Nicholls Co
- lonels 🇺🇸
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J10 | ✈️ | Nicholls C
+ olonels 🇺🇸
 DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  David R. Stopher Gymnasium\, Thibodaux\, LA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20261231-nicholls-colonels-northwestern-state-lady-demons@sportca
  l
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20261231T190000Z
 DTEND:20261231T204500Z
 SUMMARY:Nicholls Colonels - Northwestern State Lady Demons
@@ -109,18 +129,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270102-northwestern-state-lady-demons-lsu-new-orleans-privateer
  s-dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J9 | 🏟️ | LSU New Or
- leans Privateers 🇺🇸
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J12 | 🏟️ | LSU New O
+ rleans Privateers 🇺🇸
 DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270102-northwestern-state-lady-demons-lsu-new-orleans-privateer
  s@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270102T190000Z
 DTEND:20270102T204500Z
 SUMMARY:Northwestern State Lady Demons - LSU New Orleans Privateers
@@ -128,12 +148,54 @@ DESCRIPTION:NCAA Division I Women
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaaw-20270108-ut-rio-grande-valley-vaqueros-northwestern-state-lady-de
+ mons-dia@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J13 | ✈️ | UT Rio Gra
+ nde Valley Vaqueros 🇺🇸
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ UTRGV Fieldhouse\, Edinburg\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270108-ut-rio-grande-valley-vaqueros-northwestern-state-lady-de
+ mons@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270108T003000Z
+DTEND:20270108T021500Z
+SUMMARY:UT Rio Grande Valley Vaqueros - Northwestern State Lady Demons
+DESCRIPTION:NCAA Division I Women
+LOCATION:UTRGV Fieldhouse\, Edinburg\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270109-texas-a-m-corpus-christi-islanders-northwestern-state-la
+ dy-demons-dia@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J14 | ✈️ | Texas A&M-
+ Corpus Christi Islanders 🇺🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Hilliard Center\, Corpus Christi\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270109-texas-a-m-corpus-christi-islanders-northwestern-state-la
+ dy-demons@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270109T190000Z
+DTEND:20270109T204500Z
+SUMMARY:Texas A&M-Corpus Christi Islanders - Northwestern State Lady Demons
+DESCRIPTION:NCAA Division I Women
+LOCATION:Hilliard Center\, Corpus Christi\, TX
+END:VEVENT
+BEGIN:VEVENT
 UID:ncaaw-20270115-northwestern-state-lady-demons-houston-christian-huskies
  -dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J12 | 🏟️ | Houston C
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J15 | 🏟️ | Houston C
  hristian Huskies 🇺🇸
 DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
@@ -141,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270115-northwestern-state-lady-demons-houston-christian-huskies
  @sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270115T003000Z
 DTEND:20270115T021500Z
 SUMMARY:Northwestern State Lady Demons - Houston Christian Huskies
@@ -149,12 +211,33 @@ DESCRIPTION:NCAA Division I Women
 LOCATION:Prather Coliseum\, Natchitoches\, LA
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaaw-20270116-northwestern-state-lady-demons-incarnate-word-cardinals-
+ dia@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J16 | 🏟️ | Incarnate
+  Word Cardinals 🇺🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270116-northwestern-state-lady-demons-incarnate-word-cardinals@
+ sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270116T190000Z
+DTEND:20270116T204500Z
+SUMMARY:Northwestern State Lady Demons - Incarnate Word Cardinals
+DESCRIPTION:NCAA Division I Women
+LOCATION:Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
 UID:ncaaw-20270122-lsu-new-orleans-privateers-northwestern-state-lady-demon
  s-dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J11 | ✈️ | LSU New Or
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J17 | ✈️ | LSU New Or
  leans Privateers 🇺🇸
 DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Lakefront Arena\, New Orleans\, LA
@@ -162,7 +245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270122-lsu-new-orleans-privateers-northwestern-state-lady-demon
  s@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270122T003000Z
 DTEND:20270122T021500Z
 SUMMARY:LSU New Orleans Privateers - Northwestern State Lady Demons
@@ -172,10 +255,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270123-northwestern-state-lady-demons-nicholls-colonels-dia@spo
  rtcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J13 | 🏟️ | Nicholls 
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J16 | 🏟️ | Nicholls 
  Colonels 🇺🇸
 DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
@@ -183,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270123-northwestern-state-lady-demons-nicholls-colonels@sportca
  l
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270123T190000Z
 DTEND:20270123T204500Z
 SUMMARY:Northwestern State Lady Demons - Nicholls Colonels
@@ -193,17 +276,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270129-northwestern-state-lady-demons-lamar-cardinals-dia@sport
  cal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J13 | 🏟️ | Lamar Car
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J19 | 🏟️ | Lamar Car
  dinals 🇺🇸
 DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270129-northwestern-state-lady-demons-lamar-cardinals@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270129T003000Z
 DTEND:20270129T021500Z
 SUMMARY:Northwestern State Lady Demons - Lamar Cardinals
@@ -213,10 +296,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270130-northwestern-state-lady-demons-stephen-f-austin-ladyjack
  s-dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J13 | 🏟️ | Stephen F
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J21 | 🏟️ | Stephen F
  . Austin Ladyjacks 🇺🇸
 DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
@@ -224,7 +307,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270130-northwestern-state-lady-demons-stephen-f-austin-ladyjack
  s@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270130T190000Z
 DTEND:20270130T204500Z
 SUMMARY:Northwestern State Lady Demons - Stephen F. Austin Ladyjacks
@@ -234,10 +317,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270206-east-texas-a-m-lions-northwestern-state-lady-demons-dia@
  sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J17 | ✈️ | East Texas
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J21 | ✈️ | East Texas
   A&M Lions 🇺🇸
 DESCRIPTION:Inici: 21:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  The Field House\, Commerce\, TX
@@ -245,7 +328,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270206-east-texas-a-m-lions-northwestern-state-lady-demons@spor
  tcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270206T203000Z
 DTEND:20270206T221500Z
 SUMMARY:East Texas A&M Lions - Northwestern State Lady Demons
@@ -253,12 +336,53 @@ DESCRIPTION:NCAA Division I Women
 LOCATION:The Field House\, Commerce\, TX
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaaw-20270212-mcneese-cowgirls-northwestern-state-lady-demons-dia@spor
+ tcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J22 | ✈️ | McNeese Co
+ wgirls 🇺🇸
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Townsley Law Arena\, Lake Charles\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270212-mcneese-cowgirls-northwestern-state-lady-demons@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270212T003000Z
+DTEND:20270212T021500Z
+SUMMARY:McNeese Cowgirls - Northwestern State Lady Demons
+DESCRIPTION:NCAA Division I Women
+LOCATION:Townsley Law Arena\, Lake Charles\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270213-northwestern-state-lady-demons-east-texas-a-m-lions-dia@
+ sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J23 | 🏟️ | East Texa
+ s A&M Lions 🇺🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270213-northwestern-state-lady-demons-east-texas-a-m-lions@spor
+ tcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270213T190000Z
+DTEND:20270213T204500Z
+SUMMARY:Northwestern State Lady Demons - East Texas A&M Lions
+DESCRIPTION:NCAA Division I Women
+LOCATION:Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
 UID:ncaaw-20270219-incarnate-word-cardinals-northwestern-state-lady-demons-
  dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J16 | ✈️ | Incarnate 
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J24 | ✈️ | Incarnate 
  Word Cardinals 🇺🇸
 DESCRIPTION:Inici: 01:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  McDermott Center\, San Antonio\, TX
@@ -266,7 +390,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270219-incarnate-word-cardinals-northwestern-state-lady-demons@
  sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270219T000000Z
 DTEND:20270219T014500Z
 SUMMARY:Incarnate Word Cardinals - Northwestern State Lady Demons
@@ -274,12 +398,75 @@ DESCRIPTION:NCAA Division I Women
 LOCATION:McDermott Center\, San Antonio\, TX
 END:VEVENT
 BEGIN:VEVENT
+UID:ncaaw-20270220-houston-christian-huskies-northwestern-state-lady-demons
+ -dia@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J22 | ✈️ | Houston Ch
+ ristian Huskies 🇺🇸
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Sharp Gymnasium\, Houston\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270220-houston-christian-huskies-northwestern-state-lady-demons
+ @sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270220T220000Z
+DTEND:20270220T234500Z
+SUMMARY:Houston Christian Huskies - Northwestern State Lady Demons
+DESCRIPTION:NCAA Division I Women
+LOCATION:Sharp Gymnasium\, Houston\, TX
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270226-northwestern-state-lady-demons-ut-rio-grande-valley-vaqu
+ eros-dia@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J23 | 🏟️ | UT Rio Gr
+ ande Valley Vaqueros 🇺🇸
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270226-northwestern-state-lady-demons-ut-rio-grande-valley-vaqu
+ eros@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270226T003000Z
+DTEND:20270226T021500Z
+SUMMARY:Northwestern State Lady Demons - UT Rio Grande Valley Vaqueros
+DESCRIPTION:NCAA Division I Women
+LOCATION:Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270227-northwestern-state-lady-demons-texas-a-m-corpus-christi-
+ islanders-dia@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J27 | 🏟️ | Texas A&M
+ -Corpus Christi Islanders 🇺🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
+ Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaw-20270227-northwestern-state-lady-demons-texas-a-m-corpus-christi-
+ islanders@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20270227T190000Z
+DTEND:20270227T204500Z
+SUMMARY:Northwestern State Lady Demons - Texas A&M-Corpus Christi Islanders
+DESCRIPTION:NCAA Division I Women
+LOCATION:Prather Coliseum\, Natchitoches\, LA
+END:VEVENT
+BEGIN:VEVENT
 UID:ncaaw-20270302-northwestern-state-lady-demons-southeastern-louisiana-la
  dy-lions-dia@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J17 | 🏟️ | Southeast
+SUMMARY:NORTHWESTERN STATE LADY DEMONS | NCAA W | J28 | 🏟️ | Southeast
  ern Louisiana Lady Lions 🇺🇸
 DESCRIPTION:Inici: 00:30 (Europe/Madrid) · NCAA Division I Women\nEstadi: 
  Prather Coliseum\, Natchitoches\, LA
@@ -287,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaw-20270302-northwestern-state-lady-demons-southeastern-louisiana-la
  dy-lions@sportcal
-DTSTAMP:20261204T093256Z
+DTSTAMP:20261204T144833Z
 DTSTART:20270301T233000Z
 DTEND:20270302T011500Z
 SUMMARY:Northwestern State Lady Demons - Southeastern Louisiana Lady Lions

@@ -6,21 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Copa Argentina
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
-BEGIN:VEVENT
-UID:copaargentina-dia-20261203-final@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:COPA ARGENTINA | Final
-DESCRIPTION:00:00 Boca Juniors - Platense
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20261203-boca-juniors-platense@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261202T230000Z
-DTEND:20261203T004500Z
-SUMMARY:Boca Juniors - Platense
-DESCRIPTION:Copa Argentina
-LOCATION:Estadio Único Madre de Ciudades\, Santiago del Estero
-END:VEVENT
 END:VCALENDAR
