@@ -5,27 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Tarleton State Texans · NCAA
 BEGIN:VEVENT
-UID:ncaam-20261203-tarleton-state-texans-randall-saints-dia@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:TARLETON STATE TEXANS | NCAA | J6 | 🏟️ | Randall Saints 🇺
- 🇸
-DESCRIPTION:Inici: 02:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
- enter\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20261203-tarleton-state-texans-randall-saints@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261203T010000Z
-DTEND:20261203T024500Z
-SUMMARY:Tarleton State Texans - Randall Saints
-DESCRIPTION:NCAA Division I
-LOCATION:EECU Center\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaam-20261205-pittsburgh-panthers-tarleton-state-texans-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:TARLETON STATE TEXANS | NCAA | J7 | ✈️ | Pittsburgh Panthers 
@@ -35,7 +16,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · NCAA Division I\nEstadi: Peters
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261205-pittsburgh-panthers-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Pittsburgh Panthers - Tarleton State Texans
@@ -45,7 +26,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261209-tarleton-state-texans-unt-dallas-trailblazers-dia@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:TARLETON STATE TEXANS | NCAA | J9 | 🏟️ | UNT Dallas Trailblaze
@@ -55,7 +36,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261209-tarleton-state-texans-unt-dallas-trailblazers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261209T010000Z
 DTEND:20261209T024500Z
 SUMMARY:Tarleton State Texans - UNT Dallas Trailblazers
@@ -64,7 +45,7 @@ LOCATION:EECU Center\, Stephenville\, TX
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261212-tarleton-state-texans-missouri-state-bears-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:TARLETON STATE TEXANS | NCAA | J9 | 🏟️ | Missouri State Bears 
@@ -74,7 +55,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261212-tarleton-state-texans-missouri-state-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261212T220000Z
 DTEND:20261212T234500Z
 SUMMARY:Tarleton State Texans - Missouri State Bears
@@ -84,7 +65,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261219-florida-gulf-coast-eagles-tarleton-state-texans-dia@spor
  tcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:TARLETON STATE TEXANS | NCAA | J10 | ✈️ | Florida Gulf Coast Ea
@@ -94,7 +75,7 @@ DESCRIPTION:Inici: 20:00 (Europe/Madrid) · NCAA Division I\nEstadi: Alico
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261219-florida-gulf-coast-eagles-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261219T190000Z
 DTEND:20261219T204500Z
 SUMMARY:Florida Gulf Coast Eagles - Tarleton State Texans
@@ -103,7 +84,7 @@ LOCATION:Alico Arena\, Fort Myers\, FL
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261222-stetson-hatters-tarleton-state-texans-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:TARLETON STATE TEXANS | NCAA | J1 | ✈️ | Stetson Hatters 🇺
@@ -113,7 +94,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · NCAA Division I\nEstadi: Insigh
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261222-stetson-hatters-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261222T000000Z
 DTEND:20261222T014500Z
 SUMMARY:Stetson Hatters - Tarleton State Texans
@@ -123,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261229-tarleton-state-texans-west-florida-argonauts-dia@sportca
  l
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:TARLETON STATE TEXANS | NCAA | J12 | 🏟️ | West Florida Argonau
@@ -133,7 +114,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20261229-tarleton-state-texans-west-florida-argonauts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261229T010000Z
 DTEND:20261229T024500Z
 SUMMARY:Tarleton State Texans - West Florida Argonauts
@@ -142,7 +123,7 @@ LOCATION:EECU Center\, Stephenville\, TX
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270102-tarleton-state-texans-north-florida-ospreys-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:TARLETON STATE TEXANS | NCAA | J11 | 🏟️ | North Florida Osprey
@@ -152,7 +133,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270102-tarleton-state-texans-north-florida-ospreys@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T220000Z
 DTEND:20270102T234500Z
 SUMMARY:Tarleton State Texans - North Florida Ospreys
@@ -162,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270107-tarleton-state-texans-central-arkansas-bears-dia@sportca
  l
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:TARLETON STATE TEXANS | NCAA | J14 | 🏟️ | Central Arkansas Bea
@@ -172,7 +153,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270107-tarleton-state-texans-central-arkansas-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270107T010000Z
 DTEND:20270107T024500Z
 SUMMARY:Tarleton State Texans - Central Arkansas Bears
@@ -181,7 +162,7 @@ LOCATION:EECU Center\, Stephenville\, TX
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270109-tarleton-state-texans-little-rock-trojans-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:TARLETON STATE TEXANS | NCAA | J15 | 🏟️ | Little Rock Trojans 
@@ -191,7 +172,7 @@ DESCRIPTION:Inici: 23:15 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270109-tarleton-state-texans-little-rock-trojans@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270109T221500Z
 DTEND:20270110T000000Z
 SUMMARY:Tarleton State Texans - Little Rock Trojans
@@ -201,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270114-eastern-kentucky-colonels-tarleton-state-texans-dia@spor
  tcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:TARLETON STATE TEXANS | NCAA | J16 | ✈️ | Eastern Kentucky Colo
@@ -211,7 +192,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · NCAA Division I\nEstadi: Baptis
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270114-eastern-kentucky-colonels-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270114T010000Z
 DTEND:20270114T024500Z
 SUMMARY:Eastern Kentucky Colonels - Tarleton State Texans
@@ -220,7 +201,7 @@ LOCATION:Baptist Health Arena\, Richmond\, KY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270116-austin-peay-governors-tarleton-state-texans-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:TARLETON STATE TEXANS | NCAA | J17 | ✈️ | Austin Peay Governors
@@ -230,7 +211,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · NCAA Division I\nEstadi: F&M Ba
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270116-austin-peay-governors-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T223000Z
 DTEND:20270117T001500Z
 SUMMARY:Austin Peay Governors - Tarleton State Texans
@@ -238,27 +219,8 @@ DESCRIPTION:NCAA Division I
 LOCATION:F&M Bank Arena\, Clarksville\, TN
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaam-20270124-little-rock-trojans-tarleton-state-texans-dia@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:TARLETON STATE TEXANS | NCAA | J18 | ✈️ | Little Rock Trojans 
- 🇺🇸
-DESCRIPTION:Inici: 02:00 (Europe/Madrid) · NCAA Division I\nEstadi: Jack S
- tephens Center\, Little Rock\, AR
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270124-little-rock-trojans-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270124T010000Z
-DTEND:20270124T024500Z
-SUMMARY:Little Rock Trojans - Tarleton State Texans
-DESCRIPTION:NCAA Division I
-LOCATION:Jack Stephens Center\, Little Rock\, AR
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaam-20270128-tarleton-state-texans-west-georgia-wolves-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:TARLETON STATE TEXANS | NCAA | J20 | 🏟️ | West Georgia Wolves 
@@ -268,7 +230,7 @@ DESCRIPTION:Inici: 02:45 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270128-tarleton-state-texans-west-georgia-wolves@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270128T014500Z
 DTEND:20270128T033000Z
 SUMMARY:Tarleton State Texans - West Georgia Wolves
@@ -276,118 +238,19 @@ DESCRIPTION:NCAA Division I
 LOCATION:EECU Center\, Stephenville\, TX
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaam-20270130-tarleton-state-texans-austin-peay-governors-dia@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:TARLETON STATE TEXANS | NCAA | J20 | 🏟️ | Austin Peay Governor
- s 🇺🇸
-DESCRIPTION:Inici: 23:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
- enter\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270130-tarleton-state-texans-austin-peay-governors@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T220000Z
-DTEND:20270130T234500Z
-SUMMARY:Tarleton State Texans - Austin Peay Governors
-DESCRIPTION:NCAA Division I
-LOCATION:EECU Center\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270207-abilene-christian-wildcats-tarleton-state-texans-dia@spo
- rtcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-SUMMARY:TARLETON STATE TEXANS | NCAA | J21 | ✈️ | Abilene Christian Wil
- dcats 🇺🇸
-DESCRIPTION:Inici: 01:00 (Europe/Madrid) · NCAA Division I\nEstadi: Moody 
- Coliseum (Abilene)\, Abilene\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270207-abilene-christian-wildcats-tarleton-state-texans@sportca
- l
-DTSTAMP:20261203T122836Z
-DTSTART:20270207T000000Z
-DTEND:20270207T014500Z
-SUMMARY:Abilene Christian Wildcats - Tarleton State Texans
-DESCRIPTION:NCAA Division I
-LOCATION:Moody Coliseum (Abilene)\, Abilene\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270211-tarleton-state-texans-north-alabama-lions-dia@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:TARLETON STATE TEXANS | NCAA | J23 | 🏟️ | North Alabama Lions 
- 🇺🇸
-DESCRIPTION:Inici: 02:45 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
- enter\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270211-tarleton-state-texans-north-alabama-lions@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270211T014500Z
-DTEND:20270211T033000Z
-SUMMARY:Tarleton State Texans - North Alabama Lions
-DESCRIPTION:NCAA Division I
-LOCATION:EECU Center\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270214-ut-arlington-mavericks-tarleton-state-texans-dia@sportca
- l
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:TARLETON STATE TEXANS | NCAA | J23 | ✈️ | UT Arlington Maverick
- s 🇺🇸
-DESCRIPTION:Inici: 00:00 (Europe/Madrid) · NCAA Division I\nEstadi: Colleg
- e Park Center\, Arlington\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270214-ut-arlington-mavericks-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270213T230000Z
-DTEND:20270214T004500Z
-SUMMARY:UT Arlington Mavericks - Tarleton State Texans
-DESCRIPTION:NCAA Division I
-LOCATION:College Park Center\, Arlington\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270218-central-arkansas-bears-tarleton-state-texans-dia@sportca
- l
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:TARLETON STATE TEXANS | NCAA | J24 | ✈️ | Central Arkansas Bear
- s 🇺🇸
-DESCRIPTION:Inici: 02:30 (Europe/Madrid) · NCAA Division I\nEstadi: Farris
-  Center\, Conway\, AR
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270218-central-arkansas-bears-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270218T013000Z
-DTEND:20270218T031500Z
-SUMMARY:Central Arkansas Bears - Tarleton State Texans
-DESCRIPTION:NCAA Division I
-LOCATION:Farris Center\, Conway\, AR
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaam-20270220-tarleton-state-texans-eastern-kentucky-colonels-dia@spor
  tcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:TARLETON STATE TEXANS | NCAA | J25 | 🏟️ | Eastern Kentucky Col
+SUMMARY:TARLETON STATE TEXANS | NCAA | J20 | 🏟️ | Eastern Kentucky Col
  onels 🇺🇸
 DESCRIPTION:Inici: 23:15 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
  enter\, Stephenville\, TX
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270220-tarleton-state-texans-eastern-kentucky-colonels@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T221500Z
 DTEND:20270221T000000Z
 SUMMARY:Tarleton State Texans - Eastern Kentucky Colonels
@@ -397,10 +260,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270225-tarleton-state-texans-abilene-christian-wildcats-dia@spo
  rtcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:TARLETON STATE TEXANS | NCAA | J26 | 🏟️ | Abilene Christian Wi
+SUMMARY:TARLETON STATE TEXANS | NCAA | J21 | 🏟️ | Abilene Christian Wi
  ldcats 🇺🇸
 DESCRIPTION:Inici: 02:45 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
  enter\, Stephenville\, TX
@@ -408,7 +271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270225-tarleton-state-texans-abilene-christian-wildcats@sportca
  l
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270225T014500Z
 DTEND:20270225T033000Z
 SUMMARY:Tarleton State Texans - Abilene Christian Wildcats
@@ -416,61 +279,22 @@ DESCRIPTION:NCAA Division I
 LOCATION:EECU Center\, Stephenville\, TX
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaam-20270227-tarleton-state-texans-ut-arlington-mavericks-dia@sportca
- l
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-SUMMARY:TARLETON STATE TEXANS | NCAA | J27 | 🏟️ | UT Arlington Maveric
- ks 🇺🇸
-DESCRIPTION:Inici: 23:00 (Europe/Madrid) · NCAA Division I\nEstadi: EECU C
- enter\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270227-tarleton-state-texans-ut-arlington-mavericks@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270227T220000Z
-DTEND:20270227T234500Z
-SUMMARY:Tarleton State Texans - UT Arlington Mavericks
-DESCRIPTION:NCAA Division I
-LOCATION:EECU Center\, Stephenville\, TX
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaam-20270304-west-georgia-wolves-tarleton-state-texans-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:TARLETON STATE TEXANS | NCAA | J28 | ✈️ | West Georgia Wolves 
+SUMMARY:TARLETON STATE TEXANS | NCAA | J21 | ✈️ | West Georgia Wolves 
  🇺🇸
 DESCRIPTION:Inici: 01:45 (Europe/Madrid) · NCAA Division I\nEstadi: The Co
  liseum\, Carrollton\, GA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaam-20270304-west-georgia-wolves-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270304T004500Z
 DTEND:20270304T023000Z
 SUMMARY:West Georgia Wolves - Tarleton State Texans
 DESCRIPTION:NCAA Division I
 LOCATION:The Coliseum\, Carrollton\, GA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270307-north-alabama-lions-tarleton-state-texans-dia@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:TARLETON STATE TEXANS | NCAA | J29 | ✈️ | North Alabama Lions 
- 🇺🇸
-DESCRIPTION:Inici: 02:00 (Europe/Madrid) · NCAA Division I\nEstadi: CB&S B
- ank Arena at Flowers Hall\, Florence\, AL
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaam-20270307-north-alabama-lions-tarleton-state-texans@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270307T010000Z
-DTEND:20270307T024500Z
-SUMMARY:North Alabama Lions - Tarleton State Texans
-DESCRIPTION:NCAA Division I
-LOCATION:CB&S Bank Arena at Flowers Hall\, Florence\, AL
 END:VEVENT
 END:VCALENDAR

@@ -5,116 +5,115 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:NCAA Division I Women Hockey
 BEGIN:VEVENT
-UID:ncaaihw-dia-20261203-j6@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
-DESCRIPTION:19:00 Long Island University Sharks - Saint Anselm Hawks
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20261204-j6@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20261204-j4@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
-DESCRIPTION:00:00 Northeastern Huskies - Boston College Eagles\n19:00 Post 
- Eagles - Sacred Heart Pioneers\n20:00 Boston College Eagles - Northeastern
-  Huskies\n23:00 Stonehill Skyhawks - Franklin Pierce Ravens\n23:05 Merrima
- ck Warriors - Providence Friars
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J4
+DESCRIPTION:00:00 Northeastern Huskies - Boston College Eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20261205-j2@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J2
+DESCRIPTION:21:00 Ohio State Buckeyes - Minnesota State Mavericks
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20261205-j3@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J3
+DESCRIPTION:23:00 Maine Black Bears - New Hampshire Wildcats
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20261205-j4@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J4
+DESCRIPTION:20:00 St. Lawrence Saints - Cornell Big Red
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-dia-20261205-j5@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
-DESCRIPTION:00:00 Dartmouth Big Green - Quinnipiac Bobcats\n00:00 Ohio Stat
- e Buckeyes - Minnesota State Mavericks\n21:00 Ohio State Buckeyes - Minnes
- ota State Mavericks\n22:30 Harvard Crimson - Quinnipiac Bobcats
+DESCRIPTION:19:00 Mercyhurst Lakers - Lindenwood Lady Lions\n19:00 Sacred H
+ eart Pioneers - Post Eagles\n20:00 Delaware Blue Hens - RIT Tigers\n20:00 
+ Holy Cross Crusaders - Vermont Catamounts\n20:00 Penn State Nittany Lions 
+ - Syracuse Orange\n20:00 Providence Friars - Merrimack Warriors\n21:00 Bro
+ wn Bears - Rensselaer Engineers\n21:00 Clarkson Golden Knights - Colgate R
+ aiders\n21:00 Dartmouth Big Green - Princeton Tigers\n21:00 UConn Huskies 
+ - Boston University Terriers\n21:00 Yale Bulldogs - Union Garnet Chargers\
+ n22:00 Assumption Greyhounds - Robert Morris Colonials\n22:00 Bemidji Stat
+ e Beavers - St. Thomas Tommies\n22:00 Minnesota Duluth Bulldogs - St. Clou
+ d State Huskies\n22:30 Harvard Crimson - Quinnipiac Bobcats
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20261205-j7@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
-DESCRIPTION:00:00 Boston University Terriers - UConn Huskies\n00:00 Brown B
- ears - Union Garnet Chargers\n00:00 Clarkson Golden Knights - Cornell Big 
- Red\n00:00 Delaware Blue Hens - RIT Tigers\n00:00 Harvard Crimson - Prince
- ton Tigers\n00:00 Holy Cross Crusaders - Vermont Catamounts\n00:00 Mercyhu
- rst Lakers - Lindenwood Lady Lions\n00:00 Penn State Nittany Lions - Syrac
- use Orange\n00:00 St. Lawrence Saints - Colgate Raiders\n00:00 Yale Bulldo
- gs - Rensselaer Engineers\n00:30 Maine Black Bears - New Hampshire Wildcat
- s\n01:00 Assumption Greyhounds - Robert Morris Colonials\n01:00 Bemidji St
- ate Beavers - St. Thomas Tommies\n01:00 Minnesota Duluth Bulldogs - St. Cl
- oud State Huskies\n01:00 Minnesota Golden Gophers - Wisconsin Badgers\n19:
- 00 Mercyhurst Lakers - Lindenwood Lady Lions\n19:00 Sacred Heart Pioneers 
- - Post Eagles\n20:00 Delaware Blue Hens - RIT Tigers\n20:00 Holy Cross Cru
- saders - Vermont Catamounts\n20:00 Penn State Nittany Lions - Syracuse Ora
- nge\n20:00 Providence Friars - Merrimack Warriors\n20:00 St. Lawrence Sain
- ts - Cornell Big Red\n21:00 Brown Bears - Rensselaer Engineers\n21:00 Clar
- kson Golden Knights - Colgate Raiders\n21:00 Dartmouth Big Green - Princet
- on Tigers\n21:00 UConn Huskies - Boston University Terriers\n21:00 Yale Bu
- lldogs - Union Garnet Chargers\n22:00 Assumption Greyhounds - Robert Morri
- s Colonials\n22:00 Bemidji State Beavers - St. Thomas Tommies\n22:00 Minne
- sota Duluth Bulldogs - St. Cloud State Huskies\n23:00 Maine Black Bears - 
- New Hampshire Wildcats
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20261206-j8@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20261206-j5@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
 DESCRIPTION:01:30 Franklin Pierce Ravens - Stonehill Skyhawks\n02:00 Minnes
  ota Golden Gophers - Wisconsin Badgers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20261210-j9@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20261210-j6@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
 DESCRIPTION:00:00 Boston University Terriers - Brown Bears\n00:00 Princeton
   Tigers - Penn State Nittany Lions
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20261211-j9@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20261211-j5@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
 DESCRIPTION:19:00 Minnesota Golden Gophers - Minnesota State Mavericks
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20261212-j9@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20261212-j5@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
 DESCRIPTION:00:00 Vermont Catamounts - Dartmouth Big Green\n00:00 Wisconsin
   Badgers - Minnesota Duluth Bulldogs\n21:00 Wisconsin Badgers - Minnesota 
  Duluth Bulldogs\n22:00 Dartmouth Big Green - Vermont Catamounts\n22:00 Min
  nesota State Mavericks - Minnesota Golden Gophers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270101-j9@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270101-j5@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
 DESCRIPTION:00:30 Boston College Eagles - Bemidji State Beavers\n19:00 Prov
  idence Friars - St. Thomas Tommies\n20:00 Yale Bulldogs - Ohio State Bucke
- yes\n21:00 Sacred Heart Pioneers - Brown Bears\n21:00 Syracuse Orange - Un
- ion Garnet Chargers
+ yes\n21:00 Sacred Heart Pioneers - Brown Bears
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270102-j9@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270101-j6@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
+DESCRIPTION:21:00 Syracuse Orange - Union Garnet Chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270102-j6@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
 DESCRIPTION:00:00 Dartmouth Big Green - Maine Black Bears\n00:00 Mercyhurst
   Lakers - Colgate Raiders\n00:00 New Hampshire Wildcats - RIT Tigers\n00:0
  0 Penn State Nittany Lions - Cornell Big Red\n19:00 Mercyhurst Lakers - Co
@@ -123,61 +122,91 @@ DESCRIPTION:00:00 Dartmouth Big Green - Maine Black Bears\n00:00 Mercyhurst
  ears\n20:00 New Hampshire Wildcats - RIT Tigers\n20:00 Yale Bulldogs - Ohi
  o State Buckeyes\n21:00 Dartmouth Big Green - Saint Anselm Hawks\n21:00 Li
  ndenwood Lady Lions - Minnesota State Mavericks\n21:00 Penn State Nittany 
- Lions - Cornell Big Red\n21:00 Union Garnet Chargers - Syracuse Orange
+ Lions - Cornell Big Red
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270103-j7@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270102-j7@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
+DESCRIPTION:21:00 Union Garnet Chargers - Syracuse Orange
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270103-j4@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
-DESCRIPTION:00:00 Harvard Crimson - Long Island University Sharks\n00:00 Mi
- nnesota Duluth Bulldogs - Quinnipiac Bobcats\n20:00 Lindenwood Lady Lions 
- - Minnesota State Mavericks\n21:00 Harvard Crimson - Long Island Universit
- y Sharks\n21:00 Minnesota Duluth Bulldogs - Quinnipiac Bobcats
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J4
+DESCRIPTION:00:00 Harvard Crimson - Long Island University Sharks\n20:00 Li
+ ndenwood Lady Lions - Minnesota State Mavericks\n21:00 Harvard Crimson - L
+ ong Island University Sharks
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270105-j9@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
-DESCRIPTION:16:30 Delaware Blue Hens - Princeton Tigers\n17:00 Colgate Raid
- ers - Syracuse Orange\n17:30 Brown Bears - Boston University Terriers
+UID:ncaaihw-dia-20270103-j5@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
+DESCRIPTION:00:00 Minnesota Duluth Bulldogs - Quinnipiac Bobcats\n21:00 Min
+ nesota Duluth Bulldogs - Quinnipiac Bobcats
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270106-j9@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
-DESCRIPTION:00:00 Yale Bulldogs - Northeastern Huskies
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270107-j9@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270107-j7@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
 DESCRIPTION:00:00 Penn State Nittany Lions - Princeton Tigers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270108-j11@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270108-j6@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
 DESCRIPTION:20:00 Sacred Heart Pioneers - Long Island University Sharks\n20
  :00 Vermont Catamounts - Merrimack Warriors\n21:00 Dartmouth Big Green - C
  ornell Big Red\n21:00 Harvard Crimson - Colgate Raiders\n21:00 RIT Tigers 
- - Robert Morris Colonials\n21:00 St. Thomas Tommies - Wisconsin Badgers\n2
- 1:30 Lindenwood Lady Lions - Delaware Blue Hens\n22:00 Franklin Pierce Rav
- ens - Saint Michael's Purple Knights\n22:00 Minnesota Duluth Bulldogs - Oh
- io State Buckeyes
+ - Robert Morris Colonials\n21:30 Lindenwood Lady Lions - Delaware Blue Hen
+ s\n22:00 Franklin Pierce Ravens - Saint Michael's Purple Knights\n22:00 Mi
+ nnesota Duluth Bulldogs - Ohio State Buckeyes
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270108-j8@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
+DESCRIPTION:21:00 St. Thomas Tommies - Wisconsin Badgers
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270109-j5@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
+DESCRIPTION:00:00 UConn Huskies - Maine Black Bears
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270109-j6@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
+DESCRIPTION:01:00 Northeastern Huskies - Providence Friars
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270109-j7@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
+DESCRIPTION:01:00 Minnesota Golden Gophers - Bemidji State Beavers
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-dia-20270109-j8@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
@@ -185,95 +214,24 @@ DESCRIPTION:00:00 Boston College Eagles - Holy Cross Crusaders\n00:00 Bosto
  n University Terriers - New Hampshire Wildcats\n00:00 Brown Bears - Clarks
  on Golden Knights\n00:00 Princeton Tigers - Union Garnet Chargers\n00:00 Q
  uinnipiac Bobcats - Rensselaer Engineers\n00:00 Saint Anselm Hawks - Assum
- ption Greyhounds\n00:00 Syracuse Orange - Mercyhurst Lakers\n00:00 UConn H
- uskies - Maine Black Bears\n00:00 Yale Bulldogs - St. Lawrence Saints\n01:
- 00 St. Cloud State Huskies - Minnesota State Mavericks\n01:45 Post Eagles 
- - Stonehill Skyhawks\n18:00 Lindenwood Lady Lions - Delaware Blue Hens\n20
- :00 St. Cloud State Huskies - Minnesota State Mavericks\n20:00 Vermont Cat
- amounts - Merrimack Warriors\n21:00 Brown Bears - St. Lawrence Saints\n21:
- 00 Harvard Crimson - Cornell Big Red\n21:00 Minnesota Duluth Bulldogs - Oh
- io State Buckeyes\n21:00 Post Eagles - Stonehill Skyhawks\n21:00 Princeton
-  Tigers - Rensselaer Engineers\n21:00 Quinnipiac Bobcats - Union Garnet Ch
- argers\n21:00 RIT Tigers - Robert Morris Colonials\n21:00 Syracuse Orange 
- - Mercyhurst Lakers\n21:00 UConn Huskies - Maine Black Bears\n21:00 Yale B
- ulldogs - Clarkson Golden Knights\n23:00 Franklin Pierce Ravens - Saint Mi
- chael's Purple Knights
+ ption Greyhounds\n00:00 Syracuse Orange - Mercyhurst Lakers\n00:00 Yale Bu
+ lldogs - St. Lawrence Saints\n01:00 St. Cloud State Huskies - Minnesota St
+ ate Mavericks\n01:45 Post Eagles - Stonehill Skyhawks
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270109-j10@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J10
-DESCRIPTION:01:00 Northeastern Huskies - Providence Friars
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270109-j11@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
-DESCRIPTION:01:00 Minnesota Golden Gophers - Bemidji State Beavers\n21:00 M
- innesota Golden Gophers - Bemidji State Beavers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270109-j12@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J12
-DESCRIPTION:21:00 Dartmouth Big Green - Colgate Raiders\n21:00 St. Thomas T
- ommies - Wisconsin Badgers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270110-j9@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
-DESCRIPTION:01:20 Assumption Greyhounds - Saint Anselm Hawks\n01:30 Long Is
- land University Sharks - Sacred Heart Pioneers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270112-j11@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
-DESCRIPTION:22:30 Harvard Crimson - Northeastern Huskies
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270113-j13@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
-DESCRIPTION:00:00 Union Garnet Chargers - Saint Michael's Purple Knights\n0
- 1:00 Assumption Greyhounds - Post Eagles\n01:30 Boston College Eagles - Bo
- ston University Terriers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270114-j13@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270114-j8@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
 DESCRIPTION:19:00 Post Eagles - Long Island University Sharks
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270115-j11@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270115-j9@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
-DESCRIPTION:23:00 Merrimack Warriors - UConn Huskies
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270115-j13@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
 DESCRIPTION:00:00 Quinnipiac Bobcats - Princeton Tigers\n20:00 Providence F
  riars - Boston College Eagles\n21:00 Dartmouth Big Green - Union Garnet Ch
  argers\n21:00 Harvard Crimson - Rensselaer Engineers\n21:00 Long Island Un
@@ -281,117 +239,110 @@ DESCRIPTION:00:00 Quinnipiac Bobcats - Princeton Tigers\n20:00 Providence F
  Nittany Lions\n21:00 St. Cloud State Huskies - St. Thomas Tommies\n22:00 B
  emidji State Beavers - Ohio State Buckeyes\n22:00 Minnesota State Maverick
  s - Wisconsin Badgers\n22:00 Saint Anselm Hawks - Franklin Pierce Ravens\n
- 23:00 Lindenwood Lady Lions - RIT Tigers\n23:00 Stonehill Skyhawks - Saint
-  Michael's Purple Knights
+ 23:00 Lindenwood Lady Lions - RIT Tigers\n23:00 Merrimack Warriors - UConn
+  Huskies\n23:00 Stonehill Skyhawks - Saint Michael's Purple Knights
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270116-j11@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270116-j6@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J6
 DESCRIPTION:00:00 Boston University Terriers - Holy Cross Crusaders\n00:00 
  Clarkson Golden Knights - St. Lawrence Saints\n00:00 Colgate Raiders - Yal
  e Bulldogs\n00:00 Cornell Big Red - Brown Bears\n00:00 Delaware Blue Hens 
  - Syracuse Orange\n00:00 Maine Black Bears - Vermont Catamounts\n01:00 Sac
  red Heart Pioneers - Assumption Greyhounds\n20:00 Delaware Blue Hens - Syr
- acuse Orange\n20:00 Lindenwood Lady Lions - RIT Tigers\n20:00 New Hampshir
- e Wildcats - Northeastern Huskies\n20:00 Sacred Heart Pioneers - Assumptio
- n Greyhounds\n20:00 St. Cloud State Huskies - St. Thomas Tommies\n20:00 St
- onehill Skyhawks - Saint Michael's Purple Knights\n21:00 Bemidji State Bea
- vers - Ohio State Buckeyes\n21:00 Colgate Raiders - Brown Bears\n21:00 Cor
- nell Big Red - Yale Bulldogs\n21:00 Dartmouth Big Green - Rensselaer Engin
- eers\n21:00 Harvard Crimson - Union Garnet Chargers\n21:00 Maine Black Bea
- rs - Vermont Catamounts\n21:00 Princeton Tigers - Quinnipiac Bobcats\n21:0
- 0 Robert Morris Colonials - Penn State Nittany Lions\n21:00 St. Lawrence S
- aints - Clarkson Golden Knights
+ acuse Orange\n20:00 Lindenwood Lady Lions - RIT Tigers\n20:00 Sacred Heart
+  Pioneers - Assumption Greyhounds\n20:00 St. Cloud State Huskies - St. Tho
+ mas Tommies\n20:00 Stonehill Skyhawks - Saint Michael's Purple Knights\n21
+ :00 Bemidji State Beavers - Ohio State Buckeyes\n21:00 Colgate Raiders - B
+ rown Bears\n21:00 Dartmouth Big Green - Rensselaer Engineers\n21:00 Harvar
+ d Crimson - Union Garnet Chargers\n21:00 Maine Black Bears - Vermont Catam
+ ounts\n21:00 Minnesota State Mavericks - Wisconsin Badgers\n21:00 Princeto
+ n Tigers - Quinnipiac Bobcats\n21:00 Robert Morris Colonials - Penn State 
+ Nittany Lions\n21:00 St. Lawrence Saints - Clarkson Golden Knights\n21:00 
+ UConn Huskies - Merrimack Warriors
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270116-j12@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270116-j7@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J12
-DESCRIPTION:21:00 UConn Huskies - Merrimack Warriors
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
+DESCRIPTION:20:00 New Hampshire Wildcats - Northeastern Huskies
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270116-j13@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270116-j8@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
 DESCRIPTION:00:00 Minnesota Golden Gophers - Minnesota Duluth Bulldogs\n20:
- 00 Minnesota Golden Gophers - Minnesota Duluth Bulldogs
+ 00 Minnesota Golden Gophers - Minnesota Duluth Bulldogs\n21:00 Cornell Big
+  Red - Yale Bulldogs
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270116-j14@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J14
-DESCRIPTION:21:00 Minnesota State Mavericks - Wisconsin Badgers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270117-j13@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270117-j8@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
 DESCRIPTION:01:30 Franklin Pierce Ravens - Saint Anselm Hawks
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270118-j13@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270118-j8@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
 DESCRIPTION:20:00 Providence Friars - Yale Bulldogs
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270119-j1@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J1
-DESCRIPTION:Partits per determinar
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270120-j3@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J3
-DESCRIPTION:Partits per determinar
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270122-j15@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270122-j8@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J15
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
+DESCRIPTION:23:00 Stonehill Skyhawks - Saint Anselm Hawks
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270122-j10@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J10
 DESCRIPTION:18:00 Assumption Greyhounds - Post Eagles\n20:00 Merrimack Warr
  iors - Maine Black Bears\n20:00 Penn State Nittany Lions - Mercyhurst Lake
  rs\n21:00 Colgate Raiders - Clarkson Golden Knights\n21:00 Cornell Big Red
   - St. Lawrence Saints\n21:00 Robert Morris Colonials - Delaware Blue Hens
  \n21:00 St. Thomas Tommies - Bemidji State Beavers\n22:00 Minnesota Duluth
   Bulldogs - Minnesota State Mavericks\n22:00 Syracuse Orange - Lindenwood 
- Lady Lions\n23:00 Stonehill Skyhawks - Saint Anselm Hawks
+ Lady Lions
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270123-j13@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270123-j8@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J8
 DESCRIPTION:00:00 UConn Huskies - Northeastern Huskies\n18:05 UConn Huskies
   - Northeastern Huskies
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270123-j15@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270123-j9@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J15
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J9
+DESCRIPTION:19:00 Saint Anselm Hawks - Stonehill Skyhawks
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270123-j11@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
 DESCRIPTION:00:00 Boston College Eagles - New Hampshire Wildcats\n00:00 Ohi
  o State Buckeyes - Minnesota Golden Gophers\n00:00 Princeton Tigers - Dart
  mouth Big Green\n00:00 Providence Friars - Holy Cross Crusaders\n00:00 Qui
@@ -400,226 +351,168 @@ DESCRIPTION:00:00 Boston College Eagles - New Hampshire Wildcats\n00:00 Ohi
  0 Saint Michael's Purple Knights - Long Island University Sharks\n02:00 Wi
  sconsin Badgers - St. Cloud State Huskies\n18:00 Robert Morris Colonials -
   Delaware Blue Hens\n19:00 Merrimack Warriors - Maine Black Bears\n19:00 P
- enn State Nittany Lions - Mercyhurst Lakers\n19:00 Saint Anselm Hawks - St
- onehill Skyhawks\n19:00 Syracuse Orange - Lindenwood Lady Lions\n20:00 New
-  Hampshire Wildcats - Boston College Eagles\n20:00 Sacred Heart Pioneers -
-  Franklin Pierce Ravens\n21:00 Colgate Raiders - St. Lawrence Saints\n21:0
- 0 Cornell Big Red - Clarkson Golden Knights\n21:00 Ohio State Buckeyes - M
- innesota Golden Gophers\n21:00 Princeton Tigers - Harvard Crimson\n21:00 Q
- uinnipiac Bobcats - Dartmouth Big Green\n21:00 Rensselaer Engineers - Unio
- n Garnet Chargers\n21:00 Saint Michael's Purple Knights - Long Island Univ
- ersity Sharks\n21:00 Vermont Catamounts - Boston University Terriers
+ enn State Nittany Lions - Mercyhurst Lakers\n19:00 Syracuse Orange - Linde
+ nwood Lady Lions\n20:00 New Hampshire Wildcats - Boston College Eagles\n20
+ :00 Sacred Heart Pioneers - Franklin Pierce Ravens\n20:00 Yale Bulldogs - 
+ Brown Bears\n21:00 Colgate Raiders - St. Lawrence Saints\n21:00 Cornell Bi
+ g Red - Clarkson Golden Knights\n21:00 Minnesota Duluth Bulldogs - Minneso
+ ta State Mavericks\n21:00 Ohio State Buckeyes - Minnesota Golden Gophers\n
+ 21:00 Princeton Tigers - Harvard Crimson\n21:00 Quinnipiac Bobcats - Dartm
+ outh Big Green\n21:00 Rensselaer Engineers - Union Garnet Chargers\n21:00 
+ Saint Michael's Purple Knights - Long Island University Sharks\n21:00 St. 
+ Thomas Tommies - Bemidji State Beavers\n21:00 Vermont Catamounts - Boston 
+ University Terriers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270123-j16@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J16
-DESCRIPTION:21:00 Minnesota Duluth Bulldogs - Minnesota State Mavericks\n21
- :00 St. Thomas Tommies - Bemidji State Beavers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270123-j17@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
-DESCRIPTION:20:00 Yale Bulldogs - Brown Bears
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270124-j18@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270124-j12@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J18
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J12
 DESCRIPTION:01:00 Holy Cross Crusaders - Providence Friars\n01:00 Post Eagl
  es - Assumption Greyhounds\n01:00 Wisconsin Badgers - St. Cloud State Husk
  ies\n20:00 Brown Bears - Yale Bulldogs
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270129-j17@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270129-j10@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
-DESCRIPTION:01:00 Northeastern Huskies - Holy Cross Crusaders\n19:00 Bemidj
- i State Beavers - Wisconsin Badgers\n20:00 New Hampshire Wildcats - UConn 
- Huskies\n21:00 RIT Tigers - Syracuse Orange\n21:00 Rensselaer Engineers - 
- Cornell Big Red\n21:00 Union Garnet Chargers - Colgate Raiders\n22:00 Minn
- esota State Mavericks - Ohio State Buckeyes\n22:00 Saint Anselm Hawks - Sa
- int Michael's Purple Knights
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J10
+DESCRIPTION:01:00 Northeastern Huskies - Holy Cross Crusaders
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270130-j15@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J15
-DESCRIPTION:01:50 Assumption Greyhounds - Long Island University Sharks\n22
- :10 Assumption Greyhounds - Long Island University Sharks
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270130-j17@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
-DESCRIPTION:00:00 Boston University Terriers - Merrimack Warriors\n00:00 Br
- own Bears - Quinnipiac Bobcats\n00:00 Clarkson Golden Knights - Dartmouth 
- Big Green\n00:00 Delaware Blue Hens - Penn State Nittany Lions\n00:00 Holy
-  Cross Crusaders - Northeastern Huskies\n00:00 Maine Black Bears - Boston 
- College Eagles\n00:00 Mercyhurst Lakers - Robert Morris Colonials\n00:00 P
- rovidence Friars - Vermont Catamounts\n00:00 St. Cloud State Huskies - Min
- nesota Duluth Bulldogs\n00:00 St. Lawrence Saints - Harvard Crimson\n00:00
-  Yale Bulldogs - Princeton Tigers\n01:00 Minnesota Golden Gophers - St. Th
- omas Tommies\n01:00 Sacred Heart Pioneers - Stonehill Skyhawks\n02:00 Post
-  Eagles - Franklin Pierce Ravens\n20:00 Delaware Blue Hens - Penn State Ni
- ttany Lions\n20:00 Merrimack Warriors - Boston University Terriers\n20:00 
- Providence Friars - Vermont Catamounts\n20:00 Robert Morris Colonials - Me
- rcyhurst Lakers\n20:00 Sacred Heart Pioneers - Stonehill Skyhawks\n20:00 S
- t. Cloud State Huskies - Minnesota Duluth Bulldogs\n21:00 Brown Bears - Pr
- inceton Tigers\n21:00 Clarkson Golden Knights - Harvard Crimson\n21:00 Min
- nesota Golden Gophers - St. Thomas Tommies\n21:00 Minnesota State Maverick
- s - Ohio State Buckeyes\n21:00 Rensselaer Engineers - Colgate Raiders\n21:
- 00 Saint Anselm Hawks - Saint Michael's Purple Knights\n21:00 St. Lawrence
-  Saints - Dartmouth Big Green\n21:00 Syracuse Orange - RIT Tigers\n21:00 U
- nion Garnet Chargers - Cornell Big Red\n21:00 Yale Bulldogs - Quinnipiac B
- obcats\n21:30 Post Eagles - Franklin Pierce Ravens
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270130-j18@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J18
-DESCRIPTION:19:00 Bemidji State Beavers - Wisconsin Badgers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270131-j17@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
-DESCRIPTION:00:00 Maine Black Bears - Boston College Eagles\n00:00 UConn Hu
- skies - New Hampshire Wildcats
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270204-j17@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270204-j10@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J10
 DESCRIPTION:22:00 Vermont Catamounts - Holy Cross Crusaders
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270205-j17@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270205-j10@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J10
 DESCRIPTION:00:00 Northeastern Huskies - New Hampshire Wildcats\n00:00 Prov
  idence Friars - Boston University Terriers\n01:00 Maine Black Bears - UCon
  n Huskies\n21:00 Clarkson Golden Knights - Union Garnet Chargers\n21:00 Lo
  ng Island University Sharks - Stonehill Skyhawks\n21:00 St. Lawrence Saint
  s - Rensselaer Engineers\n22:00 Saint Anselm Hawks - Sacred Heart Pioneers
- \n23:00 Merrimack Warriors - Providence Friars
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270206-j17@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270205-j11@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
+DESCRIPTION:23:00 Merrimack Warriors - Providence Friars
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270206-j10@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
-DESCRIPTION:00:00 Boston University Terriers - Boston College Eagles\n00:00
-  Ohio State Buckeyes - St. Cloud State Huskies\n19:00 Ohio State Buckeyes 
- - St. Cloud State Huskies
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J10
+DESCRIPTION:00:00 Ohio State Buckeyes - St. Cloud State Huskies\n19:00 Ohio
+  State Buckeyes - St. Cloud State Huskies
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270206-j18@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270206-j12@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J18
-DESCRIPTION:20:00 Long Island University Sharks - Stonehill Skyhawks
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J12
+DESCRIPTION:00:00 Minnesota Duluth Bulldogs - Bemidji State Beavers\n19:00 
+ Holy Cross Crusaders - Northeastern Huskies\n21:00 Cornell Big Red - Quinn
+ ipiac Bobcats\n21:00 Minnesota Duluth Bulldogs - Bemidji State Beavers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270206-j19@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270206-j13@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J19
-DESCRIPTION:TBD Wisconsin Badgers - Minnesota Golden Gophers\n00:00 Colgate
-  Raiders - Quinnipiac Bobcats\n00:00 Cornell Big Red - Princeton Tigers\n0
- 0:00 Dartmouth Big Green - Brown Bears\n00:00 Harvard Crimson - Yale Bulld
- ogs\n00:00 Mercyhurst Lakers - Delaware Blue Hens\n00:00 Minnesota Duluth 
- Bulldogs - Bemidji State Beavers\n00:00 Penn State Nittany Lions - RIT Tig
- ers\n01:00 Minnesota State Mavericks - St. Thomas Tommies\n01:00 Robert Mo
- rris Colonials - Lindenwood Lady Lions\n01:10 Assumption Greyhounds - Fran
- klin Pierce Ravens\n01:20 Saint Michael's Purple Knights - Post Eagles\n18
- :00 Robert Morris Colonials - Lindenwood Lady Lions\n19:00 Holy Cross Crus
- aders - Northeastern Huskies\n19:00 Mercyhurst Lakers - Delaware Blue Hens
- \n19:00 Saint Anselm Hawks - Sacred Heart Pioneers\n20:00 Penn State Nitta
- ny Lions - RIT Tigers\n20:00 Vermont Catamounts - Maine Black Bears\n21:00
-  Clarkson Golden Knights - Rensselaer Engineers\n21:00 Colgate Raiders - P
- rinceton Tigers\n21:00 Cornell Big Red - Quinnipiac Bobcats\n21:00 Dartmou
- th Big Green - Yale Bulldogs\n21:00 Harvard Crimson - Brown Bears\n21:00 M
- innesota Duluth Bulldogs - Bemidji State Beavers\n21:00 St. Lawrence Saint
- s - Union Garnet Chargers\n21:00 St. Thomas Tommies - Minnesota State Mave
- ricks\n22:00 Saint Michael's Purple Knights - Post Eagles
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+DESCRIPTION:TBD Wisconsin Badgers - Minnesota Golden Gophers\n00:00 Boston 
+ University Terriers - Boston College Eagles\n00:00 Colgate Raiders - Quinn
+ ipiac Bobcats\n00:00 Cornell Big Red - Princeton Tigers\n00:00 Dartmouth B
+ ig Green - Brown Bears\n00:00 Harvard Crimson - Yale Bulldogs\n00:00 Mercy
+ hurst Lakers - Delaware Blue Hens\n00:00 Penn State Nittany Lions - RIT Ti
+ gers\n01:00 Minnesota State Mavericks - St. Thomas Tommies\n01:00 Robert M
+ orris Colonials - Lindenwood Lady Lions\n01:10 Assumption Greyhounds - Fra
+ nklin Pierce Ravens\n01:20 Saint Michael's Purple Knights - Post Eagles\n1
+ 8:00 Robert Morris Colonials - Lindenwood Lady Lions\n19:00 Mercyhurst Lak
+ ers - Delaware Blue Hens\n19:00 Saint Anselm Hawks - Sacred Heart Pioneers
+ \n20:00 Long Island University Sharks - Stonehill Skyhawks\n20:00 Penn Sta
+ te Nittany Lions - RIT Tigers\n20:00 Vermont Catamounts - Maine Black Bear
+ s\n21:00 Clarkson Golden Knights - Rensselaer Engineers\n21:00 Colgate Rai
+ ders - Princeton Tigers\n21:00 Dartmouth Big Green - Yale Bulldogs\n21:00 
+ Harvard Crimson - Brown Bears\n21:00 St. Lawrence Saints - Union Garnet Ch
+ argers\n21:00 St. Thomas Tommies - Minnesota State Mavericks\n22:00 Saint 
+ Michael's Purple Knights - Post Eagles
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270207-j18@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270207-j11@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J18
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
 DESCRIPTION:00:00 UConn Huskies - New Hampshire Wildcats\n01:00 Franklin Pi
- erce Ravens - Assumption Greyhounds\n20:00 Boston College Eagles - Merrima
- ck Warriors
+ erce Ravens - Assumption Greyhounds\n21:00 Wisconsin Badgers - Minnesota G
+ olden Gophers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270207-j20@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270207-j12@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J20
-DESCRIPTION:21:00 Wisconsin Badgers - Minnesota Golden Gophers
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J12
+DESCRIPTION:20:00 Boston College Eagles - Merrimack Warriors
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270210-j19@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270210-j12@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J19
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J12
 DESCRIPTION:01:45 Post Eagles - Assumption Greyhounds
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270212-j19@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270212-j12@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J19
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J12
+DESCRIPTION:21:00 RIT Tigers - Mercyhurst Lakers\n23:00 Stonehill Skyhawks 
+ - Assumption Greyhounds
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270212-j13@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
 DESCRIPTION:20:00 Boston College Eagles - Providence Friars\n20:00 Sacred H
  eart Pioneers - Saint Michael's Purple Knights\n21:00 Lindenwood Lady Lion
  s - Penn State Nittany Lions\n21:00 Long Island University Sharks - Frankl
- in Pierce Ravens\n21:00 RIT Tigers - Mercyhurst Lakers\n23:00 Stonehill Sk
- yhawks - Assumption Greyhounds
+ in Pierce Ravens\n22:00 Minnesota Duluth Bulldogs - Wisconsin Badgers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270212-j21@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J21
-DESCRIPTION:22:00 Minnesota Duluth Bulldogs - Wisconsin Badgers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270213-j19@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270213-j13@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J19
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J13
+DESCRIPTION:20:00 RIT Tigers - Mercyhurst Lakers\n21:30 Assumption Greyhoun
+ ds - Stonehill Skyhawks
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaaihw-dia-20270213-j14@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J14
 DESCRIPTION:TBD Holy Cross Crusaders - UConn Huskies\n00:00 Boston Universi
  ty Terriers - Northeastern Huskies\n00:00 Brown Bears - Colgate Raiders\n0
  0:00 Holy Cross Crusaders - Maine Black Bears\n00:00 New Hampshire Wildcat
@@ -627,91 +520,59 @@ DESCRIPTION:TBD Holy Cross Crusaders - UConn Huskies\n00:00 Boston Universi
  :00 Princeton Tigers - St. Lawrence Saints\n00:00 Quinnipiac Bobcats - Cla
  rkson Golden Knights\n00:00 Rensselaer Engineers - Dartmouth Big Green\n00
  :00 Syracuse Orange - Robert Morris Colonials\n00:00 UConn Huskies - Vermo
- nt Catamounts\n00:00 Yale Bulldogs - Cornell Big Red\n01:00 Bemidji State 
- Beavers - St. Cloud State Huskies\n01:45 Post Eagles - Saint Anselm Hawks\
- n18:05 Northeastern Huskies - Boston College Eagles\n19:00 Ohio State Buck
- eyes - St. Thomas Tommies\n19:00 Sacred Heart Pioneers - Saint Michael's P
- urple Knights\n19:00 Syracuse Orange - Robert Morris Colonials\n20:00 Lind
- enwood Lady Lions - Penn State Nittany Lions\n20:00 Long Island University
-  Sharks - Franklin Pierce Ravens\n20:00 New Hampshire Wildcats - Boston Un
- iversity Terriers\n20:00 Providence Friars - Maine Black Bears\n21:00 Brow
- n Bears - Cornell Big Red\n21:00 Post Eagles - Saint Anselm Hawks\n21:00 P
- rinceton Tigers - Clarkson Golden Knights\n21:00 Quinnipiac Bobcats - St. 
- Lawrence Saints\n21:00 Rensselaer Engineers - Harvard Crimson\n21:00 Union
-  Garnet Chargers - Dartmouth Big Green\n21:00 Yale Bulldogs - Colgate Raid
- ers\n21:30 Assumption Greyhounds - Stonehill Skyhawks\n22:00 Bemidji State
-  Beavers - St. Cloud State Huskies
+ nt Catamounts\n00:00 Union Garnet Chargers - Harvard Crimson\n00:00 Yale B
+ ulldogs - Cornell Big Red\n01:00 Bemidji State Beavers - St. Cloud State H
+ uskies\n01:00 Minnesota State Mavericks - Minnesota Golden Gophers\n01:45 
+ Post Eagles - Saint Anselm Hawks\n18:05 Northeastern Huskies - Boston Coll
+ ege Eagles\n19:00 Ohio State Buckeyes - St. Thomas Tommies\n19:00 Sacred H
+ eart Pioneers - Saint Michael's Purple Knights\n19:00 Syracuse Orange - Ro
+ bert Morris Colonials\n20:00 Lindenwood Lady Lions - Penn State Nittany Li
+ ons\n20:00 Long Island University Sharks - Franklin Pierce Ravens\n20:00 N
+ ew Hampshire Wildcats - Boston University Terriers\n20:00 Providence Friar
+ s - Maine Black Bears\n21:00 Brown Bears - Cornell Big Red\n21:00 Minnesot
+ a Duluth Bulldogs - Wisconsin Badgers\n21:00 Minnesota Golden Gophers - Mi
+ nnesota State Mavericks\n21:00 Post Eagles - Saint Anselm Hawks\n21:00 Pri
+ nceton Tigers - Clarkson Golden Knights\n21:00 Quinnipiac Bobcats - St. La
+ wrence Saints\n21:00 Rensselaer Engineers - Harvard Crimson\n21:00 Union G
+ arnet Chargers - Dartmouth Big Green\n21:00 Yale Bulldogs - Colgate Raider
+ s\n22:00 Bemidji State Beavers - St. Cloud State Huskies
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270213-j20@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J20
-DESCRIPTION:00:00 Union Garnet Chargers - Harvard Crimson\n20:00 RIT Tigers
-  - Mercyhurst Lakers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270213-j21@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J21
-DESCRIPTION:01:00 Minnesota State Mavericks - Minnesota Golden Gophers\n21:
- 00 Minnesota Golden Gophers - Minnesota State Mavericks
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270213-j22@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J22
-DESCRIPTION:21:00 Minnesota Duluth Bulldogs - Wisconsin Badgers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270214-j21@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270214-j14@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J21
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J14
 DESCRIPTION:01:00 Merrimack Warriors - Vermont Catamounts
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270218-j21@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270218-j14@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J21
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J14
 DESCRIPTION:22:00 Vermont Catamounts - Providence Friars\n23:00 Wisconsin B
  adgers - Ohio State Buckeyes
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270219-j21@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270219-j16@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J21
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J16
 DESCRIPTION:00:00 Maine Black Bears - Northeastern Huskies\n00:00 Merrimack
   Warriors - Boston University Terriers\n00:00 New Hampshire Wildcats - Hol
  y Cross Crusaders\n00:00 UConn Huskies - Boston College Eagles\n19:30 Post
-  Eagles - Sacred Heart Pioneers\n22:00 Saint Anselm Hawks - Long Island Un
- iversity Sharks
+  Eagles - Sacred Heart Pioneers\n21:00 St. Thomas Tommies - Minnesota Dulu
+ th Bulldogs\n22:00 Minnesota State Mavericks - Bemidji State Beavers\n22:0
+ 0 Saint Anselm Hawks - Long Island University Sharks
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270219-j23@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J23
-DESCRIPTION:21:00 St. Thomas Tommies - Minnesota Duluth Bulldogs\n22:00 Min
- nesota State Mavericks - Bemidji State Beavers
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-dia-20270220-j22@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270220-j16@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J22
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J16
 DESCRIPTION:TBD Northeastern Huskies - UConn Huskies\n00:00 Boston College 
  Eagles - Holy Cross Crusaders\n01:00 Franklin Pierce Ravens - Stonehill Sk
  yhawks\n01:00 St. Cloud State Huskies - Minnesota Golden Gophers\n01:30 Sa
@@ -719,57 +580,46 @@ DESCRIPTION:TBD Northeastern Huskies - UConn Huskies\n00:00 Boston College
  ars - New Hampshire Wildcats\n20:00 Sacred Heart Pioneers - Post Eagles\n2
  0:00 Stonehill Skyhawks - Franklin Pierce Ravens\n21:00 Minnesota Golden G
  ophers - St. Cloud State Huskies\n21:00 Ohio State Buckeyes - Wisconsin Ba
- dgers\n21:00 Saint Anselm Hawks - Long Island University Sharks\n22:00 Bos
- ton University Terriers - Vermont Catamounts\n22:30 Saint Michael's Purple
-  Knights - Assumption Greyhounds\n23:00 Maine Black Bears - Merrimack Warr
- iors
+ dgers\n21:00 Saint Anselm Hawks - Long Island University Sharks\n21:00 St.
+  Thomas Tommies - Minnesota Duluth Bulldogs\n22:00 Boston University Terri
+ ers - Vermont Catamounts\n22:30 Saint Michael's Purple Knights - Assumptio
+ n Greyhounds\n23:00 Maine Black Bears - Merrimack Warriors
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270220-j24@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270220-j17@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J24
-DESCRIPTION:21:00 Minnesota State Mavericks - Bemidji State Beavers\n21:00 
- St. Thomas Tommies - Minnesota Duluth Bulldogs
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J17
+DESCRIPTION:21:00 Minnesota State Mavericks - Bemidji State Beavers
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270306-j5@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270306-j1@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J5
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J1
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270321-j7@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270321-j3@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J3
 DESCRIPTION:Partits per determinar\nPartits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-dia-20270323-j11@sportcal
-DTSTAMP:20261203T122836Z
+UID:ncaaihw-dia-20270323-j7@sportcal
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
-SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J11
+SUMMARY:NCAA DIVISION I WOMEN HOCKEY | J7
 DESCRIPTION:Partits per determinar
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-20261203-long-island-university-sharks-saint-anselm-hawks@sport
- cal
-DTSTAMP:20261203T122836Z
-DTSTART:20261203T180000Z
-DTEND:20261203T194500Z
-SUMMARY:Long Island University Sharks - Saint Anselm Hawks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Northwell Health Ice Center\, East Meadow\, NY
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaaihw-20261204-northeastern-huskies-boston-college-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261203T230000Z
 DTEND:20261204T004500Z
 SUMMARY:Northeastern Huskies - Boston College Eagles
@@ -777,198 +627,8 @@ DESCRIPTION:NCAA Division I Women Hockey
 LOCATION:Walter Brown Arena\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-20261204-post-eagles-sacred-heart-pioneers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T180000Z
-DTEND:20261204T194500Z
-SUMMARY:Post Eagles - Sacred Heart Pioneers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sports Center of Connecticut\, Shelton\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261204-boston-college-eagles-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T190000Z
-DTEND:20261204T204500Z
-SUMMARY:Boston College Eagles - Northeastern Huskies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Conte Forum\, Chestnut Hill\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261204-stonehill-skyhawks-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T220000Z
-DTEND:20261204T234500Z
-SUMMARY:Stonehill Skyhawks - Franklin Pierce Ravens
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Bridgewater Ice Arena\, Bridgewater\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261204-merrimack-warriors-providence-friars@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T220500Z
-DTEND:20261204T235000Z
-SUMMARY:Merrimack Warriors - Providence Friars
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Lawler Arena\, North Andover\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-boston-university-terriers-uconn-huskies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Boston University Terriers - UConn Huskies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Walter Brown Arena\, Boston\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-brown-bears-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Brown Bears - Union Garnet Chargers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Meehan Auditorium\, Providence\, RI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-clarkson-golden-knights-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Clarkson Golden Knights - Cornell Big Red
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Cheel Arena\, Potsdam\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-dartmouth-big-green-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Dartmouth Big Green - Quinnipiac Bobcats
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Thompson Arena\, Hanover\, NH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-delaware-blue-hens-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Delaware Blue Hens - RIT Tigers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fred Rust Ice Arena\, Newark\, DE
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-harvard-crimson-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Harvard Crimson - Princeton Tigers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Bright-Landry Hockey Center\, Boston\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-holy-cross-crusaders-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Holy Cross Crusaders - Vermont Catamounts
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Hart Center Arena\, Worcester\, MA
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaaihw-20261205-mercyhurst-lakers-lindenwood-lady-lions@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Mercyhurst Lakers - Lindenwood Lady Lions
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Mercyhurst Ice Center\, Erie\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-ohio-state-buckeyes-minnesota-state-mavericks@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Ohio State Buckeyes - Minnesota State Mavericks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:OSU Ice Rink\, Columbus\, OH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-penn-state-nittany-lions-syracuse-orange@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Penn State Nittany Lions - Syracuse Orange
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Pegula Ice Arena\, University Park\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-st-lawrence-saints-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:St. Lawrence Saints - Colgate Raiders
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Appleton Arena\, Canton\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-yale-bulldogs-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T230000Z
-DTEND:20261205T004500Z
-SUMMARY:Yale Bulldogs - Rensselaer Engineers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ingalls Rink\, New Haven\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-maine-black-bears-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261204T233000Z
-DTEND:20261205T011500Z
-SUMMARY:Maine Black Bears - New Hampshire Wildcats
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Harold Alfond Sports Arena\, Orono\, ME
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-assumption-greyhounds-robert-morris-colonials@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261205T000000Z
-DTEND:20261205T014500Z
-SUMMARY:Assumption Greyhounds - Robert Morris Colonials
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-bemidji-state-beavers-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261205T000000Z
-DTEND:20261205T014500Z
-SUMMARY:Bemidji State Beavers - St. Thomas Tommies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sanford Center\, Bemidji\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-minnesota-duluth-bulldogs-st-cloud-state-huskies@sport
- cal
-DTSTAMP:20261203T122836Z
-DTSTART:20261205T000000Z
-DTEND:20261205T014500Z
-SUMMARY:Minnesota Duluth Bulldogs - St. Cloud State Huskies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:AMSOIL Arena\, Duluth\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-minnesota-golden-gophers-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261205T000000Z
-DTEND:20261205T014500Z
-SUMMARY:Minnesota Golden Gophers - Wisconsin Badgers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ridder Arena\, Minneapolis\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20261205-mercyhurst-lakers-lindenwood-lady-lions@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T180000Z
 DTEND:20261205T194500Z
 SUMMARY:Mercyhurst Lakers - Lindenwood Lady Lions
@@ -977,7 +637,7 @@ LOCATION:Mercyhurst Ice Center\, Erie\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-sacred-heart-pioneers-post-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T180000Z
 DTEND:20261205T194500Z
 SUMMARY:Sacred Heart Pioneers - Post Eagles
@@ -986,7 +646,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-delaware-blue-hens-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T190000Z
 DTEND:20261205T204500Z
 SUMMARY:Delaware Blue Hens - RIT Tigers
@@ -995,7 +655,7 @@ LOCATION:Fred Rust Ice Arena\, Newark\, DE
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-holy-cross-crusaders-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T190000Z
 DTEND:20261205T204500Z
 SUMMARY:Holy Cross Crusaders - Vermont Catamounts
@@ -1004,7 +664,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-penn-state-nittany-lions-syracuse-orange@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T190000Z
 DTEND:20261205T204500Z
 SUMMARY:Penn State Nittany Lions - Syracuse Orange
@@ -1013,7 +673,7 @@ LOCATION:Pegula Ice Arena\, University Park\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-providence-friars-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T190000Z
 DTEND:20261205T204500Z
 SUMMARY:Providence Friars - Merrimack Warriors
@@ -1022,7 +682,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-st-lawrence-saints-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T190000Z
 DTEND:20261205T204500Z
 SUMMARY:St. Lawrence Saints - Cornell Big Red
@@ -1031,7 +691,7 @@ LOCATION:Appleton Arena\, Canton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-brown-bears-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Brown Bears - Rensselaer Engineers
@@ -1040,7 +700,7 @@ LOCATION:Meehan Auditorium\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-clarkson-golden-knights-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Clarkson Golden Knights - Colgate Raiders
@@ -1049,7 +709,7 @@ LOCATION:Cheel Arena\, Potsdam\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-dartmouth-big-green-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Dartmouth Big Green - Princeton Tigers
@@ -1058,7 +718,7 @@ LOCATION:Thompson Arena\, Hanover\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-ohio-state-buckeyes-minnesota-state-mavericks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Ohio State Buckeyes - Minnesota State Mavericks
@@ -1067,7 +727,7 @@ LOCATION:OSU Ice Rink\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-uconn-huskies-boston-university-terriers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:UConn Huskies - Boston University Terriers
@@ -1076,7 +736,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-yale-bulldogs-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Yale Bulldogs - Union Garnet Chargers
@@ -1085,7 +745,7 @@ LOCATION:Ingalls Rink\, New Haven\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-assumption-greyhounds-robert-morris-colonials@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T210000Z
 DTEND:20261205T224500Z
 SUMMARY:Assumption Greyhounds - Robert Morris Colonials
@@ -1094,7 +754,7 @@ LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-bemidji-state-beavers-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T210000Z
 DTEND:20261205T224500Z
 SUMMARY:Bemidji State Beavers - St. Thomas Tommies
@@ -1104,7 +764,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-minnesota-duluth-bulldogs-st-cloud-state-huskies@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T210000Z
 DTEND:20261205T224500Z
 SUMMARY:Minnesota Duluth Bulldogs - St. Cloud State Huskies
@@ -1113,7 +773,7 @@ LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-harvard-crimson-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T213000Z
 DTEND:20261205T231500Z
 SUMMARY:Harvard Crimson - Quinnipiac Bobcats
@@ -1122,7 +782,7 @@ LOCATION:Bright-Landry Hockey Center\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261205-maine-black-bears-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261205T220000Z
 DTEND:20261205T234500Z
 SUMMARY:Maine Black Bears - New Hampshire Wildcats
@@ -1131,7 +791,7 @@ LOCATION:Harold Alfond Sports Arena\, Orono\, ME
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261206-franklin-pierce-ravens-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261206T003000Z
 DTEND:20261206T021500Z
 SUMMARY:Franklin Pierce Ravens - Stonehill Skyhawks
@@ -1140,7 +800,7 @@ LOCATION:Jason Ritchie Ice Arena\, Rindge\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261206-minnesota-golden-gophers-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261206T010000Z
 DTEND:20261206T024500Z
 SUMMARY:Minnesota Golden Gophers - Wisconsin Badgers
@@ -1149,7 +809,7 @@ LOCATION:Ridder Arena\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261210-boston-university-terriers-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261209T230000Z
 DTEND:20261210T004500Z
 SUMMARY:Boston University Terriers - Brown Bears
@@ -1158,7 +818,7 @@ LOCATION:Walter Brown Arena\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261210-princeton-tigers-penn-state-nittany-lions@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261209T230000Z
 DTEND:20261210T004500Z
 SUMMARY:Princeton Tigers - Penn State Nittany Lions
@@ -1168,7 +828,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261211-minnesota-golden-gophers-minnesota-state-mavericks@spo
  rtcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261211T180000Z
 DTEND:20261211T194500Z
 SUMMARY:Minnesota Golden Gophers - Minnesota State Mavericks
@@ -1177,7 +837,7 @@ LOCATION:Ridder Arena\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261212-vermont-catamounts-dartmouth-big-green@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261211T230000Z
 DTEND:20261212T004500Z
 SUMMARY:Vermont Catamounts - Dartmouth Big Green
@@ -1186,7 +846,7 @@ LOCATION:Gutterson Fieldhouse\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261212-wisconsin-badgers-minnesota-duluth-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261211T230000Z
 DTEND:20261212T004500Z
 SUMMARY:Wisconsin Badgers - Minnesota Duluth Bulldogs
@@ -1195,7 +855,7 @@ LOCATION:LaBahn Arena\, Madison\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261212-wisconsin-badgers-minnesota-duluth-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261212T200000Z
 DTEND:20261212T214500Z
 SUMMARY:Wisconsin Badgers - Minnesota Duluth Bulldogs
@@ -1204,7 +864,7 @@ LOCATION:LaBahn Arena\, Madison\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261212-dartmouth-big-green-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261212T210000Z
 DTEND:20261212T224500Z
 SUMMARY:Dartmouth Big Green - Vermont Catamounts
@@ -1214,7 +874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20261212-minnesota-state-mavericks-minnesota-golden-gophers@spo
  rtcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261212T210000Z
 DTEND:20261212T224500Z
 SUMMARY:Minnesota State Mavericks - Minnesota Golden Gophers
@@ -1223,7 +883,7 @@ LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270101-boston-college-eagles-bemidji-state-beavers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261231T233000Z
 DTEND:20270101T011500Z
 SUMMARY:Boston College Eagles - Bemidji State Beavers
@@ -1232,7 +892,7 @@ LOCATION:Conte Forum\, Chestnut Hill\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270101-providence-friars-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T180000Z
 DTEND:20270101T194500Z
 SUMMARY:Providence Friars - St. Thomas Tommies
@@ -1241,7 +901,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270101-yale-bulldogs-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T190000Z
 DTEND:20270101T204500Z
 SUMMARY:Yale Bulldogs - Ohio State Buckeyes
@@ -1250,7 +910,7 @@ LOCATION:Ingalls Rink\, New Haven\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270101-sacred-heart-pioneers-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T200000Z
 DTEND:20270101T214500Z
 SUMMARY:Sacred Heart Pioneers - Brown Bears
@@ -1259,7 +919,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270101-syracuse-orange-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T200000Z
 DTEND:20270101T214500Z
 SUMMARY:Syracuse Orange - Union Garnet Chargers
@@ -1268,7 +928,7 @@ LOCATION:Tennity Ice Pavilion\, Syracuse\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-dartmouth-big-green-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T230000Z
 DTEND:20270102T004500Z
 SUMMARY:Dartmouth Big Green - Maine Black Bears
@@ -1277,7 +937,7 @@ LOCATION:Thompson Arena\, Hanover\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-mercyhurst-lakers-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T230000Z
 DTEND:20270102T004500Z
 SUMMARY:Mercyhurst Lakers - Colgate Raiders
@@ -1286,7 +946,7 @@ LOCATION:Mercyhurst Ice Center\, Erie\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-new-hampshire-wildcats-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T230000Z
 DTEND:20270102T004500Z
 SUMMARY:New Hampshire Wildcats - RIT Tigers
@@ -1295,7 +955,7 @@ LOCATION:Whittemore Center\, Durham\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-penn-state-nittany-lions-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270101T230000Z
 DTEND:20270102T004500Z
 SUMMARY:Penn State Nittany Lions - Cornell Big Red
@@ -1304,7 +964,7 @@ LOCATION:Pegula Ice Arena\, University Park\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-mercyhurst-lakers-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T180000Z
 DTEND:20270102T194500Z
 SUMMARY:Mercyhurst Lakers - Colgate Raiders
@@ -1313,7 +973,7 @@ LOCATION:Mercyhurst Ice Center\, Erie\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-providence-friars-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T180000Z
 DTEND:20270102T194500Z
 SUMMARY:Providence Friars - St. Thomas Tommies
@@ -1322,7 +982,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-boston-college-eagles-bemidji-state-beavers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T190000Z
 DTEND:20270102T204500Z
 SUMMARY:Boston College Eagles - Bemidji State Beavers
@@ -1331,7 +991,7 @@ LOCATION:Conte Forum\, Chestnut Hill\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-merrimack-warriors-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T190000Z
 DTEND:20270102T204500Z
 SUMMARY:Merrimack Warriors - Brown Bears
@@ -1340,7 +1000,7 @@ LOCATION:Lawler Arena\, North Andover\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-new-hampshire-wildcats-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T190000Z
 DTEND:20270102T204500Z
 SUMMARY:New Hampshire Wildcats - RIT Tigers
@@ -1349,7 +1009,7 @@ LOCATION:Whittemore Center\, Durham\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-yale-bulldogs-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T190000Z
 DTEND:20270102T204500Z
 SUMMARY:Yale Bulldogs - Ohio State Buckeyes
@@ -1358,7 +1018,7 @@ LOCATION:Ingalls Rink\, New Haven\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-dartmouth-big-green-saint-anselm-hawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T200000Z
 DTEND:20270102T214500Z
 SUMMARY:Dartmouth Big Green - Saint Anselm Hawks
@@ -1368,7 +1028,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-lindenwood-lady-lions-minnesota-state-mavericks@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T200000Z
 DTEND:20270102T214500Z
 SUMMARY:Lindenwood Lady Lions - Minnesota State Mavericks
@@ -1377,7 +1037,7 @@ LOCATION:Centene Community Ice Center\, Maryland Heights\, MO
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-penn-state-nittany-lions-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T200000Z
 DTEND:20270102T214500Z
 SUMMARY:Penn State Nittany Lions - Cornell Big Red
@@ -1386,7 +1046,7 @@ LOCATION:Pegula Ice Arena\, University Park\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270102-union-garnet-chargers-syracuse-orange@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T200000Z
 DTEND:20270102T214500Z
 SUMMARY:Union Garnet Chargers - Syracuse Orange
@@ -1395,7 +1055,7 @@ LOCATION:Messa Rink at Achilles Center\, Schenectady\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270103-harvard-crimson-long-island-university-sharks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T230000Z
 DTEND:20270103T004500Z
 SUMMARY:Harvard Crimson - Long Island University Sharks
@@ -1404,7 +1064,7 @@ LOCATION:Bright-Landry Hockey Center\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270103-minnesota-duluth-bulldogs-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270102T230000Z
 DTEND:20270103T004500Z
 SUMMARY:Minnesota Duluth Bulldogs - Quinnipiac Bobcats
@@ -1414,7 +1074,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270103-lindenwood-lady-lions-minnesota-state-mavericks@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270103T190000Z
 DTEND:20270103T204500Z
 SUMMARY:Lindenwood Lady Lions - Minnesota State Mavericks
@@ -1423,7 +1083,7 @@ LOCATION:Centene Community Ice Center\, Maryland Heights\, MO
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270103-harvard-crimson-long-island-university-sharks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270103T200000Z
 DTEND:20270103T214500Z
 SUMMARY:Harvard Crimson - Long Island University Sharks
@@ -1432,7 +1092,7 @@ LOCATION:Bright-Landry Hockey Center\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270103-minnesota-duluth-bulldogs-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270103T200000Z
 DTEND:20270103T214500Z
 SUMMARY:Minnesota Duluth Bulldogs - Quinnipiac Bobcats
@@ -1440,44 +1100,8 @@ DESCRIPTION:NCAA Division I Women Hockey
 LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-20270105-delaware-blue-hens-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270105T153000Z
-DTEND:20270105T171500Z
-SUMMARY:Delaware Blue Hens - Princeton Tigers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fred Rust Ice Arena\, Newark\, DE
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270105-colgate-raiders-syracuse-orange@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270105T160000Z
-DTEND:20270105T174500Z
-SUMMARY:Colgate Raiders - Syracuse Orange
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Class of 1965 Arena\, Hamilton\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270105-brown-bears-boston-university-terriers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270105T163000Z
-DTEND:20270105T181500Z
-SUMMARY:Brown Bears - Boston University Terriers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Meehan Auditorium\, Providence\, RI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270106-yale-bulldogs-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270105T230000Z
-DTEND:20270106T004500Z
-SUMMARY:Yale Bulldogs - Northeastern Huskies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ingalls Rink\, New Haven\, CT
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaaihw-20270107-penn-state-nittany-lions-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270106T230000Z
 DTEND:20270107T004500Z
 SUMMARY:Penn State Nittany Lions - Princeton Tigers
@@ -1487,7 +1111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-sacred-heart-pioneers-long-island-university-sharks@sp
  ortcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T190000Z
 DTEND:20270108T204500Z
 SUMMARY:Sacred Heart Pioneers - Long Island University Sharks
@@ -1496,7 +1120,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-vermont-catamounts-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T190000Z
 DTEND:20270108T204500Z
 SUMMARY:Vermont Catamounts - Merrimack Warriors
@@ -1505,7 +1129,7 @@ LOCATION:Gutterson Fieldhouse\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-dartmouth-big-green-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T200000Z
 DTEND:20270108T214500Z
 SUMMARY:Dartmouth Big Green - Cornell Big Red
@@ -1514,7 +1138,7 @@ LOCATION:Thompson Arena\, Hanover\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-harvard-crimson-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T200000Z
 DTEND:20270108T214500Z
 SUMMARY:Harvard Crimson - Colgate Raiders
@@ -1523,7 +1147,7 @@ LOCATION:Bright-Landry Hockey Center\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-rit-tigers-robert-morris-colonials@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T200000Z
 DTEND:20270108T214500Z
 SUMMARY:RIT Tigers - Robert Morris Colonials
@@ -1532,7 +1156,7 @@ LOCATION:Gene Polisseni Center\, Rochester\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-st-thomas-tommies-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T200000Z
 DTEND:20270108T214500Z
 SUMMARY:St. Thomas Tommies - Wisconsin Badgers
@@ -1541,7 +1165,7 @@ LOCATION:Lee & Penny Anderson Arena\, Mendota Heights\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-lindenwood-lady-lions-delaware-blue-hens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T203000Z
 DTEND:20270108T221500Z
 SUMMARY:Lindenwood Lady Lions - Delaware Blue Hens
@@ -1551,7 +1175,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-franklin-pierce-ravens-saint-michael-s-purple-knights@
  sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T210000Z
 DTEND:20270108T224500Z
 SUMMARY:Franklin Pierce Ravens - Saint Michael's Purple Knights
@@ -1560,7 +1184,7 @@ LOCATION:Jason Ritchie Ice Arena\, Rindge\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270108-minnesota-duluth-bulldogs-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T210000Z
 DTEND:20270108T224500Z
 SUMMARY:Minnesota Duluth Bulldogs - Ohio State Buckeyes
@@ -1569,7 +1193,7 @@ LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-boston-college-eagles-holy-cross-crusaders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Boston College Eagles - Holy Cross Crusaders
@@ -1579,7 +1203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-boston-university-terriers-new-hampshire-wildcats@spor
  tcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Boston University Terriers - New Hampshire Wildcats
@@ -1588,7 +1212,7 @@ LOCATION:Walter Brown Arena\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-brown-bears-clarkson-golden-knights@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Brown Bears - Clarkson Golden Knights
@@ -1597,7 +1221,7 @@ LOCATION:Meehan Auditorium\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-princeton-tigers-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Princeton Tigers - Union Garnet Chargers
@@ -1606,7 +1230,7 @@ LOCATION:Hobey Baker Memorial Rink\, Princeton\, NJ
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-quinnipiac-bobcats-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Quinnipiac Bobcats - Rensselaer Engineers
@@ -1615,7 +1239,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-saint-anselm-hawks-assumption-greyhounds@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Saint Anselm Hawks - Assumption Greyhounds
@@ -1624,7 +1248,7 @@ LOCATION:Sullivan Arena (NH)\, Manchester\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-syracuse-orange-mercyhurst-lakers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Syracuse Orange - Mercyhurst Lakers
@@ -1633,7 +1257,7 @@ LOCATION:Tennity Ice Pavilion\, Syracuse\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-uconn-huskies-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:UConn Huskies - Maine Black Bears
@@ -1642,7 +1266,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-yale-bulldogs-st-lawrence-saints@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270108T230000Z
 DTEND:20270109T004500Z
 SUMMARY:Yale Bulldogs - St. Lawrence Saints
@@ -1652,7 +1276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-minnesota-golden-gophers-bemidji-state-beavers@sportca
  l
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270109T000000Z
 DTEND:20270109T014500Z
 SUMMARY:Minnesota Golden Gophers - Bemidji State Beavers
@@ -1661,7 +1285,7 @@ LOCATION:Ridder Arena\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-northeastern-huskies-providence-friars@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270109T000000Z
 DTEND:20270109T014500Z
 SUMMARY:Northeastern Huskies - Providence Friars
@@ -1671,7 +1295,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-st-cloud-state-huskies-minnesota-state-mavericks@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270109T000000Z
 DTEND:20270109T014500Z
 SUMMARY:St. Cloud State Huskies - Minnesota State Mavericks
@@ -1680,7 +1304,7 @@ LOCATION:Herb Brooks National Hockey Center\, Saint Cloud\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270109-post-eagles-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270109T004500Z
 DTEND:20270109T023000Z
 SUMMARY:Post Eagles - Stonehill Skyhawks
@@ -1688,221 +1312,8 @@ DESCRIPTION:NCAA Division I Women Hockey
 LOCATION:Sports Center of Connecticut\, Shelton\, CT
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-20270109-lindenwood-lady-lions-delaware-blue-hens@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T170000Z
-DTEND:20270109T184500Z
-SUMMARY:Lindenwood Lady Lions - Delaware Blue Hens
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Centene Community Ice Center\, Maryland Heights\, MO
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-st-cloud-state-huskies-minnesota-state-mavericks@sport
- cal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T190000Z
-DTEND:20270109T204500Z
-SUMMARY:St. Cloud State Huskies - Minnesota State Mavericks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Herb Brooks National Hockey Center\, Saint Cloud\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-vermont-catamounts-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T190000Z
-DTEND:20270109T204500Z
-SUMMARY:Vermont Catamounts - Merrimack Warriors
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Gutterson Fieldhouse\, Burlington\, VT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-brown-bears-st-lawrence-saints@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Brown Bears - St. Lawrence Saints
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Meehan Auditorium\, Providence\, RI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-dartmouth-big-green-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Dartmouth Big Green - Colgate Raiders
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Thompson Arena\, Hanover\, NH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-harvard-crimson-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Harvard Crimson - Cornell Big Red
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Bright-Landry Hockey Center\, Boston\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-minnesota-duluth-bulldogs-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Minnesota Duluth Bulldogs - Ohio State Buckeyes
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:AMSOIL Arena\, Duluth\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-minnesota-golden-gophers-bemidji-state-beavers@sportca
- l
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Minnesota Golden Gophers - Bemidji State Beavers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ridder Arena\, Minneapolis\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-post-eagles-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Post Eagles - Stonehill Skyhawks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sports Center of Connecticut\, Shelton\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-princeton-tigers-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Princeton Tigers - Rensselaer Engineers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Hobey Baker Memorial Rink\, Princeton\, NJ
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-quinnipiac-bobcats-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Quinnipiac Bobcats - Union Garnet Chargers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:M&T Bank Arena\, Hamden\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-rit-tigers-robert-morris-colonials@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:RIT Tigers - Robert Morris Colonials
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Gene Polisseni Center\, Rochester\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-st-thomas-tommies-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:St. Thomas Tommies - Wisconsin Badgers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Lee & Penny Anderson Arena\, Mendota Heights\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-syracuse-orange-mercyhurst-lakers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Syracuse Orange - Mercyhurst Lakers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Tennity Ice Pavilion\, Syracuse\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-uconn-huskies-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:UConn Huskies - Maine Black Bears
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Toscano Family Ice Forum\, Storrs\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-yale-bulldogs-clarkson-golden-knights@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T200000Z
-DTEND:20270109T214500Z
-SUMMARY:Yale Bulldogs - Clarkson Golden Knights
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ingalls Rink\, New Haven\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270109-franklin-pierce-ravens-saint-michael-s-purple-knights@
- sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270109T220000Z
-DTEND:20270109T234500Z
-SUMMARY:Franklin Pierce Ravens - Saint Michael's Purple Knights
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Jason Ritchie Ice Arena\, Rindge\, NH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270110-assumption-greyhounds-saint-anselm-hawks@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270110T002000Z
-DTEND:20270110T020500Z
-SUMMARY:Assumption Greyhounds - Saint Anselm Hawks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270110-long-island-university-sharks-sacred-heart-pioneers@sp
- ortcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270110T003000Z
-DTEND:20270110T021500Z
-SUMMARY:Long Island University Sharks - Sacred Heart Pioneers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Northwell Health Ice Center\, East Meadow\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270112-harvard-crimson-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270112T213000Z
-DTEND:20270112T231500Z
-SUMMARY:Harvard Crimson - Northeastern Huskies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Conte Forum\, Chestnut Hill\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270113-union-garnet-chargers-saint-michael-s-purple-knights@s
- portcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270112T230000Z
-DTEND:20270113T004500Z
-SUMMARY:Union Garnet Chargers - Saint Michael's Purple Knights
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Messa Rink at Achilles Center\, Schenectady\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270113-assumption-greyhounds-post-eagles@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270113T000000Z
-DTEND:20270113T014500Z
-SUMMARY:Assumption Greyhounds - Post Eagles
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270113-boston-college-eagles-boston-university-terriers@sport
- cal
-DTSTAMP:20261203T122836Z
-DTSTART:20270113T003000Z
-DTEND:20270113T021500Z
-SUMMARY:Boston College Eagles - Boston University Terriers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Conte Forum\, Chestnut Hill\, MA
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaaihw-20270114-post-eagles-long-island-university-sharks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270114T180000Z
 DTEND:20270114T194500Z
 SUMMARY:Post Eagles - Long Island University Sharks
@@ -1911,7 +1322,7 @@ LOCATION:Sports Center of Connecticut\, Shelton\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-quinnipiac-bobcats-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270114T230000Z
 DTEND:20270115T004500Z
 SUMMARY:Quinnipiac Bobcats - Princeton Tigers
@@ -1920,7 +1331,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-providence-friars-boston-college-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T190000Z
 DTEND:20270115T204500Z
 SUMMARY:Providence Friars - Boston College Eagles
@@ -1929,7 +1340,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-dartmouth-big-green-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T200000Z
 DTEND:20270115T214500Z
 SUMMARY:Dartmouth Big Green - Union Garnet Chargers
@@ -1938,7 +1349,7 @@ LOCATION:Thompson Arena\, Hanover\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-harvard-crimson-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T200000Z
 DTEND:20270115T214500Z
 SUMMARY:Harvard Crimson - Rensselaer Engineers
@@ -1947,7 +1358,7 @@ LOCATION:Bright-Landry Hockey Center\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-long-island-university-sharks-post-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T200000Z
 DTEND:20270115T214500Z
 SUMMARY:Long Island University Sharks - Post Eagles
@@ -1957,7 +1368,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-robert-morris-colonials-penn-state-nittany-lions@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T200000Z
 DTEND:20270115T214500Z
 SUMMARY:Robert Morris Colonials - Penn State Nittany Lions
@@ -1966,7 +1377,7 @@ LOCATION:Clearview Arena\, Moon Township\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-st-cloud-state-huskies-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T200000Z
 DTEND:20270115T214500Z
 SUMMARY:St. Cloud State Huskies - St. Thomas Tommies
@@ -1975,7 +1386,7 @@ LOCATION:Herb Brooks National Hockey Center\, Saint Cloud\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-bemidji-state-beavers-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T210000Z
 DTEND:20270115T224500Z
 SUMMARY:Bemidji State Beavers - Ohio State Buckeyes
@@ -1984,7 +1395,7 @@ LOCATION:Sanford Center\, Bemidji\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-minnesota-state-mavericks-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T210000Z
 DTEND:20270115T224500Z
 SUMMARY:Minnesota State Mavericks - Wisconsin Badgers
@@ -1993,7 +1404,7 @@ LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-saint-anselm-hawks-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T210000Z
 DTEND:20270115T224500Z
 SUMMARY:Saint Anselm Hawks - Franklin Pierce Ravens
@@ -2002,7 +1413,7 @@ LOCATION:Sullivan Arena (NH)\, Manchester\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-lindenwood-lady-lions-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T220000Z
 DTEND:20270115T234500Z
 SUMMARY:Lindenwood Lady Lions - RIT Tigers
@@ -2011,7 +1422,7 @@ LOCATION:Centene Community Ice Center\, Maryland Heights\, MO
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-merrimack-warriors-uconn-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T220000Z
 DTEND:20270115T234500Z
 SUMMARY:Merrimack Warriors - UConn Huskies
@@ -2021,7 +1432,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270115-stonehill-skyhawks-saint-michael-s-purple-knights@spor
  tcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T220000Z
 DTEND:20270115T234500Z
 SUMMARY:Stonehill Skyhawks - Saint Michael's Purple Knights
@@ -2031,7 +1442,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-boston-university-terriers-holy-cross-crusaders@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T230000Z
 DTEND:20270116T004500Z
 SUMMARY:Boston University Terriers - Holy Cross Crusaders
@@ -2040,7 +1451,7 @@ LOCATION:Walter Brown Arena\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-clarkson-golden-knights-st-lawrence-saints@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T230000Z
 DTEND:20270116T004500Z
 SUMMARY:Clarkson Golden Knights - St. Lawrence Saints
@@ -2049,7 +1460,7 @@ LOCATION:Cheel Arena\, Potsdam\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-colgate-raiders-yale-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T230000Z
 DTEND:20270116T004500Z
 SUMMARY:Colgate Raiders - Yale Bulldogs
@@ -2058,7 +1469,7 @@ LOCATION:Class of 1965 Arena\, Hamilton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-cornell-big-red-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T230000Z
 DTEND:20270116T004500Z
 SUMMARY:Cornell Big Red - Brown Bears
@@ -2067,7 +1478,7 @@ LOCATION:Lynah Rink\, Ithaca\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-delaware-blue-hens-syracuse-orange@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T230000Z
 DTEND:20270116T004500Z
 SUMMARY:Delaware Blue Hens - Syracuse Orange
@@ -2076,7 +1487,7 @@ LOCATION:Fred Rust Ice Arena\, Newark\, DE
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-maine-black-bears-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T230000Z
 DTEND:20270116T004500Z
 SUMMARY:Maine Black Bears - Vermont Catamounts
@@ -2086,7 +1497,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-minnesota-golden-gophers-minnesota-duluth-bulldogs@spo
  rtcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270115T230000Z
 DTEND:20270116T004500Z
 SUMMARY:Minnesota Golden Gophers - Minnesota Duluth Bulldogs
@@ -2095,7 +1506,7 @@ LOCATION:Ridder Arena\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-sacred-heart-pioneers-assumption-greyhounds@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T000000Z
 DTEND:20270116T014500Z
 SUMMARY:Sacred Heart Pioneers - Assumption Greyhounds
@@ -2104,7 +1515,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-delaware-blue-hens-syracuse-orange@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T190000Z
 DTEND:20270116T204500Z
 SUMMARY:Delaware Blue Hens - Syracuse Orange
@@ -2113,7 +1524,7 @@ LOCATION:Fred Rust Ice Arena\, Newark\, DE
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-lindenwood-lady-lions-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T190000Z
 DTEND:20270116T204500Z
 SUMMARY:Lindenwood Lady Lions - RIT Tigers
@@ -2123,7 +1534,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-minnesota-golden-gophers-minnesota-duluth-bulldogs@spo
  rtcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T190000Z
 DTEND:20270116T204500Z
 SUMMARY:Minnesota Golden Gophers - Minnesota Duluth Bulldogs
@@ -2132,7 +1543,7 @@ LOCATION:Ridder Arena\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-new-hampshire-wildcats-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T190000Z
 DTEND:20270116T204500Z
 SUMMARY:New Hampshire Wildcats - Northeastern Huskies
@@ -2141,7 +1552,7 @@ LOCATION:Whittemore Center\, Durham\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-sacred-heart-pioneers-assumption-greyhounds@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T190000Z
 DTEND:20270116T204500Z
 SUMMARY:Sacred Heart Pioneers - Assumption Greyhounds
@@ -2150,7 +1561,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-st-cloud-state-huskies-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T190000Z
 DTEND:20270116T204500Z
 SUMMARY:St. Cloud State Huskies - St. Thomas Tommies
@@ -2160,7 +1571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-stonehill-skyhawks-saint-michael-s-purple-knights@spor
  tcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T190000Z
 DTEND:20270116T204500Z
 SUMMARY:Stonehill Skyhawks - Saint Michael's Purple Knights
@@ -2169,7 +1580,7 @@ LOCATION:Bridgewater Ice Arena\, Bridgewater\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-bemidji-state-beavers-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Bemidji State Beavers - Ohio State Buckeyes
@@ -2178,7 +1589,7 @@ LOCATION:Sanford Center\, Bemidji\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-colgate-raiders-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Colgate Raiders - Brown Bears
@@ -2187,7 +1598,7 @@ LOCATION:Class of 1965 Arena\, Hamilton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-cornell-big-red-yale-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Cornell Big Red - Yale Bulldogs
@@ -2196,7 +1607,7 @@ LOCATION:Lynah Rink\, Ithaca\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-dartmouth-big-green-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Dartmouth Big Green - Rensselaer Engineers
@@ -2205,7 +1616,7 @@ LOCATION:Thompson Arena\, Hanover\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-harvard-crimson-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Harvard Crimson - Union Garnet Chargers
@@ -2214,7 +1625,7 @@ LOCATION:Bright-Landry Hockey Center\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-maine-black-bears-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Maine Black Bears - Vermont Catamounts
@@ -2223,7 +1634,7 @@ LOCATION:Harold Alfond Sports Arena\, Orono\, ME
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-minnesota-state-mavericks-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Minnesota State Mavericks - Wisconsin Badgers
@@ -2232,7 +1643,7 @@ LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-princeton-tigers-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Princeton Tigers - Quinnipiac Bobcats
@@ -2242,7 +1653,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-robert-morris-colonials-penn-state-nittany-lions@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:Robert Morris Colonials - Penn State Nittany Lions
@@ -2251,7 +1662,7 @@ LOCATION:Clearview Arena\, Moon Township\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-st-lawrence-saints-clarkson-golden-knights@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:St. Lawrence Saints - Clarkson Golden Knights
@@ -2260,7 +1671,7 @@ LOCATION:Appleton Arena\, Canton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270116-uconn-huskies-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270116T200000Z
 DTEND:20270116T214500Z
 SUMMARY:UConn Huskies - Merrimack Warriors
@@ -2269,7 +1680,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270117-franklin-pierce-ravens-saint-anselm-hawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270117T003000Z
 DTEND:20270117T021500Z
 SUMMARY:Franklin Pierce Ravens - Saint Anselm Hawks
@@ -2278,7 +1689,7 @@ LOCATION:Jason Ritchie Ice Arena\, Rindge\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270118-providence-friars-yale-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270118T190000Z
 DTEND:20270118T204500Z
 SUMMARY:Providence Friars - Yale Bulldogs
@@ -2287,7 +1698,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-assumption-greyhounds-post-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T170000Z
 DTEND:20270122T184500Z
 SUMMARY:Assumption Greyhounds - Post Eagles
@@ -2296,7 +1707,7 @@ LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-merrimack-warriors-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T190000Z
 DTEND:20270122T204500Z
 SUMMARY:Merrimack Warriors - Maine Black Bears
@@ -2305,7 +1716,7 @@ LOCATION:Lawler Arena\, North Andover\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-penn-state-nittany-lions-mercyhurst-lakers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T190000Z
 DTEND:20270122T204500Z
 SUMMARY:Penn State Nittany Lions - Mercyhurst Lakers
@@ -2314,7 +1725,7 @@ LOCATION:Pegula Ice Arena\, University Park\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-colgate-raiders-clarkson-golden-knights@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T200000Z
 DTEND:20270122T214500Z
 SUMMARY:Colgate Raiders - Clarkson Golden Knights
@@ -2323,7 +1734,7 @@ LOCATION:Class of 1965 Arena\, Hamilton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-cornell-big-red-st-lawrence-saints@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T200000Z
 DTEND:20270122T214500Z
 SUMMARY:Cornell Big Red - St. Lawrence Saints
@@ -2332,7 +1743,7 @@ LOCATION:Lynah Rink\, Ithaca\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-robert-morris-colonials-delaware-blue-hens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T200000Z
 DTEND:20270122T214500Z
 SUMMARY:Robert Morris Colonials - Delaware Blue Hens
@@ -2341,7 +1752,7 @@ LOCATION:Clearview Arena\, Moon Township\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-st-thomas-tommies-bemidji-state-beavers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T200000Z
 DTEND:20270122T214500Z
 SUMMARY:St. Thomas Tommies - Bemidji State Beavers
@@ -2351,7 +1762,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-minnesota-duluth-bulldogs-minnesota-state-mavericks@sp
  ortcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T210000Z
 DTEND:20270122T224500Z
 SUMMARY:Minnesota Duluth Bulldogs - Minnesota State Mavericks
@@ -2360,7 +1771,7 @@ LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-syracuse-orange-lindenwood-lady-lions@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T210000Z
 DTEND:20270122T224500Z
 SUMMARY:Syracuse Orange - Lindenwood Lady Lions
@@ -2369,7 +1780,7 @@ LOCATION:Tennity Ice Pavilion\, Syracuse\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270122-stonehill-skyhawks-saint-anselm-hawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T220000Z
 DTEND:20270122T234500Z
 SUMMARY:Stonehill Skyhawks - Saint Anselm Hawks
@@ -2378,7 +1789,7 @@ LOCATION:Bridgewater Ice Arena\, Bridgewater\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-boston-college-eagles-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T230000Z
 DTEND:20270123T004500Z
 SUMMARY:Boston College Eagles - New Hampshire Wildcats
@@ -2387,7 +1798,7 @@ LOCATION:Conte Forum\, Chestnut Hill\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-ohio-state-buckeyes-minnesota-golden-gophers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T230000Z
 DTEND:20270123T004500Z
 SUMMARY:Ohio State Buckeyes - Minnesota Golden Gophers
@@ -2396,7 +1807,7 @@ LOCATION:OSU Ice Rink\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-princeton-tigers-dartmouth-big-green@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T230000Z
 DTEND:20270123T004500Z
 SUMMARY:Princeton Tigers - Dartmouth Big Green
@@ -2405,7 +1816,7 @@ LOCATION:Hobey Baker Memorial Rink\, Princeton\, NJ
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-providence-friars-holy-cross-crusaders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T230000Z
 DTEND:20270123T004500Z
 SUMMARY:Providence Friars - Holy Cross Crusaders
@@ -2414,7 +1825,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-quinnipiac-bobcats-harvard-crimson@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T230000Z
 DTEND:20270123T004500Z
 SUMMARY:Quinnipiac Bobcats - Harvard Crimson
@@ -2423,7 +1834,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-uconn-huskies-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T230000Z
 DTEND:20270123T004500Z
 SUMMARY:UConn Huskies - Northeastern Huskies
@@ -2432,7 +1843,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-vermont-catamounts-boston-university-terriers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270122T230000Z
 DTEND:20270123T004500Z
 SUMMARY:Vermont Catamounts - Boston University Terriers
@@ -2441,7 +1852,7 @@ LOCATION:Gutterson Fieldhouse\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-sacred-heart-pioneers-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T000000Z
 DTEND:20270123T014500Z
 SUMMARY:Sacred Heart Pioneers - Franklin Pierce Ravens
@@ -2451,7 +1862,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-saint-michael-s-purple-knights-long-island-university-
  sharks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T002000Z
 DTEND:20270123T020500Z
 SUMMARY:Saint Michael's Purple Knights - Long Island University Sharks
@@ -2460,7 +1871,7 @@ LOCATION:C. Douglas Cairns Recreation Arena\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-wisconsin-badgers-st-cloud-state-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T010000Z
 DTEND:20270123T024500Z
 SUMMARY:Wisconsin Badgers - St. Cloud State Huskies
@@ -2469,7 +1880,7 @@ LOCATION:LaBahn Arena\, Madison\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-robert-morris-colonials-delaware-blue-hens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T170000Z
 DTEND:20270123T184500Z
 SUMMARY:Robert Morris Colonials - Delaware Blue Hens
@@ -2478,7 +1889,7 @@ LOCATION:Clearview Arena\, Moon Township\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-uconn-huskies-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T170500Z
 DTEND:20270123T185000Z
 SUMMARY:UConn Huskies - Northeastern Huskies
@@ -2487,7 +1898,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-merrimack-warriors-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T180000Z
 DTEND:20270123T194500Z
 SUMMARY:Merrimack Warriors - Maine Black Bears
@@ -2496,7 +1907,7 @@ LOCATION:Lawler Arena\, North Andover\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-penn-state-nittany-lions-mercyhurst-lakers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T180000Z
 DTEND:20270123T194500Z
 SUMMARY:Penn State Nittany Lions - Mercyhurst Lakers
@@ -2505,7 +1916,7 @@ LOCATION:Pegula Ice Arena\, University Park\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-saint-anselm-hawks-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T180000Z
 DTEND:20270123T194500Z
 SUMMARY:Saint Anselm Hawks - Stonehill Skyhawks
@@ -2514,7 +1925,7 @@ LOCATION:Sullivan Arena (NH)\, Manchester\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-syracuse-orange-lindenwood-lady-lions@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T180000Z
 DTEND:20270123T194500Z
 SUMMARY:Syracuse Orange - Lindenwood Lady Lions
@@ -2523,7 +1934,7 @@ LOCATION:Tennity Ice Pavilion\, Syracuse\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-new-hampshire-wildcats-boston-college-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T190000Z
 DTEND:20270123T204500Z
 SUMMARY:New Hampshire Wildcats - Boston College Eagles
@@ -2532,7 +1943,7 @@ LOCATION:Whittemore Center\, Durham\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-sacred-heart-pioneers-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T190000Z
 DTEND:20270123T204500Z
 SUMMARY:Sacred Heart Pioneers - Franklin Pierce Ravens
@@ -2541,7 +1952,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-yale-bulldogs-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T190000Z
 DTEND:20270123T204500Z
 SUMMARY:Yale Bulldogs - Brown Bears
@@ -2550,7 +1961,7 @@ LOCATION:Ingalls Rink\, New Haven\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-colgate-raiders-st-lawrence-saints@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Colgate Raiders - St. Lawrence Saints
@@ -2559,7 +1970,7 @@ LOCATION:Class of 1965 Arena\, Hamilton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-cornell-big-red-clarkson-golden-knights@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Cornell Big Red - Clarkson Golden Knights
@@ -2569,7 +1980,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-minnesota-duluth-bulldogs-minnesota-state-mavericks@sp
  ortcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Minnesota Duluth Bulldogs - Minnesota State Mavericks
@@ -2578,7 +1989,7 @@ LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-ohio-state-buckeyes-minnesota-golden-gophers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Ohio State Buckeyes - Minnesota Golden Gophers
@@ -2587,7 +1998,7 @@ LOCATION:OSU Ice Rink\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-princeton-tigers-harvard-crimson@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Princeton Tigers - Harvard Crimson
@@ -2596,7 +2007,7 @@ LOCATION:Hobey Baker Memorial Rink\, Princeton\, NJ
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-quinnipiac-bobcats-dartmouth-big-green@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Quinnipiac Bobcats - Dartmouth Big Green
@@ -2605,7 +2016,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-rensselaer-engineers-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Rensselaer Engineers - Union Garnet Chargers
@@ -2615,7 +2026,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-saint-michael-s-purple-knights-long-island-university-
  sharks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Saint Michael's Purple Knights - Long Island University Sharks
@@ -2624,7 +2035,7 @@ LOCATION:C. Douglas Cairns Recreation Arena\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-st-thomas-tommies-bemidji-state-beavers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:St. Thomas Tommies - Bemidji State Beavers
@@ -2633,7 +2044,7 @@ LOCATION:Lee & Penny Anderson Arena\, Mendota Heights\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270123-vermont-catamounts-boston-university-terriers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270123T200000Z
 DTEND:20270123T214500Z
 SUMMARY:Vermont Catamounts - Boston University Terriers
@@ -2642,7 +2053,7 @@ LOCATION:Gutterson Fieldhouse\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270124-holy-cross-crusaders-providence-friars@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270124T000000Z
 DTEND:20270124T014500Z
 SUMMARY:Holy Cross Crusaders - Providence Friars
@@ -2651,7 +2062,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270124-post-eagles-assumption-greyhounds@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270124T000000Z
 DTEND:20270124T014500Z
 SUMMARY:Post Eagles - Assumption Greyhounds
@@ -2660,7 +2071,7 @@ LOCATION:Sports Center of Connecticut\, Shelton\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270124-wisconsin-badgers-st-cloud-state-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270124T000000Z
 DTEND:20270124T014500Z
 SUMMARY:Wisconsin Badgers - St. Cloud State Huskies
@@ -2669,7 +2080,7 @@ LOCATION:LaBahn Arena\, Madison\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270124-brown-bears-yale-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270124T190000Z
 DTEND:20270124T204500Z
 SUMMARY:Brown Bears - Yale Bulldogs
@@ -2678,408 +2089,15 @@ LOCATION:Meehan Auditorium\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270129-northeastern-huskies-holy-cross-crusaders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270129T000000Z
 DTEND:20270129T014500Z
 SUMMARY:Northeastern Huskies - Holy Cross Crusaders
 DESCRIPTION:NCAA Division I Women Hockey
 END:VEVENT
 BEGIN:VEVENT
-UID:ncaaihw-20270129-bemidji-state-beavers-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T180000Z
-DTEND:20270129T194500Z
-SUMMARY:Bemidji State Beavers - Wisconsin Badgers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sanford Center\, Bemidji\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270129-new-hampshire-wildcats-uconn-huskies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T190000Z
-DTEND:20270129T204500Z
-SUMMARY:New Hampshire Wildcats - UConn Huskies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Whittemore Center\, Durham\, NH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270129-rit-tigers-syracuse-orange@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T200000Z
-DTEND:20270129T214500Z
-SUMMARY:RIT Tigers - Syracuse Orange
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Gene Polisseni Center\, Rochester\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270129-rensselaer-engineers-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T200000Z
-DTEND:20270129T214500Z
-SUMMARY:Rensselaer Engineers - Cornell Big Red
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Houston Field House\, Troy\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270129-union-garnet-chargers-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T200000Z
-DTEND:20270129T214500Z
-SUMMARY:Union Garnet Chargers - Colgate Raiders
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Messa Rink at Achilles Center\, Schenectady\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270129-minnesota-state-mavericks-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T210000Z
-DTEND:20270129T224500Z
-SUMMARY:Minnesota State Mavericks - Ohio State Buckeyes
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270129-saint-anselm-hawks-saint-michael-s-purple-knights@spor
- tcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T210000Z
-DTEND:20270129T224500Z
-SUMMARY:Saint Anselm Hawks - Saint Michael's Purple Knights
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sullivan Arena (NH)\, Manchester\, NH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-boston-university-terriers-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Boston University Terriers - Merrimack Warriors
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Walter Brown Arena\, Boston\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-brown-bears-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Brown Bears - Quinnipiac Bobcats
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Meehan Auditorium\, Providence\, RI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-clarkson-golden-knights-dartmouth-big-green@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Clarkson Golden Knights - Dartmouth Big Green
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Cheel Arena\, Potsdam\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-delaware-blue-hens-penn-state-nittany-lions@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Delaware Blue Hens - Penn State Nittany Lions
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fred Rust Ice Arena\, Newark\, DE
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-holy-cross-crusaders-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Holy Cross Crusaders - Northeastern Huskies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Hart Center Arena\, Worcester\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-maine-black-bears-boston-college-eagles@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Maine Black Bears - Boston College Eagles
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Harold Alfond Sports Arena\, Orono\, ME
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-mercyhurst-lakers-robert-morris-colonials@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Mercyhurst Lakers - Robert Morris Colonials
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Mercyhurst Ice Center\, Erie\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-providence-friars-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Providence Friars - Vermont Catamounts
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Schneider Arena\, Providence\, RI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-st-cloud-state-huskies-minnesota-duluth-bulldogs@sport
- cal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:St. Cloud State Huskies - Minnesota Duluth Bulldogs
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Herb Brooks National Hockey Center\, Saint Cloud\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-st-lawrence-saints-harvard-crimson@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:St. Lawrence Saints - Harvard Crimson
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Appleton Arena\, Canton\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-yale-bulldogs-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270129T230000Z
-DTEND:20270130T004500Z
-SUMMARY:Yale Bulldogs - Princeton Tigers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ingalls Rink\, New Haven\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-minnesota-golden-gophers-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T000000Z
-DTEND:20270130T014500Z
-SUMMARY:Minnesota Golden Gophers - St. Thomas Tommies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ridder Arena\, Minneapolis\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-sacred-heart-pioneers-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T000000Z
-DTEND:20270130T014500Z
-SUMMARY:Sacred Heart Pioneers - Stonehill Skyhawks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Total Mortgage Arena\, Bridgeport\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-assumption-greyhounds-long-island-university-sharks@sp
- ortcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T005000Z
-DTEND:20270130T023500Z
-SUMMARY:Assumption Greyhounds - Long Island University Sharks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-post-eagles-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T010000Z
-DTEND:20270130T024500Z
-SUMMARY:Post Eagles - Franklin Pierce Ravens
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sports Center of Connecticut\, Shelton\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-bemidji-state-beavers-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T180000Z
-DTEND:20270130T194500Z
-SUMMARY:Bemidji State Beavers - Wisconsin Badgers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sanford Center\, Bemidji\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-delaware-blue-hens-penn-state-nittany-lions@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T190000Z
-DTEND:20270130T204500Z
-SUMMARY:Delaware Blue Hens - Penn State Nittany Lions
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fred Rust Ice Arena\, Newark\, DE
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-merrimack-warriors-boston-university-terriers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T190000Z
-DTEND:20270130T204500Z
-SUMMARY:Merrimack Warriors - Boston University Terriers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Lawler Arena\, North Andover\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-providence-friars-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T190000Z
-DTEND:20270130T204500Z
-SUMMARY:Providence Friars - Vermont Catamounts
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Schneider Arena\, Providence\, RI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-robert-morris-colonials-mercyhurst-lakers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T190000Z
-DTEND:20270130T204500Z
-SUMMARY:Robert Morris Colonials - Mercyhurst Lakers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Clearview Arena\, Moon Township\, PA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-sacred-heart-pioneers-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T190000Z
-DTEND:20270130T204500Z
-SUMMARY:Sacred Heart Pioneers - Stonehill Skyhawks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Total Mortgage Arena\, Bridgeport\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-st-cloud-state-huskies-minnesota-duluth-bulldogs@sport
- cal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T190000Z
-DTEND:20270130T204500Z
-SUMMARY:St. Cloud State Huskies - Minnesota Duluth Bulldogs
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Herb Brooks National Hockey Center\, Saint Cloud\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-brown-bears-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Brown Bears - Princeton Tigers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Meehan Auditorium\, Providence\, RI
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-clarkson-golden-knights-harvard-crimson@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Clarkson Golden Knights - Harvard Crimson
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Cheel Arena\, Potsdam\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-minnesota-golden-gophers-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Minnesota Golden Gophers - St. Thomas Tommies
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ridder Arena\, Minneapolis\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-minnesota-state-mavericks-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Minnesota State Mavericks - Ohio State Buckeyes
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-rensselaer-engineers-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Rensselaer Engineers - Colgate Raiders
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Houston Field House\, Troy\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-saint-anselm-hawks-saint-michael-s-purple-knights@spor
- tcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Saint Anselm Hawks - Saint Michael's Purple Knights
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sullivan Arena (NH)\, Manchester\, NH
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-st-lawrence-saints-dartmouth-big-green@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:St. Lawrence Saints - Dartmouth Big Green
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Appleton Arena\, Canton\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-syracuse-orange-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Syracuse Orange - RIT Tigers
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Tennity Ice Pavilion\, Syracuse\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-union-garnet-chargers-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Union Garnet Chargers - Cornell Big Red
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Messa Rink at Achilles Center\, Schenectady\, NY
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-yale-bulldogs-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T200000Z
-DTEND:20270130T214500Z
-SUMMARY:Yale Bulldogs - Quinnipiac Bobcats
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Ingalls Rink\, New Haven\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-post-eagles-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T203000Z
-DTEND:20270130T221500Z
-SUMMARY:Post Eagles - Franklin Pierce Ravens
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Sports Center of Connecticut\, Shelton\, CT
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270130-assumption-greyhounds-long-island-university-sharks@sp
- ortcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T211000Z
-DTEND:20270130T225500Z
-SUMMARY:Assumption Greyhounds - Long Island University Sharks
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270131-maine-black-bears-boston-college-eagles@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T230000Z
-DTEND:20270131T004500Z
-SUMMARY:Maine Black Bears - Boston College Eagles
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Harold Alfond Sports Arena\, Orono\, ME
-END:VEVENT
-BEGIN:VEVENT
-UID:ncaaihw-20270131-uconn-huskies-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20270130T230000Z
-DTEND:20270131T004500Z
-SUMMARY:UConn Huskies - New Hampshire Wildcats
-DESCRIPTION:NCAA Division I Women Hockey
-LOCATION:Toscano Family Ice Forum\, Storrs\, CT
-END:VEVENT
-BEGIN:VEVENT
 UID:ncaaihw-20270204-vermont-catamounts-holy-cross-crusaders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270204T210000Z
 DTEND:20270204T224500Z
 SUMMARY:Vermont Catamounts - Holy Cross Crusaders
@@ -3088,7 +2106,7 @@ LOCATION:Gutterson Fieldhouse\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-northeastern-huskies-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270204T230000Z
 DTEND:20270205T004500Z
 SUMMARY:Northeastern Huskies - New Hampshire Wildcats
@@ -3097,7 +2115,7 @@ LOCATION:Walter Brown Arena\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-providence-friars-boston-university-terriers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270204T230000Z
 DTEND:20270205T004500Z
 SUMMARY:Providence Friars - Boston University Terriers
@@ -3106,7 +2124,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-maine-black-bears-uconn-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T000000Z
 DTEND:20270205T014500Z
 SUMMARY:Maine Black Bears - UConn Huskies
@@ -3115,7 +2133,7 @@ LOCATION:Harold Alfond Sports Arena\, Orono\, ME
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-clarkson-golden-knights-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T200000Z
 DTEND:20270205T214500Z
 SUMMARY:Clarkson Golden Knights - Union Garnet Chargers
@@ -3125,7 +2143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-long-island-university-sharks-stonehill-skyhawks@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T200000Z
 DTEND:20270205T214500Z
 SUMMARY:Long Island University Sharks - Stonehill Skyhawks
@@ -3134,7 +2152,7 @@ LOCATION:Northwell Health Ice Center\, East Meadow\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-st-lawrence-saints-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T200000Z
 DTEND:20270205T214500Z
 SUMMARY:St. Lawrence Saints - Rensselaer Engineers
@@ -3143,7 +2161,7 @@ LOCATION:Appleton Arena\, Canton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-saint-anselm-hawks-sacred-heart-pioneers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T210000Z
 DTEND:20270205T224500Z
 SUMMARY:Saint Anselm Hawks - Sacred Heart Pioneers
@@ -3152,7 +2170,7 @@ LOCATION:Sullivan Arena (NH)\, Manchester\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270205-merrimack-warriors-providence-friars@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T220000Z
 DTEND:20270205T234500Z
 SUMMARY:Merrimack Warriors - Providence Friars
@@ -3161,7 +2179,7 @@ LOCATION:Lawler Arena\, North Andover\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-wisconsin-badgers-minnesota-golden-gophers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Wisconsin Badgers - Minnesota Golden Gophers · TBD
@@ -3171,7 +2189,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-boston-university-terriers-boston-college-eagles@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Boston University Terriers - Boston College Eagles
@@ -3180,7 +2198,7 @@ LOCATION:Walter Brown Arena\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-colgate-raiders-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Colgate Raiders - Quinnipiac Bobcats
@@ -3189,7 +2207,7 @@ LOCATION:Class of 1965 Arena\, Hamilton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-cornell-big-red-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Cornell Big Red - Princeton Tigers
@@ -3198,7 +2216,7 @@ LOCATION:Lynah Rink\, Ithaca\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-dartmouth-big-green-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Dartmouth Big Green - Brown Bears
@@ -3207,7 +2225,7 @@ LOCATION:Thompson Arena\, Hanover\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-harvard-crimson-yale-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Harvard Crimson - Yale Bulldogs
@@ -3216,7 +2234,7 @@ LOCATION:Bright-Landry Hockey Center\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-mercyhurst-lakers-delaware-blue-hens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Mercyhurst Lakers - Delaware Blue Hens
@@ -3226,7 +2244,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-minnesota-duluth-bulldogs-bemidji-state-beavers@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Minnesota Duluth Bulldogs - Bemidji State Beavers
@@ -3235,7 +2253,7 @@ LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-ohio-state-buckeyes-st-cloud-state-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Ohio State Buckeyes - St. Cloud State Huskies
@@ -3244,7 +2262,7 @@ LOCATION:OSU Ice Rink\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-penn-state-nittany-lions-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270205T230000Z
 DTEND:20270206T004500Z
 SUMMARY:Penn State Nittany Lions - RIT Tigers
@@ -3253,7 +2271,7 @@ LOCATION:Pegula Ice Arena\, University Park\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-minnesota-state-mavericks-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T000000Z
 DTEND:20270206T014500Z
 SUMMARY:Minnesota State Mavericks - St. Thomas Tommies
@@ -3262,7 +2280,7 @@ LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-robert-morris-colonials-lindenwood-lady-lions@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T000000Z
 DTEND:20270206T014500Z
 SUMMARY:Robert Morris Colonials - Lindenwood Lady Lions
@@ -3271,7 +2289,7 @@ LOCATION:Clearview Arena\, Moon Township\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-assumption-greyhounds-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T001000Z
 DTEND:20270206T015500Z
 SUMMARY:Assumption Greyhounds - Franklin Pierce Ravens
@@ -3280,7 +2298,7 @@ LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-saint-michael-s-purple-knights-post-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T002000Z
 DTEND:20270206T020500Z
 SUMMARY:Saint Michael's Purple Knights - Post Eagles
@@ -3289,7 +2307,7 @@ LOCATION:C. Douglas Cairns Recreation Arena\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-robert-morris-colonials-lindenwood-lady-lions@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T170000Z
 DTEND:20270206T184500Z
 SUMMARY:Robert Morris Colonials - Lindenwood Lady Lions
@@ -3298,7 +2316,7 @@ LOCATION:Clearview Arena\, Moon Township\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-holy-cross-crusaders-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T180000Z
 DTEND:20270206T194500Z
 SUMMARY:Holy Cross Crusaders - Northeastern Huskies
@@ -3307,7 +2325,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-mercyhurst-lakers-delaware-blue-hens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T180000Z
 DTEND:20270206T194500Z
 SUMMARY:Mercyhurst Lakers - Delaware Blue Hens
@@ -3316,7 +2334,7 @@ LOCATION:Mercyhurst Ice Center\, Erie\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-ohio-state-buckeyes-st-cloud-state-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T180000Z
 DTEND:20270206T194500Z
 SUMMARY:Ohio State Buckeyes - St. Cloud State Huskies
@@ -3325,7 +2343,7 @@ LOCATION:OSU Ice Rink\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-saint-anselm-hawks-sacred-heart-pioneers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T180000Z
 DTEND:20270206T194500Z
 SUMMARY:Saint Anselm Hawks - Sacred Heart Pioneers
@@ -3335,7 +2353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-long-island-university-sharks-stonehill-skyhawks@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T190000Z
 DTEND:20270206T204500Z
 SUMMARY:Long Island University Sharks - Stonehill Skyhawks
@@ -3344,7 +2362,7 @@ LOCATION:Northwell Health Ice Center\, East Meadow\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-penn-state-nittany-lions-rit-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T190000Z
 DTEND:20270206T204500Z
 SUMMARY:Penn State Nittany Lions - RIT Tigers
@@ -3353,7 +2371,7 @@ LOCATION:Pegula Ice Arena\, University Park\, PA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-vermont-catamounts-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T190000Z
 DTEND:20270206T204500Z
 SUMMARY:Vermont Catamounts - Maine Black Bears
@@ -3362,7 +2380,7 @@ LOCATION:Gutterson Fieldhouse\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-clarkson-golden-knights-rensselaer-engineers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:Clarkson Golden Knights - Rensselaer Engineers
@@ -3371,7 +2389,7 @@ LOCATION:Cheel Arena\, Potsdam\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-colgate-raiders-princeton-tigers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:Colgate Raiders - Princeton Tigers
@@ -3380,7 +2398,7 @@ LOCATION:Class of 1965 Arena\, Hamilton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-cornell-big-red-quinnipiac-bobcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:Cornell Big Red - Quinnipiac Bobcats
@@ -3389,7 +2407,7 @@ LOCATION:Lynah Rink\, Ithaca\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-dartmouth-big-green-yale-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:Dartmouth Big Green - Yale Bulldogs
@@ -3398,7 +2416,7 @@ LOCATION:Thompson Arena\, Hanover\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-harvard-crimson-brown-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:Harvard Crimson - Brown Bears
@@ -3408,7 +2426,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-minnesota-duluth-bulldogs-bemidji-state-beavers@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:Minnesota Duluth Bulldogs - Bemidji State Beavers
@@ -3417,7 +2435,7 @@ LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-st-lawrence-saints-union-garnet-chargers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:St. Lawrence Saints - Union Garnet Chargers
@@ -3426,7 +2444,7 @@ LOCATION:Appleton Arena\, Canton\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-st-thomas-tommies-minnesota-state-mavericks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T200000Z
 DTEND:20270206T214500Z
 SUMMARY:St. Thomas Tommies - Minnesota State Mavericks
@@ -3435,7 +2453,7 @@ LOCATION:Lee & Penny Anderson Arena\, Mendota Heights\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270206-saint-michael-s-purple-knights-post-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T210000Z
 DTEND:20270206T224500Z
 SUMMARY:Saint Michael's Purple Knights - Post Eagles
@@ -3444,7 +2462,7 @@ LOCATION:C. Douglas Cairns Recreation Arena\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270207-uconn-huskies-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270206T230000Z
 DTEND:20270207T004500Z
 SUMMARY:UConn Huskies - New Hampshire Wildcats
@@ -3453,7 +2471,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270207-franklin-pierce-ravens-assumption-greyhounds@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270207T000000Z
 DTEND:20270207T014500Z
 SUMMARY:Franklin Pierce Ravens - Assumption Greyhounds
@@ -3462,7 +2480,7 @@ LOCATION:Jason Ritchie Ice Arena\, Rindge\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270207-boston-college-eagles-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270207T190000Z
 DTEND:20270207T204500Z
 SUMMARY:Boston College Eagles - Merrimack Warriors
@@ -3471,7 +2489,7 @@ LOCATION:Conte Forum\, Chestnut Hill\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270207-wisconsin-badgers-minnesota-golden-gophers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270207T200000Z
 DTEND:20270207T214500Z
 SUMMARY:Wisconsin Badgers - Minnesota Golden Gophers
@@ -3480,7 +2498,7 @@ LOCATION:LaBahn Arena\, Madison\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270210-post-eagles-assumption-greyhounds@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270210T004500Z
 DTEND:20270210T023000Z
 SUMMARY:Post Eagles - Assumption Greyhounds
@@ -3489,7 +2507,7 @@ LOCATION:Sports Center of Connecticut\, Shelton\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270212-boston-college-eagles-providence-friars@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T190000Z
 DTEND:20270212T204500Z
 SUMMARY:Boston College Eagles - Providence Friars
@@ -3499,7 +2517,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270212-sacred-heart-pioneers-saint-michael-s-purple-knights@s
  portcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T190000Z
 DTEND:20270212T204500Z
 SUMMARY:Sacred Heart Pioneers - Saint Michael's Purple Knights
@@ -3509,7 +2527,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270212-lindenwood-lady-lions-penn-state-nittany-lions@sportca
  l
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T200000Z
 DTEND:20270212T214500Z
 SUMMARY:Lindenwood Lady Lions - Penn State Nittany Lions
@@ -3519,7 +2537,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270212-long-island-university-sharks-franklin-pierce-ravens@s
  portcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T200000Z
 DTEND:20270212T214500Z
 SUMMARY:Long Island University Sharks - Franklin Pierce Ravens
@@ -3528,7 +2546,7 @@ LOCATION:Northwell Health Ice Center\, East Meadow\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270212-rit-tigers-mercyhurst-lakers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T200000Z
 DTEND:20270212T214500Z
 SUMMARY:RIT Tigers - Mercyhurst Lakers
@@ -3537,7 +2555,7 @@ LOCATION:Gene Polisseni Center\, Rochester\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270212-minnesota-duluth-bulldogs-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T210000Z
 DTEND:20270212T224500Z
 SUMMARY:Minnesota Duluth Bulldogs - Wisconsin Badgers
@@ -3546,7 +2564,7 @@ LOCATION:AMSOIL Arena\, Duluth\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270212-stonehill-skyhawks-assumption-greyhounds@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T220000Z
 DTEND:20270212T234500Z
 SUMMARY:Stonehill Skyhawks - Assumption Greyhounds
@@ -3555,7 +2573,7 @@ LOCATION:Bridgewater Ice Arena\, Bridgewater\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-holy-cross-crusaders-uconn-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Holy Cross Crusaders - UConn Huskies · TBD
@@ -3565,7 +2583,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-boston-university-terriers-northeastern-huskies@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Boston University Terriers - Northeastern Huskies
@@ -3574,7 +2592,7 @@ LOCATION:Walter Brown Arena\, Boston\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-brown-bears-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Brown Bears - Colgate Raiders
@@ -3583,7 +2601,7 @@ LOCATION:Meehan Auditorium\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-holy-cross-crusaders-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Holy Cross Crusaders - Maine Black Bears
@@ -3592,7 +2610,7 @@ LOCATION:Hart Center Arena\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-new-hampshire-wildcats-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:New Hampshire Wildcats - Merrimack Warriors
@@ -3601,7 +2619,7 @@ LOCATION:Whittemore Center\, Durham\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-ohio-state-buckeyes-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Ohio State Buckeyes - St. Thomas Tommies
@@ -3610,7 +2628,7 @@ LOCATION:OSU Ice Rink\, Columbus\, OH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-princeton-tigers-st-lawrence-saints@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Princeton Tigers - St. Lawrence Saints
@@ -3619,7 +2637,7 @@ LOCATION:Hobey Baker Memorial Rink\, Princeton\, NJ
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-quinnipiac-bobcats-clarkson-golden-knights@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Quinnipiac Bobcats - Clarkson Golden Knights
@@ -3628,7 +2646,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-rensselaer-engineers-dartmouth-big-green@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Rensselaer Engineers - Dartmouth Big Green
@@ -3637,7 +2655,7 @@ LOCATION:Houston Field House\, Troy\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-syracuse-orange-robert-morris-colonials@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Syracuse Orange - Robert Morris Colonials
@@ -3646,7 +2664,7 @@ LOCATION:Tennity Ice Pavilion\, Syracuse\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-uconn-huskies-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:UConn Huskies - Vermont Catamounts
@@ -3655,7 +2673,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-union-garnet-chargers-harvard-crimson@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Union Garnet Chargers - Harvard Crimson
@@ -3664,7 +2682,7 @@ LOCATION:Messa Rink at Achilles Center\, Schenectady\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-yale-bulldogs-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270212T230000Z
 DTEND:20270213T004500Z
 SUMMARY:Yale Bulldogs - Cornell Big Red
@@ -3673,7 +2691,7 @@ LOCATION:Ingalls Rink\, New Haven\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-bemidji-state-beavers-st-cloud-state-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T000000Z
 DTEND:20270213T014500Z
 SUMMARY:Bemidji State Beavers - St. Cloud State Huskies
@@ -3683,7 +2701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-minnesota-state-mavericks-minnesota-golden-gophers@spo
  rtcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T000000Z
 DTEND:20270213T014500Z
 SUMMARY:Minnesota State Mavericks - Minnesota Golden Gophers
@@ -3692,7 +2710,7 @@ LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-post-eagles-saint-anselm-hawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T004500Z
 DTEND:20270213T023000Z
 SUMMARY:Post Eagles - Saint Anselm Hawks
@@ -3701,7 +2719,7 @@ LOCATION:Sports Center of Connecticut\, Shelton\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-northeastern-huskies-boston-college-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T170500Z
 DTEND:20270213T185000Z
 SUMMARY:Northeastern Huskies - Boston College Eagles
@@ -3709,7 +2727,7 @@ DESCRIPTION:NCAA Division I Women Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-ohio-state-buckeyes-st-thomas-tommies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T180000Z
 DTEND:20270213T194500Z
 SUMMARY:Ohio State Buckeyes - St. Thomas Tommies
@@ -3719,7 +2737,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-sacred-heart-pioneers-saint-michael-s-purple-knights@s
  portcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T180000Z
 DTEND:20270213T194500Z
 SUMMARY:Sacred Heart Pioneers - Saint Michael's Purple Knights
@@ -3728,7 +2746,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-syracuse-orange-robert-morris-colonials@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T180000Z
 DTEND:20270213T194500Z
 SUMMARY:Syracuse Orange - Robert Morris Colonials
@@ -3738,7 +2756,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-lindenwood-lady-lions-penn-state-nittany-lions@sportca
  l
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T190000Z
 DTEND:20270213T204500Z
 SUMMARY:Lindenwood Lady Lions - Penn State Nittany Lions
@@ -3748,7 +2766,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-long-island-university-sharks-franklin-pierce-ravens@s
  portcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T190000Z
 DTEND:20270213T204500Z
 SUMMARY:Long Island University Sharks - Franklin Pierce Ravens
@@ -3758,7 +2776,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-new-hampshire-wildcats-boston-university-terriers@spor
  tcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T190000Z
 DTEND:20270213T204500Z
 SUMMARY:New Hampshire Wildcats - Boston University Terriers
@@ -3767,7 +2785,7 @@ LOCATION:Whittemore Center\, Durham\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-providence-friars-maine-black-bears@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T190000Z
 DTEND:20270213T204500Z
 SUMMARY:Providence Friars - Maine Black Bears
@@ -3776,7 +2794,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-rit-tigers-mercyhurst-lakers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T190000Z
 DTEND:20270213T204500Z
 SUMMARY:RIT Tigers - Mercyhurst Lakers
@@ -3785,7 +2803,7 @@ LOCATION:Gene Polisseni Center\, Rochester\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-brown-bears-cornell-big-red@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Brown Bears - Cornell Big Red
@@ -3794,7 +2812,7 @@ LOCATION:Meehan Auditorium\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-minnesota-duluth-bulldogs-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Minnesota Duluth Bulldogs - Wisconsin Badgers
@@ -3804,7 +2822,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-minnesota-golden-gophers-minnesota-state-mavericks@spo
  rtcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Minnesota Golden Gophers - Minnesota State Mavericks
@@ -3813,7 +2831,7 @@ LOCATION:Ridder Arena\, Minneapolis\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-post-eagles-saint-anselm-hawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Post Eagles - Saint Anselm Hawks
@@ -3822,7 +2840,7 @@ LOCATION:Sports Center of Connecticut\, Shelton\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-princeton-tigers-clarkson-golden-knights@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Princeton Tigers - Clarkson Golden Knights
@@ -3831,7 +2849,7 @@ LOCATION:Hobey Baker Memorial Rink\, Princeton\, NJ
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-quinnipiac-bobcats-st-lawrence-saints@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Quinnipiac Bobcats - St. Lawrence Saints
@@ -3840,7 +2858,7 @@ LOCATION:M&T Bank Arena\, Hamden\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-rensselaer-engineers-harvard-crimson@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Rensselaer Engineers - Harvard Crimson
@@ -3849,7 +2867,7 @@ LOCATION:Houston Field House\, Troy\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-union-garnet-chargers-dartmouth-big-green@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Union Garnet Chargers - Dartmouth Big Green
@@ -3858,7 +2876,7 @@ LOCATION:Messa Rink at Achilles Center\, Schenectady\, NY
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-yale-bulldogs-colgate-raiders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T200000Z
 DTEND:20270213T214500Z
 SUMMARY:Yale Bulldogs - Colgate Raiders
@@ -3867,7 +2885,7 @@ LOCATION:Ingalls Rink\, New Haven\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-assumption-greyhounds-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T203000Z
 DTEND:20270213T221500Z
 SUMMARY:Assumption Greyhounds - Stonehill Skyhawks
@@ -3876,7 +2894,7 @@ LOCATION:Fidelity Bank Worcester Ice Center\, Worcester\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270213-bemidji-state-beavers-st-cloud-state-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270213T210000Z
 DTEND:20270213T224500Z
 SUMMARY:Bemidji State Beavers - St. Cloud State Huskies
@@ -3885,7 +2903,7 @@ LOCATION:Sanford Center\, Bemidji\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270214-merrimack-warriors-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270214T000000Z
 DTEND:20270214T014500Z
 SUMMARY:Merrimack Warriors - Vermont Catamounts
@@ -3894,7 +2912,7 @@ LOCATION:Lawler Arena\, North Andover\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270218-vermont-catamounts-providence-friars@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270218T210000Z
 DTEND:20270218T224500Z
 SUMMARY:Vermont Catamounts - Providence Friars
@@ -3903,7 +2921,7 @@ LOCATION:Gutterson Fieldhouse\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270218-wisconsin-badgers-ohio-state-buckeyes@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270218T220000Z
 DTEND:20270218T234500Z
 SUMMARY:Wisconsin Badgers - Ohio State Buckeyes
@@ -3912,7 +2930,7 @@ LOCATION:LaBahn Arena\, Madison\, WI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-maine-black-bears-northeastern-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270218T230000Z
 DTEND:20270219T004500Z
 SUMMARY:Maine Black Bears - Northeastern Huskies
@@ -3921,7 +2939,7 @@ LOCATION:Harold Alfond Sports Arena\, Orono\, ME
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-merrimack-warriors-boston-university-terriers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270218T230000Z
 DTEND:20270219T004500Z
 SUMMARY:Merrimack Warriors - Boston University Terriers
@@ -3930,7 +2948,7 @@ LOCATION:Lawler Arena\, North Andover\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-new-hampshire-wildcats-holy-cross-crusaders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270218T230000Z
 DTEND:20270219T004500Z
 SUMMARY:New Hampshire Wildcats - Holy Cross Crusaders
@@ -3939,7 +2957,7 @@ LOCATION:Whittemore Center\, Durham\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-uconn-huskies-boston-college-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270218T230000Z
 DTEND:20270219T004500Z
 SUMMARY:UConn Huskies - Boston College Eagles
@@ -3948,7 +2966,7 @@ LOCATION:Toscano Family Ice Forum\, Storrs\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-post-eagles-sacred-heart-pioneers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270219T183000Z
 DTEND:20270219T201500Z
 SUMMARY:Post Eagles - Sacred Heart Pioneers
@@ -3957,7 +2975,7 @@ LOCATION:Sports Center of Connecticut\, Shelton\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-st-thomas-tommies-minnesota-duluth-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270219T200000Z
 DTEND:20270219T214500Z
 SUMMARY:St. Thomas Tommies - Minnesota Duluth Bulldogs
@@ -3967,7 +2985,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-minnesota-state-mavericks-bemidji-state-beavers@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270219T210000Z
 DTEND:20270219T224500Z
 SUMMARY:Minnesota State Mavericks - Bemidji State Beavers
@@ -3977,7 +2995,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270219-saint-anselm-hawks-long-island-university-sharks@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270219T210000Z
 DTEND:20270219T224500Z
 SUMMARY:Saint Anselm Hawks - Long Island University Sharks
@@ -3986,7 +3004,7 @@ LOCATION:Sullivan Arena (NH)\, Manchester\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-northeastern-huskies-uconn-huskies@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Northeastern Huskies - UConn Huskies · TBD
@@ -3995,7 +3013,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-boston-college-eagles-holy-cross-crusaders@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270219T230000Z
 DTEND:20270220T004500Z
 SUMMARY:Boston College Eagles - Holy Cross Crusaders
@@ -4004,7 +3022,7 @@ LOCATION:Conte Forum\, Chestnut Hill\, MA
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-franklin-pierce-ravens-stonehill-skyhawks@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T000000Z
 DTEND:20270220T014500Z
 SUMMARY:Franklin Pierce Ravens - Stonehill Skyhawks
@@ -4014,7 +3032,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-st-cloud-state-huskies-minnesota-golden-gophers@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T000000Z
 DTEND:20270220T014500Z
 SUMMARY:St. Cloud State Huskies - Minnesota Golden Gophers
@@ -4024,7 +3042,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-saint-michael-s-purple-knights-assumption-greyhounds@s
  portcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T003000Z
 DTEND:20270220T021500Z
 SUMMARY:Saint Michael's Purple Knights - Assumption Greyhounds
@@ -4033,7 +3051,7 @@ LOCATION:C. Douglas Cairns Recreation Arena\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-providence-friars-new-hampshire-wildcats@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T190000Z
 DTEND:20270220T204500Z
 SUMMARY:Providence Friars - New Hampshire Wildcats
@@ -4042,7 +3060,7 @@ LOCATION:Schneider Arena\, Providence\, RI
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-sacred-heart-pioneers-post-eagles@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T190000Z
 DTEND:20270220T204500Z
 SUMMARY:Sacred Heart Pioneers - Post Eagles
@@ -4051,7 +3069,7 @@ LOCATION:Total Mortgage Arena\, Bridgeport\, CT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-stonehill-skyhawks-franklin-pierce-ravens@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T190000Z
 DTEND:20270220T204500Z
 SUMMARY:Stonehill Skyhawks - Franklin Pierce Ravens
@@ -4061,7 +3079,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-minnesota-golden-gophers-st-cloud-state-huskies@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T200000Z
 DTEND:20270220T214500Z
 SUMMARY:Minnesota Golden Gophers - St. Cloud State Huskies
@@ -4071,7 +3089,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-minnesota-state-mavericks-bemidji-state-beavers@sportc
  al
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T200000Z
 DTEND:20270220T214500Z
 SUMMARY:Minnesota State Mavericks - Bemidji State Beavers
@@ -4080,7 +3098,7 @@ LOCATION:Mayo Clinic Health System Event Center\, Mankato\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-ohio-state-buckeyes-wisconsin-badgers@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T200000Z
 DTEND:20270220T214500Z
 SUMMARY:Ohio State Buckeyes - Wisconsin Badgers
@@ -4090,7 +3108,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-saint-anselm-hawks-long-island-university-sharks@sport
  cal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T200000Z
 DTEND:20270220T214500Z
 SUMMARY:Saint Anselm Hawks - Long Island University Sharks
@@ -4099,7 +3117,7 @@ LOCATION:Sullivan Arena (NH)\, Manchester\, NH
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-st-thomas-tommies-minnesota-duluth-bulldogs@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T200000Z
 DTEND:20270220T214500Z
 SUMMARY:St. Thomas Tommies - Minnesota Duluth Bulldogs
@@ -4108,7 +3126,7 @@ LOCATION:Lee & Penny Anderson Arena\, Mendota Heights\, MN
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-boston-university-terriers-vermont-catamounts@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T210000Z
 DTEND:20270220T224500Z
 SUMMARY:Boston University Terriers - Vermont Catamounts
@@ -4118,7 +3136,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-saint-michael-s-purple-knights-assumption-greyhounds@s
  portcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T213000Z
 DTEND:20270220T231500Z
 SUMMARY:Saint Michael's Purple Knights - Assumption Greyhounds
@@ -4127,7 +3145,7 @@ LOCATION:C. Douglas Cairns Recreation Arena\, Burlington\, VT
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaaihw-20270220-maine-black-bears-merrimack-warriors@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20270220T220000Z
 DTEND:20270220T234500Z
 SUMMARY:Maine Black Bears - Merrimack Warriors

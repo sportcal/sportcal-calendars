@@ -5,40 +5,40 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Bolívar · División Profesional
 BEGIN:VEVENT
-UID:boliviadp-20261203-oriente-petrolero-bolivar-dia@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:BOLÍVAR | División Profesional | J3 | ✈️ | Oriente Petrolero 
- 🇧🇴
-DESCRIPTION:Inici: 01:30 (Europe/Madrid) · División Profesional\nEstadi: 
- Estadio Ramón Tahuichi\, Santa Cruz
-END:VEVENT
-BEGIN:VEVENT
-UID:boliviadp-20261203-oriente-petrolero-bolivar@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261203T003000Z
-DTEND:20261203T021500Z
-SUMMARY:Oriente Petrolero - Bolívar
-DESCRIPTION:División Profesional
-LOCATION:Estadio Ramón Tahuichi\, Santa Cruz
-END:VEVENT
-BEGIN:VEVENT
 UID:boliviadp-20261206-bolivar-aurora-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:BOLÍVAR | División Profesional | J4 | 🏟️ | Aurora 🇧🇴
+SUMMARY:BOLÍVAR | División Profesional | J3 | 🏟️ | Aurora 🇧🇴
 DESCRIPTION:Inici: 21:00 (Europe/Madrid) · División Profesional\nEstadi: 
  Estadio Hernando Siles\, La Paz
 END:VEVENT
 BEGIN:VEVENT
 UID:boliviadp-20261206-bolivar-aurora@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261204T093256Z
 DTSTART:20261206T200000Z
 DTEND:20261206T214500Z
 SUMMARY:Bolívar - Aurora
 DESCRIPTION:División Profesional
 LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:boliviadp-20261213-san-antonio-bulo-bulo-bolivar-dia@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:BOLÍVAR | División Profesional | J4 | ✈️ | San Antonio Bulo B
+ ulo 🇧🇴
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · División Profesional\nEstadi: 
+ Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:boliviadp-20261213-san-antonio-bulo-bulo-bolivar@sportcal
+DTSTAMP:20261204T093256Z
+DTSTART:20261213T200000Z
+DTEND:20261213T214500Z
+SUMMARY:San Antonio Bulo Bulo - Bolívar
+DESCRIPTION:División Profesional
+LOCATION:Estadio Félix Capriles\, Cochabamba
 END:VEVENT
 END:VCALENDAR
