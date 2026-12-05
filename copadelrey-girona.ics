@@ -7,21 +7,21 @@ X-WR-CALNAME:Girona · Copa del Rey
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:copadelrey-20261201-huesca-girona-dia@sportcal
-DTSTAMP:20261129T081838Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GIRONA | Copa del Rey | ✈️ | Huesca 🇪🇸
-DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio E
- l Alcoraz\, Huesca
+UID:copadelrey-20261216-girona-alaves-dia@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:GIRONA | Copa del Rey | Round of 32 | 🏟️ | Alavés 🇪🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadi Mo
+ ntilivi\, Girona
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20261201-huesca-girona@sportcal
-DTSTAMP:20261129T081838Z
-DTSTART:20261201T183000Z
-DTEND:20261201T201500Z
-SUMMARY:Huesca - Girona
+UID:copadelrey-20261216-girona-alaves@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART:20261216T180000Z
+DTEND:20261216T194500Z
+SUMMARY:Girona - Alavés
 DESCRIPTION:Copa del Rey
-LOCATION:Estadio El Alcoraz\, Huesca
+LOCATION:Estadi Montilivi\, Girona
 END:VEVENT
 END:VCALENDAR

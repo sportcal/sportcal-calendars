@@ -7,21 +7,41 @@ X-WR-CALNAME:Purdue Boilermakers · NCAA WVB
 BEGIN:VEVENT
 UID:ncaavbw-20261205-purdue-boilermakers-american-university-eagles-dia@spo
  rtcal
-DTSTAMP:20261204T144833Z
+DTSTAMP:20261205T085506Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:PURDUE BOILERMAKERS | NCAA WVB | J1 | 🏟️ | American University
+SUMMARY:PURDUE BOILERMAKERS | NCAA WVB | J7 | 🏟️ | American University
   Eagles 🇺🇸
-DESCRIPTION:Inici: 01:00 (Europe/Madrid) · NCAA Division I Women Volleybal
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · NCAA Division I Women Volleybal
  l\nEstadi: Holloway Gymnasium\, West Lafayette\, Indiana
 END:VEVENT
 BEGIN:VEVENT
 UID:ncaavbw-20261205-purdue-boilermakers-american-university-eagles@sportca
  l
-DTSTAMP:20261204T144833Z
-DTSTART:20261205T000000Z
-DTEND:20261205T014500Z
+DTSTAMP:20261205T085506Z
+DTSTART:20261205T003000Z
+DTEND:20261205T021500Z
 SUMMARY:Purdue Boilermakers - American University Eagles
+DESCRIPTION:NCAA Division I Women Volleyball
+LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaavbw-20261206-purdue-boilermakers-eastern-kentucky-colonels-dia@spor
+ tcal
+DTSTAMP:20261205T085506Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PURDUE BOILERMAKERS | NCAA WVB | J6 | 🏟️ | Eastern Kentucky Co
+ lonels 🇺🇸
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · NCAA Division I Women Volleybal
+ l\nEstadi: Holloway Gymnasium\, West Lafayette\, Indiana
+END:VEVENT
+BEGIN:VEVENT
+UID:ncaavbw-20261206-purdue-boilermakers-eastern-kentucky-colonels@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART:20261205T230000Z
+DTEND:20261206T004500Z
+SUMMARY:Purdue Boilermakers - Eastern Kentucky Colonels
 DESCRIPTION:NCAA Division I Women Volleyball
 LOCATION:Holloway Gymnasium\, West Lafayette\, Indiana
 END:VEVENT

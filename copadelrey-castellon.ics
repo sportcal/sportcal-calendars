@@ -7,22 +7,22 @@ X-WR-CALNAME:Castellón · Copa del Rey
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:copadelrey-20261202-cultural-leonesa-castellon-dia@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:CASTELLÓN | Copa del Rey | Second round - Group 1 | ✈️ | Cultu
- ral Leonesa 🇪🇸
-DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio R
- eino de León\, León
+UID:copadelrey-20261216-castellon-albacete-dia@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:CASTELLÓN | Copa del Rey | Round of 32 | 🏟️ | Albacete 🇪
+ 🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio S
+ kyFi Castalia\, Castellón de la Plana
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20261202-cultural-leonesa-castellon@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART:20261202T190000Z
-DTEND:20261202T204500Z
-SUMMARY:Cultural Leonesa - Castellón
+UID:copadelrey-20261216-castellon-albacete@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART:20261216T180000Z
+DTEND:20261216T194500Z
+SUMMARY:Castellón - Albacete
 DESCRIPTION:Copa del Rey
-LOCATION:Estadio Reino de León\, León
+LOCATION:Estadio SkyFi Castalia\, Castellón de la Plana
 END:VEVENT
 END:VCALENDAR

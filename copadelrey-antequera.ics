@@ -7,20 +7,21 @@ X-WR-CALNAME:Antequera · Copa del Rey
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:copadelrey-20261201-antequera-levante-dia@sportcal
-DTSTAMP:20261129T081838Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ANTEQUERA | Copa del Rey | 🏟️ | Levante 🇪🇸
-DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Maulí
+UID:copadelrey-20261215-antequera-villarreal-dia@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:ANTEQUERA | Copa del Rey | Round of 32 | 🏟️ | Villarreal 🇪
+ 🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Maulí
  \, Antequera
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20261201-antequera-levante@sportcal
-DTSTAMP:20261129T081838Z
-DTSTART:20261201T180000Z
-DTEND:20261201T194500Z
-SUMMARY:Antequera - Levante
+UID:copadelrey-20261215-antequera-villarreal@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART:20261215T200000Z
+DTEND:20261215T214500Z
+SUMMARY:Antequera - Villarreal
 DESCRIPTION:Copa del Rey
 LOCATION:El Maulí\, Antequera
 END:VEVENT
