@@ -5,25 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Charlton Athletic · Championship
 BEGIN:VEVENT
-UID:championship-20261205-charlton-athletic-birmingham-city-dia@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:CHARLTON ATHLETIC | Championship | J19 | 🏟️ | Birmingham City 
- 🇬🇧
-DESCRIPTION:Inici: 16:00 (Europe/Madrid) · EFL Championship
-END:VEVENT
-BEGIN:VEVENT
-UID:championship-20261205-charlton-athletic-birmingham-city@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART:20261205T150000Z
-DTEND:20261205T164500Z
-SUMMARY:Charlton Athletic - Birmingham City
-DESCRIPTION:EFL Championship
-END:VEVENT
-BEGIN:VEVENT
 UID:championship-20261208-wrexham-afc-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:CHARLTON ATHLETIC | Championship | J20 | ✈️ | Wrexham AFC 🇬
@@ -32,7 +15,7 @@ DESCRIPTION:Inici: 20:45 (Europe/Madrid) · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261208-wrexham-afc-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART:20261208T194500Z
 DTEND:20261208T213000Z
 SUMMARY:Wrexham AFC - Charlton Athletic
@@ -40,7 +23,7 @@ DESCRIPTION:EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-charlton-athletic-swansea-city-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:CHARLTON ATHLETIC | Championship | J21 | 🏟️ | Swansea City 
@@ -49,7 +32,7 @@ DESCRIPTION:Inici: 16:00 (Europe/Madrid) · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-charlton-athletic-swansea-city@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Charlton Athletic - Swansea City
@@ -57,7 +40,7 @@ DESCRIPTION:EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-millwall-fc-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:CHARLTON ATHLETIC | Championship | J22 | ✈️ | Millwall FC 🇬
@@ -66,7 +49,7 @@ DESCRIPTION:Inici: 13:30 (Europe/Madrid) · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-millwall-fc-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART:20261219T123000Z
 DTEND:20261219T141500Z
 SUMMARY:Millwall FC - Charlton Athletic
@@ -74,7 +57,7 @@ DESCRIPTION:EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-charlton-athletic-southampton-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:CHARLTON ATHLETIC | Championship | J23 | 🏟️ | Southampton 🇬
@@ -83,7 +66,7 @@ DESCRIPTION:Inici: 16:00 (Europe/Madrid) · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-charlton-athletic-southampton@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Charlton Athletic - Southampton
@@ -91,7 +74,7 @@ DESCRIPTION:EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-norwich-city-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:CHARLTON ATHLETIC | Championship | J24 | ✈️ | Norwich City 🇬
@@ -100,7 +83,7 @@ DESCRIPTION:Inici: 20:45 (Europe/Madrid) · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-norwich-city-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART:20261229T194500Z
 DTEND:20261229T213000Z
 SUMMARY:Norwich City - Charlton Athletic
@@ -108,7 +91,7 @@ DESCRIPTION:EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-swansea-city-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:CHARLTON ATHLETIC | Championship | J25 | ✈️ | Swansea City 🇬
@@ -117,7 +100,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-swansea-city-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Swansea City - Charlton Athletic · TBD
@@ -126,7 +109,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-charlton-athletic-watford-fc-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CHARLTON ATHLETIC | Championship | J26 | 🏟️ | Watford FC 🇬
@@ -135,7 +118,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-charlton-athletic-watford-fc@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Charlton Athletic - Watford FC · TBD
@@ -144,7 +127,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-charlton-athletic-middlesbrough-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:CHARLTON ATHLETIC | Championship | J27 | 🏟️ | Middlesbrough 
@@ -153,7 +136,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-charlton-athletic-middlesbrough@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Charlton Athletic - Middlesbrough · TBD
@@ -163,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-bolton-wanderers-fc-charlton-athletic-dia@sportca
  l
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:CHARLTON ATHLETIC | Championship | J28 | ✈️ | Bolton Wanderers 
@@ -172,7 +155,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-bolton-wanderers-fc-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Bolton Wanderers FC - Charlton Athletic · TBD
@@ -181,7 +164,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-sheffield-united-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:CHARLTON ATHLETIC | Championship | J29 | ✈️ | Sheffield United 
@@ -190,7 +173,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-sheffield-united-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Sheffield United - Charlton Athletic · TBD
@@ -200,7 +183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-charlton-athletic-wolverhampton-wanderers-dia@spo
  rtcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CHARLTON ATHLETIC | Championship | J30 | 🏟️ | Wolverhampton Wa
@@ -210,7 +193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-charlton-athletic-wolverhampton-wanderers@sportca
  l
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Charlton Athletic - Wolverhampton Wanderers · TBD
@@ -219,7 +202,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-portsmouth-fc-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:CHARLTON ATHLETIC | Championship | J31 | ✈️ | Portsmouth FC 
@@ -228,7 +211,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-portsmouth-fc-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Portsmouth FC - Charlton Athletic · TBD
@@ -237,7 +220,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270216-charlton-athletic-burnley-fc-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:CHARLTON ATHLETIC | Championship | J32 | 🏟️ | Burnley FC 🇬
@@ -246,7 +229,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270216-charlton-athletic-burnley-fc@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Charlton Athletic - Burnley FC · TBD
@@ -255,7 +238,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-charlton-athletic-cardiff-city-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CHARLTON ATHLETIC | Championship | J33 | 🏟️ | Cardiff City 
@@ -264,7 +247,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-charlton-athletic-cardiff-city@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Charlton Athletic - Cardiff City · TBD
@@ -273,7 +256,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-bristol-city-fc-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CHARLTON ATHLETIC | Championship | J34 | ✈️ | Bristol City FC 
@@ -282,7 +265,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-bristol-city-fc-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Bristol City FC - Charlton Athletic · TBD
@@ -291,7 +274,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270302-charlton-athletic-west-ham-united-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:CHARLTON ATHLETIC | Championship | J35 | 🏟️ | West Ham United 
@@ -300,7 +283,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270302-charlton-athletic-west-ham-united@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Charlton Athletic - West Ham United · TBD
@@ -309,7 +292,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-derby-county-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CHARLTON ATHLETIC | Championship | J36 | ✈️ | Derby County 🇬
@@ -318,7 +301,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-derby-county-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Derby County - Charlton Athletic · TBD
@@ -327,7 +310,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-charlton-athletic-blackburn-rovers-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:CHARLTON ATHLETIC | Championship | J37 | 🏟️ | Blackburn Rovers
@@ -336,7 +319,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-charlton-athletic-blackburn-rovers@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Charlton Athletic - Blackburn Rovers · TBD
@@ -345,7 +328,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270317-birmingham-city-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:CHARLTON ATHLETIC | Championship | J38 | ✈️ | Birmingham City 
@@ -354,7 +337,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270317-birmingham-city-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Birmingham City - Charlton Athletic · TBD
@@ -363,7 +346,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-southampton-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:CHARLTON ATHLETIC | Championship | J39 | ✈️ | Southampton 🇬
@@ -372,7 +355,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-southampton-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Southampton - Charlton Athletic · TBD
@@ -381,7 +364,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-charlton-athletic-millwall-fc-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:CHARLTON ATHLETIC | Championship | J40 | 🏟️ | Millwall FC 🇬
@@ -390,7 +373,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-charlton-athletic-millwall-fc@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Charlton Athletic - Millwall FC · TBD
@@ -400,7 +383,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270406-queens-park-rangers-charlton-athletic-dia@sportca
  l
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:CHARLTON ATHLETIC | Championship | J41 | ✈️ | Queens Park Range
@@ -409,7 +392,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270406-queens-park-rangers-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Queens Park Rangers - Charlton Athletic · TBD
@@ -418,7 +401,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-charlton-athletic-stoke-city-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:CHARLTON ATHLETIC | Championship | J42 | 🏟️ | Stoke City 🇬
@@ -427,7 +410,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-charlton-athletic-stoke-city@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Charlton Athletic - Stoke City · TBD
@@ -437,7 +420,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-preston-north-end-fc-charlton-athletic-dia@sportc
  al
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:CHARLTON ATHLETIC | Championship | J43 | ✈️ | Preston North End
@@ -446,7 +429,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-preston-north-end-fc-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Preston North End FC - Charlton Athletic · TBD
@@ -456,7 +439,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270420-charlton-athletic-west-bromwich-albion-dia@sportc
  al
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:CHARLTON ATHLETIC | Championship | J44 | 🏟️ | West Bromwich Al
@@ -465,7 +448,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270420-charlton-athletic-west-bromwich-albion@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Charlton Athletic - West Bromwich Albion · TBD
@@ -474,7 +457,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-charlton-athletic-wrexham-afc-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:CHARLTON ATHLETIC | Championship | J45 | 🏟️ | Wrexham AFC 🇬
@@ -483,7 +466,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-charlton-athletic-wrexham-afc@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Charlton Athletic - Wrexham AFC · TBD
@@ -492,7 +475,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-lincoln-city-fc-charlton-athletic-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:CHARLTON ATHLETIC | Championship | J46 | ✈️ | Lincoln City FC 
@@ -501,7 +484,7 @@ DESCRIPTION:Hora pendent de confirmació · EFL Championship
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-lincoln-city-fc-charlton-athletic@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261206T143948Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Lincoln City FC - Charlton Athletic · TBD
