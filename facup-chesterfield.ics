@@ -7,22 +7,21 @@ X-WR-CALNAME:Chesterfield · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20261205-chesterfield-cheltenham-town-dia@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:CHESTERFIELD | FA Cup | Second round | 🏟️ | Cheltenham Town 
- 🇬🇧
-DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: SMH Group Stadi
- um\, Chesterfield
+UID:facup-20270109-leyton-orient-chesterfield-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:CHESTERFIELD | FA Cup | Third round | ✈️ | Leyton Orient 🇬
+ 🇧
+DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20261205-chesterfield-cheltenham-town@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART:20261205T150000Z
-DTEND:20261205T164500Z
-SUMMARY:Chesterfield - Cheltenham Town
-DESCRIPTION:FA Cup
-LOCATION:SMH Group Stadium\, Chesterfield
+UID:facup-20270109-leyton-orient-chesterfield@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leyton Orient - Chesterfield · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
 END:VEVENT
 END:VCALENDAR

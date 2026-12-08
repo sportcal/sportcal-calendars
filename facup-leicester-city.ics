@@ -7,22 +7,21 @@ X-WR-CALNAME:Leicester City · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20261205-dover-athletic-leicester-city-dia@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:LEICESTER CITY | FA Cup | Second round | ✈️ | Dover Athletic 
+UID:facup-20270109-leicester-city-wigan-athletic-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LEICESTER CITY | FA Cup | Third round | 🏟️ | Wigan Athletic 
  🇬🇧
-DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FA Cup\nEstadi: Crabble Athleti
- c Ground\, Dover
+DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20261205-dover-athletic-leicester-city@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART:20261205T171500Z
-DTEND:20261205T190000Z
-SUMMARY:Dover Athletic - Leicester City
-DESCRIPTION:FA Cup
-LOCATION:Crabble Athletic Ground\, Dover
+UID:facup-20270109-leicester-city-wigan-athletic@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leicester City - Wigan Athletic · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
 END:VEVENT
 END:VCALENDAR

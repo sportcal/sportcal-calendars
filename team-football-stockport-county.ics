@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stockport County · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:STOCKPORT COUNTY | FA Cup | Second round | ✈️ | Reading 🇬
+ 🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: Madejski Stadiu
+ m\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading - Stockport County
+DESCRIPTION:FA Cup
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-stockport-county-port-vale-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:STOCKPORT COUNTY | EFL Trophy | Round of 32 - Northern section | 
+ 🏟️ | Port Vale 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Edgeley Par
+ k\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-stockport-county-port-vale@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Stockport County - Port Vale
+DESCRIPTION:EFL Trophy
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+END:VCALENDAR

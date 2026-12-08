@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Newcastle United U21 · EFL Trophy
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20261208-huddersfield-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:NEWCASTLE UNITED U21 | EFL Trophy | Round of 32 - Northern section 
+ | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Kirklees St
+ adium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-huddersfield-town-newcastle-united-u21@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Huddersfield Town - Newcastle United U21
+DESCRIPTION:EFL Trophy
+LOCATION:Kirklees Stadium\, Huddersfield
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wigan Athletic · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup
+BEGIN:VEVENT
+UID:efltrophy-20261208-wigan-athletic-doncaster-rovers-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:WIGAN ATHLETIC | EFL Trophy | Round of 32 - Northern section | 🏟
+ ️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: The Brick C
+ ommunity Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-wigan-athletic-doncaster-rovers@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Wigan Athletic - Doncaster Rovers
+DESCRIPTION:EFL Trophy
+LOCATION:The Brick Community Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WIGAN ATHLETIC | FA Cup | Third round | ✈️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leicester City - Wigan Athletic · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
+END:VEVENT
+END:VCALENDAR

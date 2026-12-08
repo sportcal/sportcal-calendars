@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gillingham · EFL Trophy
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20261208-stevenage-gillingham-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:GILLINGHAM | EFL Trophy | Round of 32 - Southern section | ✈️ |
+  Stevenage 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Broadhall W
+ ay\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-stevenage-gillingham@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Stevenage - Gillingham
+DESCRIPTION:EFL Trophy
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+END:VCALENDAR

@@ -7,22 +7,21 @@ X-WR-CALNAME:Crewe Alexandra · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20261206-crewe-alexandra-plymouth-argyle-dia@sportcal
-DTSTAMP:20261206T164010Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:CREWE ALEXANDRA | FA Cup | Second round | 🏟️ | Plymouth Argyle
-  🇬🇧
-DESCRIPTION:Inici: 16:15 (Europe/Madrid) · FA Cup\nEstadi: Gresty Road\, C
- rewe
+UID:facup-20270109-crewe-alexandra-notts-county-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:CREWE ALEXANDRA | FA Cup | Third round | 🏟️ | Notts County 
+ 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20261206-crewe-alexandra-plymouth-argyle@sportcal
-DTSTAMP:20261206T164010Z
-DTSTART:20261206T151500Z
-DTEND:20261206T170000Z
-SUMMARY:Crewe Alexandra - Plymouth Argyle
-DESCRIPTION:FA Cup
-LOCATION:Gresty Road\, Crewe
+UID:facup-20270109-crewe-alexandra-notts-county@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Crewe Alexandra - Notts County · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
 END:VEVENT
 END:VCALENDAR

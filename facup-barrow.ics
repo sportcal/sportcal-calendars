@@ -7,22 +7,20 @@ X-WR-CALNAME:Barrow · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20261205-barrow-kidderminster-harriers-dia@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:BARROW | FA Cup | Second round | 🏟️ | Kidderminster Harriers 
- 🇬🇧
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FA Cup\nEstadi: Holker Street\,
-  Barrow-in-Furness
+UID:facup-20270109-coventry-city-barrow-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BARROW | FA Cup | Third round | ✈️ | Coventry City 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20261205-barrow-kidderminster-harriers@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART:20261205T200000Z
-DTEND:20261205T214500Z
-SUMMARY:Barrow - Kidderminster Harriers
-DESCRIPTION:FA Cup
-LOCATION:Holker Street\, Barrow-in-Furness
+UID:facup-20270109-coventry-city-barrow@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Coventry City - Barrow · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
 END:VEVENT
 END:VCALENDAR

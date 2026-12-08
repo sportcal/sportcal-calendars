@@ -7,22 +7,21 @@ X-WR-CALNAME:Wigan Athletic · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20261205-wigan-athletic-barnsley-dia@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:WIGAN ATHLETIC | FA Cup | Second round | 🏟️ | Barnsley 🇬
- 🇧
-DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: Brick Community
-  Stadium\, Wigan
+UID:facup-20270109-leicester-city-wigan-athletic-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WIGAN ATHLETIC | FA Cup | Third round | ✈️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20261205-wigan-athletic-barnsley@sportcal
-DTSTAMP:20261205T085506Z
-DTSTART:20261205T150000Z
-DTEND:20261205T164500Z
-SUMMARY:Wigan Athletic - Barnsley
-DESCRIPTION:FA Cup
-LOCATION:Brick Community Stadium\, Wigan
+UID:facup-20270109-leicester-city-wigan-athletic@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leicester City - Wigan Athletic · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
 END:VEVENT
 END:VCALENDAR

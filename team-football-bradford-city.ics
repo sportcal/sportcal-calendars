@@ -4,30 +4,30 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Bradford City · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
 BEGIN:VEVENT
-UID:facup-20261204-wimborne-town-bradford-city-dia@sportcal
-DTSTAMP:20261204T144833Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:BRADFORD CITY | FA Cup | Second round | ✈️ | Wimborne Town 🇬
- 🇧
-DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FA Cup\nEstadi: The Wyatt Homes
-  Stadium\, Wimborne Minster
+UID:efltrophy-20261208-bradford-city-nottingham-forest-u21-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:BRADFORD CITY | EFL Trophy | Round of 32 - Northern section | 🏟
+ ️ | Nottingham Forest U21 🇬🇧
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · EFL Trophy\nEstadi: Valley Para
+ de\, Bradford
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20261204-wimborne-town-bradford-city@sportcal
-DTSTAMP:20261204T144833Z
-DTSTART:20261204T193000Z
-DTEND:20261204T211500Z
-SUMMARY:Wimborne Town - Bradford City
-DESCRIPTION:FA Cup
-LOCATION:The Wyatt Homes Stadium\, Wimborne Minster
+UID:efltrophy-20261208-bradford-city-nottingham-forest-u21@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART:20261208T193000Z
+DTEND:20261208T211500Z
+SUMMARY:Bradford City - Nottingham Forest U21
+DESCRIPTION:EFL Trophy
+LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261215-manchester-city-bradford-city-dia@sportcal
-DTSTAMP:20261207T120216Z
+DTSTAMP:20261208T074703Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:BRADFORD CITY | League Cup | Quarter-finals | ✈️ | Manchester C
@@ -37,11 +37,28 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Etihad Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261215-manchester-city-bradford-city@sportcal
-DTSTAMP:20261207T120216Z
+DTSTAMP:20261208T074703Z
 DTSTART:20261215T200000Z
 DTEND:20261215T214500Z
 SUMMARY:Manchester City - Bradford City
 DESCRIPTION:League Cup
 LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRADFORD CITY | FA Cup | Third round | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bradford City - Arsenal · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
 END:VEVENT
 END:VCALENDAR

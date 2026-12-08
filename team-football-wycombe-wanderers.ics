@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wycombe Wanderers · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:WYCOMBE WANDERERS | FA Cup | Second round | 🏟️ | Milton Keynes
+  Dons 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · FA Cup\nEstadi: Adams Park\, Hi
+ gh Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons@sportcal
+DTSTAMP:20261204T144833Z
+DTSTART:20261204T194500Z
+DTEND:20261204T213000Z
+SUMMARY:Wycombe Wanderers - Milton Keynes Dons
+DESCRIPTION:FA Cup
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-wycombe-wanderers-arsenal-u21-dia@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:WYCOMBE WANDERERS | EFL Trophy | Round of 32 - Southern section | 
+ 🏟️ | Arsenal U21 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Adams Park\
+ , High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-wycombe-wanderers-arsenal-u21@sportcal
+DTSTAMP:20261208T074703Z
+DTSTART:20261222T190000Z
+DTEND:20261222T204500Z
+SUMMARY:Wycombe Wanderers - Arsenal U21
+DESCRIPTION:EFL Trophy
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+END:VCALENDAR
