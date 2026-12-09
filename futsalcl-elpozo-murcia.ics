@@ -7,22 +7,37 @@ X-WR-CALNAME:ElPozo Murcia · Futsal CL
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:futsalcl-20261204-anderlecht-elpozo-murcia-dia@sportcal
-DTSTAMP:20261204T144833Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:ELPOZO MURCIA | Futsal CL | R16 2nd leg | ✈️ | Anderlecht 🇧
- 🇪
-DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Futsal Champions League\nE
- stadi: Belleheide\, Roosdaal
+UID:futsalcl-20270208-elpozo-murcia-kairat-dia@sportcal
+DTSTAMP:20261209T074658Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ELPOZO MURCIA | Futsal CL | QF 1st leg | 🏟️ | Kairat 🇰🇿
+DESCRIPTION:Hora pendent de confirmació · UEFA Futsal Champions League
 END:VEVENT
 BEGIN:VEVENT
-UID:futsalcl-20261204-anderlecht-elpozo-murcia@sportcal
-DTSTAMP:20261204T144833Z
-DTSTART:20261204T193000Z
-DTEND:20261204T211500Z
-SUMMARY:Anderlecht - ElPozo Murcia
-DESCRIPTION:UEFA Futsal Champions League
-LOCATION:Belleheide\, Roosdaal
+UID:futsalcl-20270208-elpozo-murcia-kairat@sportcal
+DTSTAMP:20261209T074658Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ElPozo Murcia - Kairat · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · UEFA Futsal Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:futsalcl-20270219-kairat-elpozo-murcia-dia@sportcal
+DTSTAMP:20261209T074658Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:ELPOZO MURCIA | Futsal CL | QF 2nd leg | ✈️ | Kairat 🇰🇿
+DESCRIPTION:Hora pendent de confirmació · UEFA Futsal Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:futsalcl-20270219-kairat-elpozo-murcia@sportcal
+DTSTAMP:20261209T074658Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Kairat - ElPozo Murcia · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · UEFA Futsal Champions League
 END:VEVENT
 END:VCALENDAR
