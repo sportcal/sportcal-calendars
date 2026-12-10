@@ -7,21 +7,21 @@ X-WR-CALNAME:Cosne UCS · Coupe de France
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:coupedefrance-20261128-cosne-ucs-cs-sedan-ardennes-dia@sportcal
-DTSTAMP:20261127T081651Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:COSNE UCS | Coupe de France | 🏟️ | CS Sedan Ardennes 🇫🇷
-DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
- Raphaël Giraux\, Cosne-Cours-sur-Loire
+UID:coupedefrance-20261219-cosne-ucs-auxerre-dia@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:COSNE UCS | Coupe de France | Group A | 🏟️ | Auxerre 🇫🇷
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Coupe de France\nEstadi: Cosne-
+ Cours-sur-Loire
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-20261128-cosne-ucs-cs-sedan-ardennes@sportcal
-DTSTAMP:20261127T081651Z
-DTSTART:20261128T160000Z
-DTEND:20261128T174500Z
-SUMMARY:Cosne UCS - CS Sedan Ardennes
+UID:coupedefrance-20261219-cosne-ucs-auxerre@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART:20261219T170000Z
+DTEND:20261219T184500Z
+SUMMARY:Cosne UCS - Auxerre
 DESCRIPTION:Coupe de France
-LOCATION:Stade Raphaël Giraux\, Cosne-Cours-sur-Loire
+LOCATION:Cosne-Cours-sur-Loire
 END:VEVENT
 END:VCALENDAR

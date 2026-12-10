@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Montpellier · Coupe de France
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261219-montpellier-la-tamponnaise-dia@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:MONTPELLIER | Coupe de France | Group A | 🏟️ | La Tamponnaise 
+ 🇫🇷
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261219-montpellier-la-tamponnaise@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART:20261219T143000Z
+DTEND:20261219T161500Z
+SUMMARY:Montpellier - La Tamponnaise
+DESCRIPTION:Coupe de France
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+END:VCALENDAR

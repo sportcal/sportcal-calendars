@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clermont · Coupe de France
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261218-clermont-red-star-dia@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CLERMONT | Coupe de France | Group B | 🏟️ | Red Star 🇫🇷
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Gabriel-Montpied\, Clermont-Ferrand
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261218-clermont-red-star@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART:20261218T194500Z
+DTEND:20261218T213000Z
+SUMMARY:Clermont - Red Star
+DESCRIPTION:Coupe de France
+LOCATION:Stade Gabriel-Montpied\, Clermont-Ferrand
+END:VEVENT
+END:VCALENDAR

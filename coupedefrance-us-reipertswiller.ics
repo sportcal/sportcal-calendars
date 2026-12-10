@@ -7,22 +7,20 @@ X-WR-CALNAME:US Reipertswiller · Coupe de France
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:coupedefrance-20261128-us-reipertswiller-as-sundhoffen-dia@sportcal
-DTSTAMP:20261127T081651Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:US REIPERTSWILLER | Coupe de France | 🏟️ | AS Sundhoffen 🇫
- 🇷
-DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
- Éric Riffel\, Reipertswiller
+UID:coupedefrance-20261220-us-reipertswiller-rc-lens-dia@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:US REIPERTSWILLER | Coupe de France | Group C | 🏟️ | RC Lens 
+ 🇫🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Coupe de France
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-20261128-us-reipertswiller-as-sundhoffen@sportcal
-DTSTAMP:20261127T081651Z
-DTSTART:20261128T160000Z
-DTEND:20261128T174500Z
-SUMMARY:US Reipertswiller - AS Sundhoffen
+UID:coupedefrance-20261220-us-reipertswiller-rc-lens@sportcal
+DTSTAMP:20261210T074716Z
+DTSTART:20261220T200000Z
+DTEND:20261220T214500Z
+SUMMARY:US Reipertswiller - RC Lens
 DESCRIPTION:Coupe de France
-LOCATION:Stade Éric Riffel\, Reipertswiller
 END:VEVENT
 END:VCALENDAR
