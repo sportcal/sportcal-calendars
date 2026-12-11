@@ -4,20 +4,25 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Keçiörengücü · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:turkishcup-20261202-keciorengucu-mardin-bb-tc-dia@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:KEÇIÖRENGÜCÜ | Turkish Cup | 🏟️ | Mardin BB [TC] 🇹🇷
-DESCRIPTION:Inici: 11:30 (Europe/Madrid) · Turkish Cup
+UID:turkishcup-20261224-keciorengucu-kocaelispor-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:KEÇIÖRENGÜCÜ | Turkish Cup | Fifth round | 🏟️ | Kocaelispo
+ r 🇹🇷
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Turkish Cup\nEstadi: Aktepe\, A
+ nkara
 END:VEVENT
 BEGIN:VEVENT
-UID:turkishcup-20261202-keciorengucu-mardin-bb-tc@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART:20261202T103000Z
-DTEND:20261202T121500Z
-SUMMARY:Keçiörengücü - Mardin BB [TC]
+UID:turkishcup-20261224-keciorengucu-kocaelispor@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261224T120000Z
+DTEND:20261224T134500Z
+SUMMARY:Keçiörengücü - Kocaelispor
 DESCRIPTION:Turkish Cup
+LOCATION:Aktepe\, Ankara
 END:VEVENT
 END:VCALENDAR

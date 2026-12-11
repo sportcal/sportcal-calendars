@@ -4,21 +4,25 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Antalyaspor · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:turkishcup-20261202-antalyaspor-bursa-y-ld-r-mspor-tc-dia@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:ANTALYASPOR | Turkish Cup | 🏟️ | Bursa Yıldırımspor [TC] 
- 🇹🇷
-DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Turkish Cup
+UID:turkishcup-20261223-erzurumspor-antalyaspor-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:ANTALYASPOR | Turkish Cup | Fifth round | ✈️ | Erzurumspor 🇹
+ 🇷
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Turkish Cup\nEstadi: Erzurum Ka
+ zım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
-UID:turkishcup-20261202-antalyaspor-bursa-y-ld-r-mspor-tc@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART:20261202T120000Z
-DTEND:20261202T134500Z
-SUMMARY:Antalyaspor - Bursa Yıldırımspor [TC]
+UID:turkishcup-20261223-erzurumspor-antalyaspor@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261223T130000Z
+DTEND:20261223T144500Z
+SUMMARY:Erzurumspor - Antalyaspor
 DESCRIPTION:Turkish Cup
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 END:VCALENDAR

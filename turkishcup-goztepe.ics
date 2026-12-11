@@ -7,22 +7,21 @@ X-WR-CALNAME:Göztepe · Turkish Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:turkishcup-20261203-goztepe-erciyes-38-dia@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:GÖZTEPE | Turkish Cup | Fourth round | 🏟️ | Erciyes 38 🇹
- 🇷
-DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Turkish Cup\nEstadi: Isonem Par
- k Gürsel Aksel\, İzmir
+UID:turkishcup-20261224-goztepe-corum-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:GÖZTEPE | Turkish Cup | Fifth round | 🏟️ | Çorum 🇹🇷
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · Turkish Cup\nEstadi: Isonem Par
+ k\, İzmir
 END:VEVENT
 BEGIN:VEVENT
-UID:turkishcup-20261203-goztepe-erciyes-38@sportcal
-DTSTAMP:20261203T122836Z
-DTSTART:20261203T173000Z
-DTEND:20261203T191500Z
-SUMMARY:Göztepe - Erciyes 38
+UID:turkishcup-20261224-goztepe-corum@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261224T140000Z
+DTEND:20261224T154500Z
+SUMMARY:Göztepe - Çorum
 DESCRIPTION:Turkish Cup
-LOCATION:Isonem Park Gürsel Aksel\, İzmir
+LOCATION:Isonem Park\, İzmir
 END:VEVENT
 END:VCALENDAR

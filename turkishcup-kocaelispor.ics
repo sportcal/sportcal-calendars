@@ -4,21 +4,25 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Kocaelispor · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:turkishcup-20261202-kocaelispor-serik-belediyespor-tc-dia@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:KOCAELISPOR | Turkish Cup | 🏟️ | Serik Belediyespor [TC] 🇹
- 🇷
-DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Turkish Cup
+UID:turkishcup-20261224-keciorengucu-kocaelispor-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:KOCAELISPOR | Turkish Cup | Fifth round | ✈️ | Keçiörengücü
+  🇹🇷
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Turkish Cup\nEstadi: Aktepe\, A
+ nkara
 END:VEVENT
 BEGIN:VEVENT
-UID:turkishcup-20261202-kocaelispor-serik-belediyespor-tc@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART:20261202T150000Z
-DTEND:20261202T164500Z
-SUMMARY:Kocaelispor - Serik Belediyespor [TC]
+UID:turkishcup-20261224-keciorengucu-kocaelispor@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261224T120000Z
+DTEND:20261224T134500Z
+SUMMARY:Keçiörengücü - Kocaelispor
 DESCRIPTION:Turkish Cup
+LOCATION:Aktepe\, Ankara
 END:VEVENT
 END:VCALENDAR

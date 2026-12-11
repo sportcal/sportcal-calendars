@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1461 Trabzon · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261223-alanyaspor-1461-trabzon-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:1461 TRABZON | Turkish Cup | Fifth round | ✈️ | Alanyaspor 🇹
+ 🇷
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Turkish Cup\nEstadi: Alanya Rg
+ üzel\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-alanyaspor-1461-trabzon@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261223T160000Z
+DTEND:20261223T174500Z
+SUMMARY:Alanyaspor - 1461 Trabzon
+DESCRIPTION:Turkish Cup
+LOCATION:Alanya Rgüzel\, Antalya
+END:VEVENT
+END:VCALENDAR

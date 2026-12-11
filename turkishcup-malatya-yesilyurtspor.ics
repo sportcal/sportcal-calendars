@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malatya Yeşilyurtspor · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:MALATYA YEŞILYURTSPOR | Turkish Cup | Fifth round | ✈️ | Kası
+ mpaşa 🇹🇷
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · Turkish Cup\nEstadi: Recep Tayy
+ ip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261222T133000Z
+DTEND:20261222T151500Z
+SUMMARY:Kasımpaşa - Malatya Yeşilyurtspor
+DESCRIPTION:Turkish Cup
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+END:VCALENDAR

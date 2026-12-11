@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beşiktaş · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Turkish Cup.
+X-SPORTCAL-COMBINED:europa,turkishcup
+BEGIN:VEVENT
+UID:turkishcup-20261224-besiktas-eskisehirspor-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:BEŞIKTAŞ | Turkish Cup | Fifth round | 🏟️ | Eskişehirspor 
+ 🇹🇷
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Turkish Cup\nEstadi: Beşiktaş
+  Park\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261224-besiktas-eskisehirspor@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261224T173000Z
+DTEND:20261224T191500Z
+SUMMARY:Beşiktaş - Eskişehirspor
+DESCRIPTION:Turkish Cup
+LOCATION:Beşiktaş Park\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-besiktas-union-saint-gilloise-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:BEŞIKTAŞ | Europa League | J7 | 🏟️ | Union Saint-Gilloise 
+ 🇧🇪
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-besiktas-union-saint-gilloise@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270121T174500Z
+DTEND:20270121T193000Z
+SUMMARY:Beşiktaş - Union Saint-Gilloise
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-omonia-nicosia-besiktas-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:BEŞIKTAŞ | Europa League | J8 | ✈️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-omonia-nicosia-besiktas@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270128T200000Z
+DTEND:20270128T214500Z
+SUMMARY:Omonia Nicosia - Beşiktaş
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+END:VCALENDAR
