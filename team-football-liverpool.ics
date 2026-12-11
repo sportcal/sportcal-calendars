@@ -78,6 +78,25 @@ DESCRIPTION:Resultat: 0 – 0 · Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguecup-20260915-liverpool-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:LIVERPOOL | League Cup | Third round | 🏟️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Anfield\, L
+ iverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-liverpool-tottenham-hotspur@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Liverpool 3-1 Tottenham Hotspur
+DESCRIPTION:League Cup
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20260920-afc-bournemouth-liverpool-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20260920
@@ -151,6 +170,24 @@ SUMMARY:Liverpool 2-0 Brighton & Hove Albion FC
 DESCRIPTION:Resultat: 2 – 0 · Estadi: Anfield · Premier League
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-liverpool-chelsea-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:LIVERPOOL | League Cup | Fourth round | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Anfield\, L
+ iverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-liverpool-chelsea@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T200000Z
+DTEND:20261028T214500Z
+SUMMARY:Liverpool 1-1 Chelsea
+DESCRIPTION:League Cup
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261101-liverpool-arsenal-dia@sportcal
@@ -283,7 +320,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-liverpool-bournemouth-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:LIVERPOOL | League Cup | Quarter-finals | 🏟️ | Bournemouth 
@@ -293,7 +330,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Anfield\, L
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-liverpool-bournemouth@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART:20261216T200000Z
 DTEND:20261216T214500Z
 SUMMARY:Liverpool - Bournemouth
@@ -383,7 +420,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LIVERPOOL | FA Cup | Third round | ✈️ | Nottingham Forest 🇬
@@ -392,7 +429,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Nottingham Forest - Liverpool · TBD

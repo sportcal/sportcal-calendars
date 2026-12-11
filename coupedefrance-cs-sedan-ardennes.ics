@@ -7,20 +7,40 @@ X-WR-CALNAME:CS Sedan Ardennes · Coupe de France
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:coupedefrance-20261115-cs-sedan-ardennes-bourges-foot-18-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:CS SEDAN ARDENNES | Coupe de France | Round 7 | 🏟️ | Bourges F
+ oot 18 🇫🇷
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Louis Dugauguez\, Sedan\, Ardennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-cs-sedan-ardennes-bourges-foot-18@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:CS Sedan Ardennes 2-0 Bourges Foot 18
+DESCRIPTION:Coupe de France
+LOCATION:Stade Louis Dugauguez\, Sedan\, Ardennes
+END:VEVENT
+BEGIN:VEVENT
 UID:coupedefrance-20261128-cosne-ucs-cs-sedan-ardennes-dia@sportcal
-DTSTAMP:20261127T081651Z
+DTSTAMP:20261211T112019Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:CS SEDAN ARDENNES | Coupe de France | ✈️ | Cosne UCS 🇫🇷
+SUMMARY:CS SEDAN ARDENNES | Coupe de France | Round 8 | ✈️ | Cosne UCS 
+ 🇫🇷
 DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
  Raphaël Giraux\, Cosne-Cours-sur-Loire
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20261128-cosne-ucs-cs-sedan-ardennes@sportcal
-DTSTAMP:20261127T081651Z
+DTSTAMP:20261211T112019Z
 DTSTART:20261128T160000Z
 DTEND:20261128T174500Z
-SUMMARY:Cosne UCS - CS Sedan Ardennes
+SUMMARY:Cosne UCS 3-1 CS Sedan Ardennes
 DESCRIPTION:Coupe de France
 LOCATION:Stade Raphaël Giraux\, Cosne-Cours-sur-Loire
 END:VEVENT

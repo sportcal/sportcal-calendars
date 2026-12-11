@@ -7,8 +7,45 @@ X-WR-CALNAME:Rotherham United · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:facup-20261107-bromley-rotherham-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:ROTHERHAM UNITED | FA Cup | First round | ✈️ | Bromley 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: Hayes Lane\, Br
+ omley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-bromley-rotherham-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Bromley 0-2 Rotherham United
+DESCRIPTION:FA Cup
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-rotherham-united-bristol-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:ROTHERHAM UNITED | FA Cup | Second round | 🏟️ | Bristol Rovers
+  🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: New York Stadiu
+ m\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-rotherham-united-bristol-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Rotherham United 3-0 Bristol Rovers
+DESCRIPTION:FA Cup
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20270109-charlton-athletic-rotherham-united-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ROTHERHAM UNITED | FA Cup | Third round | ✈️ | Charlton Athleti
@@ -17,7 +54,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-charlton-athletic-rotherham-united@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Charlton Athletic - Rotherham United · TBD

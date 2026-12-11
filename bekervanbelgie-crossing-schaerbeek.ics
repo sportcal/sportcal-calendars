@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crossing Schaerbeek · Belgian Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:CROSSING SCHAERBEEK | Belgian Cup | Sixth round | 🏟️ | Beersch
+ ot 🇧🇪
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Belgian Cup\nEstadi: Stade comm
+ unal de Schaerbeek\, Schaerbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260927T140000Z
+DTEND:20260927T154500Z
+SUMMARY:Crossing Schaerbeek 3-5 Beerschot
+DESCRIPTION:Belgian Cup
+LOCATION:Stade communal de Schaerbeek\, Schaerbeek
+END:VEVENT
+END:VCALENDAR

@@ -7,20 +7,41 @@ X-WR-CALNAME:Racing Besançon · Coupe de France
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:coupedefrance-20261220-saint-omer-racing-besancon-dia@sportcal
-DTSTAMP:20261210T074716Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:RACING BESANÇON | Coupe de France | Group C | ✈️ | Saint-Omer 
- 🇫🇷
-DESCRIPTION:Inici: 17:30 (Europe/Madrid) · Coupe de France
+UID:coupedefrance-20261114-racing-besancon-apm-metz-fc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:RACING BESANÇON | Coupe de France | Round 7 | 🏟️ | APM Metz F
+ C 🇫🇷
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Léo Lagrange\, Besançon
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-20261220-saint-omer-racing-besancon@sportcal
-DTSTAMP:20261210T074716Z
-DTSTART:20261220T163000Z
-DTEND:20261220T181500Z
-SUMMARY:Saint-Omer - Racing Besançon
+UID:coupedefrance-20261114-racing-besancon-apm-metz-fc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:Racing Besançon 4-1 APM Metz FC
 DESCRIPTION:Coupe de France
+LOCATION:Stade Léo Lagrange\, Besançon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-asc-biesheim-racing-besancon-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:RACING BESANÇON | Coupe de France | Round 8 | ✈️ | ASC Bieshei
+ m 🇫🇷
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Municipal de Biesheim\, Biesheim
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-asc-biesheim-racing-besancon@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261129T140000Z
+DTEND:20261129T154500Z
+SUMMARY:ASC Biesheim 0-0 Racing Besançon
+DESCRIPTION:Coupe de France
+LOCATION:Stade Municipal de Biesheim\, Biesheim
 END:VEVENT
 END:VCALENDAR

@@ -7,8 +7,46 @@ X-WR-CALNAME:Bournemouth · Totes les competicions
 X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
 X-SPORTCAL-COMBINED:facup,leaguecup
 BEGIN:VEVENT
+UID:leaguecup-20260908-bournemouth-lincoln-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:BOURNEMOUTH | League Cup | Third round | 🏟️ | Lincoln City 
+ 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Dean Court\
+ , Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260908-bournemouth-lincoln-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260908T184500Z
+DTEND:20260908T203000Z
+SUMMARY:Bournemouth 4-0 Lincoln City
+DESCRIPTION:League Cup
+LOCATION:Dean Court\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-bournemouth-aston-villa-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BOURNEMOUTH | League Cup | Fourth round | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Dean Court\
+ , Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-bournemouth-aston-villa@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Bournemouth 3-0 Aston Villa
+DESCRIPTION:League Cup
+LOCATION:Dean Court\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20261216-liverpool-bournemouth-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:BOURNEMOUTH | League Cup | Quarter-finals | ✈️ | Liverpool 🇬
@@ -18,7 +56,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Anfield\, L
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-liverpool-bournemouth@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART:20261216T200000Z
 DTEND:20261216T214500Z
 SUMMARY:Liverpool - Bournemouth
@@ -27,7 +65,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-ipswich-town-bournemouth-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BOURNEMOUTH | FA Cup | Third round | ✈️ | Ipswich Town 🇬🇧
@@ -35,7 +73,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-ipswich-town-bournemouth@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Ipswich Town - Bournemouth · TBD

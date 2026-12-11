@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Manchester United · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, FA Cup\, Premier League.
-X-SPORTCAL-COMBINED:champions,facup,premier
+X-WR-CALDESC:Totes les competicions: Champions\, FA Cup\, League Cup\, Prem
+ ier League.
+X-SPORTCAL-COMBINED:champions,facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -76,6 +77,25 @@ DTEND;VALUE=DATE:20260914
 SUMMARY:Manchester United 0-1 Manchester City
 DESCRIPTION:Resultat: 0 – 1 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-manchester-united-brighton-hove-albion-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:MANCHESTER UNITED | League Cup | Third round | 🏟️ | Brighton &
+  Hove Albion 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Old Traffor
+ d\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-manchester-united-brighton-hove-albion@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260916T190000Z
+DTEND:20260916T204500Z
+SUMMARY:Manchester United 2-3 Brighton & Hove Albion
+DESCRIPTION:League Cup
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-fulham-manchester-united-dia@sportcal
@@ -376,7 +396,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-chelsea-manchester-united-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:MANCHESTER UNITED | FA Cup | Third round | ✈️ | Chelsea 🇬
@@ -385,7 +405,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-chelsea-manchester-united@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Chelsea - Manchester United · TBD

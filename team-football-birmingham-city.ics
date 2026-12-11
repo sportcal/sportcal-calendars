@@ -4,8 +4,46 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Birmingham City · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Championship\, FA Cup.
-X-SPORTCAL-COMBINED:championship,facup
+X-WR-CALDESC:Totes les competicions: Championship\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:championship,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-swansea-city-birmingham-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BIRMINGHAM CITY | League Cup | First round - Southern section | ✈
+ ️ | Swansea City 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · League Cup\nEstadi: Swansea.com
+  Stadium\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-swansea-city-birmingham-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Swansea City 0-1 Birmingham City
+DESCRIPTION:League Cup
+LOCATION:Swansea.com Stadium\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-birmingham-city-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:BIRMINGHAM CITY | League Cup | Second round - Southern section | 
+ 🏟️ | Brentford 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: St Andrew's
+ \, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-birmingham-city-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T190000Z
+DTEND:20260825T204500Z
+SUMMARY:Birmingham City 1-6 Brentford
+DESCRIPTION:League Cup
+LOCATION:St Andrew's\, Birmingham
+END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-portsmouth-fc-birmingham-city-dia@sportcal
 DTSTAMP:20261211T074903Z
@@ -94,7 +132,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-shrewsbury-town-birmingham-city-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BIRMINGHAM CITY | FA Cup | Third round | ✈️ | Shrewsbury Town 
@@ -103,7 +141,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-shrewsbury-town-birmingham-city@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Shrewsbury Town - Birmingham City · TBD

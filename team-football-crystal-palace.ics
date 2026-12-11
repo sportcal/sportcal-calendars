@@ -60,6 +60,25 @@ DESCRIPTION:Resultat: 2 – 3 · Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguecup-20260908-crystal-palace-middlesbrough-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:CRYSTAL PALACE | League Cup | Third round | 🏟️ | Middlesbrough
+  🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Selhurst Pa
+ rk\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260908-crystal-palace-middlesbrough@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260908T184500Z
+DTEND:20260908T203000Z
+SUMMARY:Crystal Palace 3-0 Middlesbrough
+DESCRIPTION:League Cup
+LOCATION:Selhurst Park\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20260912
@@ -155,6 +174,25 @@ SUMMARY:Crystal Palace 0-2 Newcastle United
 DESCRIPTION:Resultat: 0 – 2 · Estadi: Selhurst Park · Premier League
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:CRYSTAL PALACE | League Cup | Fourth round | ✈️ | Fulham 🇬
+ 🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Craven Cott
+ age\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Fulham 0-1 Crystal Palace
+DESCRIPTION:League Cup
+LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace-dia@sportcal
@@ -296,7 +334,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-crystal-palace-sunderland-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:CRYSTAL PALACE | League Cup | Quarter-finals | 🏟️ | Sunderland
@@ -306,7 +344,7 @@ DESCRIPTION:Inici: 20:30 (Europe/Madrid) · League Cup\nEstadi: Selhurst Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-crystal-palace-sunderland@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART:20261216T193000Z
 DTEND:20261216T211500Z
 SUMMARY:Crystal Palace - Sunderland
@@ -398,7 +436,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-leeds-united-crystal-palace-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:CRYSTAL PALACE | FA Cup | Third round | ✈️ | Leeds United 🇬
@@ -407,7 +445,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-leeds-united-crystal-palace@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Leeds United - Crystal Palace · TBD

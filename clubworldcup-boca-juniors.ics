@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boca Juniors · Club World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250617-boca-juniors-benfica-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:BOCA JUNIORS | Club World Cup | Group C | 🏟️ | Benfica 🇵
+ 🇹
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Ha
+ rd Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250617-boca-juniors-benfica@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250616T220000Z
+DTEND:20250616T234500Z
+SUMMARY:Boca Juniors 2-2 Benfica
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250621-bayern-munich-boca-juniors-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:BOCA JUNIORS | Club World Cup | Group C | ✈️ | Bayern Munich 
+ 🇩🇪
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Ha
+ rd Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250621-bayern-munich-boca-juniors@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250621T010000Z
+DTEND:20250621T024500Z
+SUMMARY:Bayern Munich 2-1 Boca Juniors
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250624-auckland-city-boca-juniors-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250624
+DTEND;VALUE=DATE:20250625
+SUMMARY:BOCA JUNIORS | Club World Cup | Group C | ✈️ | Auckland City
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Ge
+ odis Park\, Nashville
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250624-auckland-city-boca-juniors@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250624T190000Z
+DTEND:20250624T204500Z
+SUMMARY:Auckland City 1-1 Boca Juniors
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Geodis Park\, Nashville
+END:VEVENT
+END:VCALENDAR

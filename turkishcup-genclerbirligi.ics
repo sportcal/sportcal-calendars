@@ -7,8 +7,46 @@ X-WR-CALNAME:Gençlerbirliği · Turkish Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20261029-genclerbirligi-karakopru-belediyespor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:GENÇLERBIRLIĞI | Turkish Cup | Third round | 🏟️ | Karaköpr
+ ü Belediyespor 🇹🇷
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Turkish Cup\nEstadi: Eryaman\, 
+ Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261029-genclerbirligi-karakopru-belediyespor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T123000Z
+DTEND:20261029T141500Z
+SUMMARY:Gençlerbirliği 5-0 Karaköprü Belediyespor
+DESCRIPTION:Turkish Cup
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-ankaragucu-genclerbirligi-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:GENÇLERBIRLIĞI | Turkish Cup | Fourth round | ✈️ | Ankaragüc
+ ü 🇹🇷
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Turkish Cup\nEstadi: Eryaman\, 
+ Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-ankaragucu-genclerbirligi@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261203T150000Z
+DTEND:20261203T164500Z
+SUMMARY:Ankaragücü 1-3 Gençlerbirliği
+DESCRIPTION:Turkish Cup
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261223-band-rmaspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:GENÇLERBIRLIĞI | Turkish Cup | Fifth round | ✈️ | Bandırmasp
@@ -18,7 +56,7 @@ DESCRIPTION:Inici: 11:00 (Europe/Madrid) · Turkish Cup\nEstadi: Bandırma
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-band-rmaspor-genclerbirligi@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART:20261223T100000Z
 DTEND:20261223T114500Z
 SUMMARY:Bandırmaspor - Gençlerbirliği

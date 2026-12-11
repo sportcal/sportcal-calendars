@@ -7,8 +7,44 @@ X-WR-CALNAME:Genk · Belgian Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:GENK | Belgian Cup | Seventh round | ✈️ | Virton 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Cup\nEstadi: Stade Yvan
+  Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261017T184500Z
+DTEND:20261017T203000Z
+SUMMARY:Virton 0-2 Genk
+DESCRIPTION:Belgian Cup
+LOCATION:Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:GENK | Belgian Cup | Eighth round | ✈️ | Beerschot 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Cup\nEstadi: Olympisch 
+ Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:Belgian Cup
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112021Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:GENK | Belgian Cup | Quarter-finals | ✈️ | Charleroi 🇧🇪
@@ -17,7 +53,7 @@ DESCRIPTION:Inici: 17:30 (Europe/Madrid) · Belgian Cup\nEstadi: Stade du P
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20270204-charleroi-genk@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112021Z
 DTSTART:20270204T163000Z
 DTEND:20270204T181500Z
 SUMMARY:Charleroi - Genk

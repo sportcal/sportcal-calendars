@@ -7,8 +7,27 @@ X-WR-CALNAME:Cheltenham Town · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:facup-20261107-cheltenham-town-fc-halifax-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:CHELTENHAM TOWN | FA Cup | First round | 🏟️ | FC Halifax Town 
+ 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: Whaddon Road\, 
+ Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-cheltenham-town-fc-halifax-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Cheltenham Town 2-0 FC Halifax Town
+DESCRIPTION:FA Cup
+LOCATION:Whaddon Road\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261205-chesterfield-cheltenham-town-dia@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CHELTENHAM TOWN | FA Cup | Second round | ✈️ | Chesterfield 
@@ -18,10 +37,10 @@ DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: SMH Group Stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-chesterfield-cheltenham-town@sportcal
-DTSTAMP:20261205T085506Z
+DTSTAMP:20261211T112020Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
-SUMMARY:Chesterfield - Cheltenham Town
+SUMMARY:Chesterfield 3-1 Cheltenham Town
 DESCRIPTION:FA Cup
 LOCATION:SMH Group Stadium\, Chesterfield
 END:VEVENT

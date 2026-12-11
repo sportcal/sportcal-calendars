@@ -7,23 +7,42 @@ X-WR-CALNAME:SR Saint-Dié Kellermann · Coupe de France
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:coupedefrance-20261115-sr-saint-die-kellermann-fc-metz-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:SR SAINT-DIÉ KELLERMANN | Coupe de France | Round 7 | 🏟️ | FC
+  Metz 🇫🇷
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Émile Jeanpierre\, Saint-Dié-des-Vosges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-sr-saint-die-kellermann-fc-metz@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:SR Saint-Dié Kellermann 1-0 FC Metz
+DESCRIPTION:Coupe de France
+LOCATION:Stade Émile Jeanpierre\, Saint-Dié-des-Vosges
+END:VEVENT
+BEGIN:VEVENT
 UID:coupedefrance-20261129-sr-saint-die-kellermann-fc-sochaux-montbeliard-d
  ia@sportcal
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261211T112019Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:SR SAINT-DIÉ KELLERMANN | Coupe de France | 🏟️ | FC Sochaux-M
- ontbéliard 🇫🇷
+SUMMARY:SR SAINT-DIÉ KELLERMANN | Coupe de France | Round 8 | 🏟️ | FC
+  Sochaux-Montbéliard 🇫🇷
 DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
  Émile Jeanpierre\, Saint-Dié-des-Vosges
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20261129-sr-saint-die-kellermann-fc-sochaux-montbeliard@s
  portcal
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261211T112019Z
 DTSTART:20261129T130000Z
 DTEND:20261129T144500Z
-SUMMARY:SR Saint-Dié Kellermann - FC Sochaux-Montbéliard
+SUMMARY:SR Saint-Dié Kellermann 0-0 FC Sochaux-Montbéliard
 DESCRIPTION:Coupe de France
 LOCATION:Stade Émile Jeanpierre\, Saint-Dié-des-Vosges
 END:VEVENT

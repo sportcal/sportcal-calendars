@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Burnley · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-burnley-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BURNLEY | League Cup | First round - Northern section | 🏟️ | N
+ otts County 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · League Cup\nEstadi: Turf Moor\,
+  Burnley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-burnley-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Burnley 1-1 Notts County
+DESCRIPTION:League Cup
+LOCATION:Turf Moor\, Burnley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-bradford-city-burnley-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:BURNLEY | League Cup | Second round - Northern section | ✈️ | B
+ radford City 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Valley Para
+ de\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-bradford-city-burnley@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T184500Z
+DTEND:20260826T203000Z
+SUMMARY:Bradford City 0-0 Burnley
+DESCRIPTION:League Cup
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bolton-wanderers-burnley-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BURNLEY | FA Cup | Third round | ✈️ | Bolton Wanderers 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bolton-wanderers-burnley@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bolton Wanderers - Burnley · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · FA Cup
+END:VEVENT
+END:VCALENDAR

@@ -4,8 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Newcastle United · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Cup\, Premier League.
-X-SPORTCAL-COMBINED:facup,premier
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
+X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260823-newcastle-united-liverpool-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -23,6 +23,25 @@ DTEND;VALUE=DATE:20260824
 SUMMARY:Newcastle United 2-2 Liverpool
 DESCRIPTION:Resultat: 2 – 2 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-newcastle-united-west-bromwich-albion-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:NEWCASTLE UNITED | League Cup | Second round - Northern section | 
+ 🏟️ | West Bromwich Albion 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: St James' P
+ ark\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-newcastle-united-west-bromwich-albion@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T184500Z
+DTEND:20260826T203000Z
+SUMMARY:Newcastle United 3-2 West Bromwich Albion
+DESCRIPTION:League Cup
+LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united-dia@sportcal
@@ -59,6 +78,25 @@ DTEND;VALUE=DATE:20260906
 SUMMARY:Newcastle United 2-2 AFC Bournemouth
 DESCRIPTION:Resultat: 2 – 2 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260908-millwall-newcastle-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:NEWCASTLE UNITED | League Cup | Third round | ✈️ | Millwall 
+ 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: The Den\, B
+ ermondsey
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260908-millwall-newcastle-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260908T190000Z
+DTEND:20260908T204500Z
+SUMMARY:Millwall 0-1 Newcastle United
+DESCRIPTION:League Cup
+LOCATION:The Den\, Bermondsey
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260914-leeds-united-newcastle-united-dia@sportcal
@@ -156,6 +194,25 @@ SUMMARY:Crystal Palace 0-2 Newcastle United
 DESCRIPTION:Resultat: 0 – 2 · Estadi: Selhurst Park · Premier League
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261029-everton-newcastle-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:NEWCASTLE UNITED | League Cup | Fourth round | ✈️ | Everton 
+ 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Hill Dickin
+ son Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261029-everton-newcastle-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261029T194500Z
+DTEND:20261029T213000Z
+SUMMARY:Everton 3-1 Newcastle United
+DESCRIPTION:League Cup
+LOCATION:Hill Dickinson Stadium\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261102-newcastle-united-everton-dia@sportcal
@@ -379,7 +436,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-blackburn-rovers-newcastle-united-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:NEWCASTLE UNITED | FA Cup | Third round | ✈️ | Blackburn Rovers
@@ -388,7 +445,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-blackburn-rovers-newcastle-united@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Blackburn Rovers - Newcastle United · TBD

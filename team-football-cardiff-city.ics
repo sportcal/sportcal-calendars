@@ -4,8 +4,46 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cardiff City · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Championship\, FA Cup.
-X-SPORTCAL-COMBINED:championship,facup
+X-WR-CALDESC:Totes les competicions: Championship\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:championship,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-cardiff-city-swindon-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:CARDIFF CITY | League Cup | First round - Southern section | 🏟
+ ️ | Swindon Town 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · League Cup\nEstadi: Cardiff Cit
+ y Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-cardiff-city-swindon-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Cardiff City 3-2 Swindon Town
+DESCRIPTION:League Cup
+LOCATION:Cardiff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-cardiff-city-norwich-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:CARDIFF CITY | League Cup | Second round - Southern section | 🏟
+ ️ | Norwich City 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · League Cup\nEstadi: Cardiff Cit
+ y Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-cardiff-city-norwich-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T180000Z
+DTEND:20260825T194500Z
+SUMMARY:Cardiff City 1-2 Norwich City
+DESCRIPTION:League Cup
+LOCATION:Cardiff City Stadium\, Cardiff
+END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-cardiff-city-southampton-dia@sportcal
 DTSTAMP:20261211T074903Z
@@ -91,7 +129,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-milton-keynes-dons-cardiff-city-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:CARDIFF CITY | FA Cup | Third round | ✈️ | Milton Keynes Dons 
@@ -100,7 +138,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-milton-keynes-dons-cardiff-city@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Milton Keynes Dons - Cardiff City · TBD

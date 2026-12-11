@@ -7,20 +7,40 @@ X-WR-CALNAME:Gimnástica Torrelavega · Copa del Rey
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20261029-gimnastica-torrelavega-ud-ourense-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:GIMNÁSTICA TORRELAVEGA | Copa del Rey | First round - Group 1 | 
+ 🏟️ | UD Ourense 🇪🇸
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa del Rey\nEstadi: El Malec
+ ón\, Torrelavega
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-gimnastica-torrelavega-ud-ourense@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261029T193000Z
+DTEND:20261029T211500Z
+SUMMARY:Gimnástica Torrelavega 3-1 UD Ourense
+DESCRIPTION:Copa del Rey
+LOCATION:El Malecón\, Torrelavega
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261201-gimnastica-torrelavega-alaves-dia@sportcal
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261211T112035Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:GIMNÁSTICA TORRELAVEGA | Copa del Rey | 🏟️ | Alavés 🇪🇸
+SUMMARY:GIMNÁSTICA TORRELAVEGA | Copa del Rey | Second round - Group 1 | 
+ 🏟️ | Alavés 🇪🇸
 DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Malec
  ón\, Torrelavega
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261201-gimnastica-torrelavega-alaves@sportcal
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261211T112035Z
 DTSTART:20261201T200000Z
 DTEND:20261201T214500Z
-SUMMARY:Gimnástica Torrelavega - Alavés
+SUMMARY:Gimnástica Torrelavega 0-2 Alavés
 DESCRIPTION:Copa del Rey
 LOCATION:El Malecón\, Torrelavega
 END:VEVENT

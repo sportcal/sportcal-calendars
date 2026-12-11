@@ -7,8 +7,46 @@ X-WR-CALNAME:Wisła Płock · Polish Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:pucharpolski-20260902-wiked-luzino-wis-a-p-ock-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:WISŁA PŁOCK | Polish Cup | First round | ✈️ | Wikęd Luzino 
+ 🇵🇱
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · Polish Cup\nEstadi: Stadion Gmi
+ nny\, Luzino
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260902-wiked-luzino-wis-a-p-ock@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260902T123000Z
+DTEND:20260902T141500Z
+SUMMARY:Wikęd Luzino 2-3 Wisła Płock
+DESCRIPTION:Polish Cup
+LOCATION:Stadion Gminny\, Luzino
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261028-puszcza-niepo-omice-wis-a-p-ock-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:WISŁA PŁOCK | Polish Cup | Round of 32 | ✈️ | Puszcza Niepoł
+ omice 🇵🇱
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · Polish Cup\nEstadi: Stadion GOS
+ iR\, Niepołomice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261028-puszcza-niepo-omice-wis-a-p-ock@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T163000Z
+DTEND:20261028T181500Z
+SUMMARY:Puszcza Niepołomice 1-2 Wisła Płock
+DESCRIPTION:Polish Cup
+LOCATION:Stadion GOSiR\, Niepołomice
+END:VEVENT
+BEGIN:VEVENT
 UID:pucharpolski-20261203-gornik-eczna-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261211T112022Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:WISŁA PŁOCK | Polish Cup | Round of 16 | ✈️ | Górnik Łęczn
@@ -18,10 +56,10 @@ DESCRIPTION:Inici: 12:00 (Europe/Madrid) · Polish Cup\nEstadi: Stadion Mie
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261203-gornik-eczna-wis-a-p-ock@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261211T112022Z
 DTSTART:20261203T110000Z
 DTEND:20261203T124500Z
-SUMMARY:Górnik Łęczna - Wisła Płock
+SUMMARY:Górnik Łęczna 2-3 Wisła Płock
 DESCRIPTION:Polish Cup
 LOCATION:Stadion Miejski\, Łęczna
 END:VEVENT

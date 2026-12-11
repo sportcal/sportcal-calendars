@@ -7,20 +7,59 @@ X-WR-CALNAME:Leeds United U21 · EFL Trophy
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:efltrophy-20261124-fleetwood-town-leeds-united-u21-dia@sportcal
-DTSTAMP:20261123T081753Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:LEEDS UNITED U21 | EFL Trophy | ✈️ | Fleetwood Town 🇬🇧
+UID:efltrophy-20260922-barnsley-leeds-united-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:LEEDS UNITED U21 | EFL Trophy | Group stage - Northern section | 
+ ✈️ | Barnsley 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Oakwell\, B
+ arnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-barnsley-leeds-united-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Barnsley 3-4 Leeds United U21
+DESCRIPTION:EFL Trophy
+LOCATION:Oakwell\, Barnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-oldham-athletic-leeds-united-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:LEEDS UNITED U21 | EFL Trophy | Group stage - Northern section | 
+ ✈️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Boundary Pa
+ rk\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-oldham-athletic-leeds-united-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261013T180000Z
+DTEND:20261013T194500Z
+SUMMARY:Oldham Athletic 4-2 Leeds United U21
+DESCRIPTION:EFL Trophy
+LOCATION:Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261125-fleetwood-town-leeds-united-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:LEEDS UNITED U21 | EFL Trophy | Group stage - Northern section | 
+ ✈️ | Fleetwood Town 🇬🇧
 DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Highbury St
  adium\, Fleetwood
 END:VEVENT
 BEGIN:VEVENT
-UID:efltrophy-20261124-fleetwood-town-leeds-united-u21@sportcal
-DTSTAMP:20261123T081753Z
-DTSTART:20261124T190000Z
-DTEND:20261124T204500Z
-SUMMARY:Fleetwood Town - Leeds United U21
+UID:efltrophy-20261125-fleetwood-town-leeds-united-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261125T190000Z
+DTEND:20261125T204500Z
+SUMMARY:Fleetwood Town 2-1 Leeds United U21
 DESCRIPTION:EFL Trophy
 LOCATION:Highbury Stadium\, Fleetwood
 END:VEVENT

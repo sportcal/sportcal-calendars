@@ -7,8 +7,27 @@ X-WR-CALNAME:Eyüpspor · Turkish Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20261104-fethiyespor-eyupspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:EYÜPSPOR | Turkish Cup | Third round | ✈️ | Fethiyespor 🇹
+ 🇷
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · Turkish Cup\nEstadi: Fethiye İ
+ lçe\, Muğla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261104-fethiyespor-eyupspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261104T100000Z
+DTEND:20261104T114500Z
+SUMMARY:Fethiyespor 2-4 Eyüpspor
+DESCRIPTION:Turkish Cup
+LOCATION:Fethiye İlçe\, Muğla
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261203-eyupspor-musspor-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261211T112022Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:EYÜPSPOR | Turkish Cup | Fourth round | 🏟️ | Muşspor 🇹
@@ -18,10 +37,10 @@ DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Turkish Cup\nEstadi: Esenyurt N
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-eyupspor-musspor@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261211T112022Z
 DTSTART:20261203T123000Z
 DTEND:20261203T141500Z
-SUMMARY:Eyüpspor - Muşspor
+SUMMARY:Eyüpspor 1-2 Muşspor
 DESCRIPTION:Turkish Cup
 LOCATION:Esenyurt Necmi Kadıoğlu\, İstanbul
 END:VEVENT

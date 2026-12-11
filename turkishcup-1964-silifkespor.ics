@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1964 Silifkespor · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261006-bitlis-1916-1964-silifkespor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:1964 SILIFKESPOR | Turkish Cup | Second round | ✈️ | Bitlis 191
+ 6 🇹🇷
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Turkish Cup\nEstadi: Eren\, Bit
+ lis
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261006-bitlis-1916-1964-silifkespor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261006T110000Z
+DTEND:20261006T124500Z
+SUMMARY:Bitlis 1916 6-0 1964 Silifkespor
+DESCRIPTION:Turkish Cup
+LOCATION:Eren\, Bitlis
+END:VEVENT
+END:VCALENDAR

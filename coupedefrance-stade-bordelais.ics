@@ -7,20 +7,43 @@ X-WR-CALNAME:Stade Bordelais · Coupe de France
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:coupedefrance-20261218-stade-bordelais-lorient-dia@sportcal
-DTSTAMP:20261210T074716Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:STADE BORDELAIS | Coupe de France | Group B | 🏟️ | Lorient 
- 🇫🇷
-DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Coupe de France
+UID:coupedefrance-20261114-stade-bordelais-as-mazeres-uzos-rontignon-dia@sp
+ ortcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:STADE BORDELAIS | Coupe de France | Round 7 | 🏟️ | AS Mazères
+  Uzos Rontignon 🇫🇷
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Sainte-Germaine\, Le Bouscat
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-20261218-stade-bordelais-lorient@sportcal
-DTSTAMP:20261210T074716Z
-DTSTART:20261218T194500Z
-DTEND:20261218T213000Z
-SUMMARY:Stade Bordelais - Lorient
+UID:coupedefrance-20261114-stade-bordelais-as-mazeres-uzos-rontignon@sportc
+ al
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T180000Z
+DTEND:20261114T194500Z
+SUMMARY:Stade Bordelais 1-1 AS Mazères Uzos Rontignon
 DESCRIPTION:Coupe de France
+LOCATION:Stade Sainte-Germaine\, Le Bouscat
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-rochefort-fc-stade-bordelais-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:STADE BORDELAIS | Coupe de France | Round 8 | ✈️ | Rochefort FC
+  🇫🇷
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Municipal\, Périgny
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-rochefort-fc-stade-bordelais@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261129T123000Z
+DTEND:20261129T141500Z
+SUMMARY:Rochefort FC 1-4 Stade Bordelais
+DESCRIPTION:Coupe de France
+LOCATION:Stade Municipal\, Périgny
 END:VEVENT
 END:VCALENDAR

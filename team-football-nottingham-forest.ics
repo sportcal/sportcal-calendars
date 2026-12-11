@@ -4,8 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Nottingham Forest · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Cup\, Premier League.
-X-SPORTCAL-COMBINED:facup,premier
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
+X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -23,6 +23,25 @@ DTEND;VALUE=DATE:20260823
 SUMMARY:Nottingham Forest 0-1 Leeds United
 DESCRIPTION:Resultat: 0 – 1 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-nottingham-forest-leeds-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:NOTTINGHAM FOREST | League Cup | Second round - Northern section | 
+ 🏟️ | Leeds United 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: City Ground
+ \, West Bridgford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-nottingham-forest-leeds-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T190000Z
+DTEND:20260825T204500Z
+SUMMARY:Nottingham Forest 0-2 Leeds United
+DESCRIPTION:League Cup
+LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest-dia@sportcal
@@ -383,7 +402,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:NOTTINGHAM FOREST | FA Cup | Third round | 🏟️ | Liverpool 🇬
@@ -392,7 +411,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Nottingham Forest - Liverpool · TBD

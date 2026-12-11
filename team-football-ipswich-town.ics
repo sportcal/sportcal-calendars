@@ -4,8 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ipswich Town · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Cup\, Premier League.
-X-SPORTCAL-COMBINED:facup,premier
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
+X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -22,6 +22,25 @@ DTEND;VALUE=DATE:20260823
 SUMMARY:Ipswich Town 2-1 Sunderland
 DESCRIPTION:Resultat: 2 – 1 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-ipswich-town-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:IPSWICH TOWN | League Cup | Second round - Southern section | 🏟
+ ️ | Leicester City 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Portman Roa
+ d\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-ipswich-town-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Ipswich Town 3-1 Leicester City
+DESCRIPTION:League Cup
+LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town-dia@sportcal
@@ -75,6 +94,25 @@ DTEND;VALUE=DATE:20260913
 SUMMARY:Crystal Palace 2-3 Ipswich Town
 DESCRIPTION:Resultat: 2 – 3 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-ipswich-town-arsenal-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:IPSWICH TOWN | League Cup | Third round | 🏟️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Portman Roa
+ d\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-ipswich-town-arsenal@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Ipswich Town 2-4 Arsenal
+DESCRIPTION:League Cup
+LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town-dia@sportcal
@@ -376,7 +414,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-ipswich-town-bournemouth-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:IPSWICH TOWN | FA Cup | Third round | 🏟️ | Bournemouth 🇬
@@ -385,7 +423,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-ipswich-town-bournemouth@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Ipswich Town - Bournemouth · TBD

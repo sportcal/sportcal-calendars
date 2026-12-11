@@ -4,8 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Leeds United · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Cup\, Premier League.
-X-SPORTCAL-COMBINED:facup,premier
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
+X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -23,6 +23,25 @@ DTEND;VALUE=DATE:20260823
 SUMMARY:Nottingham Forest 0-1 Leeds United
 DESCRIPTION:Resultat: 0 – 1 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-nottingham-forest-leeds-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:LEEDS UNITED | League Cup | Second round - Northern section | ✈
+ ️ | Nottingham Forest 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: City Ground
+ \, West Bridgford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-nottingham-forest-leeds-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T190000Z
+DTEND:20260825T204500Z
+SUMMARY:Nottingham Forest 0-2 Leeds United
+DESCRIPTION:League Cup
+LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-leeds-united-brentford-fc-dia@sportcal
@@ -59,6 +78,24 @@ DTEND;VALUE=DATE:20260906
 SUMMARY:Brighton & Hove Albion FC 1-1 Leeds United
 DESCRIPTION:Resultat: 1 – 1 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260909-chelsea-leeds-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:LEEDS UNITED | League Cup | Third round | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Inici: 21:15 (Europe/Madrid) · League Cup\nEstadi: Stamford Br
+ idge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260909-chelsea-leeds-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260909T191500Z
+DTEND:20260909T210000Z
+SUMMARY:Chelsea 6-3 Leeds United
+DESCRIPTION:League Cup
+LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260914-leeds-united-newcastle-united-dia@sportcal
@@ -373,7 +410,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-leeds-united-crystal-palace-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LEEDS UNITED | FA Cup | Third round | 🏟️ | Crystal Palace 🇬
@@ -382,7 +419,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-leeds-united-crystal-palace@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Leeds United - Crystal Palace · TBD

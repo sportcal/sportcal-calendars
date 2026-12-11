@@ -4,12 +4,86 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Juventus · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Coppa Italia\, Europa League\, Serie A
- .
-X-SPORTCAL-COMBINED:coppa,europa,seriea
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Coppa Italia\, Europa
+  League\, Serie A.
+X-SPORTCAL-COMBINED:clubworldcup,coppa,europa,seriea
+BEGIN:VEVENT
+UID:clubworldcup-20250619-al-ain-juventus-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:JUVENTUS | Club World Cup | Group G | ✈️ | Al Ain
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Au
+ di Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250619-al-ain-juventus@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250619T010000Z
+DTEND:20250619T024500Z
+SUMMARY:Al Ain 0-5 Juventus
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250622-juventus-wydad-ac-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250622
+DTEND;VALUE=DATE:20250623
+SUMMARY:JUVENTUS | Club World Cup | Group G | 🏟️ | Wydad AC
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Li
+ ncoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250622-juventus-wydad-ac@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250622T160000Z
+DTEND:20250622T174500Z
+SUMMARY:Juventus 4-1 Wydad AC
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250626-juventus-manchester-city-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250626
+DTEND;VALUE=DATE:20250627
+SUMMARY:JUVENTUS | Club World Cup | Group G | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Ca
+ mping World Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250626-juventus-manchester-city@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250626T190000Z
+DTEND:20250626T204500Z
+SUMMARY:Juventus 2-5 Manchester City
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Camping World Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250701-real-madrid-juventus-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250701
+DTEND;VALUE=DATE:20250702
+SUMMARY:JUVENTUS | Club World Cup | Round of 16 | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Ha
+ rd Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250701-real-madrid-juventus@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250701T190000Z
+DTEND:20250701T204500Z
+SUMMARY:Real Madrid 1-0 Juventus
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20261203-juventus-sassuolo-dia@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:JUVENTUS | Coppa Italia | Round of 16 | 🏟️ | Sassuolo 🇮🇹
@@ -18,10 +92,10 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Coppa Italia\nEstadi: Juventus
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20261203-juventus-sassuolo@sportcal
-DTSTAMP:20261203T122836Z
+DTSTAMP:20261211T112020Z
 DTSTART:20261203T200000Z
 DTEND:20261203T214500Z
-SUMMARY:Juventus - Sassuolo
+SUMMARY:Juventus 2-1 Sassuolo
 DESCRIPTION:Coppa Italia
 LOCATION:Juventus Stadium\, Turin
 END:VEVENT

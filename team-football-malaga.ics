@@ -5420,6 +5420,25 @@ DESCRIPTION:Resultat: 1 – 1 · Estadi: Mendizorroza · LaLiga
 LOCATION:Mendizorroza
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20261027-sporting-de-alcazar-malaga-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:MÁLAGA | Copa del Rey | First round - Group 3 | ✈️ | Sporting 
+ de Alcázar 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio M
+ unicipal\, Alcázar de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261027-sporting-de-alcazar-malaga@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261027T200000Z
+DTEND:20261027T214500Z
+SUMMARY:Sporting de Alcázar 0-3 Málaga
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio Municipal\, Alcázar de San Juan
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20261031-real-betis-malaga-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20261031
@@ -5488,6 +5507,25 @@ DESCRIPTION:Resultat: 3 – 4 · Estadi: La Rosaleda · LaLiga
 LOCATION:La Rosaleda
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20261203-coria-malaga-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:MÁLAGA | Copa del Rey | Second round - Group 2 | ✈️ | Coria 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio L
+ a Isla\, Coria
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261203-coria-malaga@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261203T200000Z
+DTEND:20261203T214500Z
+SUMMARY:Coria 0-2 Málaga
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio La Isla\, Coria
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20261207-sevilla-fc-malaga-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20261207
@@ -5524,7 +5562,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261215-europa-malaga-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112035Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:MÁLAGA | Copa del Rey | Round of 32 | ✈️ | Europa 🇪🇸
@@ -5533,7 +5571,7 @@ DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Nou Sarde
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261215-europa-malaga@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112035Z
 DTSTART:20261215T180000Z
 DTEND:20261215T194500Z
 SUMMARY:Europa - Málaga

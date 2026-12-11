@@ -7,6 +7,43 @@ X-WR-CALNAME:Fiorentina · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie A.
 X-SPORTCAL-COMBINED:coppa,seriea
 BEGIN:VEVENT
+UID:coppa-20260814-fiorentina-benevento-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:FIORENTINA | Coppa Italia | First round | 🏟️ | Benevento 🇮
+ 🇹
+DESCRIPTION:Inici: 21:15 (Europe/Madrid) · Coppa Italia\nEstadi: Stadio Ar
+ temio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260814-fiorentina-benevento@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260814T191500Z
+DTEND:20260814T210000Z
+SUMMARY:Fiorentina 4-1 Benevento
+DESCRIPTION:Coppa Italia
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260915-fiorentina-pisa-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:FIORENTINA | Coppa Italia | Second round | 🏟️ | Pisa 🇮🇹
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Coppa Italia\nEstadi: Stadio Ar
+ temio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260915-fiorentina-pisa@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Fiorentina 3-0 Pisa
+DESCRIPTION:Coppa Italia
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
 UID:seriea-20261213-parma-fiorentina-dia@sportcal
 DTSTAMP:20261211T074903Z
 DTSTART;VALUE=DATE:20261213
@@ -25,7 +62,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20261216-napoli-fiorentina-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:FIORENTINA | Coppa Italia | Round of 16 | ✈️ | Napoli 🇮🇹
@@ -34,7 +71,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Coppa Italia\nEstadi: Stadio Di
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20261216-napoli-fiorentina@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART:20261216T200000Z
 DTEND:20261216T214500Z
 SUMMARY:Napoli - Fiorentina

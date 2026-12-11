@@ -7,8 +7,27 @@ X-WR-CALNAME:(2) NAC Breda · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:(2) NAC BREDA | KNVB Beker | First round | ✈️ | JOS Watergraafs
+ meer 🇳🇱
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · KNVB Beker\nEstadi: Sportpark G
+ oed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:JOS Watergraafsmeer 1-3 (2) NAC Breda
+DESCRIPTION:KNVB Beker
+LOCATION:Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20270114-go-ahead-eagles-2-nac-breda-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112021Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:(2) NAC BREDA | KNVB Beker | Round of 16 | ✈️ | Go Ahead Eagles
@@ -17,7 +36,7 @@ DESCRIPTION:Hora pendent de confirmació · KNVB Beker
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20270114-go-ahead-eagles-2-nac-breda@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112021Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Go Ahead Eagles - (2) NAC Breda · TBD

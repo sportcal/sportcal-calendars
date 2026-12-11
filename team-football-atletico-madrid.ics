@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Atlético Madrid · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Lliga\, Sup
- ercopa.
-X-SPORTCAL-COMBINED:champions,copadelrey,laliga,supercopa
+X-WR-CALDESC:Totes les competicions: Champions\, Club World Cup\, Copa del 
+ Rey\, Lliga\, Supercopa.
+X-SPORTCAL-COMBINED:champions,clubworldcup,copadelrey,laliga,supercopa
 BEGIN:VEVENT
 UID:laliga-hist-20100830-atletico-madrid-sporting-de-gijon-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -10156,6 +10156,62 @@ DESCRIPTION:Resultat: 0 – 4 · Estadi: Montilivi · LaLiga
 LOCATION:Montilivi
 END:VEVENT
 BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250615
+DTEND;VALUE=DATE:20250616
+SUMMARY:ATLÉTICO MADRID | Club World Cup | Group B | ✈️ | Paris Saint-
+ Germain 🇫🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Ro
+ se Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250615T190000Z
+DTEND:20250615T204500Z
+SUMMARY:Paris Saint-Germain 4-0 Atlético Madrid
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-seattle-sounders-fc-atletico-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250619T220000Z
+DTEND:20250619T234500Z
+SUMMARY:Seattle Sounders FC 1-3 Atlético Madrid
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-seattle-sounders-fc-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250620
+DTEND;VALUE=DATE:20250621
+SUMMARY:ATLÉTICO MADRID | Club World Cup | Group B | ✈️ | Seattle Soun
+ ders FC
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Lu
+ men Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-atletico-madrid-botafogo-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250623
+DTEND;VALUE=DATE:20250624
+SUMMARY:ATLÉTICO MADRID | Club World Cup | Group B | 🏟️ | Botafogo
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Club World Cup\nEstadi: Ro
+ se Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-atletico-madrid-botafogo@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250623T190000Z
+DTEND:20250623T204500Z
+SUMMARY:Atlético Madrid 1-0 Botafogo
+DESCRIPTION:FIFA Club World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20250817-espanyol-atletico-madrid-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20250817
@@ -11133,7 +11189,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261216-arosa-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112035Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:ATLÉTICO MADRID | Copa del Rey | Round of 32 | ✈️ | Arosa 🇪
@@ -11143,7 +11199,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: A Lomba\,
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261216-arosa-atletico-madrid@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112035Z
 DTSTART:20261216T200000Z
 DTEND:20261216T214500Z
 SUMMARY:Arosa - Atlético Madrid
@@ -11287,7 +11343,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:supercopa-20270202-barcelona-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ATLÉTICO MADRID | Supercopa | Semi-finals | ✈️ | Barcelona 
@@ -11297,7 +11353,7 @@ DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Supercopa de España\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:supercopa-20270202-barcelona-atletico-madrid@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART:20270202T190000Z
 DTEND:20270202T204500Z
 SUMMARY:Barcelona - Atlético Madrid

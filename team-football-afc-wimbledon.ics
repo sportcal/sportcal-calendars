@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFC Wimbledon · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-afc-wimbledon-newport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:AFC WIMBLEDON | League Cup | First round - Southern section | 🏟
+ ️ | Newport County 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · League Cup\nEstadi: Plough Lane
+ \, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-afc-wimbledon-newport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:AFC Wimbledon 1-1 Newport County
+DESCRIPTION:League Cup
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-leyton-orient-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:AFC WIMBLEDON | EFL Trophy | Group stage - Southern section | ✈
+ ️ | Leyton Orient 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: Brisbane Ro
+ ad\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-leyton-orient-afc-wimbledon@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Leyton Orient 1-1 AFC Wimbledon
+DESCRIPTION:EFL Trophy
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:AFC WIMBLEDON | League Cup | Second round - Southern section | ✈
+ ️ | Fulham 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Craven Cott
+ age\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260827T190000Z
+DTEND:20260827T204500Z
+SUMMARY:Fulham 3-0 AFC Wimbledon
+DESCRIPTION:League Cup
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:AFC WIMBLEDON | EFL Trophy | Group stage - Southern section | 🏟
+ ️ | Barnet 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: The Cherry 
+ Red Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:AFC Wimbledon 0-0 Barnet
+DESCRIPTION:EFL Trophy
+LOCATION:The Cherry Red Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261027-afc-wimbledon-arsenal-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:AFC WIMBLEDON | EFL Trophy | Group stage - Southern section | 🏟
+ ️ | Arsenal U21 🇬🇧
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · EFL Trophy\nEstadi: The Cherry 
+ Red Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261027-afc-wimbledon-arsenal-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261027T190000Z
+DTEND:20261027T204500Z
+SUMMARY:AFC Wimbledon 1-2 Arsenal U21
+DESCRIPTION:EFL Trophy
+LOCATION:The Cherry Red Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-crewe-alexandra-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:AFC WIMBLEDON | FA Cup | First round | ✈️ | Crewe Alexandra 
+ 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FA Cup\nEstadi: Gresty Road\, C
+ rewe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-crewe-alexandra-afc-wimbledon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Crewe Alexandra 2-1 AFC Wimbledon
+DESCRIPTION:FA Cup
+LOCATION:Gresty Road\, Crewe
+END:VEVENT
+END:VCALENDAR

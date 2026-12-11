@@ -4,8 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coventry City · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Cup\, Premier League.
-X-SPORTCAL-COMBINED:facup,premier
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
+X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260821-arsenal-coventry-city-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -22,6 +22,25 @@ DTEND;VALUE=DATE:20260822
 SUMMARY:Arsenal 3-0 Coventry City
 DESCRIPTION:Resultat: 3 – 0 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-plymouth-argyle-coventry-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:COVENTRY CITY | League Cup | Second round - Southern section | ✈
+ ️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Home Park\,
+  Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-plymouth-argyle-coventry-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Plymouth Argyle 2-4 Coventry City
+DESCRIPTION:League Cup
+LOCATION:Home Park\, Plymouth
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-coventry-city-hull-city-dia@sportcal
@@ -76,6 +95,25 @@ DTEND;VALUE=DATE:20260914
 SUMMARY:Coventry City 0-5 Brighton & Hove Albion FC
 DESCRIPTION:Resultat: 0 – 5 · Premier League
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-coventry-city-aston-villa-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:COVENTRY CITY | League Cup | Third round | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · League Cup\nEstadi: Coventry Bu
+ ilding Society Arena\, Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-coventry-city-aston-villa@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260916T190000Z
+DTEND:20260916T204500Z
+SUMMARY:Coventry City 1-3 Aston Villa
+DESCRIPTION:League Cup
+LOCATION:Coventry Building Society Arena\, Coventry
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-nottingham-forest-coventry-city-dia@sportcal
@@ -381,7 +419,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-coventry-city-barrow-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:COVENTRY CITY | FA Cup | Third round | 🏟️ | Barrow 🇬🇧
@@ -389,7 +427,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-coventry-city-barrow@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Coventry City - Barrow · TBD

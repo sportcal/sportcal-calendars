@@ -7,8 +7,27 @@ X-WR-CALNAME:Plymouth Parkway · FA Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:facup-20261109-plymouth-parkway-berkhamsted-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:PLYMOUTH PARKWAY | FA Cup | First round | 🏟️ | Berkhamsted 
+ 🇬🇧
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FA Cup\nEstadi: Bolitho Park\, 
+ Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261109-plymouth-parkway-berkhamsted@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261109T193000Z
+DTEND:20261109T211500Z
+SUMMARY:Plymouth Parkway 2-1 Berkhamsted
+DESCRIPTION:FA Cup
+LOCATION:Bolitho Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261206-plymouth-parkway-barnet-dia@sportcal
-DTSTAMP:20261206T164010Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:PLYMOUTH PARKWAY | FA Cup | Second round | 🏟️ | Barnet 🇬
@@ -18,10 +37,10 @@ DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FA Cup\nEstadi: Bolitho Park\,
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261206-plymouth-parkway-barnet@sportcal
-DTSTAMP:20261206T164010Z
+DTSTAMP:20261211T112020Z
 DTSTART:20261206T173000Z
 DTEND:20261206T191500Z
-SUMMARY:Plymouth Parkway - Barnet
+SUMMARY:Plymouth Parkway 0-1 Barnet
 DESCRIPTION:FA Cup
 LOCATION:Bolitho Park\, Plymouth
 END:VEVENT

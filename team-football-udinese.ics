@@ -7,6 +7,42 @@ X-WR-CALNAME:Udinese · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie A.
 X-SPORTCAL-COMBINED:coppa,seriea
 BEGIN:VEVENT
+UID:coppa-20260815-udinese-padova-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:UDINESE | Coppa Italia | First round | 🏟️ | Padova 🇮🇹
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Coppa Italia\nEstadi: Stadio Fr
+ iuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260815-udinese-padova@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260815T163000Z
+DTEND:20260815T181500Z
+SUMMARY:Udinese 1-0 Padova
+DESCRIPTION:Coppa Italia
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260902-udinese-venezia-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:UDINESE | Coppa Italia | Second round | 🏟️ | Venezia 🇮🇹
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Coppa Italia\nEstadi: Stadio Fr
+ iuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260902-udinese-venezia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260902T160000Z
+DTEND:20260902T174500Z
+SUMMARY:Udinese 2-1 Venezia
+DESCRIPTION:Coppa Italia
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
 UID:seriea-20261213-udinese-frosinone-dia@sportcal
 DTSTAMP:20261211T074903Z
 DTSTART;VALUE=DATE:20261213
@@ -127,7 +163,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20270126-atalanta-udinese-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:UDINESE | Coppa Italia | Round of 16 | ✈️ | Atalanta 🇮🇹
@@ -136,7 +172,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Coppa Italia\nEstadi: Stadio At
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20270126-atalanta-udinese@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART:20270126T200000Z
 DTEND:20270126T214500Z
 SUMMARY:Atalanta - Udinese

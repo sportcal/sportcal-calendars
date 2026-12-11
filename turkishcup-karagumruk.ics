@@ -7,8 +7,46 @@ X-WR-CALNAME:Karagümrük · Turkish Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20261028-karagumruk-somaspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:KARAGÜMRÜK | Turkish Cup | Third round | 🏟️ | Somaspor 🇹
+ 🇷
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Turkish Cup\nEstadi: Yusuf Ziya
+  Öniş\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-karagumruk-somaspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Karagümrük 0-0 Somaspor
+DESCRIPTION:Turkish Cup
+LOCATION:Yusuf Ziya Öniş\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-orduspor-1967-karagumruk-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:KARAGÜMRÜK | Turkish Cup | Fourth round | ✈️ | Orduspor 1967 
+ 🇹🇷
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Turkish Cup\nEstadi: 19 Eylül\
+ , Ordu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-orduspor-1967-karagumruk@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T120000Z
+DTEND:20261202T134500Z
+SUMMARY:Orduspor 1967 2-5 Karagümrük
+DESCRIPTION:Turkish Cup
+LOCATION:19 Eylül\, Ordu
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261223-karagumruk-rizespor-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:KARAGÜMRÜK | Turkish Cup | Fifth round | 🏟️ | Rizespor 🇹
@@ -18,7 +56,7 @@ DESCRIPTION:Inici: 15:00 (Europe/Madrid) · Turkish Cup\nEstadi: Yusuf Ziya
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-karagumruk-rizespor@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART:20261223T140000Z
 DTEND:20261223T154500Z
 SUMMARY:Karagümrük - Rizespor

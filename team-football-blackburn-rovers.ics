@@ -4,8 +4,46 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Blackburn Rovers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Championship\, FA Cup.
-X-SPORTCAL-COMBINED:championship,facup
+X-WR-CALDESC:Totes les competicions: Championship\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:championship,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-burton-albion-blackburn-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BLACKBURN ROVERS | League Cup | First round - Northern section | 
+ ✈️ | Burton Albion 🇬🇧
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · League Cup\nEstadi: Pirelli Sta
+ dium\, Burton upon Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-burton-albion-blackburn-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Burton Albion 1-2 Blackburn Rovers
+DESCRIPTION:League Cup
+LOCATION:Pirelli Stadium\, Burton upon Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackburn-rovers-sheffield-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:BLACKBURN ROVERS | League Cup | Second round - Northern section | 
+ 🏟️ | Sheffield United 🇬🇧
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · League Cup\nEstadi: Ewood Park\
+ , Blackburn
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-blackburn-rovers-sheffield-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Blackburn Rovers 1-2 Sheffield United
+DESCRIPTION:League Cup
+LOCATION:Ewood Park\, Blackburn
+END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-blackburn-rovers-derby-county-dia@sportcal
 DTSTAMP:20261211T074903Z
@@ -94,7 +132,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-blackburn-rovers-newcastle-united-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BLACKBURN ROVERS | FA Cup | Third round | 🏟️ | Newcastle Unite
@@ -103,7 +141,7 @@ DESCRIPTION:Hora pendent de confirmació · FA Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-blackburn-rovers-newcastle-united@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Blackburn Rovers - Newcastle United · TBD

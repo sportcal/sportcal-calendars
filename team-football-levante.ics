@@ -8279,6 +8279,25 @@ DESCRIPTION:Resultat: 0 – 0 · Estadi: Abanca-Balaídos · LaLiga
 LOCATION:Abanca-Balaídos
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20261112-tarancon-levante-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:LEVANTE | Copa del Rey | First round - Group 3 | ✈️ | Tarancón
+  🇪🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio M
+ unicipal Tarancón\, Tarancón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261112-tarancon-levante@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261112T180000Z
+DTEND:20261112T194500Z
+SUMMARY:Tarancón 1-2 Levante
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio Municipal Tarancón\, Tarancón
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20261123-levante-elche-cf-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20261123
@@ -8316,19 +8335,20 @@ LOCATION:Ciutat de València
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261201-antequera-levante-dia@sportcal
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261211T112035Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:LEVANTE | Copa del Rey | ✈️ | Antequera 🇪🇸
+SUMMARY:LEVANTE | Copa del Rey | Second round - Group 2 | ✈️ | Antequer
+ a 🇪🇸
 DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Maulí
  \, Antequera
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261201-antequera-levante@sportcal
-DTSTAMP:20261129T081838Z
+DTSTAMP:20261211T112035Z
 DTSTART:20261201T180000Z
 DTEND:20261201T194500Z
-SUMMARY:Antequera - Levante
+SUMMARY:Antequera 2-0 Levante
 DESCRIPTION:Copa del Rey
 LOCATION:El Maulí\, Antequera
 END:VEVENT

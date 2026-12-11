@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Barcelona · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Lliga\, Sup
- ercopa.
-X-SPORTCAL-COMBINED:champions,copadelrey,laliga,supercopa
+X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Gamper\, Ll
+ iga\, Supercopa.
+X-SPORTCAL-COMBINED:champions,copadelrey,gamper,laliga,supercopa
 BEGIN:VEVENT
 UID:laliga-hist-20100829-racing-de-santander-fc-barcelona-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -10569,6 +10569,24 @@ DESCRIPTION:Resultat: 3 – 1 · Estadi: Mestalla · LaLiga
 LOCATION:Mestalla
 END:VEVENT
 BEGIN:VEVENT
+UID:gamper-20260819-barcelona-al-ahly-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:BARCELONA | Gamper | Final | 🏟️ | Al Ahly 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Trofeu Joan Gamper\nEstadi: Cam
+ p Nou\, Barcelona\, Spain
+END:VEVENT
+BEGIN:VEVENT
+UID:gamper-20260819-barcelona-al-ahly@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20260819T180000Z
+DTEND:20260819T194500Z
+SUMMARY:Barcelona 2-1 Al Ahly
+DESCRIPTION:Trofeu Joan Gamper
+LOCATION:Camp Nou\, Barcelona\, Spain
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20260823-elche-cf-fc-barcelona-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20260823
@@ -10872,7 +10890,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261215-zaragoza-barcelona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112035Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:BARCELONA | Copa del Rey | Round of 32 | ✈️ | Zaragoza 🇪🇸
@@ -10881,7 +10899,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Ibercaja
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261215-zaragoza-barcelona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112035Z
 DTSTART:20261215T200000Z
 DTEND:20261215T214500Z
 SUMMARY:Zaragoza - Barcelona
@@ -11024,7 +11042,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:supercopa-20270202-barcelona-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:BARCELONA | Supercopa | Semi-finals | 🏟️ | Atlético Madrid 
@@ -11034,7 +11052,7 @@ DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Supercopa de España\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:supercopa-20270202-barcelona-atletico-madrid@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T112022Z
 DTSTART:20270202T190000Z
 DTEND:20270202T204500Z
 SUMMARY:Barcelona - Atlético Madrid
