@@ -23,7 +23,7 @@ DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:CHAMPIONS | J1
 DESCRIPTION:18:45 FC Barcelona - Feyenoord\n18:45 VfB Stuttgart - Viking FK
- \n21:00 Liverpool - Atlético Madrid\n21:00 Paris Saint-Germain - SK Slova
+ \n21:00 Liverpool - Atlético de Madrid\n21:00 Paris Saint-Germain - SK Slova
  n Bratislava\n21:00 Napoli - Arsenal\n21:00 Sporting Portugal - Galatasara
  y
 END:VEVENT
@@ -91,7 +91,7 @@ DTEND;VALUE=DATE:20261104
 SUMMARY:CHAMPIONS | J4
 DESCRIPTION:18:45 Shakhtar Donetsk - Sporting Portugal\n18:45 Galatasaray -
   VfB Stuttgart\n21:00 Feyenoord - Inter\n21:00 FC Barcelona - Aston Villa\
- n21:00 Atlético Madrid - Bayern München\n21:00 Villarreal - Paris Saint-
+ n21:00 Atlético de Madrid - Bayern München\n21:00 Villarreal - Paris Saint-
  Germain\n21:00 Manchester United - AS Roma\n21:00 Bodø/Glimt - Lille\n21:
  00 LASK Linz - SK Slovan Bratislava
 END:VEVENT
@@ -124,7 +124,7 @@ DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:CHAMPIONS | J5
 DESCRIPTION:18:45 Sabah - FC Barcelona\n18:45 SK Slavia Praha - Villarreal\
- n21:00 Inter - VfB Stuttgart\n21:00 Atlético Madrid - Viking FK\n21:00 Pa
+ n21:00 Inter - VfB Stuttgart\n21:00 Atlético de Madrid - Viking FK\n21:00 Pa
  ris Saint-Germain - AS Roma\n21:00 Club Brugge KV - Liverpool\n21:00 Lille
   - Bayern München\n21:00 Sporting Portugal - Manchester United\n21:00 Sha
  khtar Donetsk - Fenerbahçe
@@ -149,7 +149,7 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:CHAMPIONS | J6
 DESCRIPTION:18:45 Real Betis - Como\n18:45 SK Slovan Bratislava - Shakhtar 
  Donetsk\n21:00 Arsenal - Real Madrid\n21:00 Borussia Dortmund - Inter\n21:
- 00 PSV - Atlético Madrid\n21:00 Liverpool - FC Porto\n21:00 Lens - Bodø/
+ 00 PSV - Atlético de Madrid\n21:00 Liverpool - FC Porto\n21:00 Lens - Bodø/
  Glimt\n21:00 LASK Linz - Fenerbahçe\n21:00 VfB Stuttgart - Lille
 END:VEVENT
 BEGIN:VEVENT
@@ -158,7 +158,7 @@ DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:CHAMPIONS | J7
-DESCRIPTION:18:45 Bodø/Glimt - Atlético Madrid\n18:45 Galatasaray - Feyen
+DESCRIPTION:18:45 Bodø/Glimt - Atlético de Madrid\n18:45 Galatasaray - Feyen
  oord\n21:00 Real Madrid - LASK Linz\n21:00 Inter - Liverpool\n21:00 VfB St
  uttgart - Club Brugge KV\n21:00 Aston Villa - Borussia Dortmund\n21:00 AEK
   Athene - AS Roma\n21:00 FC Porto - SK Slavia Praha\n21:00 Lille - SK Slov
@@ -184,7 +184,7 @@ DTEND;VALUE=DATE:20270128
 SUMMARY:CHAMPIONS | J8
 DESCRIPTION:21:00 Shakhtar Donetsk - Real Madrid\n21:00 Manchester City - S
  porting Portugal\n21:00 SK Slovan Bratislava - Inter\n21:00 FC Barcelona -
-  Como\n21:00 Atlético Madrid - Fenerbahçe\n21:00 Paris Saint-Germain - G
+  Como\n21:00 Atlético de Madrid - Fenerbahçe\n21:00 Paris Saint-Germain - G
  alatasaray\n21:00 Liverpool - Lens\n21:00 Arsenal - Sabah\n21:00 Bayern M
  ünchen - Real Betis\n21:00 Club Brugge KV - Bodø/Glimt\n21:00 Borussia D
  ortmund - AEK Athene\n21:00 SK Slavia Praha - Aston Villa\n21:00 AS Roma -
@@ -261,7 +261,7 @@ UID:champions-20260909-liverpool-atletico-madrid@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20260909T190000Z
 DTEND:20260909T204500Z
-SUMMARY:Liverpool 2-1 Atlético Madrid
+SUMMARY:Liverpool 2-1 Atlético de Madrid
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -373,7 +373,7 @@ UID:champions-20261013-atletico-madrid-manchester-united@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20261013T190000Z
 DTEND:20261013T204500Z
-SUMMARY:Atlético Madrid 2-0 Manchester United
+SUMMARY:Atlético de Madrid 2-0 Manchester United
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -509,7 +509,7 @@ UID:champions-20261020-vfb-stuttgart-atletico-madrid@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20261020T190000Z
 DTEND:20261020T204500Z
-SUMMARY:VfB Stuttgart 1-1 Atlético Madrid
+SUMMARY:VfB Stuttgart 1-1 Atlético de Madrid
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -661,7 +661,7 @@ UID:champions-20261103-atletico-madrid-bayern-munchen@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
-SUMMARY:Atlético Madrid 0-2 Bayern München
+SUMMARY:Atlético de Madrid 0-2 Bayern München
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -869,7 +869,7 @@ UID:champions-20261125-atletico-madrid-viking-fk@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20261125T200000Z
 DTEND:20261125T214500Z
-SUMMARY:Atlético Madrid 2-0 Viking FK
+SUMMARY:Atlético de Madrid 2-0 Viking FK
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -1021,7 +1021,7 @@ UID:champions-20261209-psv-atletico-madrid@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20261209T200000Z
 DTEND:20261209T214500Z
-SUMMARY:PSV 1-1 Atlético Madrid
+SUMMARY:PSV 1-1 Atlético de Madrid
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -1061,7 +1061,7 @@ UID:champions-20270119-bod-glimt-atletico-madrid@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20270119T174500Z
 DTEND:20270119T193000Z
-SUMMARY:Bodø/Glimt - Atlético Madrid
+SUMMARY:Bodø/Glimt - Atlético de Madrid
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -1237,7 +1237,7 @@ UID:champions-20270127-atletico-madrid-fenerbahce@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
-SUMMARY:Atlético Madrid - Fenerbahçe
+SUMMARY:Atlético de Madrid - Fenerbahçe
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT

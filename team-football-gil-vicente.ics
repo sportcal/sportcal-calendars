@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Gil Vicente · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça da Liga.
-X-SPORTCAL-COMBINED:primeira,tacadaliga
+X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça da Liga\, Taça 
+ de Portugal.
+X-SPORTCAL-COMBINED:primeira,tacadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:primeira-20260809-gil-vicente-rio-ave-dia@sportcal
 DTSTAMP:20261211T181606Z
@@ -136,6 +137,23 @@ SUMMARY:Moreirense 0-1 Gil Vicente
 DESCRIPTION:Primeira Liga
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:GIL VICENTE | Taça de Portugal | Third round | ✈️ | União de 
+ Santarém 🇵🇹
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:União de Santarém 2-3 Gil Vicente
+DESCRIPTION:Taça de Portugal\nAfter extra time.
+END:VEVENT
+BEGIN:VEVENT
 UID:primeira-20261024-gil-vicente-fc-porto-dia@sportcal
 DTSTAMP:20261211T181606Z
 DTSTART;VALUE=DATE:20261024
@@ -202,6 +220,23 @@ DTSTART:20261108T153000Z
 DTEND:20261108T171500Z
 SUMMARY:Santa Clara 1-2 Gil Vicente
 DESCRIPTION:Primeira Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:GIL VICENTE | Taça de Portugal | Fourth round | 🏟️ | Olhanens
+ e 🇵🇹
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Gil Vicente 3-1 Olhanense
+DESCRIPTION:Taça de Portugal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261129-gil-vicente-estoril-dia@sportcal
@@ -286,6 +321,24 @@ DTEND;VALUE=DATE:20261228
 SUMMARY:Gil Vicente - FC Arouca · TBD
 DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Primeira Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20270103-gil-vicente-sporting-braga-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:GIL VICENTE | Taça de Portugal | Fifth round | 🏟️ | Sporting 
+ Braga 🇵🇹
+DESCRIPTION:Hora pendent de confirmació · Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20270103-gil-vicente-sporting-braga@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Gil Vicente - Sporting Braga · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Taça de Portugal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-cd-nacional-gil-vicente-dia@sportcal

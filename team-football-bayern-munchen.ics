@@ -4,8 +4,27 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Bayern München · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Bundesliga\, Champions\, DFB-Pokal.
-X-SPORTCAL-COMBINED:bundesliga,champions,dfbpokal
+X-WR-CALDESC:Totes les competicions: Bundesliga\, Champions\, DFB-Pokal\, D
+ FL-Supercup.
+X-SPORTCAL-COMBINED:bundesliga,champions,dfbpokal,dfbsupercup
+BEGIN:VEVENT
+UID:dfbsupercup-20260822-borussia-dortmund-bayern-munchen-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:BAYERN | DFL-Supercup | Final | ✈️ | Borussia Dortmund 🇩🇪
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · DFL-Supercup\nEstadi: Signal Id
+ una Park\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbsupercup-20260822-borussia-dortmund-bayern-munchen@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART:20260822T183000Z
+DTEND:20260822T201500Z
+SUMMARY:Borussia Dortmund 1-2 Bayern München
+DESCRIPTION:DFL-Supercup
+LOCATION:Signal Iduna Park\, Dortmund
+END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260828-bayern-munchen-vfb-stuttgart-dia@sportcal
 DTSTAMP:20261211T181605Z
@@ -219,7 +238,7 @@ UID:champions-20261103-atletico-madrid-bayern-munchen-dia@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:BAYERN | Champions | J4 | ✈️ | Atlético Madrid 🇪🇸
+SUMMARY:BAYERN | Champions | J4 | ✈️ | Atlético de Madrid 🇪🇸
 DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -227,7 +246,7 @@ UID:champions-20261103-atletico-madrid-bayern-munchen@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
-SUMMARY:Atlético Madrid 0-2 Bayern München
+SUMMARY:Atlético de Madrid 0-2 Bayern München
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT

@@ -4,8 +4,27 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:PSV · Totes les competicions
-X-WR-CALDESC:Totes les competicions: KNVB Beker\, Champions\, Eredivisie.
-X-SPORTCAL-COMBINED:beker,champions,eredivisie
+X-WR-CALDESC:Totes les competicions: KNVB Beker\, Champions\, Johan Cruyff 
+ Shield\, Eredivisie.
+X-SPORTCAL-COMBINED:beker,champions,cruyffshield,eredivisie
+BEGIN:VEVENT
+UID:cruyffshield-20260802-psv-az-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:PSV | Johan Cruyff Shield | Final | 🏟️ | AZ 🇳🇱
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Johan Cruyff Shield\nEstadi: Ph
+ ilips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:cruyffshield-20260802-psv-az@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART:20260802T160000Z
+DTEND:20260802T174500Z
+SUMMARY:PSV 0-4 AZ
+DESCRIPTION:Johan Cruyff Shield
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260808-psv-fortuna-sittard-dia@sportcal
 DTSTAMP:20261211T181606Z
@@ -331,7 +350,7 @@ UID:champions-20261209-psv-atletico-madrid-dia@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:PSV | Champions | J6 | 🏟️ | Atlético Madrid 🇪🇸
+SUMMARY:PSV | Champions | J6 | 🏟️ | Atlético de Madrid 🇪🇸
 DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
@@ -339,7 +358,7 @@ UID:champions-20261209-psv-atletico-madrid@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART:20261209T200000Z
 DTEND:20261209T214500Z
-SUMMARY:PSV 1-1 Atlético Madrid
+SUMMARY:PSV 1-1 Atlético de Madrid
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT

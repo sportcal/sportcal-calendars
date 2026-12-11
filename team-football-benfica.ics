@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Benfica · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Club World Cup\, Europa League\, Prime
- ira Liga\, Taça da Liga.
-X-SPORTCAL-COMBINED:clubworldcup,europa,primeira,tacadaliga
+ ira Liga\, Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:clubworldcup,europa,primeira,tacadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:clubworldcup-20250617-boca-juniors-benfica@sportcal
 DTSTAMP:20261211T112023Z
@@ -340,6 +340,23 @@ SUMMARY:Estrela 2-3 Benfica
 DESCRIPTION:Primeira Liga
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:BENFICA | Taça de Portugal | Fourth round | ✈️ | Torreense 
+ 🇵🇹
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-torreense-benfica@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Torreense 1-3 Benfica
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20261126-fc-viktoria-plzen-benfica-dia@sportcal
 DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20261126
@@ -419,6 +436,24 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Benfica - Sporting Braga · TBD
 DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Primeira Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261217-benfica-tondela-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:BENFICA | Taça de Portugal | Fifth round | 🏟️ | Tondela 🇵
+ 🇹
+DESCRIPTION:Hora pendent de confirmació · Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261217-benfica-tondela@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Benfica - Tondela · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Taça de Portugal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-rio-ave-benfica-dia@sportcal

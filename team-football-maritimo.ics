@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Maritimo · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça da Liga.
-X-SPORTCAL-COMBINED:primeira,tacadaliga
+X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça da Liga\, Taça 
+ de Portugal.
+X-SPORTCAL-COMBINED:primeira,tacadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:primeira-20260808-maritimo-casa-pia-dia@sportcal
 DTSTAMP:20261211T181606Z
@@ -135,6 +136,23 @@ SUMMARY:Maritimo 1-2 FC Porto
 DESCRIPTION:Primeira Liga
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadeportugal-20261018-alcochetense-maritimo-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:MARÍTIMO | Taça de Portugal | Third round | ✈️ | Alcochetense
+  🇵🇹
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261018-alcochetense-maritimo@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Alcochetense 1-2 Maritimo
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
 UID:primeira-20261023-vitoria-guimaraes-maritimo-dia@sportcal
 DTSTAMP:20261211T181606Z
 DTSTART;VALUE=DATE:20261023
@@ -187,6 +205,23 @@ SUMMARY:Maritimo 0-2 Santa Clara
 DESCRIPTION:Primeira Liga
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadeportugal-20261121-maritimo-chaves-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:MARÍTIMO | Taça de Portugal | Fourth round | 🏟️ | Chaves 
+ 🇵🇹
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-maritimo-chaves@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Maritimo 0-0 Chaves
+DESCRIPTION:Taça de Portugal\nMaritimo won 3–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
 UID:primeira-20261127-maritimo-cd-nacional-dia@sportcal
 DTSTAMP:20261211T181606Z
 DTSTART;VALUE=DATE:20261127
@@ -235,6 +270,24 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Maritimo - Rio Ave · TBD
 DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Primeira Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-maritimo-lusitania-de-lourosa-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:MARÍTIMO | Taça de Portugal | Fifth round | 🏟️ | Lusitânia 
+ de Lourosa 🇵🇹
+DESCRIPTION:Hora pendent de confirmació · Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-maritimo-lusitania-de-lourosa@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Maritimo - Lusitânia de Lourosa · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Taça de Portugal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-estrela-maritimo-dia@sportcal

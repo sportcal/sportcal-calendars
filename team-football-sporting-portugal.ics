@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sporting Portugal · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Primeira Liga\, Taça da L
- iga.
-X-SPORTCAL-COMBINED:champions,primeira,tacadaliga
+ iga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:champions,primeira,tacadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:primeira-20260808-estrela-sporting-portugal-dia@sportcal
 DTSTAMP:20261211T181606Z
@@ -249,6 +249,23 @@ SUMMARY:Sporting Portugal 1-0 Moreirense
 DESCRIPTION:Primeira Liga
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:SPORTING | Taça de Portugal | Fourth round | 🏟️ | União da S
+ erra 🇵🇹
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Sporting Portugal 4-0 União da Serra
+DESCRIPTION:Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20261125-sporting-portugal-manchester-united-dia@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20261125
@@ -328,6 +345,24 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Gil Vicente - Sporting Portugal · TBD
 DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
  al. · Primeira Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-sporting-portugal-atletico-cp-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:SPORTING | Taça de Portugal | Fifth round | 🏟️ | Atlético CP
+  🇵🇹
+DESCRIPTION:Hora pendent de confirmació · Taça de Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-sporting-portugal-atletico-cp@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Sporting Portugal - Atlético CP · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Taça de Portugal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-sporting-portugal-estoril-dia@sportcal
