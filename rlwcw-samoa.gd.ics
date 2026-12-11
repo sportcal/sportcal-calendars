@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Samoa · CUPA SAOGHAL LÌOG RUGBAIDH NAM BAN
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261016-australia-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:SAMOA | CUPA SAOGHAL LÌOG RUGBAIDH NAM BAN | L1 | ✈️ | Austral
+ ia
+DESCRIPTION:Tòiseachadh: 11:05 (Europe/Madrid) · Cupa Saoghal Lìog Rugba
+ idh nam Ban\nStaidiam: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261016-australia-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261016T090500Z
+DTEND:20261016T105000Z
+SUMMARY:Australia - Samoa
+DESCRIPTION:Cupa Saoghal Lìog Rugbaidh nam Ban
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:SAMOA | CUPA SAOGHAL LÌOG RUGBAIDH NAM BAN | L2 | 🏟️ | Wales
+DESCRIPTION:Tòiseachadh: 08:50 (Europe/Madrid) · Cupa Saoghal Lìog Rugba
+ idh nam Ban\nStaidiam: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261023T065000Z
+DTEND:20261023T083500Z
+SUMMARY:Samoa - Wales
+DESCRIPTION:Cupa Saoghal Lìog Rugbaidh nam Ban
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261030-england-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:SAMOA | CUPA SAOGHAL LÌOG RUGBAIDH NAM BAN | L3 | ✈️ | England
+DESCRIPTION:Tòiseachadh: 07:50 (Europe/Madrid) · Cupa Saoghal Lìog Rugba
+ idh nam Ban\nStaidiam: Wollongong Showground\, Wollongong
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261030-england-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261030T065000Z
+DTEND:20261030T083500Z
+SUMMARY:England - Samoa
+DESCRIPTION:Cupa Saoghal Lìog Rugbaidh nam Ban
+LOCATION:Wollongong Showground\, Wollongong
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261107-new-zealand-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:SAMOA | CUPA SAOGHAL LÌOG RUGBAIDH NAM BAN | L4 | ✈️ | New Zea
+ land
+DESCRIPTION:Tòiseachadh: 07:55 (Europe/Madrid) · Cupa Saoghal Lìog Rugba
+ idh nam Ban\nStaidiam: Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261107-new-zealand-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261107T065500Z
+DTEND:20261107T084000Z
+SUMMARY:New Zealand - Samoa
+DESCRIPTION:Cupa Saoghal Lìog Rugbaidh nam Ban
+LOCATION:Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+END:VCALENDAR

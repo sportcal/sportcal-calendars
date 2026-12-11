@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Follo · Cupa Nirribhidh
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-rade-follo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:FOLLO | Cupa Nirribhidh | Ciad chuairt | ✈️ | Råde 🇳🇴
+DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Cupa Nirribhidh\nStaidia
+ m: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-rade-follo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T130000Z
+DTEND:20260822T144500Z
+SUMMARY:Råde 1-2 Follo
+DESCRIPTION:Cupa Nirribhidh
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-follo-sarpsborg-08-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:FOLLO | Cupa Nirribhidh | Dàrna chuairt | 🏟️ | Sarpsborg 08 
+ 🇳🇴
+DESCRIPTION:Tòiseachadh: 18:00 (Europe/Madrid) · Cupa Nirribhidh\nStaidia
+ m: Ski Stadion\, Ski
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-follo-sarpsborg-08@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260930T160000Z
+DTEND:20260930T174500Z
+SUMMARY:Follo 0-2 Sarpsborg 08
+DESCRIPTION:Cupa Nirribhidh
+LOCATION:Ski Stadion\, Ski
+END:VEVENT
+END:VCALENDAR

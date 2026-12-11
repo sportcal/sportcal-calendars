@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Blau-Weiß Linz · Cupa na h-Ostaire
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20260724-union-gurten-fc-blau-wei-linz-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:BLAU-WEISS | Cupa na h-Ostaire | Ciad chuairt | ✈️ | Union Gurt
+ en 🇦🇹
+DESCRIPTION:Tòiseachadh: 19:30 (Europe/Madrid) · Cupa na h-Ostaire\nStaid
+ iam: Park21-Arena\, Gurten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260724-union-gurten-fc-blau-wei-linz@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260724T173000Z
+DTEND:20260724T191500Z
+SUMMARY:Union Gurten 1-3 FC Blau-Weiß Linz
+DESCRIPTION:Cupa na h-Ostaire
+LOCATION:Park21-Arena\, Gurten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260905-fc-blau-wei-linz-fc-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:BLAU-WEISS | Cupa na h-Ostaire | Dàrna chuairt | 🏟️ | FC Wack
+ er Innsbruck 🇦🇹
+DESCRIPTION:Tòiseachadh: 15:30 (Europe/Madrid) · Cupa na h-Ostaire\nStaid
+ iam: Hofmann Personal Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260905-fc-blau-wei-linz-fc-wacker-innsbruck@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260905T133000Z
+DTEND:20260905T151500Z
+SUMMARY:FC Blau-Weiß Linz 2-3 FC Wacker Innsbruck
+DESCRIPTION:Cupa na h-Ostaire
+LOCATION:Hofmann Personal Stadion\, Linz
+END:VEVENT
+END:VCALENDAR

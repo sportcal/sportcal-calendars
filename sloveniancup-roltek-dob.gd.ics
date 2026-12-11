@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roltek Dob · Cupa Shlòbhìnia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:DOB | Cupa Shlòbhìnia | Ciad chuairt | ✈️ | Šentjernej 🇸
+ 🇮
+DESCRIPTION:Tòiseachadh: 17:00 (Europe/Madrid) · Cupa Shlòbhìnia\nStaid
+ iam: Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Šentjernej 2-5 Roltek Dob
+DESCRIPTION:Cupa Shlòbhìnia
+LOCATION:Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:DOB | Cupa Shlòbhìnia | Dàrna chuairt | 🏟️ | Slovan 🇸
+ 🇮
+DESCRIPTION:Tòiseachadh: 16:30 (Europe/Madrid) · Cupa Shlòbhìnia\nStaid
+ iam: Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Roltek Dob 5-0 Slovan
+DESCRIPTION:Cupa Shlòbhìnia
+LOCATION:Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DOB | Cupa Shlòbhìnia | Cuairt nan 32 | ✈️ | Turnišče 🇸
+ 🇮
+DESCRIPTION:Cupa Shlòbhìnia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Turnišče 1-4 Roltek Dob
+DESCRIPTION:Cupa Shlòbhìnia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:DOB | Cupa Shlòbhìnia | Cuairt nan 16 | 🏟️ | Bistrica 🇸
+ 🇮
+DESCRIPTION:Cupa Shlòbhìnia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Roltek Dob 1-1 Bistrica
+DESCRIPTION:Cupa Shlòbhìnia\nRoltek Dob won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:DOB | Cupa Shlòbhìnia | Cairteal-chuairtean-deireannach | 🏟️
+  | Šenčur 🇸🇮
+DESCRIPTION:Uair ri dhearbhadh · Cupa Shlòbhìnia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Roltek Dob - Šenčur · TBD
+DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
+ geil fhathast. · Cupa Shlòbhìnia
+END:VEVENT
+END:VCALENDAR

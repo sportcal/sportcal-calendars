@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charleroi · Cupa na Beilge
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-mons-charleroi-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:CHARLEROI | Cupa na Beilge | Seachdamh chuairt | ✈️ | Mons 🇧
+ 🇪
+DESCRIPTION:Tòiseachadh: 17:30 (Europe/Madrid) · Cupa na Beilge\nStaidiam
+ : Stade Charles Tondreau\, Mons
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-mons-charleroi@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T153000Z
+DTEND:20261017T171500Z
+SUMMARY:Mons 0-1 Charleroi
+DESCRIPTION:Cupa na Beilge
+LOCATION:Stade Charles Tondreau\, Mons
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CHARLEROI | Cupa na Beilge | Ochdamh chuairt | 🏟️ | Sint-Truid
+ en 🇧🇪
+DESCRIPTION:Tòiseachadh: 17:30 (Europe/Madrid) · Cupa na Beilge\nStaidiam
+ : Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T163000Z
+DTEND:20261205T181500Z
+SUMMARY:Charleroi 2-1 Sint-Truiden
+DESCRIPTION:Cupa na Beilge
+LOCATION:Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:CHARLEROI | Cupa na Beilge | Cairteal-chuairtean-deireannach | 🏟
+ ️ | Genk 🇧🇪
+DESCRIPTION:Uair ri dhearbhadh · Cupa na Beilge
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Charleroi - Genk · TBD
+DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
+ geil fhathast. · Cupa na Beilge
+END:VEVENT
+END:VCALENDAR

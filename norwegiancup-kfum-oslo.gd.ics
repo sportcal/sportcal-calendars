@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KFUM Oslo · Cupa Nirribhidh
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ready-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:KFUM OSLO | Cupa Nirribhidh | Ciad chuairt | ✈️ | Ready 🇳
+ 🇴
+DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Cupa Nirribhidh\nStaidia
+ m: Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ready-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Ready 0-4 KFUM Oslo
+DESCRIPTION:Cupa Nirribhidh
+LOCATION:Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-h-nefoss-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:KFUM OSLO | Cupa Nirribhidh | Dàrna chuairt | ✈️ | Hønefoss 
+ 🇳🇴
+DESCRIPTION:Tòiseachadh: 18:00 (Europe/Madrid) · Cupa Nirribhidh\nStaidia
+ m: Aka Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-h-nefoss-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260930T160000Z
+DTEND:20260930T174500Z
+SUMMARY:Hønefoss 0-2 KFUM Oslo
+DESCRIPTION:Cupa Nirribhidh
+LOCATION:Aka Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:KFUM OSLO | Cupa Nirribhidh | Treas chuairt | ✈️ | Viking 🇳
+ 🇴
+DESCRIPTION:Uair ri dhearbhadh · Cupa Nirribhidh
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Viking - KFUM Oslo · TBD
+DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
+ geil fhathast. · Cupa Nirribhidh
+END:VEVENT
+END:VCALENDAR
