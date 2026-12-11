@@ -10917,6 +10917,22 @@ DESCRIPTION:Resultat: 3 – 0 · Estadi: San Mamés · LaLiga
 LOCATION:San Mamés
 END:VEVENT
 BEGIN:VEVENT
+UID:champions-20260909-liverpool-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:ATLETI | Champions | J1 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260909-liverpool-atletico-madrid@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20260909T190000Z
+DTEND:20260909T204500Z
+SUMMARY:Liverpool 2-1 Atlético Madrid
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20260913-real-sociedad-atletico-madrid-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20260913
@@ -10987,6 +11003,22 @@ DESCRIPTION:Resultat: 1 – 2 · Estadi: Mendizorroza · LaLiga
 LOCATION:Mendizorroza
 END:VEVENT
 BEGIN:VEVENT
+UID:champions-20261013-atletico-madrid-manchester-united-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:ATLETI | Champions | J2 | 🏟️ | Manchester United 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261013-atletico-madrid-manchester-united@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261013T190000Z
+DTEND:20261013T204500Z
+SUMMARY:Atlético Madrid 2-0 Manchester United
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20261017-espanyol-atletico-madrid-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20261017
@@ -11002,6 +11034,22 @@ DTEND:20261017T140000Z
 SUMMARY:Espanyol 0-1 Atlético Madrid
 DESCRIPTION:Resultat: 0 – 1 · Estadi: RCDE Stadium · LaLiga
 LOCATION:RCDE Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261020-vfb-stuttgart-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:ATLETI | Champions | J3 | ✈️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261020-vfb-stuttgart-atletico-madrid@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261020T190000Z
+DTEND:20261020T204500Z
+SUMMARY:VfB Stuttgart 1-1 Atlético Madrid
+DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20261024-atletico-madrid-rc-deportivo-dia@sportcal
@@ -11040,6 +11088,22 @@ DESCRIPTION:Resultat: 0 – 2 · Estadi: Ciutat de València · LaLiga
 LOCATION:Ciutat de València
 END:VEVENT
 BEGIN:VEVENT
+UID:champions-20261103-atletico-madrid-bayern-munchen-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:ATLETI | Champions | J4 | 🏟️ | Bayern München 🇩🇪
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261103-atletico-madrid-bayern-munchen@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261103T200000Z
+DTEND:20261103T214500Z
+SUMMARY:Atlético Madrid 0-2 Bayern München
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20261108-atletico-madrid-fc-barcelona-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20261108
@@ -11073,6 +11137,22 @@ DTEND:20261122T220000Z
 SUMMARY:Getafe 0-3 Atlético Madrid
 DESCRIPTION:Resultat: 0 – 3 · Estadi: Coliseum · LaLiga
 LOCATION:Coliseum
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261125-atletico-madrid-viking-fk-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:ATLETI | Champions | J5 | 🏟️ | Viking FK 🇳🇴
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261125-atletico-madrid-viking-fk@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261125T200000Z
+DTEND:20261125T214500Z
+SUMMARY:Atlético Madrid 2-0 Viking FK
+DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20261128-elche-cf-atletico-madrid-dia@sportcal
@@ -11127,6 +11207,22 @@ DTEND:20261206T220000Z
 SUMMARY:Atlético Madrid 5-6 Real Betis
 DESCRIPTION:Resultat: 5 – 6 · Estadi: Riyadh Air Metropolitano · LaLiga
 LOCATION:Riyadh Air Metropolitano
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261209-psv-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:ATLETI | Champions | J6 | ✈️ | PSV 🇳🇱
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261209-psv-atletico-madrid@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261209T200000Z
+DTEND:20261209T214500Z
+SUMMARY:PSV 1-1 Atlético Madrid
+DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-20261213-atletico-madrid-valencia-dia@sportcal
@@ -11233,7 +11329,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-bod-glimt-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:ATLETI | Champions | J7 | ✈️ | Bodø/Glimt 🇳🇴
@@ -11241,7 +11337,7 @@ DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-bod-glimt-atletico-madrid@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175856Z
 DTSTART:20270119T174500Z
 DTEND:20270119T193000Z
 SUMMARY:Bodø/Glimt - Atlético Madrid
@@ -11266,7 +11362,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-atletico-madrid-fenerbahce-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:ATLETI | Champions | J8 | 🏟️ | Fenerbahçe 🇹🇷
@@ -11274,7 +11370,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-atletico-madrid-fenerbahce@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175856Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Atlético Madrid - Fenerbahçe

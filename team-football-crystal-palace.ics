@@ -95,6 +95,22 @@ DESCRIPTION:Resultat: 2 – 3 · Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20260917-crystal-palace-lech-poznan-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:PALACE | Europa League | J1 | 🏟️ | Lech Poznań 🇵🇱
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260917-crystal-palace-lech-poznan@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20260917T190000Z
+DTEND:20260917T204500Z
+SUMMARY:Crystal Palace 4-0 Lech Poznań
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20260920-leeds-united-crystal-palace-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20260920
@@ -131,6 +147,22 @@ LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20261015-olympique-lyonnais-crystal-palace-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:PALACE | Europa League | J2 | ✈️ | Olympique Lyonnais 🇫🇷
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261015-olympique-lyonnais-crystal-palace@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261015T164500Z
+DTEND:20261015T183000Z
+SUMMARY:Olympique Lyonnais 3-2 Crystal Palace
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace-dia@sportc
  al
 DTSTAMP:20261211T074909Z
@@ -150,6 +182,22 @@ SUMMARY:Brighton & Hove Albion FC 5-0 Crystal Palace
 DESCRIPTION:Resultat: 5 – 0 · Estadi: Falmer Stadium · Premier League
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261022-besiktas-crystal-palace-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:PALACE | Europa League | J3 | ✈️ | Beşiktaş 🇹🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261022-besiktas-crystal-palace@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261022T190000Z
+DTEND:20261022T204500Z
+SUMMARY:Beşiktaş 2-2 Crystal Palace
+DESCRIPTION:UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-crystal-palace-newcastle-united-dia@sportcal
@@ -209,6 +257,22 @@ LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20261105-crystal-palace-1899-hoffenheim-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:PALACE | Europa League | J4 | 🏟️ | 1899 Hoffenheim 🇩🇪
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261105-crystal-palace-1899-hoffenheim@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261105T174500Z
+DTEND:20261105T193000Z
+SUMMARY:Crystal Palace 1-1 1899 Hoffenheim
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20261107-crystal-palace-liverpool-dia@sportcal
 DTSTAMP:20261211T074909Z
 DTSTART;VALUE=DATE:20261107
@@ -246,6 +310,22 @@ DESCRIPTION:Resultat: 3 – 2 · Estadi: Coventry Building Society Arena ·
   Premier League
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261126-crystal-palace-real-sociedad-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:PALACE | Europa League | J5 | 🏟️ | Real Sociedad 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261126-crystal-palace-real-sociedad@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261126T200000Z
+DTEND:20261126T214500Z
+SUMMARY:Crystal Palace 2-1 Real Sociedad
+DESCRIPTION:UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-crystal-palace-hull-city-dia@sportcal
@@ -303,6 +383,23 @@ SUMMARY:Aston Villa 3-3 Crystal Palace
 DESCRIPTION:Resultat: 3 – 3 · Estadi: Villa Park · Premier League
 LOCATION:Villa Park
 X-SPORTCAL-ROUND:2026-27
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-jagiellonia-bia-ystok-crystal-palace-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PALACE | Europa League | J6 | ✈️ | Jagiellonia Białystok 🇵
+ 🇱
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-jagiellonia-bia-ystok-crystal-palace@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261210T174500Z
+DTEND:20261210T193000Z
+SUMMARY:Jagiellonia Białystok 2-2 Crystal Palace
+DESCRIPTION:UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-crystal-palace-manchester-united-dia@sportcal
@@ -455,7 +552,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-crystal-palace-sparta-praag-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:PALACE | Europa League | J7 | 🏟️ | Sparta Praag 🇨🇿
@@ -463,7 +560,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-crystal-palace-sparta-praag@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175857Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Crystal Palace - Sparta Praag
@@ -488,7 +585,7 @@ DESCRIPTION:Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-rb-salzburg-crystal-palace-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:PALACE | Europa League | J8 | ✈️ | RB Salzburg 🇦🇹
@@ -496,7 +593,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-rb-salzburg-crystal-palace@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T175857Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:RB Salzburg - Crystal Palace
