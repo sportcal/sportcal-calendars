@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Borussia Dortmund · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bundesliga\, Champions\, Club World Cu
- p.
-X-SPORTCAL-COMBINED:bundesliga,champions,clubworldcup
+ p\, Emirates Cup.
+X-SPORTCAL-COMBINED:bundesliga,champions,clubworldcup,emiratescup
 BEGIN:VEVENT
 UID:clubworldcup-20250617-fluminense-borussia-dortmund-dia@sportcal
 DTSTAMP:20261211T112023Z
@@ -99,6 +99,26 @@ DTEND:20250705T214500Z
 SUMMARY:Real Madrid 3-2 Borussia Dortmund
 DESCRIPTION:FIFA Club World Cup
 LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20260809-arsenal-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T114611Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:BORUSSIA DORTMUND | Emirates Cup | Final | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · Emirates Cup\nEstadi: Emirates 
+ Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20260809-arsenal-borussia-dortmund@sportcal
+DTSTAMP:20261211T114611Z
+DTSTART:20260809T130000Z
+DTEND:20260809T144500Z
+SUMMARY:Arsenal 2-3 Borussia Dortmund
+DESCRIPTION:Emirates Cup\nBorussia Dortmund won the trophy\; Arsenal won th
+ e practice penalty shootout 5–4.
+LOCATION:Emirates Stadium\, Holloway
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-dortmund-fc-augsburg-dia@sportcal

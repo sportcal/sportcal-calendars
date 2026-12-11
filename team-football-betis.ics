@@ -4,8 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Real Betis · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Lliga.
-X-SPORTCAL-COMBINED:champions,copadelrey,laliga
+X-WR-CALDESC:Totes les competicions: Champions\, Ciudad de Granada\, Ciudad
+  de La Línea\, Colombino\, Copa del Rey\, Lliga.
+X-SPORTCAL-COMBINED:champions,ciudaddegranada,ciudaddelalinea,colombino,cop
+ adelrey,laliga
 BEGIN:VEVENT
 UID:laliga-hist-20110821-real-betis-sevilla-fc-dia@sportcal
 DTSTAMP:20261211T074909Z
@@ -9348,6 +9350,61 @@ DTEND:20260523T210000Z
 SUMMARY:Real Betis 2-1 Levante
 DESCRIPTION:Resultat: 2 – 1 · Estadi: La Cartuja · LaLiga
 LOCATION:La Cartuja
+END:VEVENT
+BEGIN:VEVENT
+UID:colombino-20260722-recreativo-real-betis-dia@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:REAL BETIS | Colombino | Final | ✈️ | Recreativo 🇪🇸
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Trofeo Colombino\nEstadi: Nuevo
+  Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:colombino-20260722-recreativo-real-betis@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART:20260722T183000Z
+DTEND:20260722T201500Z
+SUMMARY:Recreativo 0-1 Real Betis
+DESCRIPTION:Trofeo Colombino
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:ciudaddegranada-20260725-granada-real-betis-dia@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:REAL BETIS | Ciudad de Granada | Final | ✈️ | Granada 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Trofeo Ciudad de Granada\nEstad
+ i: Nuevo Los Cármenes\, Granada
+END:VEVENT
+BEGIN:VEVENT
+UID:ciudaddegranada-20260725-granada-real-betis@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART:20260725T180000Z
+DTEND:20260725T194500Z
+SUMMARY:Granada 1-0 Real Betis
+DESCRIPTION:Trofeo Ciudad de Granada
+LOCATION:Nuevo Los Cármenes\, Granada
+END:VEVENT
+BEGIN:VEVENT
+UID:ciudaddelalinea-20260729-real-betis-olympique-lyonnais-dia@sportcal
+DTSTAMP:20261211T114614Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:REAL BETIS | Ciudad de La Línea | Final | 🏟️ | Olympique Lyon
+ nais 🇫🇷
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Trofeo Ciudad de La Línea\nEst
+ adi: Estadio Ciudad de La Línea\, La Línea de la Concepción
+END:VEVENT
+BEGIN:VEVENT
+UID:ciudaddelalinea-20260729-real-betis-olympique-lyonnais@sportcal
+DTSTAMP:20261211T114614Z
+DTSTART:20260729T180000Z
+DTEND:20260729T194500Z
+SUMMARY:Real Betis 4-0 Olympique Lyonnais
+DESCRIPTION:Trofeo Ciudad de La Línea
+LOCATION:Estadio Ciudad de La Línea\, La Línea de la Concepción
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20260821-real-betis-real-sociedad-dia@sportcal

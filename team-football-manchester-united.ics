@@ -5,8 +5,27 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Manchester United · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, FA Cup\, League Cup\, Prem
- ier League.
-X-SPORTCAL-COMBINED:champions,facup,leaguecup,premier
+ ier League\, Snapdragon Cup.
+X-SPORTCAL-COMBINED:champions,facup,leaguecup,premier,snapdragoncup
+BEGIN:VEVENT
+UID:snapdragoncup-20260801-manchester-united-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:MANCHESTER UNITED | Snapdragon Cup | Final | 🏟️ | Atlético Ma
+ drid 🇪🇸
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · Snapdragon Cup\nEstadi: Nationa
+ larenan\, Stockholm\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragoncup-20260801-manchester-united-atletico-madrid@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART:20260801T130000Z
+DTEND:20260801T144500Z
+SUMMARY:Manchester United 2-1 Atlético Madrid
+DESCRIPTION:Snapdragon Cup
+LOCATION:Nationalarenan\, Stockholm\, Sweden
+END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united-dia@sportcal
 DTSTAMP:20261211T074909Z

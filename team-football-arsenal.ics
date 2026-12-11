@@ -4,9 +4,48 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Arsenal · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Community Shield\, FA Cup\
- , League Cup\, Premier League.
-X-SPORTCAL-COMBINED:champions,communityshield,facup,leaguecup,premier
+X-WR-CALDESC:Totes les competicions: Champions\, Community Shield\, Costa B
+ rava\, Emirates Cup\, FA Cup\, League Cup\, Premier League.
+X-SPORTCAL-COMBINED:champions,communityshield,costabrava,emiratescup,facup,
+ leaguecup,premier
+BEGIN:VEVENT
+UID:costabrava-20260801-girona-arsenal-dia@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:ARSENAL | Costa Brava | Final | ✈️ | Girona 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Trofeu Costa Brava\nEstadi: Mon
+ tilivi\, Girona
+END:VEVENT
+BEGIN:VEVENT
+UID:costabrava-20260801-girona-arsenal@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART:20260801T180000Z
+DTEND:20260801T194500Z
+SUMMARY:Girona 1-4 Arsenal
+DESCRIPTION:Trofeu Costa Brava
+LOCATION:Montilivi\, Girona
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20260809-arsenal-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T114611Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:ARSENAL | Emirates Cup | Final | 🏟️ | Borussia Dortmund 🇩
+ 🇪
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · Emirates Cup\nEstadi: Emirates 
+ Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20260809-arsenal-borussia-dortmund@sportcal
+DTSTAMP:20261211T114611Z
+DTSTART:20260809T130000Z
+DTEND:20260809T144500Z
+SUMMARY:Arsenal 2-3 Borussia Dortmund
+DESCRIPTION:Emirates Cup\nBorussia Dortmund won the trophy\; Arsenal won th
+ e practice penalty shootout 5–4.
+LOCATION:Emirates Stadium\, Holloway
+END:VEVENT
 BEGIN:VEVENT
 UID:communityshield-20260816-arsenal-manchester-city-dia@sportcal
 DTSTAMP:20261211T112023Z
