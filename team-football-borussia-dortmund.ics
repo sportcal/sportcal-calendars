@@ -118,6 +118,38 @@ DESCRIPTION:Emirates Cup\nBorussia Dortmund won the trophy\; Arsenal won th
 LOCATION:Emirates Stadium\, Holloway
 END:VEVENT
 BEGIN:VEVENT
+UID:bundesliga-20260829-borussia-dortmund-hamburger-sv-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:DORTMUND | Bundesliga | J1 | 🏟️ | Hamburger SV 🇩🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20260829-borussia-dortmund-hamburger-sv@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20260829T163000Z
+DTEND:20260829T181500Z
+SUMMARY:Borussia Dortmund 2-0 Hamburger SV
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20260905-1899-hoffenheim-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:DORTMUND | Bundesliga | J2 | ✈️ | 1899 Hoffenheim 🇩🇪
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20260905-1899-hoffenheim-borussia-dortmund@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20260905T133000Z
+DTEND:20260905T151500Z
+SUMMARY:1899 Hoffenheim 2-3 Borussia Dortmund
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20260908-borussia-dortmund-villarreal-dia@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20260908
@@ -132,6 +164,54 @@ DTSTART:20260908T190000Z
 DTEND:20260908T204500Z
 SUMMARY:Borussia Dortmund 3-2 Villarreal
 DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20260912-borussia-dortmund-sc-paderborn-07-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:DORTMUND | Bundesliga | J3 | 🏟️ | SC Paderborn 07 🇩🇪
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20260912-borussia-dortmund-sc-paderborn-07@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20260912T133000Z
+DTEND:20260912T151500Z
+SUMMARY:Borussia Dortmund 3-0 SC Paderborn 07
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20260919-vfb-stuttgart-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:DORTMUND | Bundesliga | J4 | ✈️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20260919-vfb-stuttgart-borussia-dortmund@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20260919T163000Z
+DTEND:20260919T181500Z
+SUMMARY:VfB Stuttgart 0-1 Borussia Dortmund
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261009-borussia-dortmund-werder-bremen-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:DORTMUND | Bundesliga | J5 | 🏟️ | Werder Bremen 🇩🇪
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261009-borussia-dortmund-werder-bremen@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20261009T183000Z
+DTEND:20261009T201500Z
+SUMMARY:Borussia Dortmund 2-2 Werder Bremen
+DESCRIPTION:Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-bod-glimt-borussia-dortmund-dia@sportcal
@@ -150,6 +230,22 @@ SUMMARY:Bodø/Glimt 1-0 Borussia Dortmund
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
+UID:bundesliga-20261017-1-fc-union-berlin-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:DORTMUND | Bundesliga | J6 | ✈️ | 1. FC Union Berlin 🇩🇪
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261017-1-fc-union-berlin-borussia-dortmund@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20261017T133000Z
+DTEND:20261017T151500Z
+SUMMARY:1. FC Union Berlin 0-0 Borussia Dortmund
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20261020-sabah-borussia-dortmund-dia@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20261020
@@ -164,6 +260,38 @@ DTSTART:20261020T164500Z
 DTEND:20261020T183000Z
 SUMMARY:Sabah 1-2 Borussia Dortmund
 DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261024-borussia-dortmund-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DORTMUND | Bundesliga | J7 | 🏟️ | Eintracht Frankfurt 🇩🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261024-borussia-dortmund-eintracht-frankfurt@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20261024T163000Z
+DTEND:20261024T181500Z
+SUMMARY:Borussia Dortmund 1-0 Eintracht Frankfurt
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261031-bayern-munchen-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:DORTMUND | Bundesliga | J8 | ✈️ | Bayern München 🇩🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261031-bayern-munchen-borussia-dortmund@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20261031T173000Z
+DTEND:20261031T191500Z
+SUMMARY:Bayern München 2-2 Borussia Dortmund
+DESCRIPTION:Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-borussia-dortmund-real-betis-dia@sportcal
@@ -182,6 +310,40 @@ SUMMARY:Borussia Dortmund 2-1 Real Betis
 DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
+UID:bundesliga-20261107-borussia-dortmund-sv-elversberg-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:DORTMUND | Bundesliga | J9 | 🏟️ | SV Elversberg 🇩🇪
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261107-borussia-dortmund-sv-elversberg@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20261107T143000Z
+DTEND:20261107T161500Z
+SUMMARY:Borussia Dortmund 2-1 SV Elversberg
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund-dia@spor
+ tcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:DORTMUND | Bundesliga | J10 | ✈️ | Borussia Mönchengladbach 
+ 🇩🇪
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20261121T143000Z
+DTEND:20261121T161500Z
+SUMMARY:Borussia Mönchengladbach 0-1 Borussia Dortmund
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20261124-arsenal-borussia-dortmund-dia@sportcal
 DTSTAMP:20261211T175856Z
 DTSTART;VALUE=DATE:20261124
@@ -196,6 +358,38 @@ DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:Arsenal 1-1 Borussia Dortmund
 DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261129-borussia-dortmund-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:DORTMUND | Bundesliga | J11 | 🏟️ | Bayer Leverkusen 🇩🇪
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261129-borussia-dortmund-bayer-leverkusen@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART:20261129T183000Z
+DTEND:20261129T201500Z
+SUMMARY:Borussia Dortmund 1-2 Bayer Leverkusen
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261205-fc-schalke-04-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:DORTMUND | Bundesliga | J12 | ✈️ | FC Schalke 04 🇩🇪
+DESCRIPTION:Bundesliga
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-20261205-fc-schalke-04-borussia-dortmund@sportcal
+DTSTAMP:20261211T181605Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:FC Schalke 04 0-1 Borussia Dortmund
+DESCRIPTION:Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-borussia-dortmund-inter-dia@sportcal
@@ -215,7 +409,7 @@ DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-dortmund-fc-augsburg-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:DORTMUND | Bundesliga | J13 | 🏟️ | FC Augsburg 🇩🇪
@@ -223,7 +417,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-dortmund-fc-augsburg@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Borussia Dortmund - FC Augsburg · TBD
@@ -232,7 +426,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-rb-leipzig-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:DORTMUND | Bundesliga | J14 | ✈️ | RB Leipzig 🇩🇪
@@ -240,7 +434,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-rb-leipzig-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:RB Leipzig - Borussia Dortmund · TBD
@@ -249,7 +443,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-dortmund-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:DORTMUND | Bundesliga | J15 | 🏟️ | FSV Mainz 05 🇩🇪
@@ -257,7 +451,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-dortmund-fsv-mainz-05@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Borussia Dortmund - FSV Mainz 05 · TBD
@@ -266,7 +460,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-1-fc-koln-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:DORTMUND | Bundesliga | J16 | ✈️ | 1.FC Köln 🇩🇪
@@ -274,7 +468,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-1-fc-koln-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:1.FC Köln - Borussia Dortmund · TBD
@@ -283,7 +477,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-dortmund-sc-freiburg-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:DORTMUND | Bundesliga | J17 | 🏟️ | SC Freiburg 🇩🇪
@@ -291,7 +485,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-dortmund-sc-freiburg@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Borussia Dortmund - SC Freiburg · TBD
@@ -316,7 +510,7 @@ DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-hamburger-sv-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:DORTMUND | Bundesliga | J18 | ✈️ | Hamburger SV 🇩🇪
@@ -324,7 +518,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-hamburger-sv-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Hamburger SV - Borussia Dortmund · TBD
@@ -349,7 +543,7 @@ DESCRIPTION:UEFA Champions League
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-borussia-dortmund-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:DORTMUND | Bundesliga | J19 | 🏟️ | 1899 Hoffenheim 🇩🇪
@@ -357,7 +551,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-borussia-dortmund-1899-hoffenheim@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Borussia Dortmund - 1899 Hoffenheim · TBD
@@ -366,7 +560,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-sc-paderborn-07-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:DORTMUND | Bundesliga | J20 | ✈️ | SC Paderborn 07 🇩🇪
@@ -374,7 +568,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-sc-paderborn-07-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SC Paderborn 07 - Borussia Dortmund · TBD
@@ -383,7 +577,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-borussia-dortmund-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:DORTMUND | Bundesliga | J21 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -391,7 +585,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-borussia-dortmund-vfb-stuttgart@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Borussia Dortmund - VfB Stuttgart · TBD
@@ -400,7 +594,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-werder-bremen-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DORTMUND | Bundesliga | J22 | ✈️ | Werder Bremen 🇩🇪
@@ -408,7 +602,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-werder-bremen-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Werder Bremen - Borussia Dortmund · TBD
@@ -417,7 +611,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-borussia-dortmund-1-fc-union-berlin-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DORTMUND | Bundesliga | J23 | 🏟️ | 1. FC Union Berlin 🇩🇪
@@ -425,7 +619,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-borussia-dortmund-1-fc-union-berlin@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Borussia Dortmund - 1. FC Union Berlin · TBD
@@ -434,7 +628,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-eintracht-frankfurt-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:DORTMUND | Bundesliga | J24 | ✈️ | Eintracht Frankfurt 🇩🇪
@@ -442,7 +636,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-eintracht-frankfurt-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Eintracht Frankfurt - Borussia Dortmund · TBD
@@ -451,7 +645,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-borussia-dortmund-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:DORTMUND | Bundesliga | J25 | 🏟️ | Bayern München 🇩🇪
@@ -459,7 +653,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-borussia-dortmund-bayern-munchen@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Borussia Dortmund - Bayern München · TBD
@@ -468,7 +662,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-sv-elversberg-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:DORTMUND | Bundesliga | J26 | ✈️ | SV Elversberg 🇩🇪
@@ -476,7 +670,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-sv-elversberg-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SV Elversberg - Borussia Dortmund · TBD
@@ -486,7 +680,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach-dia@spor
  tcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:DORTMUND | Bundesliga | J27 | 🏟️ | Borussia Mönchengladbach 
@@ -495,7 +689,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Borussia Dortmund - Borussia Mönchengladbach · TBD
@@ -504,7 +698,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayer-leverkusen-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:DORTMUND | Bundesliga | J28 | ✈️ | Bayer Leverkusen 🇩🇪
@@ -512,7 +706,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayer-leverkusen-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bayer Leverkusen - Borussia Dortmund · TBD
@@ -521,7 +715,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-dortmund-fc-schalke-04-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:DORTMUND | Bundesliga | J29 | 🏟️ | FC Schalke 04 🇩🇪
@@ -529,7 +723,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-dortmund-fc-schalke-04@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Borussia Dortmund - FC Schalke 04 · TBD
@@ -538,7 +732,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-fc-augsburg-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:DORTMUND | Bundesliga | J30 | ✈️ | FC Augsburg 🇩🇪
@@ -546,7 +740,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-fc-augsburg-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:FC Augsburg - Borussia Dortmund · TBD
@@ -555,7 +749,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-dortmund-rb-leipzig-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:DORTMUND | Bundesliga | J31 | 🏟️ | RB Leipzig 🇩🇪
@@ -563,7 +757,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-dortmund-rb-leipzig@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Borussia Dortmund - RB Leipzig · TBD
@@ -572,7 +766,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-fsv-mainz-05-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:DORTMUND | Bundesliga | J32 | ✈️ | FSV Mainz 05 🇩🇪
@@ -580,7 +774,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-fsv-mainz-05-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:FSV Mainz 05 - Borussia Dortmund · TBD
@@ -589,7 +783,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-dortmund-1-fc-koln-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:DORTMUND | Bundesliga | J33 | 🏟️ | 1.FC Köln 🇩🇪
@@ -597,7 +791,7 @@ DESCRIPTION:Hora pendent de confirmació · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-dortmund-1-fc-koln@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Borussia Dortmund - 1.FC Köln · TBD
@@ -606,7 +800,7 @@ DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-sc-freiburg-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:DORTMUND | Bundesliga | J34 | ✈️ | SC Freiburg 🇩🇪
@@ -614,7 +808,7 @@ DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Bundesliga
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-sc-freiburg-borussia-dortmund@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T181605Z
 DTSTART:20270522T133000Z
 DTEND:20270522T151500Z
 SUMMARY:SC Freiburg - Borussia Dortmund
