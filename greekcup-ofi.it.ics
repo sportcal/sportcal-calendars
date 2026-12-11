@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OFI · Coppa di Grecia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260902-paok-ofi-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:OFI | Coppa di Grecia | Fase campionato | ✈️ | PAOK 🇬🇷
+DESCRIPTION:Calcio d'inizio: 21:15 (Europe/Madrid) · Coppa di Grecia\nStad
+ io: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260902-paok-ofi@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T191500Z
+DTEND:20260902T210000Z
+SUMMARY:PAOK 0-0 OFI
+DESCRIPTION:Coppa di Grecia
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260908-ofi-nestos-chrysoupoli-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:OFI | Coppa di Grecia | Fase campionato | 🏟️ | Nestos Chrysoup
+ oli 🇬🇷
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Grecia\nStad
+ io: Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260908-ofi-nestos-chrysoupoli@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260908T140000Z
+DTEND:20260908T154500Z
+SUMMARY:OFI 3-0 Nestos Chrysoupoli
+DESCRIPTION:Coppa di Grecia
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-ael-ofi-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:OFI | Coppa di Grecia | Fase campionato | ✈️ | AEL 🇬🇷
+DESCRIPTION:Calcio d'inizio: 18:30 (Europe/Madrid) · Coppa di Grecia\nStad
+ io: AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-ael-ofi@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T173000Z
+DTEND:20261028T191500Z
+SUMMARY:AEL 1-0 OFI
+DESCRIPTION:Coppa di Grecia
+LOCATION:AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-ofi-volos-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:OFI | Coppa di Grecia | Fase campionato | 🏟️ | Volos 🇬🇷
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Grecia\nStad
+ io: Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-ofi-volos@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:OFI 2-1 Volos
+DESCRIPTION:Coppa di Grecia
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+END:VCALENDAR

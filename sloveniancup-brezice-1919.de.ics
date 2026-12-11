@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brežice 1919 · Slowenischer Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20261023-brezice-1919-aluminij-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:BREŽICE 1919 | Slowenischer Pokal | Sechzehntelfinale | 🏟️ | 
+ Aluminij 🇸🇮
+DESCRIPTION:Slowenischer Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-brezice-1919-aluminij@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Brežice 1919 4-2 Aluminij
+DESCRIPTION:Slowenischer Pokal\nNach Verlängerung.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261127-brezice-1919-triglav-kranj-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:BREŽICE 1919 | Slowenischer Pokal | Achtelfinale | 🏟️ | Trigl
+ av Kranj 🇸🇮
+DESCRIPTION:Slowenischer Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261127-brezice-1919-triglav-kranj@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Brežice 1919 1-1 Triglav Kranj
+DESCRIPTION:Slowenischer Pokal\nBrežice 1919 won 5–4 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:BREŽICE 1919 | Slowenischer Pokal | Viertelfinale | 🏟️ | Tabo
+ r Sežana 🇸🇮
+DESCRIPTION:Zeit noch zu bestätigen · Slowenischer Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Brežice 1919 - Tabor Sežana · TBD
+DESCRIPTION:Noch zu bestätigen: Die Anstoßzeit ist noch nicht offiziell. 
+ · Slowenischer Pokal
+END:VEVENT
+END:VCALENDAR

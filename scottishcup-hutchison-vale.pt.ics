@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hutchison Vale · Taça da Escócia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20260822-st-andrews-united-hutchison-vale-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:HUTCHISON | Taça da Escócia | Segunda ronda preliminar | ✈️ |
+  St Andrews United 🇬🇧
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Escócia\nEstádio: 
+ The Clayton Caravan Park Recreation Ground\, St Andrews
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260822-st-andrews-united-hutchison-vale@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:St Andrews United 6-1 Hutchison Vale
+DESCRIPTION:Taça da Escócia
+LOCATION:The Clayton Caravan Park Recreation Ground\, St Andrews
+END:VEVENT
+END:VCALENDAR

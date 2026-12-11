@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aalesund · Coupe de Norvège
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:AALESUND | Coupe de Norvège | Premier tour | ✈️ | Langevåg 
+ 🇳🇴
+DESCRIPTION:Coup d'envoi: 14:00 (Europe/Madrid) · Coupe de Norvège\nStade
+ : Langevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:Langevåg 0-13 Aalesund
+DESCRIPTION:Coupe de Norvège
+LOCATION:Langevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:AALESUND | Coupe de Norvège | Deuxième tour | ✈️ | Førde 
+ 🇳🇴
+DESCRIPTION:Coup d'envoi: 17:00 (Europe/Madrid) · Coupe de Norvège\nStade
+ : Førde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T150000Z
+DTEND:20260916T164500Z
+SUMMARY:Førde 3-4 Aalesund
+DESCRIPTION:Coupe de Norvège
+LOCATION:Førde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:AALESUND | Coupe de Norvège | Troisième tour | ✈️ | Kristians
+ und 🇳🇴
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Coupe de Norvège\nStade
+ : Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Kristiansund 0-2 Aalesund
+DESCRIPTION:Coupe de Norvège
+LOCATION:Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:AALESUND | Coupe de Norvège | Quatrième tour | ✈️ | HamKam 
+ 🇳🇴
+DESCRIPTION:Heure à confirmer · Coupe de Norvège
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:En attente de confirmation : l'heure de début n'est pas encore
+  officielle. · Coupe de Norvège
+END:VEVENT
+END:VCALENDAR

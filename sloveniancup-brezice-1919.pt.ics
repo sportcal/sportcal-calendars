@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brežice 1919 · Taça da Eslovénia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20261023-brezice-1919-aluminij-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:BREŽICE 1919 | Taça da Eslovénia | Dezasseis avos de final | 
+ 🏟️ | Aluminij 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-brezice-1919-aluminij@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Brežice 1919 4-2 Aluminij
+DESCRIPTION:Taça da Eslovénia\nApós prolongamento.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261127-brezice-1919-triglav-kranj-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:BREŽICE 1919 | Taça da Eslovénia | Oitavos de final | 🏟️ | 
+ Triglav Kranj 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261127-brezice-1919-triglav-kranj@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Brežice 1919 1-1 Triglav Kranj
+DESCRIPTION:Taça da Eslovénia\nBrežice 1919 won 5–4 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:BREŽICE 1919 | Taça da Eslovénia | Quartos de final | 🏟️ | 
+ Tabor Sežana 🇸🇮
+DESCRIPTION:Hora por confirmar · Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Brežice 1919 - Tabor Sežana · TBD
+DESCRIPTION:A aguardar confirmação: a hora de início ainda não é ofici
+ al. · Taça da Eslovénia
+END:VEVENT
+END:VCALENDAR

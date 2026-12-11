@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norwich City · Taça da Liga
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:NORWICH | Taça da Liga | Primeira ronda - Zona sul | 🏟️ | Mil
+ ton Keynes Dons 🇬🇧
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Liga\nEstádio: Carr
+ ow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Norwich City 4-1 Milton Keynes Dons
+DESCRIPTION:Taça da Liga
+LOCATION:Carrow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-cardiff-city-norwich-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:NORWICH | Taça da Liga | Segunda ronda - Zona sul | ✈️ | Cardi
+ ff City 🇬🇧
+DESCRIPTION:Início: 20:00 (Europe/Madrid) · Taça da Liga\nEstádio: Card
+ iff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-cardiff-city-norwich-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T180000Z
+DTEND:20260825T194500Z
+SUMMARY:Cardiff City 1-2 Norwich City
+DESCRIPTION:Taça da Liga
+LOCATION:Cardiff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260917-manchester-city-norwich-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:NORWICH | Taça da Liga | Terceira ronda | ✈️ | Manchester City
+  🇬🇧
+DESCRIPTION:Início: 20:30 (Europe/Madrid) · Taça da Liga\nEstádio: Etih
+ ad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260917-manchester-city-norwich-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260917T183000Z
+DTEND:20260917T201500Z
+SUMMARY:Manchester City 5-0 Norwich City
+DESCRIPTION:Taça da Liga
+LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+END:VCALENDAR

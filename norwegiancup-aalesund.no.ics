@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aalesund · NM i fotball
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:AALESUND | NM i fotball | Første runde | ✈️ | Langevåg 🇳
+ 🇴
+DESCRIPTION:Avspark: 14:00 (Europe/Madrid) · NM i fotball\nStadion: Langev
+ åg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:Langevåg 0-13 Aalesund
+DESCRIPTION:NM i fotball
+LOCATION:Langevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:AALESUND | NM i fotball | Andre runde | ✈️ | Førde 🇳🇴
+DESCRIPTION:Avspark: 17:00 (Europe/Madrid) · NM i fotball\nStadion: Førde
+  Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T150000Z
+DTEND:20260916T164500Z
+SUMMARY:Førde 3-4 Aalesund
+DESCRIPTION:NM i fotball
+LOCATION:Førde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:AALESUND | NM i fotball | Tredje runde | ✈️ | Kristiansund 🇳
+ 🇴
+DESCRIPTION:Avspark: 18:00 (Europe/Madrid) · NM i fotball\nStadion: Kristi
+ ansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Kristiansund 0-2 Aalesund
+DESCRIPTION:NM i fotball
+LOCATION:Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:AALESUND | NM i fotball | Fjerde runde | ✈️ | HamKam 🇳🇴
+DESCRIPTION:Tidspunkt venter på bekreftelse · NM i fotball
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:Venter på bekreftelse: starttidspunktet er ennå ikke offisiel
+ t. · NM i fotball
+END:VEVENT
+END:VCALENDAR

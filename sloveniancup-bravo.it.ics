@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bravo · Coppa di Slovenia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20261024-velesovo-cerklje-bravo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:BRAVO | Coppa di Slovenia | Sedicesimi di finale | ✈️ | Velesov
+ o Cerklje 🇸🇮
+DESCRIPTION:Coppa di Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-velesovo-cerklje-bravo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Velesovo Cerklje 0-7 Bravo
+DESCRIPTION:Coppa di Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-bravo-odranci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:BRAVO | Coppa di Slovenia | Ottavi di finale | 🏟️ | Odranci 
+ 🇸🇮
+DESCRIPTION:Coppa di Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-bravo-odranci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Bravo 6-1 Odranci
+DESCRIPTION:Coppa di Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brinje-grosuplje-bravo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:BRAVO | Coppa di Slovenia | Quarti di finale | ✈️ | Brinje Gros
+ uplje 🇸🇮
+DESCRIPTION:Orario da confermare · Coppa di Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brinje-grosuplje-bravo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Brinje Grosuplje - Bravo · TBD
+DESCRIPTION:In attesa di conferma: l'orario di inizio non è ancora ufficia
+ le. · Coppa di Slovenia
+END:VEVENT
+END:VCALENDAR

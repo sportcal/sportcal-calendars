@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eyüpspor · Türkischer Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261104-fethiyespor-eyupspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:EYÜPSPOR | Türkischer Pokal | Dritte Runde | ✈️ | Fethiyespor
+  🇹🇷
+DESCRIPTION:Anstoß: 11:00 (Europe/Madrid) · Türkischer Pokal\nStadion: F
+ ethiye İlçe\, Muğla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261104-fethiyespor-eyupspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261104T100000Z
+DTEND:20261104T114500Z
+SUMMARY:Fethiyespor 2-4 Eyüpspor
+DESCRIPTION:Türkischer Pokal
+LOCATION:Fethiye İlçe\, Muğla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-eyupspor-musspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:EYÜPSPOR | Türkischer Pokal | Vierte Runde | 🏟️ | Muşspor 
+ 🇹🇷
+DESCRIPTION:Anstoß: 13:30 (Europe/Madrid) · Türkischer Pokal\nStadion: E
+ senyurt Necmi Kadıoğlu\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-eyupspor-musspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261203T123000Z
+DTEND:20261203T141500Z
+SUMMARY:Eyüpspor 1-2 Muşspor
+DESCRIPTION:Türkischer Pokal
+LOCATION:Esenyurt Necmi Kadıoğlu\, İstanbul
+END:VEVENT
+END:VCALENDAR

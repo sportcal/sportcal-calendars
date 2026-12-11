@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Preston North End · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-preston-north-end-huddersfield-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:PRESTON | League Cup | Eerste ronde - Sectie noord | 🏟️ | Hudd
+ ersfield Town 🇬🇧
+DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · League Cup\nStadion: Goodison 
+ Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-preston-north-end-huddersfield-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Preston North End 1-1 Huddersfield Town
+DESCRIPTION:League Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:PRESTON | League Cup | Tweede ronde - Sectie noord | 🏟️ | Ever
+ ton 🇬🇧
+DESCRIPTION:Aftrap: 21:00 (Europe/Madrid) · League Cup\nStadion: Deepdale\
+ , Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T190000Z
+DTEND:20260826T204500Z
+SUMMARY:Preston North End 0-4 Everton
+DESCRIPTION:League Cup
+LOCATION:Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-preston-north-end-west-ham-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:PRESTON | FA Cup | Derde ronde | 🏟️ | West Ham United 🇬🇧
+DESCRIPTION:Tijd nog te bevestigen · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-preston-north-end-west-ham-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Preston North End - West Ham United · TBD
+DESCRIPTION:Nog te bevestigen: de aanvangstijd is nog niet officieel. · FA
+  Cup
+END:VEVENT
+END:VCALENDAR

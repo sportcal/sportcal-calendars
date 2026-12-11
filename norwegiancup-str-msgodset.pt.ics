@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strømsgodset · Taça da Noruega
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260823-modum-str-msgodset-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:STRØMSGODSET | Taça da Noruega | Primeira ronda | ✈️ | Modum 
+ 🇳🇴
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Noruega\nEstádio: R
+ olighetsmoen\, Geithus
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260823-modum-str-msgodset@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260823T140000Z
+DTEND:20260823T154500Z
+SUMMARY:Modum 0-6 Strømsgodset
+DESCRIPTION:Taça da Noruega
+LOCATION:Rolighetsmoen\, Geithus
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-asker-str-msgodset-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:STRØMSGODSET | Taça da Noruega | Segunda ronda | ✈️ | Asker 
+ 🇳🇴
+DESCRIPTION:Início: 19:00 (Europe/Madrid) · Taça da Noruega\nEstádio: F
+ øyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-asker-str-msgodset@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T170000Z
+DTEND:20260908T184500Z
+SUMMARY:Asker 1-4 Strømsgodset
+DESCRIPTION:Taça da Noruega
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-molde-str-msgodset-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:STRØMSGODSET | Taça da Noruega | Terceira ronda | ✈️ | Molde 
+ 🇳🇴
+DESCRIPTION:Início: 18:00 (Europe/Madrid) · Taça da Noruega\nEstádio: A
+ ker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-molde-str-msgodset@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Molde 4-1 Strømsgodset
+DESCRIPTION:Taça da Noruega
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:England · Tournoi des Six Nations
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wsixnations-20270410-wales-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:ENGLAND | Tournoi des Six Nations | J1 | ✈️ | Wales
+DESCRIPTION:Coup d'envoi: 15:45 (Europe/Madrid) · Tournoi des Six Nations 
+ féminin\nStade: Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270410-wales-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270410T134500Z
+DTEND:20270410T153000Z
+SUMMARY:Wales - England
+DESCRIPTION:Tournoi des Six Nations féminin
+LOCATION:Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-england-scotland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:ENGLAND | Tournoi des Six Nations | J2 | 🏟️ | Scotland
+DESCRIPTION:Coup d'envoi: 17:45 (Europe/Madrid) · Tournoi des Six Nations 
+ féminin\nStade: Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-england-scotland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270417T154500Z
+DTEND:20270417T173000Z
+SUMMARY:England - Scotland
+DESCRIPTION:Tournoi des Six Nations féminin
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-england-italy-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:ENGLAND | Tournoi des Six Nations | J3 | 🏟️ | Italy
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Tournoi des Six Nations 
+ féminin\nStade: Franklin's Gardens\, Northampton
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-england-italy@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270424T160000Z
+DTEND:20270424T174500Z
+SUMMARY:England - Italy
+DESCRIPTION:Tournoi des Six Nations féminin
+LOCATION:Franklin's Gardens\, Northampton
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-ireland-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ENGLAND | Tournoi des Six Nations | J4 | ✈️ | Ireland
+DESCRIPTION:Coup d'envoi: 15:45 (Europe/Madrid) · Tournoi des Six Nations 
+ féminin\nStade: Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-ireland-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270508T134500Z
+DTEND:20270508T153000Z
+SUMMARY:Ireland - England
+DESCRIPTION:Tournoi des Six Nations féminin
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-england-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:ENGLAND | Tournoi des Six Nations | J5 | 🏟️ | France
+DESCRIPTION:Coup d'envoi: 17:45 (Europe/Madrid) · Tournoi des Six Nations 
+ féminin\nStade: Twickenham Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-england-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270515T154500Z
+DTEND:20270515T173000Z
+SUMMARY:England - France
+DESCRIPTION:Tournoi des Six Nations féminin
+LOCATION:Twickenham Stadium\, London
+END:VEVENT
+END:VCALENDAR

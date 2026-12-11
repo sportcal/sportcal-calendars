@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mali · CAN
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcon-20251222-mali-zambia-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251222
+DTEND;VALUE=DATE:20251223
+SUMMARY:MALI | CAN | Groupe A | 🏟️ | Zambia
+DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Coupe d'Afrique des nati
+ ons\nStade: Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251222-mali-zambia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251222T140000Z
+DTEND:20251222T154500Z
+SUMMARY:Mali 1-1 Zambia
+DESCRIPTION:Coupe d'Afrique des nations
+LOCATION:Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251226-morocco-mali-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251226
+DTEND;VALUE=DATE:20251227
+SUMMARY:MALI | CAN | Groupe A | ✈️ | Morocco
+DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Coupe d'Afrique des nati
+ ons\nStade: Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251226-morocco-mali@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251226T200000Z
+DTEND:20251226T214500Z
+SUMMARY:Morocco 1-1 Mali
+DESCRIPTION:Coupe d'Afrique des nations
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251229-comoros-mali-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251229
+DTEND;VALUE=DATE:20251230
+SUMMARY:MALI | CAN | Groupe A | ✈️ | Comoros
+DESCRIPTION:Coup d'envoi: 20:00 (Europe/Madrid) · Coupe d'Afrique des nati
+ ons\nStade: Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251229-comoros-mali@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251229T190000Z
+DTEND:20251229T204500Z
+SUMMARY:Comoros 0-0 Mali
+DESCRIPTION:Coupe d'Afrique des nations
+LOCATION:Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260103-mali-tunisia-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:MALI | CAN | Huitièmes de finale | 🏟️ | Tunisia
+DESCRIPTION:Coup d'envoi: 20:00 (Europe/Madrid) · Coupe d'Afrique des nati
+ ons\nStade: Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260103-mali-tunisia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260103T190000Z
+DTEND:20260103T204500Z
+SUMMARY:Mali 1-1 Tunisia
+DESCRIPTION:Coupe d'Afrique des nations
+LOCATION:Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-mali-senegal-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:MALI | CAN | Quarts de finale | 🏟️ | Senegal
+DESCRIPTION:Coup d'envoi: 17:00 (Europe/Madrid) · Coupe d'Afrique des nati
+ ons\nStade: Tangier Grand Stadium\, Tangier
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-mali-senegal@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260109T160000Z
+DTEND:20260109T174500Z
+SUMMARY:Mali 0-1 Senegal
+DESCRIPTION:Coupe d'Afrique des nations
+LOCATION:Tangier Grand Stadium\, Tangier
+END:VEVENT
+END:VCALENDAR

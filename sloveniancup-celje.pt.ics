@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Celje · Taça da Eslovénia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-velenje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:CELJE | Taça da Eslovénia | Segunda ronda | ✈️ | Rudar Velenj
+ e 🇸🇮
+DESCRIPTION:Início: 18:30 (Europe/Madrid) · Taça da Eslovénia\nEstádio
+ : Mestni stadion Ob jezeru\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-velenje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T163000Z
+DTEND:20260909T181500Z
+SUMMARY:Rudar Velenje 0-3 Celje
+DESCRIPTION:Taça da Eslovénia
+LOCATION:Mestni stadion Ob jezeru\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261025-korotan-prevalje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:CELJE | Taça da Eslovénia | Dezasseis avos de final | ✈️ | Ko
+ rotan Prevalje 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261025-korotan-prevalje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Korotan Prevalje 0-2 Celje
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-beltinci-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:CELJE | Taça da Eslovénia | Oitavos de final | ✈️ | Beltinci 
+ 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-beltinci-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Beltinci 1-3 Celje
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:CELJE | Taça da Eslovénia | Quartos de final | ✈️ | Radomlje 
+ 🇸🇮
+DESCRIPTION:Hora por confirmar · Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Radomlje - Celje · TBD
+DESCRIPTION:A aguardar confirmação: a hora de início ainda não é ofici
+ al. · Taça da Eslovénia
+END:VEVENT
+END:VCALENDAR

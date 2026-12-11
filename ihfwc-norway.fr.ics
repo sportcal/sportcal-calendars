@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norway · Championnat du monde
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ihfwc-20270114-norway-qatar-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:NORWAY | Championnat du monde | Grup preliminar E | 🏟️ | Qatar
+DESCRIPTION:Coup d'envoi: 20:30 (Europe/Madrid) · Championnat du monde IHF
+ \nStade: Wunderino Arena\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270114-norway-qatar@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270114T193000Z
+DTEND:20270114T211500Z
+SUMMARY:Norway - Qatar
+DESCRIPTION:Championnat du monde IHF
+LOCATION:Wunderino Arena\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270116-norway-greece-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:NORWAY | Championnat du monde | Grup preliminar E | 🏟️ | Greec
+ e
+DESCRIPTION:Coup d'envoi: 20:30 (Europe/Madrid) · Championnat du monde IHF
+ \nStade: Wunderino Arena\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270116-norway-greece@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270116T193000Z
+DTEND:20270116T211500Z
+SUMMARY:Norway - Greece
+DESCRIPTION:Championnat du monde IHF
+LOCATION:Wunderino Arena\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270118-sweden-norway-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:NORWAY | Championnat du monde | Grup preliminar E | ✈️ | Sweden
+DESCRIPTION:Coup d'envoi: 20:30 (Europe/Madrid) · Championnat du monde IHF
+ \nStade: Wunderino Arena\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270118-sweden-norway@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270118T193000Z
+DTEND:20270118T211500Z
+SUMMARY:Sweden - Norway
+DESCRIPTION:Championnat du monde IHF
+LOCATION:Wunderino Arena\, Kiel
+END:VEVENT
+END:VCALENDAR

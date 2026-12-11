@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Everton · League Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:EVERTON | League Cup | Tweede ronde - Sectie noord | ✈️ | Prest
+ on North End 🇬🇧
+DESCRIPTION:Aftrap: 21:00 (Europe/Madrid) · League Cup\nStadion: Deepdale\
+ , Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T190000Z
+DTEND:20260826T204500Z
+SUMMARY:Preston North End 0-4 Everton
+DESCRIPTION:League Cup
+LOCATION:Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-everton-wolverhampton-wanderers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:EVERTON | League Cup | Derde ronde | 🏟️ | Wolverhampton Wander
+ ers 🇬🇧
+DESCRIPTION:Aftrap: 20:45 (Europe/Madrid) · League Cup\nStadion: Hill Dick
+ inson Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-everton-wolverhampton-wanderers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260916T184500Z
+DTEND:20260916T203000Z
+SUMMARY:Everton 1-0 Wolverhampton Wanderers
+DESCRIPTION:League Cup
+LOCATION:Hill Dickinson Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261029-everton-newcastle-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:EVERTON | League Cup | Vierde ronde | 🏟️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Aftrap: 20:45 (Europe/Madrid) · League Cup\nStadion: Hill Dick
+ inson Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261029-everton-newcastle-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261029T194500Z
+DTEND:20261029T213000Z
+SUMMARY:Everton 3-1 Newcastle United
+DESCRIPTION:League Cup
+LOCATION:Hill Dickinson Stadium\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261217-fleetwood-town-everton-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:EVERTON | League Cup | Kwartfinales | ✈️ | Fleetwood Town 🇬
+ 🇧
+DESCRIPTION:Aftrap: 21:00 (Europe/Madrid) · League Cup\nStadion: Highbury 
+ Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261217-fleetwood-town-everton@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261217T200000Z
+DTEND:20261217T214500Z
+SUMMARY:Fleetwood Town - Everton
+DESCRIPTION:League Cup
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+END:VCALENDAR

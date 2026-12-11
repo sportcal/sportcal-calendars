@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pafos · Coppa di Cipro
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:PAFOS | Coppa di Cipro | Secondo turno | ✈️ | Nea Salamis Famag
+ usta 🇨🇾
+DESCRIPTION:Orario da confermare · Coppa di Cipro
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Nea Salamis Famagusta - Pafos · TBD
+DESCRIPTION:In attesa di conferma: l'orario di inizio non è ancora ufficia
+ le. · Coppa di Cipro
+END:VEVENT
+END:VCALENDAR

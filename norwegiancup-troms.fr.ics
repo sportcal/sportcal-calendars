@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tromsø · Coupe de Norvège
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ulfstind-troms-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TROMSØ | Coupe de Norvège | Premier tour | ✈️ | Ulfstind 🇳
+ 🇴
+DESCRIPTION:Coup d'envoi: 16:00 (Europe/Madrid) · Coupe de Norvège\nStade
+ : Tønsnes kunstgressbane\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ulfstind-troms@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Ulfstind 0-5 Tromsø
+DESCRIPTION:Coupe de Norvège
+LOCATION:Tønsnes kunstgressbane\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-alta-troms-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:TROMSØ | Coupe de Norvège | Deuxième tour | ✈️ | Alta 🇳
+ 🇴
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Coupe de Norvège\nStade
+ : Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-alta-troms@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Alta 1-2 Tromsø
+DESCRIPTION:Coupe de Norvège
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-troms-haugesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:TROMSØ | Coupe de Norvège | Troisième tour | 🏟️ | Haugesund
+  🇳🇴
+DESCRIPTION:Coup d'envoi: 19:00 (Europe/Madrid) · Coupe de Norvège\nStade
+ : Romssa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-troms-haugesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T180000Z
+DTEND:20261028T194500Z
+SUMMARY:Tromsø 3-2 Haugesund
+DESCRIPTION:Coupe de Norvège
+LOCATION:Romssa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-lyn-troms-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:TROMSØ | Coupe de Norvège | Quatrième tour | ✈️ | Lyn 🇳
+ 🇴
+DESCRIPTION:Heure à confirmer · Coupe de Norvège
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-lyn-troms@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Lyn - Tromsø · TBD
+DESCRIPTION:En attente de confirmation : l'heure de début n'est pas encore
+  officielle. · Coupe de Norvège
+END:VEVENT
+END:VCALENDAR

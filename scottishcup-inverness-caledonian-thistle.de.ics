@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inverness Caledonian Thistle · Schottischer Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261128-inverness-caledonian-thistle-cove-rangers-dia@spor
+ tcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:INVERNESS | Schottischer Pokal | Dritte Runde | 🏟️ | Cove Rang
+ ers 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Schottischer Pokal\nStadion: 
+ Caledonian Stadium\, Inverness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-inverness-caledonian-thistle-cove-rangers@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Inverness Caledonian Thistle 5-0 Cove Rangers
+DESCRIPTION:Schottischer Pokal
+LOCATION:Caledonian Stadium\, Inverness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-alloa-athletic-inverness-caledonian-thistle-dia@sp
+ ortcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:INVERNESS | Schottischer Pokal | Vierte Runde | ✈️ | Alloa Athl
+ etic 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Schottischer Pokal\nStadion: 
+ Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-alloa-athletic-inverness-caledonian-thistle@sportc
+ al
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Alloa Athletic - Inverness Caledonian Thistle
+DESCRIPTION:Schottischer Pokal
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+END:VCALENDAR

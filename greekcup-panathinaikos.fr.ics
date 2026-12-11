@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panathinaikos · Coupe de Grèce
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260903-panathinaikos-niki-volos-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:PANATHINAIKOS | Coupe de Grèce | Phase de ligue | 🏟️ | Niki V
+ olos 🇬🇷
+DESCRIPTION:Coup d'envoi: 20:00 (Europe/Madrid) · Coupe de Grèce\nStade: 
+ Athens Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260903-panathinaikos-niki-volos@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260903T180000Z
+DTEND:20260903T194500Z
+SUMMARY:Panathinaikos 1-0 Niki Volos
+DESCRIPTION:Coupe de Grèce
+LOCATION:Athens Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260916-a-e-kifisia-panathinaikos-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:PANATHINAIKOS | Coupe de Grèce | Phase de ligue | ✈️ | A.E. Ki
+ fisia 🇬🇷
+DESCRIPTION:Coup d'envoi: 16:45 (Europe/Madrid) · Coupe de Grèce\nStade: 
+ Leoforos Alexandras Stadium\, Ampelokipoi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260916-a-e-kifisia-panathinaikos@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260916T144500Z
+DTEND:20260916T163000Z
+SUMMARY:A.E. Kifisia 0-2 Panathinaikos
+DESCRIPTION:Coupe de Grèce
+LOCATION:Leoforos Alexandras Stadium\, Ampelokipoi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-panathinaikos-aris-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:PANATHINAIKOS | Coupe de Grèce | Phase de ligue | 🏟️ | Aris 
+ 🇬🇷
+DESCRIPTION:Coup d'envoi: 16:30 (Europe/Madrid) · Coupe de Grèce\nStade: 
+ Athens Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-panathinaikos-aris@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T153000Z
+DTEND:20261028T171500Z
+SUMMARY:Panathinaikos 2-1 Aris
+DESCRIPTION:Coupe de Grèce
+LOCATION:Athens Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-olympiacos-panathinaikos-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PANATHINAIKOS | Coupe de Grèce | Phase de ligue | ✈️ | Olympia
+ cos 🇬🇷
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Coupe de Grèce\nStade: 
+ Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-olympiacos-panathinaikos@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:Olympiacos 3-0 Panathinaikos
+DESCRIPTION:Coupe de Grèce
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+END:VCALENDAR

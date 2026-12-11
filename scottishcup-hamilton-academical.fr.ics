@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hamilton Academical · Coupe d'Écosse
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261128-montrose-hamilton-academical-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:HAMILTON | Coupe d'Écosse | Troisième tour | ✈️ | Montrose 
+ 🇬🇧
+DESCRIPTION:Coup d'envoi: 16:00 (Europe/Madrid) · Coupe d'Écosse\nStade: 
+ Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-montrose-hamilton-academical@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Montrose 2-3 Hamilton Academical
+DESCRIPTION:Coupe d'Écosse
+LOCATION:Links Park\, Montrose
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-johnstone-burgh-hamilton-academical-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:HAMILTON | Coupe d'Écosse | Quatrième tour | ✈️ | Johnstone B
+ urgh 🇬🇧
+DESCRIPTION:Coup d'envoi: 16:00 (Europe/Madrid) · Coupe d'Écosse\nStade: 
+ James Y. Keanie Park\, Johnstone
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-johnstone-burgh-hamilton-academical@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Johnstone Burgh - Hamilton Academical
+DESCRIPTION:Coupe d'Écosse
+LOCATION:James Y. Keanie Park\, Johnstone
+END:VEVENT
+END:VCALENDAR

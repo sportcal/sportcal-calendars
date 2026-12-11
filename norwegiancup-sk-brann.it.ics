@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SK Brann · Coppa di Norvegia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260823-fyllingen-sk-brann-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:BRANN | Coppa di Norvegia | Primo turno | ✈️ | Fyllingen 🇳
+ 🇴
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Norvegia\nSt
+ adio: Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260823-fyllingen-sk-brann@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260823T150000Z
+DTEND:20260823T164500Z
+SUMMARY:Fyllingen 0-4 SK Brann
+DESCRIPTION:Coppa di Norvegia
+LOCATION:Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-os-sk-brann-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:BRANN | Coppa di Norvegia | Secondo turno | ✈️ | Os 🇳🇴
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Norvegia\nSt
+ adio: Kuventræ Stadion\, Osøyro
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-os-sk-brann@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Os 1-2 SK Brann
+DESCRIPTION:Coppa di Norvegia
+LOCATION:Kuventræ Stadion\, Osøyro
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-grorud-sk-brann-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BRANN | Coppa di Norvegia | Terzo turno | ✈️ | Grorud 🇳🇴
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Norvegia\nSt
+ adio: Grorud matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-grorud-sk-brann@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Grorud 0-2 SK Brann
+DESCRIPTION:Coppa di Norvegia
+LOCATION:Grorud matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-sk-brann-egersund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:BRANN | Coppa di Norvegia | Quarto turno | 🏟️ | Egersund 🇳
+ 🇴
+DESCRIPTION:Orario da confermare · Coppa di Norvegia
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-sk-brann-egersund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:SK Brann - Egersund · TBD
+DESCRIPTION:In attesa di conferma: l'orario di inizio non è ancora ufficia
+ le. · Coppa di Norvegia
+END:VEVENT
+END:VCALENDAR

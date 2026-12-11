@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Preston North End · Taça da Liga
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-preston-north-end-huddersfield-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:PRESTON | Taça da Liga | Primeira ronda - Zona norte | 🏟️ | H
+ uddersfield Town 🇬🇧
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Liga\nEstádio: Good
+ ison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-preston-north-end-huddersfield-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Preston North End 1-1 Huddersfield Town
+DESCRIPTION:Taça da Liga
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:PRESTON | Taça da Liga | Segunda ronda - Zona norte | 🏟️ | Ev
+ erton 🇬🇧
+DESCRIPTION:Início: 21:00 (Europe/Madrid) · Taça da Liga\nEstádio: Deep
+ dale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T190000Z
+DTEND:20260826T204500Z
+SUMMARY:Preston North End 0-4 Everton
+DESCRIPTION:Taça da Liga
+LOCATION:Deepdale\, Preston
+END:VEVENT
+END:VCALENDAR

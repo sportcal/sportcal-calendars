@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bukovci · Slovensk cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-dornava-bukovci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:BUKOVCI | Slovensk cup | Første runde | ✈️ | Dornava 🇸🇮
+DESCRIPTION:Avspark: 17:00 (Europe/Madrid) · Slovensk cup\nStadion: Igriš
+ če Dornava\, Dornava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-dornava-bukovci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Dornava 0-5 Bukovci
+DESCRIPTION:Slovensk cup
+LOCATION:Igrišče Dornava\, Dornava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260915-bukovci-podvinci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:BUKOVCI | Slovensk cup | Andre runde | 🏟️ | Podvinci 🇸🇮
+DESCRIPTION:Avspark: 19:00 (Europe/Madrid) · Slovensk cup\nStadion: Igriš
+ če Bukovci\, Markovci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260915-bukovci-podvinci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260915T170000Z
+DTEND:20260915T184500Z
+SUMMARY:Bukovci 2-6 Podvinci
+DESCRIPTION:Slovensk cup
+LOCATION:Igrišče Bukovci\, Markovci
+END:VEVENT
+END:VCALENDAR

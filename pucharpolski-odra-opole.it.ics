@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odra Opole · Coppa di Polonia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260901-odra-opole-wis-a-krakow-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ODRA OPOLE | Coppa di Polonia | Primo turno | 🏟️ | Wisła Krak
+ ów 🇵🇱
+DESCRIPTION:Calcio d'inizio: 17:30 (Europe/Madrid) · Coppa di Polonia\nSta
+ dio: Itaka Arena\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-odra-opole-wis-a-krakow@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T153000Z
+DTEND:20260901T171500Z
+SUMMARY:Odra Opole 2-1 Wisła Kraków
+DESCRIPTION:Coppa di Polonia
+LOCATION:Itaka Arena\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261029-odra-opole-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ODRA OPOLE | Coppa di Polonia | Sedicesimi di finale | 🏟️ | Ś
+ ląsk Wrocław 🇵🇱
+DESCRIPTION:Calcio d'inizio: 20:30 (Europe/Madrid) · Coppa di Polonia\nSta
+ dio: Itaka Arena\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261029-odra-opole-slask-wroc-aw@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T193000Z
+DTEND:20261029T211500Z
+SUMMARY:Odra Opole 2-1 Śląsk Wrocław
+DESCRIPTION:Coppa di Polonia
+LOCATION:Itaka Arena\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261202-odra-opole-ruch-chorzow-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ODRA OPOLE | Coppa di Polonia | Ottavi di finale | 🏟️ | Ruch C
+ horzów 🇵🇱
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Polonia\nSta
+ dio: Itaka Arena\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261202-odra-opole-ruch-chorzow@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:Odra Opole 1-3 Ruch Chorzów
+DESCRIPTION:Coppa di Polonia
+LOCATION:Itaka Arena\, Opole
+END:VEVENT
+END:VCALENDAR

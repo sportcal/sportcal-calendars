@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roltek Dob · Taça da Eslovénia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:DOB | Taça da Eslovénia | Primeira ronda | ✈️ | Šentjernej 
+ 🇸🇮
+DESCRIPTION:Início: 17:00 (Europe/Madrid) · Taça da Eslovénia\nEstádio
+ : Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Šentjernej 2-5 Roltek Dob
+DESCRIPTION:Taça da Eslovénia
+LOCATION:Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:DOB | Taça da Eslovénia | Segunda ronda | 🏟️ | Slovan 🇸
+ 🇮
+DESCRIPTION:Início: 16:30 (Europe/Madrid) · Taça da Eslovénia\nEstádio
+ : Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Roltek Dob 5-0 Slovan
+DESCRIPTION:Taça da Eslovénia
+LOCATION:Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DOB | Taça da Eslovénia | Dezasseis avos de final | ✈️ | Turn
+ išče 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Turnišče 1-4 Roltek Dob
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:DOB | Taça da Eslovénia | Oitavos de final | 🏟️ | Bistrica 
+ 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Roltek Dob 1-1 Bistrica
+DESCRIPTION:Taça da Eslovénia\nRoltek Dob won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:DOB | Taça da Eslovénia | Quartos de final | 🏟️ | Šenčur 
+ 🇸🇮
+DESCRIPTION:Hora por confirmar · Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Roltek Dob - Šenčur · TBD
+DESCRIPTION:A aguardar confirmação: a hora de início ainda não é ofici
+ al. · Taça da Eslovénia
+END:VEVENT
+END:VCALENDAR

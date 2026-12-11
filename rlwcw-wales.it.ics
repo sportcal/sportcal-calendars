@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wales · Coppa del Mondo femminile di rugby league
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:WALES | Coppa del Mondo femminile di rugby league | G1 | ✈️ | E
+ ngland
+DESCRIPTION:Calcio d'inizio: 08:35 (Europe/Madrid) · Coppa del Mondo femmi
+ nile di rugby league\nStadio: Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261017-england-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261017T063500Z
+DTEND:20261017T082000Z
+SUMMARY:England - Wales
+DESCRIPTION:Coppa del Mondo femminile di rugby league
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:WALES | Coppa del Mondo femminile di rugby league | G2 | ✈️ | S
+ amoa
+DESCRIPTION:Calcio d'inizio: 08:50 (Europe/Madrid) · Coppa del Mondo femmi
+ nile di rugby league\nStadio: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261023-samoa-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261023T065000Z
+DTEND:20261023T083500Z
+SUMMARY:Samoa - Wales
+DESCRIPTION:Coppa del Mondo femminile di rugby league
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:WALES | Coppa del Mondo femminile di rugby league | G3 | ✈️ | A
+ ustralia
+DESCRIPTION:Calcio d'inizio: 05:45 (Europe/Madrid) · Coppa del Mondo femmi
+ nile di rugby league\nStadio: Western Sydney Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261101-australia-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261101T044500Z
+DTEND:20261101T063000Z
+SUMMARY:Australia - Wales
+DESCRIPTION:Coppa del Mondo femminile di rugby league
+LOCATION:Western Sydney Stadium\, Sydney
+END:VEVENT
+END:VCALENDAR

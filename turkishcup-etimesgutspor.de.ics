@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Etimesgutspor · Türkischer Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261007-tokat-belediyespor-etimesgutspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ETIMESGUTSPOR | Türkischer Pokal | Zweite Runde | ✈️ | Tokat B
+ elediyespor 🇹🇷
+DESCRIPTION:Anstoß: 13:00 (Europe/Madrid) · Türkischer Pokal\nStadion: T
+ okat Gaziosmanpaşa Üniversitesi\, Tokat
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-tokat-belediyespor-etimesgutspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261007T110000Z
+DTEND:20261007T124500Z
+SUMMARY:Tokat Belediyespor 1-5 Etimesgutspor
+DESCRIPTION:Türkischer Pokal
+LOCATION:Tokat Gaziosmanpaşa Üniversitesi\, Tokat
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-etimesgutspor-gaziantep-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:ETIMESGUTSPOR | Türkischer Pokal | Dritte Runde | 🏟️ | Gazian
+ tep 🇹🇷
+DESCRIPTION:Anstoß: 11:30 (Europe/Madrid) · Türkischer Pokal\nStadion: E
+ timesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-etimesgutspor-gaziantep@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261027T103000Z
+DTEND:20261027T121500Z
+SUMMARY:Etimesgutspor 0-4 Gaziantep
+DESCRIPTION:Türkischer Pokal
+LOCATION:Etimesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+END:VCALENDAR

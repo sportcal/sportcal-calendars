@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beerschot · Belgisk cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:BEERSCHOT | Belgisk cup | Sjette runde | ✈️ | Crossing Schaerbe
+ ek 🇧🇪
+DESCRIPTION:Avspark: 16:00 (Europe/Madrid) · Belgisk cup\nStadion: Stade c
+ ommunal de Schaerbeek\, Schaerbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260927T140000Z
+DTEND:20260927T154500Z
+SUMMARY:Crossing Schaerbeek 3-5 Beerschot
+DESCRIPTION:Belgisk cup
+LOCATION:Stade communal de Schaerbeek\, Schaerbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-beerschot-anderlecht-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:BEERSCHOT | Belgisk cup | Sjuende runde | 🏟️ | Anderlecht 🇧
+ 🇪
+DESCRIPTION:Avspark: 18:00 (Europe/Madrid) · Belgisk cup\nStadion: Olympis
+ ch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-beerschot-anderlecht@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261018T160000Z
+DTEND:20261018T174500Z
+SUMMARY:Beerschot 2-1 Anderlecht
+DESCRIPTION:Belgisk cup
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:BEERSCHOT | Belgisk cup | Åttende runde | 🏟️ | Genk 🇧🇪
+DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Belgisk cup\nStadion: Olympis
+ ch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:Belgisk cup
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+END:VCALENDAR

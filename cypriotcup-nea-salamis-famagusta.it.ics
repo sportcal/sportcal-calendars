@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nea Salamis Famagusta · Coppa di Cipro
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20261021-nea-salamis-famagusta-apea-akrotiri-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:NEA SALAMIS | Coppa di Cipro | Primo turno | 🏟️ | APEA Akrotir
+ i 🇨🇾
+DESCRIPTION:Coppa di Cipro
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20261021-nea-salamis-famagusta-apea-akrotiri@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Nea Salamis Famagusta 4-0 APEA Akrotiri
+DESCRIPTION:Coppa di Cipro
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:NEA SALAMIS | Coppa di Cipro | Secondo turno | 🏟️ | Pafos 🇨
+ 🇾
+DESCRIPTION:Orario da confermare · Coppa di Cipro
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Nea Salamis Famagusta - Pafos · TBD
+DESCRIPTION:In attesa di conferma: l'orario di inizio non è ancora ufficia
+ le. · Coppa di Cipro
+END:VEVENT
+END:VCALENDAR

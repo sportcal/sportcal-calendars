@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beerschot · Taça da Bélgica
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:BEERSCHOT | Taça da Bélgica | Sexta ronda | ✈️ | Crossing Sch
+ aerbeek 🇧🇪
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Bélgica\nEstádio: 
+ Stade communal de Schaerbeek\, Schaerbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260927T140000Z
+DTEND:20260927T154500Z
+SUMMARY:Crossing Schaerbeek 3-5 Beerschot
+DESCRIPTION:Taça da Bélgica
+LOCATION:Stade communal de Schaerbeek\, Schaerbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-beerschot-anderlecht-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:BEERSCHOT | Taça da Bélgica | Sétima ronda | 🏟️ | Anderlech
+ t 🇧🇪
+DESCRIPTION:Início: 18:00 (Europe/Madrid) · Taça da Bélgica\nEstádio: 
+ Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-beerschot-anderlecht@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261018T160000Z
+DTEND:20261018T174500Z
+SUMMARY:Beerschot 2-1 Anderlecht
+DESCRIPTION:Taça da Bélgica
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:BEERSCHOT | Taça da Bélgica | Oitava ronda | 🏟️ | Genk 🇧
+ 🇪
+DESCRIPTION:Início: 20:45 (Europe/Madrid) · Taça da Bélgica\nEstádio: 
+ Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:Taça da Bélgica
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+END:VCALENDAR

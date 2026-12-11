@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Papua New Guinea · Coppa del Mondo di rugby league
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwc-20261017-papua-new-guinea-lebanon-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:PAPUA NEW GUINEA | Coppa del Mondo di rugby league | G1 | 🏟️ |
+  Lebanon
+DESCRIPTION:Calcio d'inizio: 06:25 (Europe/Madrid) · Coppa del Mondo di ru
+ gby league\nStadio: PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261017-papua-new-guinea-lebanon@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261017T042500Z
+DTEND:20261017T061000Z
+SUMMARY:Papua New Guinea - Lebanon
+DESCRIPTION:Coppa del Mondo di rugby league
+LOCATION:PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261024-papua-new-guinea-samoa-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:PAPUA NEW GUINEA | Coppa del Mondo di rugby league | G2 | 🏟️ |
+  Samoa
+DESCRIPTION:Calcio d'inizio: 06:25 (Europe/Madrid) · Coppa del Mondo di ru
+ gby league\nStadio: PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261024-papua-new-guinea-samoa@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261024T042500Z
+DTEND:20261024T061000Z
+SUMMARY:Papua New Guinea - Samoa
+DESCRIPTION:Coppa del Mondo di rugby league
+LOCATION:PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261030-england-papua-new-guinea-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:PAPUA NEW GUINEA | Coppa del Mondo di rugby league | G3 | ✈️ | 
+ England
+DESCRIPTION:Calcio d'inizio: 10:05 (Europe/Madrid) · Coppa del Mondo di ru
+ gby league\nStadio: Wollongong Showground\, Wollongong
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261030-england-papua-new-guinea@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261030T090500Z
+DTEND:20261030T105000Z
+SUMMARY:England - Papua New Guinea
+DESCRIPTION:Coppa del Mondo di rugby league
+LOCATION:Wollongong Showground\, Wollongong
+END:VEVENT
+END:VCALENDAR

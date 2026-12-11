@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:York City · Coppa di Lega
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260803-york-city-crawley-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:YORK | Coppa di Lega | Turno preliminare | 🏟️ | Crawley Town 
+ 🇬🇧
+DESCRIPTION:Calcio d'inizio: 20:30 (Europe/Madrid) · Coppa di Lega\nStadio
+ : York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260803-york-city-crawley-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260803T183000Z
+DTEND:20260803T201500Z
+SUMMARY:York City 0-2 Crawley Town
+DESCRIPTION:Coppa di Lega
+LOCATION:York Community Stadium\, York
+END:VEVENT
+END:VCALENDAR

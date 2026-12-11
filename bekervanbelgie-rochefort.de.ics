@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rochefort · Belgischer Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-rochefort-lierse-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:ROCHEFORT | Belgischer Pokal | Sechste Runde | 🏟️ | Lierse 
+ 🇧🇪
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belgischer Pokal\nStadion: St
+ ade du Parc des Roches\, Rochefort
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-rochefort-lierse@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260927T140000Z
+DTEND:20260927T154500Z
+SUMMARY:Rochefort 3-2 Lierse
+DESCRIPTION:Belgischer Pokal
+LOCATION:Stade du Parc des Roches\, Rochefort
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-rochefort-gent-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:ROCHEFORT | Belgischer Pokal | Siebte Runde | 🏟️ | Gent 🇧
+ 🇪
+DESCRIPTION:Anstoß: 13:30 (Europe/Madrid) · Belgischer Pokal\nStadion: St
+ ade du Parc des Roches\, Rochefort
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-rochefort-gent@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261018T113000Z
+DTEND:20261018T131500Z
+SUMMARY:Rochefort 3-3 Gent
+DESCRIPTION:Belgischer Pokal
+LOCATION:Stade du Parc des Roches\, Rochefort
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261206-rochefort-kv-mechelen-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:ROCHEFORT | Belgischer Pokal | Achte Runde | 🏟️ | KV Mechelen 
+ 🇧🇪
+DESCRIPTION:Anstoß: 13:30 (Europe/Madrid) · Belgischer Pokal\nStadion: St
+ ade du Parc des Roches\, Rochefort
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261206-rochefort-kv-mechelen@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261206T123000Z
+DTEND:20261206T141500Z
+SUMMARY:Rochefort 1-0 KV Mechelen
+DESCRIPTION:Belgischer Pokal
+LOCATION:Stade du Parc des Roches\, Rochefort
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-la-louviere-rochefort-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:ROCHEFORT | Belgischer Pokal | Viertelfinale | ✈️ | La Louvièr
+ e 🇧🇪
+DESCRIPTION:Zeit noch zu bestätigen · Belgischer Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-la-louviere-rochefort@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:La Louvière - Rochefort · TBD
+DESCRIPTION:Noch zu bestätigen: Die Anstoßzeit ist noch nicht offiziell. 
+ · Belgischer Pokal
+END:VEVENT
+END:VCALENDAR

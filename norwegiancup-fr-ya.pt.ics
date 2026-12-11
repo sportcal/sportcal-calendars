@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Frøya · Taça da Noruega
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-fr-ya-sotra-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:FRØYA | Taça da Noruega | Primeira ronda | 🏟️ | Sotra 🇳
+ 🇴
+DESCRIPTION:Início: 14:00 (Europe/Madrid) · Taça da Noruega\nEstádio: F
+ røya Idrettspark\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-fr-ya-sotra@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:Frøya 0-6 Sotra
+DESCRIPTION:Taça da Noruega
+LOCATION:Frøya Idrettspark\, Bergen
+END:VEVENT
+END:VCALENDAR

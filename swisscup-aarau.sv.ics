@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aarau · Schweiziska cupen
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261018-aarau-zurich-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:AARAU | Schweiziska cupen | Andra omgången | 🏟️ | Zürich 
+ 🇨🇭
+DESCRIPTION:Avspark: 14:00 (Europe/Madrid) · Schweiziska cupen\nStadion: B
+ rügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261018-aarau-zurich@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261018T120000Z
+DTEND:20261018T134500Z
+SUMMARY:Aarau 2-0 Zürich
+DESCRIPTION:Schweiziska cupen
+LOCATION:Brügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261201-bruhl-pl-aarau-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:AARAU | Schweiziska cupen | Tredje omgången | ✈️ | Brühl (PL)
+  🇨🇭
+DESCRIPTION:Avspark: 19:00 (Europe/Madrid) · Schweiziska cupen\nStadion: P
+ aul-Grüninger-Stadion\, St. Gallen
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261201-bruhl-pl-aarau@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261201T180000Z
+DTEND:20261201T194500Z
+SUMMARY:Brühl (PL) 1-0 Aarau
+DESCRIPTION:Schweiziska cupen
+LOCATION:Paul-Grüninger-Stadion\, St. Gallen
+END:VEVENT
+END:VCALENDAR

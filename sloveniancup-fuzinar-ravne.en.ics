@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fužinar Ravne · Slovenian Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260902-paloma-fuzinar-ravne-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:FUŽINAR | Slovenian Cup | first round | ✈️ | Paloma 🇸🇮
+DESCRIPTION:Kick-off: 19:00 (Europe/Madrid) · Slovenian Cup\nStadium: Igri
+ šče Šentilj\, Šentilj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260902-paloma-fuzinar-ravne@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260902T170000Z
+DTEND:20260902T184500Z
+SUMMARY:Paloma 1-10 Fužinar Ravne
+DESCRIPTION:Slovenian Cup
+LOCATION:Igrišče Šentilj\, Šentilj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-malecnik-asfalterstvo-brus-fuzinar-ravne-dia@spor
+ tcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:FUŽINAR | Slovenian Cup | second round | ✈️ | Malečnik Asfalt
+ erstvo Brus 🇸🇮
+DESCRIPTION:Kick-off: 16:30 (Europe/Madrid) · Slovenian Cup\nStadium: Igri
+ šče Malečnik\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-malecnik-asfalterstvo-brus-fuzinar-ravne@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T143000Z
+DTEND:20260916T161500Z
+SUMMARY:Malečnik Asfalterstvo Brus 0-2 Fužinar Ravne
+DESCRIPTION:Slovenian Cup
+LOCATION:Igrišče Malečnik\, Maribor
+END:VEVENT
+END:VCALENDAR

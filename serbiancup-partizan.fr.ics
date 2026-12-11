@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Partizan · Coupe de Serbie
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20261104-buducnost-krusik-partizan-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:PARTIZAN | Coupe de Serbie | Seizièmes de finale | ✈️ | Buduć
+ nost Krušik 🇷🇸
+DESCRIPTION:Coup d'envoi: 13:00 (Europe/Madrid) · Coupe de Serbie\nStade: 
+ SRC Krušik\, Valjevo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261104-buducnost-krusik-partizan@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20261104T120000Z
+DTEND:20261104T134500Z
+SUMMARY:Budućnost Krušik 1-5 Partizan
+DESCRIPTION:Coupe de Serbie
+LOCATION:SRC Krušik\, Valjevo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261202-teleoptik-partizan-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PARTIZAN | Coupe de Serbie | Huitièmes de finale | ✈️ | Teleop
+ tik 🇷🇸
+DESCRIPTION:Coup d'envoi: 16:00 (Europe/Madrid) · Coupe de Serbie\nStade: 
+ Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261202-teleoptik-partizan@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:Teleoptik 3-5 Partizan
+DESCRIPTION:Coupe de Serbie
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+END:VCALENDAR

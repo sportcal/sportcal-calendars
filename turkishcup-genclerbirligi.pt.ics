@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gençlerbirliği · Taça da Turquia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261029-genclerbirligi-karakopru-belediyespor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:GENÇLER | Taça da Turquia | Terceira ronda | 🏟️ | Karaköpr
+ ü Belediyespor 🇹🇷
+DESCRIPTION:Início: 13:30 (Europe/Madrid) · Taça da Turquia\nEstádio: E
+ ryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261029-genclerbirligi-karakopru-belediyespor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261029T123000Z
+DTEND:20261029T141500Z
+SUMMARY:Gençlerbirliği 5-0 Karaköprü Belediyespor
+DESCRIPTION:Taça da Turquia
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-ankaragucu-genclerbirligi-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:GENÇLER | Taça da Turquia | Quarta ronda | ✈️ | Ankaragücü 
+ 🇹🇷
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Turquia\nEstádio: E
+ ryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-ankaragucu-genclerbirligi@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261203T150000Z
+DTEND:20261203T164500Z
+SUMMARY:Ankaragücü 1-3 Gençlerbirliği
+DESCRIPTION:Taça da Turquia
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-band-rmaspor-genclerbirligi-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:GENÇLER | Taça da Turquia | Quinta ronda | ✈️ | Bandırmaspor
+  🇹🇷
+DESCRIPTION:Início: 11:00 (Europe/Madrid) · Taça da Turquia\nEstádio: B
+ andırma 17 Eylül\, Balikesir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-band-rmaspor-genclerbirligi@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261223T100000Z
+DTEND:20261223T114500Z
+SUMMARY:Bandırmaspor - Gençlerbirliği
+DESCRIPTION:Taça da Turquia
+LOCATION:Bandırma 17 Eylül\, Balikesir
+END:VEVENT
+END:VCALENDAR
