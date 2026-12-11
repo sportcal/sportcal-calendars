@@ -7,51 +7,154 @@ X-WR-CALNAME:Israel · Nations League
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:nationsleague-20260924-austria-israel-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:ISRAEL | Nations League | League B – Matchday 1 | ✈️ | Austri
+ a
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Nations League\nEstadi: Ra
+ iffeisen Arena\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20260924-austria-israel@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260924T184500Z
+DTEND:20260924T203000Z
+SUMMARY:Austria 3-1 Israel
+DESCRIPTION:UEFA Nations League
+LOCATION:Raiffeisen Arena\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20260927-israel-ireland-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:ISRAEL | Nations League | League B – Matchday 2 | 🏟️ | Irela
+ nd
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Nations League\nEstadi: Na
+ gyerdei Stadion\, Debrecen (Hungary)
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20260927-israel-ireland@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260927T184500Z
+DTEND:20260927T203000Z
+SUMMARY:Israel 0-3 Ireland
+DESCRIPTION:UEFA Nations League
+LOCATION:Nagyerdei Stadion\, Debrecen (Hungary)
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261001-israel-kosovo-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:ISRAEL | Nations League | League B – Matchday 3 | 🏟️ | Kosov
+ o
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Nations League\nEstadi: Na
+ gyerdei Stadion\, Debrecen (Hungary)
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261001-israel-kosovo@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261001T184500Z
+DTEND:20261001T203000Z
+SUMMARY:Israel 0-0 Kosovo
+DESCRIPTION:UEFA Nations League
+LOCATION:Nagyerdei Stadion\, Debrecen (Hungary)
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261004-ireland-israel-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:ISRAEL | Nations League | League B – Matchday 4 | ✈️ | Irelan
+ d
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Nations League\nEstadi: TS
+ C Arena\, Bačka Topola (Serbia)
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261004-ireland-israel@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261004T184500Z
+DTEND:20261004T203000Z
+SUMMARY:Ireland 1-1 Israel
+DESCRIPTION:UEFA Nations League
+LOCATION:TSC Arena\, Bačka Topola (Serbia)
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261114-kosovo-israel-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:ISRAEL | Nations League | League B – Matchday 5 | ✈️ | Kosovo
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Nations League\nEstadi: Fa
+ dil Vokrri Stadium\, Pristina
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261114-kosovo-israel@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261114T140000Z
+DTEND:20261114T154500Z
+SUMMARY:Kosovo 0-0 Israel
+DESCRIPTION:UEFA Nations League
+LOCATION:Fadil Vokrri Stadium\, Pristina
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261117-israel-austria-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:ISRAEL | Nations League | League B – Matchday 6 | 🏟️ | Austr
+ ia
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Nations League\nEstadi: Na
+ gyerdei Stadion\, Debrecen (Hungary)
+END:VEVENT
+BEGIN:VEVENT
+UID:nationsleague-20261117-israel-austria@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261117T194500Z
+DTEND:20261117T213000Z
+SUMMARY:Israel 1-1 Austria
+DESCRIPTION:UEFA Nations League
+LOCATION:Nagyerdei Stadion\, Debrecen (Hungary)
+END:VEVENT
+BEGIN:VEVENT
 UID:nationsleague-20270325-belarus-israel-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T191501Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:ISRAEL | Nations League | Promotion/relegation play-offs | ✈️ |
   Belarus
 DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Nations League\nEstadi: TB
- C{{refn|group=note|name=BLR|Due to Belarusian involvement in the Russian i
- nvasion of Ukraine\, Belarus are required to play their home matches at ne
- utral venues\, and behind closed doors\, until further notice.<ref name="E
- xCo"></ref>}}
+ C
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20270325-belarus-israel@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T191501Z
 DTSTART:20270325T194500Z
 DTEND:20270325T213000Z
 SUMMARY:Belarus - Israel
 DESCRIPTION:UEFA Nations League
-LOCATION:TBC{{refn|group=note|name=BLR|Due to Belarusian involvement in the
-  Russian invasion of Ukraine\, Belarus are required to play their home mat
- ches at neutral venues\, and behind closed doors\, until further notice.<r
- ef name="ExCo"></ref>}}
+LOCATION:TBC
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20270328-israel-belarus-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T191501Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:ISRAEL | Nations League | Promotion/relegation play-offs | 🏟️ 
  | Belarus
 DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Nations League\nEstadi: Na
- gyerdei Stadion\, Debrecen\, Hungary {{refn|group=note|name=ISR|Due to the
-  Middle Eastern crisis\, Israel are required to play their home matches at
-  neutral venues.<ref></ref>}}
+ gyerdei Stadion\, Debrecen\, Hungary
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20270328-israel-belarus@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261211T191501Z
 DTSTART:20270328T184500Z
 DTEND:20270328T203000Z
 SUMMARY:Israel - Belarus
 DESCRIPTION:UEFA Nations League
-LOCATION:Nagyerdei Stadion\, Debrecen\, Hungary {{refn|group=note|name=ISR|
- Due to the Middle Eastern crisis\, Israel are required to play their home 
- matches at neutral venues.<ref></ref>}}
+LOCATION:Nagyerdei Stadion\, Debrecen\, Hungary
 END:VEVENT
 END:VCALENDAR

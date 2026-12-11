@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PFC Levski Sofia · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup\, 
+ Europa League.
+X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,europa
+BEGIN:VEVENT
+UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:LEVSKI | Bulgarian Super Cup | Final | 🏟️ | CSKA Sofia 🇧
+ 🇬
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · Bulgarian Super Cup\nEstadi: Va
+ sil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260909T153000Z
+DTEND:20260909T171500Z
+SUMMARY:PFC Levski Sofia 2-4 CSKA Sofia
+DESCRIPTION:Bulgarian Super Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260917-pfc-levski-sofia-rb-salzburg-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:LEVSKI | Europa League | J1 | 🏟️ | RB Salzburg 🇦🇹
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260917-pfc-levski-sofia-rb-salzburg@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20260917T164500Z
+DTEND:20260917T183000Z
+SUMMARY:PFC Levski Sofia 0-1 RB Salzburg
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261015-n-e-c-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:LEVSKI | Europa League | J2 | ✈️ | N.E.C. 🇳🇱
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261015-n-e-c-pfc-levski-sofia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261015T190000Z
+DTEND:20261015T204500Z
+SUMMARY:N.E.C. 1-1 PFC Levski Sofia
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261018-spartak-pleven-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:LEVSKI | Bulgarian Cup | Round of 32 | ✈️ | Spartak Pleven 🇧
+ 🇬
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Bulgarian Cup\nEstadi: Gradski 
+ stadion\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261018-spartak-pleven-pfc-levski-sofia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261018T150000Z
+DTEND:20261018T164500Z
+SUMMARY:Spartak Pleven 0-2 PFC Levski Sofia
+DESCRIPTION:Bulgarian Cup
+LOCATION:Gradski stadion\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:LEVSKI | Europa League | J3 | ✈️ | FC Viktoria Plzen 🇨🇿
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261022T190000Z
+DTEND:20261022T204500Z
+SUMMARY:FC Viktoria Plzen 1-2 PFC Levski Sofia
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:LEVSKI | Europa League | J4 | 🏟️ | Jagiellonia Białystok 🇵
+ 🇱
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261105T174500Z
+DTEND:20261105T193000Z
+SUMMARY:PFC Levski Sofia 1-0 Jagiellonia Białystok
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261126-olympique-marseille-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:LEVSKI | Europa League | J5 | ✈️ | Olympique Marseille 🇫🇷
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261126-olympique-marseille-pfc-levski-sofia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261126T174500Z
+DTEND:20261126T193000Z
+SUMMARY:Olympique Marseille 1-0 PFC Levski Sofia
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-pfc-levski-sofia-lillestrom-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:LEVSKI | Europa League | J6 | 🏟️ | Lillestrom 🇳🇴
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-pfc-levski-sofia-lillestrom@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261210T200000Z
+DTEND:20261210T214500Z
+SUMMARY:PFC Levski Sofia 3-3 Lillestrom
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261215-pfc-levski-sofia-ludogorets-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:LEVSKI | Bulgarian Cup | Round of 16 | 🏟️ | Ludogorets 🇧
+ 🇬
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Bulgarian Cup\nEstadi: Stadion 
+ Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261215-pfc-levski-sofia-ludogorets@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261215T160000Z
+DTEND:20261215T174500Z
+SUMMARY:PFC Levski Sofia - Ludogorets
+DESCRIPTION:Bulgarian Cup
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-pfc-levski-sofia-ac-milan-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:LEVSKI | Europa League | J7 | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-pfc-levski-sofia-ac-milan@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20270121T200000Z
+DTEND:20270121T214500Z
+SUMMARY:PFC Levski Sofia - AC Milan
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-sunderland-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:LEVSKI | Europa League | J8 | ✈️ | Sunderland 🇬🇧
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Europa League
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-sunderland-pfc-levski-sofia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20270128T200000Z
+DTEND:20270128T214500Z
+SUMMARY:Sunderland - PFC Levski Sofia
+DESCRIPTION:UEFA Europa League
+END:VEVENT
+END:VCALENDAR

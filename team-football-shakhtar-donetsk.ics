@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shakhtar Donetsk · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Champions\, Ukrainian Cup.
+X-SPORTCAL-COMBINED:champions,ukrainiancup
+BEGIN:VEVENT
+UID:champions-20260910-psv-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:SHAKHTAR | Champions | J1 | ✈️ | PSV 🇳🇱
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260910-psv-shakhtar-donetsk@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20260910T164500Z
+DTEND:20260910T183000Z
+SUMMARY:PSV 1-1 Shakhtar Donetsk
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260917-sc-vilkhivtsi-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:SHAKHTAR | Ukrainian Cup | Round of 32 (1/16) | ✈️ | SC Vilkhiv
+ tsi 🇺🇦
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Ukrainian Cup\nEstadi: Vilkhivt
+ si Arena-Park\, Vilkhivtsi\, Zakarpattia Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260917-sc-vilkhivtsi-shakhtar-donetsk@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260917T120000Z
+DTEND:20260917T134500Z
+SUMMARY:SC Vilkhivtsi 0-3 Shakhtar Donetsk
+DESCRIPTION:Ukrainian Cup
+LOCATION:Vilkhivtsi Arena-Park\, Vilkhivtsi\, Zakarpattia Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261014-shakhtar-donetsk-aek-athene-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:SHAKHTAR | Champions | J2 | 🏟️ | AEK Athene 🇬🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261014-shakhtar-donetsk-aek-athene@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261014T190000Z
+DTEND:20261014T204500Z
+SUMMARY:Shakhtar Donetsk 3-1 AEK Athene
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261021-inter-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:SHAKHTAR | Champions | J3 | ✈️ | Inter 🇮🇹
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261021-inter-shakhtar-donetsk@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261021T190000Z
+DTEND:20261021T204500Z
+SUMMARY:Inter 1-0 Shakhtar Donetsk
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261027-shakhtar-donetsk-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:SHAKHTAR | Ukrainian Cup | Round of 16 (1/8) | 🏟️ | Dynamo Kyi
+ v 🇺🇦
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Ukrainian Cup\nEstadi: Arena Lv
+ iv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261027-shakhtar-donetsk-dynamo-kyiv@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261027T160000Z
+DTEND:20261027T174500Z
+SUMMARY:Shakhtar Donetsk 3-0 Dynamo Kyiv
+DESCRIPTION:Ukrainian Cup
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261103-shakhtar-donetsk-sporting-portugal-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:SHAKHTAR | Champions | J4 | 🏟️ | Sporting Portugal 🇵🇹
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261103-shakhtar-donetsk-sporting-portugal@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261103T174500Z
+DTEND:20261103T193000Z
+SUMMARY:Shakhtar Donetsk 0-1 Sporting Portugal
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261125-shakhtar-donetsk-fenerbahce-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:SHAKHTAR | Champions | J5 | 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261125-shakhtar-donetsk-fenerbahce@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261125T200000Z
+DTEND:20261125T214500Z
+SUMMARY:Shakhtar Donetsk 0-1 Fenerbahçe
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:SHAKHTAR | Champions | J6 | ✈️ | SK Slovan Bratislava 🇸🇰
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20261209T174500Z
+DTEND:20261209T193000Z
+SUMMARY:SK Slovan Bratislava 0-3 Shakhtar Donetsk
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270120-rb-leipzig-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:SHAKHTAR | Champions | J7 | ✈️ | RB Leipzig 🇩🇪
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270120-rb-leipzig-shakhtar-donetsk@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20270120T200000Z
+DTEND:20270120T214500Z
+SUMMARY:RB Leipzig - Shakhtar Donetsk
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270127-shakhtar-donetsk-real-madrid-dia@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:SHAKHTAR | Champions | J8 | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20270127-shakhtar-donetsk-real-madrid@sportcal
+DTSTAMP:20261211T175856Z
+DTSTART:20270127T200000Z
+DTEND:20270127T214500Z
+SUMMARY:Shakhtar Donetsk - Real Madrid
+DESCRIPTION:UEFA Champions League
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSKA Sofia · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup\, 
+ Conference League.
+X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,conference
+BEGIN:VEVENT
+UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:CSKA SOFIA | Bulgarian Super Cup | Final | ✈️ | PFC Levski Sofi
+ a 🇧🇬
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · Bulgarian Super Cup\nEstadi: Va
+ sil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260909T153000Z
+DTEND:20260909T171500Z
+SUMMARY:PFC Levski Sofia 2-4 CSKA Sofia
+DESCRIPTION:Bulgarian Super Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261015-cska-sofia-as-monaco-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:CSKA SOFIA | Conference League | J1 | 🏟️ | AS Monaco 🇲🇨
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261015-cska-sofia-as-monaco@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261015T164500Z
+DTEND:20261015T183000Z
+SUMMARY:CSKA Sofia 1-2 AS Monaco
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261018-nesebar-cska-sofia-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:CSKA SOFIA | Bulgarian Cup | Round of 32 | ✈️ | Nesebar 🇧
+ 🇬
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Bulgarian Cup\nEstadi: Stadion 
+ Nesebar\, Nesebar
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261018-nesebar-cska-sofia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261018T120000Z
+DTEND:20261018T134500Z
+SUMMARY:Nesebar 0-2 CSKA Sofia
+DESCRIPTION:Bulgarian Cup
+LOCATION:Stadion Nesebar\, Nesebar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261022-fc-nordsjealland-cska-sofia-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:CSKA SOFIA | Conference League | J2 | ✈️ | FC Nordsjealland 
+ 🇩🇰
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261022-fc-nordsjealland-cska-sofia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261022T164500Z
+DTEND:20261022T183000Z
+SUMMARY:FC Nordsjealland 2-2 CSKA Sofia
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261105-panathinaikos-cska-sofia-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:CSKA SOFIA | Conference League | J3 | ✈️ | Panathinaikos 🇬
+ 🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261105-panathinaikos-cska-sofia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261105T200000Z
+DTEND:20261105T214500Z
+SUMMARY:Panathinaikos 2-1 CSKA Sofia
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261126-cska-sofia-trabzonspor-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:CSKA SOFIA | Conference League | J4 | 🏟️ | Trabzonspor 🇹
+ 🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261126-cska-sofia-trabzonspor@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261126T200000Z
+DTEND:20261126T214500Z
+SUMMARY:CSKA Sofia 1-2 Trabzonspor
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261210-kups-cska-sofia-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:CSKA SOFIA | Conference League | J5 | ✈️ | KuPS 🇫🇮
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261210-kups-cska-sofia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261210T174500Z
+DTEND:20261210T193000Z
+SUMMARY:KuPS 0-1 CSKA Sofia
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261214-slavia-sofia-cska-sofia-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:CSKA SOFIA | Bulgarian Cup | Round of 16 | ✈️ | Slavia Sofia 
+ 🇧🇬
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Bulgarian Cup\nEstadi: Stadion 
+ Aleksandar Shalamanov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261214-slavia-sofia-cska-sofia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261214T160000Z
+DTEND:20261214T174500Z
+SUMMARY:Slavia Sofia - CSKA Sofia
+DESCRIPTION:Bulgarian Cup
+LOCATION:Stadion Aleksandar Shalamanov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261217-cska-sofia-fc-thun-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:CSKA SOFIA | Conference League | J6 | 🏟️ | FC Thun 🇨🇭
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Conference League
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20261217-cska-sofia-fc-thun@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261217T200000Z
+DTEND:20261217T214500Z
+SUMMARY:CSKA Sofia - FC Thun
+DESCRIPTION:UEFA Conference League
+END:VEVENT
+END:VCALENDAR
