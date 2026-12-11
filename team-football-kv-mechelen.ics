@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KV Mechelen · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,proleaguebe
+BEGIN:VEVENT
+UID:proleaguebe-20260809-gent-kv-mechelen-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:MECHELEN | Belgian Pro League | J1 | ✈️ | Gent 🇧🇪
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260809-gent-kv-mechelen@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260809T113000Z
+DTEND:20260809T131500Z
+SUMMARY:Gent 2-0 KV Mechelen
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260816-kv-mechelen-standard-liege-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:MECHELEN | Belgian Pro League | J2 | 🏟️ | Standard Liège 🇧
+ 🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260816-kv-mechelen-standard-liege@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260816T163000Z
+DTEND:20260816T181500Z
+SUMMARY:KV Mechelen 3-3 Standard Liège
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260822-charleroi-kv-mechelen-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:MECHELEN | Belgian Pro League | J3 | ✈️ | Charleroi 🇧🇪
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260822-charleroi-kv-mechelen@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260822T161500Z
+DTEND:20260822T180000Z
+SUMMARY:Charleroi 2-0 KV Mechelen
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260829-la-louviere-kv-mechelen-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:MECHELEN | Belgian Pro League | J4 | ✈️ | La Louvière 🇧🇪
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260829-la-louviere-kv-mechelen@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:La Louvière 2-2 KV Mechelen
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260905-kv-mechelen-westerlo-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:MECHELEN | Belgian Pro League | J5 | 🏟️ | Westerlo 🇧🇪
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260905-kv-mechelen-westerlo@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260905T161500Z
+DTEND:20260905T180000Z
+SUMMARY:KV Mechelen 0-4 Westerlo
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260911-kv-mechelen-anderlecht-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:MECHELEN | Belgian Pro League | J6 | 🏟️ | Anderlecht 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260911-kv-mechelen-anderlecht@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260911T184500Z
+DTEND:20260911T203000Z
+SUMMARY:KV Mechelen 0-1 Anderlecht
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260919-lommel-kv-mechelen-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:MECHELEN | Belgian Pro League | J7 | ✈️ | Lommel 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260919-lommel-kv-mechelen@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260919T184500Z
+DTEND:20260919T203000Z
+SUMMARY:Lommel 0-0 KV Mechelen
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-kv-mechelen-eupen-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:MECHELEN | Belgian Cup | Seventh round | 🏟️ | Eupen 🇧🇪
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Belgian Cup\nEstadi: Achter de 
+ Kazerne\, Eupen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-kv-mechelen-eupen@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261018T113000Z
+DTEND:20261018T131500Z
+SUMMARY:KV Mechelen 5-1 Eupen
+DESCRIPTION:Belgian Cup
+LOCATION:Achter de Kazerne\, Eupen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261206-rochefort-kv-mechelen-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:MECHELEN | Belgian Cup | Eighth round | ✈️ | Rochefort 🇧🇪
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Belgian Cup\nEstadi: Stade du P
+ arc des Roches\, Rochefort
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261206-rochefort-kv-mechelen@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261206T123000Z
+DTEND:20261206T141500Z
+SUMMARY:Rochefort 1-0 KV Mechelen
+DESCRIPTION:Belgian Cup
+LOCATION:Stade du Parc des Roches\, Rochefort
+END:VEVENT
+END:VCALENDAR

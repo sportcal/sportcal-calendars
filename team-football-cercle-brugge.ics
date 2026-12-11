@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cercle Brugge · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,proleaguebe
+BEGIN:VEVENT
+UID:proleaguebe-20260808-standard-liege-cercle-brugge-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:CERCLE BRUGGE | Belgian Pro League | J1 | ✈️ | Standard Liège 
+ 🇧🇪
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260808-standard-liege-cercle-brugge@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260808T161500Z
+DTEND:20260808T180000Z
+SUMMARY:Standard Liège 2-2 Cercle Brugge
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260814-cercle-brugge-sint-truiden-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:CERCLE BRUGGE | Belgian Pro League | J2 | 🏟️ | Sint-Truiden 
+ 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260814-cercle-brugge-sint-truiden@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260814T184500Z
+DTEND:20260814T203000Z
+SUMMARY:Cercle Brugge 3-3 Sint-Truiden
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260823-club-brugge-cercle-brugge-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:CERCLE BRUGGE | Belgian Pro League | J3 | ✈️ | Club Brugge 🇧
+ 🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260823-club-brugge-cercle-brugge@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260823T163000Z
+DTEND:20260823T181500Z
+SUMMARY:Club Brugge 1-0 Cercle Brugge
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260829-cercle-brugge-lommel-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:CERCLE BRUGGE | Belgian Pro League | J4 | 🏟️ | Lommel 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260829-cercle-brugge-lommel@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260829T184500Z
+DTEND:20260829T203000Z
+SUMMARY:Cercle Brugge 0-1 Lommel
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260906-cercle-brugge-gent-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:CERCLE BRUGGE | Belgian Pro League | J5 | 🏟️ | Gent 🇧🇪
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260906-cercle-brugge-gent@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260906T113000Z
+DTEND:20260906T131500Z
+SUMMARY:Cercle Brugge 0-3 Gent
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260912-oh-leuven-cercle-brugge-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:CERCLE BRUGGE | Belgian Pro League | J6 | ✈️ | OH Leuven 🇧
+ 🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260912-oh-leuven-cercle-brugge@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260912T184500Z
+DTEND:20260912T203000Z
+SUMMARY:OH Leuven 1-1 Cercle Brugge
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260919-charleroi-cercle-brugge-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:CERCLE BRUGGE | Belgian Pro League | J7 | ✈️ | Charleroi 🇧
+ 🇪
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260919-charleroi-cercle-brugge@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260919T161500Z
+DTEND:20260919T180000Z
+SUMMARY:Charleroi 3-2 Cercle Brugge
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261016-hasselt-cercle-brugge-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:CERCLE BRUGGE | Belgian Cup | Seventh round | ✈️ | Hasselt 🇧
+ 🇪
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Belgian Cup\nEstadi: Stedelijk 
+ Sportstadion Hasselt\, Hasselt
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261016-hasselt-cercle-brugge@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261016T183000Z
+DTEND:20261016T201500Z
+SUMMARY:Hasselt 1-2 Cercle Brugge
+DESCRIPTION:Belgian Cup
+LOCATION:Stedelijk Sportstadion Hasselt\, Hasselt
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-zulte-waregem-cercle-brugge-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CERCLE BRUGGE | Belgian Cup | Eighth round | ✈️ | Zulte Waregem
+  🇧🇪
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · Belgian Cup\nEstadi: Elindus Ar
+ ena\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-zulte-waregem-cercle-brugge@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T163000Z
+DTEND:20261205T181500Z
+SUMMARY:Zulte Waregem 3-0 Cercle Brugge
+DESCRIPTION:Belgian Cup
+LOCATION:Elindus Arena\, Waregem
+END:VEVENT
+END:VCALENDAR

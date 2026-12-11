@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:La Louvière · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,proleaguebe
+BEGIN:VEVENT
+UID:proleaguebe-20260809-anderlecht-la-louviere-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:LA LOUVIÈRE | Belgian Pro League | J1 | ✈️ | Anderlecht 🇧
+ 🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260809-anderlecht-la-louviere@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260809T163000Z
+DTEND:20260809T181500Z
+SUMMARY:Anderlecht 2-1 La Louvière
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260816-la-louviere-gent-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:LA LOUVIÈRE | Belgian Pro League | J2 | 🏟️ | Gent 🇧🇪
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260816-la-louviere-gent@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260816T140000Z
+DTEND:20260816T154500Z
+SUMMARY:La Louvière 1-2 Gent
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260821-standard-liege-la-louviere-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:LA LOUVIÈRE | Belgian Pro League | J3 | ✈️ | Standard Liège 
+ 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260821-standard-liege-la-louviere@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260821T184500Z
+DTEND:20260821T203000Z
+SUMMARY:Standard Liège 2-0 La Louvière
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260829-la-louviere-kv-mechelen-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:LA LOUVIÈRE | Belgian Pro League | J4 | 🏟️ | KV Mechelen 🇧
+ 🇪
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260829-la-louviere-kv-mechelen@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:La Louvière 2-2 KV Mechelen
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260905-sint-truiden-la-louviere-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:LA LOUVIÈRE | Belgian Pro League | J5 | ✈️ | Sint-Truiden 🇧
+ 🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260905-sint-truiden-la-louviere@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260905T184500Z
+DTEND:20260905T203000Z
+SUMMARY:Sint-Truiden 4-0 La Louvière
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260913-la-louviere-kortrijk-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:LA LOUVIÈRE | Belgian Pro League | J6 | 🏟️ | Kortrijk 🇧
+ 🇪
+DESCRIPTION:Inici: 19:15 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260913-la-louviere-kortrijk@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260913T171500Z
+DTEND:20260913T190000Z
+SUMMARY:La Louvière 3-0 Kortrijk
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260919-oh-leuven-la-louviere-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:LA LOUVIÈRE | Belgian Pro League | J7 | ✈️ | OH Leuven 🇧
+ 🇪
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:proleaguebe-20260919-oh-leuven-la-louviere@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:OH Leuven 2-0 La Louvière
+DESCRIPTION:Belgian Pro League
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-la-louviere-rfc-liege-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:LA LOUVIÈRE | Belgian Cup | Seventh round | 🏟️ | RFC Liège 
+ 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Cup\nEstadi: Easi Arena
+ \, La Louvière
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-la-louviere-rfc-liege@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T184500Z
+DTEND:20261017T203000Z
+SUMMARY:La Louvière 4-0 RFC Liège
+DESCRIPTION:Belgian Cup
+LOCATION:Easi Arena\, La Louvière
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-la-louviere-standard-liege-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:LA LOUVIÈRE | Belgian Cup | Eighth round | 🏟️ | Standard Liè
+ ge 🇧🇪
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Belgian Cup\nEstadi: Easi Arena
+ \, La Louvière
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-la-louviere-standard-liege@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:La Louvière 2-1 Standard Liège
+DESCRIPTION:Belgian Cup
+LOCATION:Easi Arena\, La Louvière
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-la-louviere-rochefort-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:LA LOUVIÈRE | Belgian Cup | Quarter-finals | 🏟️ | Rochefort 
+ 🇧🇪
+DESCRIPTION:Hora pendent de confirmació · Belgian Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-la-louviere-rochefort@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:La Louvière - Rochefort · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Belgian Cup
+END:VEVENT
+END:VCALENDAR
