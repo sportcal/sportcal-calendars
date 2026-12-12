@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Orangefield Old Boys · Copa de Irlanda (Irlanda del Norte)
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:ORANGEFIELD OLD BOYS | Copa de Irlanda (Irlanda del Norte) | Primer
+ a ronda | ✈️ | Laurelvale 🇬🇧
+DESCRIPTION:Hora pendiente de confirmación · Copa de Irlanda (Irlanda del
+  Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:Laurelvale - Orangefield Old Boys · TBD
+DESCRIPTION:Pendiente de confirmación: la hora de inicio aún no es oficia
+ l. · Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+END:VCALENDAR

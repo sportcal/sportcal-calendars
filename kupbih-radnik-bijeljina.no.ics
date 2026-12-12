@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radnik Bijeljina · Bosnia-Hercegovinas cup
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261027-zvijezda-09-radnik-bijeljina-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:RADNIK | Bosnia-Hercegovinas cup | 16-delsfinale | ✈️ | Zvijezd
+ a-09 🇧🇦
+DESCRIPTION:Avspark: 13:00 (Europe/Madrid) · Bosnia-Hercegovinas cup\nStad
+ ion: Etno Selo Stanišići
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261027-zvijezda-09-radnik-bijeljina@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261027T120000Z
+DTEND:20261027T134500Z
+SUMMARY:Zvijezda-09 0-1 Radnik Bijeljina
+DESCRIPTION:Bosnia-Hercegovinas cup
+LOCATION:Etno Selo Stanišići
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-radnik-bijeljina-tosk-tesanj-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:RADNIK | Bosnia-Hercegovinas cup | Åttendedelsfinale | 🏟️ | T
+ OŠK Tešanj 🇧🇦
+DESCRIPTION:Tidspunkt venter på bekreftelse · Bosnia-Hercegovinas cup
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-radnik-bijeljina-tosk-tesanj@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Radnik Bijeljina - TOŠK Tešanj · TBD
+DESCRIPTION:Venter på bekreftelse: starttidspunktet er ennå ikke offisiel
+ t. · Bosnia-Hercegovinas cup
+END:VEVENT
+END:VCALENDAR

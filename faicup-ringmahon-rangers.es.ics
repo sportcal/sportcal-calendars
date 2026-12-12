@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ringmahon Rangers · Copa de Irlanda (FAI)
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:RINGMAHON RANGERS | Copa de Irlanda (FAI) | Primera ronda | ✈️ 
+ | Liffey Wanderers 🇮🇪
+DESCRIPTION:Inicio: 14:00 (Europe/Madrid) · Copa de Irlanda (FAI)\nEstadio
+ : Irishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260516T120000Z
+DTEND:20260516T134500Z
+SUMMARY:Liffey Wanderers 1-1 Ringmahon Rangers
+DESCRIPTION:Copa de Irlanda (FAI)\nRingmahon Rangers won 4–3 on penalties
+ .
+LOCATION:Irishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:RINGMAHON RANGERS | Copa de Irlanda (FAI) | Segunda ronda | 🏟️
+  | Bohemians 🇮🇪
+DESCRIPTION:Hora pendiente de confirmación · Copa de Irlanda (FAI)
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Ringmahon Rangers - Bohemians · TBD
+DESCRIPTION:Pendiente de confirmación: la hora de inicio aún no es oficia
+ l. · Copa de Irlanda (FAI)
+LOCATION:N/A\, N/A
+END:VEVENT
+END:VCALENDAR

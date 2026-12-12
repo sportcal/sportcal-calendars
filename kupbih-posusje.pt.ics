@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posušje · Taça de Bósnia e Herzegovina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-posusje-vitez-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:POSUŠJE | Taça de Bósnia e Herzegovina | Dezasseis avos de final
+  | 🏟️ | Vitez 🇧🇦
+DESCRIPTION:Início: 18:00 (Europe/Madrid) · Taça de Bósnia e Herzegovin
+ a\nEstádio: Mokri Dolac\, Posušje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-posusje-vitez@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Posušje 3-1 Vitez
+DESCRIPTION:Taça de Bósnia e Herzegovina
+LOCATION:Mokri Dolac\, Posušje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:POSUŠJE | Taça de Bósnia e Herzegovina | Oitavos de final | ✈
+ ️ | Famos Vojkovići 🇧🇦
+DESCRIPTION:Hora por confirmar · Taça de Bósnia e Herzegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Famos Vojkovići - Posušje · TBD
+DESCRIPTION:A aguardar confirmação: a hora de início ainda não é ofici
+ al. · Taça de Bósnia e Herzegovina
+END:VEVENT
+END:VCALENDAR

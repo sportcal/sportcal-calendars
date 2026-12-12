@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JäPS/United · Coppa di Finlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260321-rips-2-japs-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:JÄPS/UNITED | Coppa di Finlandia | Group 5 (Uusimaa) | ✈️ | Ri
+ PS/2 🇫🇮
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: Tekonurmi\, Tervakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260321-rips-2-japs-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260321T150000Z
+DTEND:20260321T164500Z
+SUMMARY:RiPS/2 8-3 JäPS/United
+DESCRIPTION:Coppa di Finlandia
+LOCATION:Tekonurmi\, Tervakoski
+END:VEVENT
+END:VCALENDAR

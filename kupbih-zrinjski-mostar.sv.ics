@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zrinjski Mostar · Bosnien och Hercegovinas cup
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261027-laktasi-zrinjski-mostar-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:ZRINJSKI | Bosnien och Hercegovinas cup | Sextondelsfinal | ✈️ 
+ | Laktaši 🇧🇦
+DESCRIPTION:Avspark: 18:00 (Europe/Madrid) · Bosnien och Hercegovinas cup\
+ nStadion: Gradski stadion Laktaši
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261027-laktasi-zrinjski-mostar@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261027T170000Z
+DTEND:20261027T184500Z
+SUMMARY:Laktaši 1-3 Zrinjski Mostar
+DESCRIPTION:Bosnien och Hercegovinas cup
+LOCATION:Gradski stadion Laktaši
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ZRINJSKI | Bosnien och Hercegovinas cup | Åttondelsfinal | 🏟️
+  | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Tid väntar på bekräftelse · Bosnien och Hercegovinas cup
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zrinjski Mostar - Željezničar Sarajevo · TBD
+DESCRIPTION:Väntar på bekräftelse: starttiden är ännu inte officiell. 
+ · Bosnien och Hercegovinas cup
+END:VEVENT
+END:VCALENDAR

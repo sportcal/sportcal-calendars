@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EPS · Coupe de Finlande
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260411-sumu-sob-eps-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:EPS | Coupe de Finlande | Tour 3 - Grup 1 | ✈️ | SUMU/sob 🇫
+ 🇮
+DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Pallomylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260411-sumu-sob-eps@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260411T130000Z
+DTEND:20260411T144500Z
+SUMMARY:SUMU/sob 2-2 EPS
+DESCRIPTION:Coupe de Finlande\nEPS won 3–1 on penalties.
+LOCATION:Pallomylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-valtti-eps-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:EPS | Coupe de Finlande | Tour 4 - Grup 1 | ✈️ | Valtti 🇫
+ 🇮
+DESCRIPTION:Coup d'envoi: 20:05 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Hartwall Sport Areena TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-valtti-eps@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260429T180500Z
+DTEND:20260429T195000Z
+SUMMARY:Valtti 0-2 EPS
+DESCRIPTION:Coupe de Finlande
+LOCATION:Hartwall Sport Areena TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-eps-fc-haka-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:EPS | Coupe de Finlande | Tour 5 | 🏟️ | FC Haka 🇫🇮
+DESCRIPTION:Coup d'envoi: 17:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Espoonlahti 2 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-eps-fc-haka@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:EPS 0-4 FC Haka
+DESCRIPTION:Coupe de Finlande
+LOCATION:Espoonlahti 2 TN\, Espoo
+END:VEVENT
+END:VCALENDAR

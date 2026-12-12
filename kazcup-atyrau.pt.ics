@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atyrau · Taça de Cazaquistão
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260408-zhas-kyran-atyrau-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:ATYRAU | Taça de Cazaquistão | Primeira ronda | ✈️ | Zhas Kyr
+ an 🇰🇿
+DESCRIPTION:Início: 11:00 (Europe/Madrid) · Taça de Cazaquistão\nEstád
+ io: Zhas Kyran Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-zhas-kyran-atyrau@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T090000Z
+DTEND:20260408T104500Z
+SUMMARY:Zhas Kyran 0-4 Atyrau
+DESCRIPTION:Taça de Cazaquistão
+LOCATION:Zhas Kyran Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ATYRAU | Taça de Cazaquistão | Segunda ronda | 🏟️ | Zhetysu 
+ 🇰🇿
+DESCRIPTION:Início: 13:00 (Europe/Madrid) · Taça de Cazaquistão\nEstád
+ io: Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260429T110000Z
+DTEND:20260429T124500Z
+SUMMARY:Atyrau 0-2 Zhetysu
+DESCRIPTION:Taça de Cazaquistão
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+END:VCALENDAR

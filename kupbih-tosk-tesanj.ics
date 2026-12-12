@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TOŠK Tešanj · Kup BiH
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-tosk-tesanj-rudar-prijedor-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:TOŠK TEŠANJ | Kup BiH | Setzens de final | 🏟️ | Rudar Prijed
+ or 🇧🇦
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Bosnia and Herzegovina Football
+  Cup\nEstadi: Gradski stadion Luke Tešanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-tosk-tesanj-rudar-prijedor@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:TOŠK Tešanj 5-2 Rudar Prijedor
+DESCRIPTION:Bosnia and Herzegovina Football Cup
+LOCATION:Gradski stadion Luke Tešanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-radnik-bijeljina-tosk-tesanj-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:TOŠK TEŠANJ | Kup BiH | Vuitens de final | ✈️ | Radnik Bijelj
+ ina 🇧🇦
+DESCRIPTION:Hora pendent de confirmació · Bosnia and Herzegovina Football
+  Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-radnik-bijeljina-tosk-tesanj@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Radnik Bijeljina - TOŠK Tešanj · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Bosnia and Herzegovina Football Cup
+END:VEVENT
+END:VCALENDAR

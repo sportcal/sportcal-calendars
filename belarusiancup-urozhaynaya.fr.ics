@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Urozhaynaya · Coupe de Biélorussie
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260506-urozhaynaya-turkspor-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:UROZHAYNAYA | Coupe de Biélorussie | Deuxième tour - Minsk | 🏟
+ ️ | Turkspor 🇧🇾
+DESCRIPTION:Coup d'envoi: 06:00 (Europe/Madrid) · Coupe de Biélorussie\nS
+ tade: Sports and Recreation Center\, Balshavik
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260506-urozhaynaya-turkspor@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260506T040000Z
+DTEND:20260506T054500Z
+SUMMARY:Urozhaynaya 2-0 Turkspor
+DESCRIPTION:Coupe de Biélorussie
+LOCATION:Sports and Recreation Center\, Balshavik
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260527-urozhaynaya-molodechno-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:UROZHAYNAYA | Coupe de Biélorussie | Troisième tour | 🏟️ | M
+ olodechno 🇧🇾
+DESCRIPTION:Coup d'envoi: 07:00 (Europe/Madrid) · Coupe de Biélorussie\nS
+ tade: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260527-urozhaynaya-molodechno@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260527T050000Z
+DTEND:20260527T064500Z
+SUMMARY:Urozhaynaya 0-3 Molodechno
+DESCRIPTION:Coupe de Biélorussie
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Balzers · Coppa di Liechtenstein
+X-WR-CALDESC:Data from Wikipedia (de.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers-dia@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BALZERS | Coppa di Liechtenstein | Quarti di finale | ✈️ | FC V
+ aduz II 🇱🇮
+DESCRIPTION:Coppa di Liechtenstein
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FC Vaduz II 2-3 FC Balzers
+DESCRIPTION:Coppa di Liechtenstein
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20270407-fc-balzers-usv-eschen-mauren-dia@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:BALZERS | Coppa di Liechtenstein | Semifinali | 🏟️ | USV Esche
+ n-Mauren 🇱🇮
+DESCRIPTION:Orario da confermare · Coppa di Liechtenstein
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20270407-fc-balzers-usv-eschen-mauren@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:FC Balzers - USV Eschen-Mauren · TBD
+DESCRIPTION:In attesa di conferma: l'orario di inizio non è ancora ufficia
+ le. · Coppa di Liechtenstein
+END:VEVENT
+END:VCALENDAR

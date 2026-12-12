@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slutsky · Belaruss cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260520-ivatsevichi-slutsky-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:SLUTSKY | Belaruss cup | Tredje runde | ✈️ | Ivatsevichi 🇧
+ 🇾
+DESCRIPTION:Avspark: 05:00 (Europe/Madrid) · Belaruss cup\nStadion: Klenov
+ ka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260520-ivatsevichi-slutsky@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260520T030000Z
+DTEND:20260520T044500Z
+SUMMARY:Ivatsevichi 1-3 Slutsky
+DESCRIPTION:Belaruss cup
+LOCATION:Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260617-slutsky-dinamo-minsk-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:SLUTSKY | Belaruss cup | 16-delsfinale | 🏟️ | Dinamo Minsk 
+ 🇧🇾
+DESCRIPTION:Avspark: 05:30 (Europe/Madrid) · Belaruss cup\nStadion: City S
+ tadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260617-slutsky-dinamo-minsk@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260617T033000Z
+DTEND:20260617T051500Z
+SUMMARY:Slutsky 0-2 Dinamo Minsk
+DESCRIPTION:Belaruss cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+END:VCALENDAR

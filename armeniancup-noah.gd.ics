@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Noah · Cupa Airmeinea
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniancup-20261029-noah-syunik-dia@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:NOAH | Cupa Airmeinea | Cuairt nan 16 | 🏟️ | Syunik 🇦🇲
+DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Cupa Airmeinea\nStaidiam
+ : Vahagn Tumasyan Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261029-noah-syunik@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART:20261029T150000Z
+DTEND:20261029T164500Z
+SUMMARY:Noah 4-3 Syunik
+DESCRIPTION:Cupa Airmeinea
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
+END:VEVENT
+END:VCALENDAR

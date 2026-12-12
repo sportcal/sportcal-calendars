@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caerau Ely · Welsh Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261016-caerau-ely-llanelli-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:CAERAU ELY | Welsh Cup | Segona ronda | 🏟️ | Llanelli Town 
+ 🇬🇧
+DESCRIPTION:Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261016-caerau-ely-llanelli-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Caerau Ely 6-0 Llanelli Town
+DESCRIPTION:Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-caerau-ely-brickfield-rangers-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:CAERAU ELY | Welsh Cup | Tercera ronda | 🏟️ | Brickfield Range
+ rs 🇬🇧
+DESCRIPTION:Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-caerau-ely-brickfield-rangers@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Caerau Ely 1-0 Brickfield Rangers
+DESCRIPTION:Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-colwyn-bay-caerau-ely-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CAERAU ELY | Welsh Cup | Quarta ronda | ✈️ | Colwyn Bay 🇬
+ 🇧
+DESCRIPTION:Hora pendent de confirmació · Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-colwyn-bay-caerau-ely@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Colwyn Bay - Caerau Ely · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Welsh Cup
+END:VEVENT
+END:VCALENDAR

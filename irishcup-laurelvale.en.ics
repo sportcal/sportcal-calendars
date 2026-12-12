@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laurelvale · Irish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:LAURELVALE | Irish Cup | first round | 🏟️ | Orangefield Old Bo
+ ys 🇬🇧
+DESCRIPTION:Start time TBC · Irish Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:Laurelvale - Orangefield Old Boys · TBD
+DESCRIPTION:To be confirmed: the start time is not yet official. · Irish C
+ up
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-hanover-laurelvale-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:LAURELVALE | Irish Cup | second round | ✈️ | Hanover 🇬🇧
+DESCRIPTION:Irish Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-hanover-laurelvale@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Hanover 2-1 Laurelvale
+DESCRIPTION:Irish Cup
+END:VEVENT
+END:VCALENDAR

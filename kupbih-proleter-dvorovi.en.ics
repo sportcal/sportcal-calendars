@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Proleter Dvorovi · Bosnia and Herzegovina Football Cup
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:PROLETER DVOROVI | Bosnia and Herzegovina Football Cup | Round of 3
+ 2 | 🏟️ | Čelik Zenica 🇧🇦
+DESCRIPTION:Kick-off: 13:00 (Europe/Madrid) · Bosnia and Herzegovina Footb
+ all Cup\nStadium: Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Proleter Dvorovi 1-1 Čelik Zenica
+DESCRIPTION:Bosnia and Herzegovina Football Cup\nČelik Zenica won 4–1 on
+  penalties.
+LOCATION:Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+END:VCALENDAR

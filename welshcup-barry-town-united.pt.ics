@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barry Town United · Taça de Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261017-barry-town-united-tredegar-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:BARRY TOWN | Taça de Wales | Segunda ronda | 🏟️ | Tredegar To
+ wn 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-barry-town-united-tredegar-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Barry Town United 2-0 Tredegar Town
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-baglan-dragons-barry-town-united-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:BARRY TOWN | Taça de Wales | Terceira ronda | ✈️ | Baglan Drag
+ ons 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-baglan-dragons-barry-town-united@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Baglan Dragons 1-1 Barry Town United
+DESCRIPTION:Taça de Wales\nBarry Town United won 3–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-barry-town-united-connah-s-quay-nomads-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BARRY TOWN | Taça de Wales | Quarta ronda | 🏟️ | Connah's Qua
+ y Nomads 🇬🇧
+DESCRIPTION:Hora por confirmar · Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-barry-town-united-connah-s-quay-nomads@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Barry Town United - Connah's Quay Nomads · TBD
+DESCRIPTION:A aguardar confirmação: a hora de início ainda não é ofici
+ al. · Taça de Wales
+END:VEVENT
+END:VCALENDAR

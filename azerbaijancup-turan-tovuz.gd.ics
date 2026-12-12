@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Turan Tovuz · Cupa Asarbaideàn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-turan-tovuz-kapaz-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:TURAN TOVUZ | Cupa Asarbaideàn | Last 16 | 🏟️ | Kapaz 🇦
+ 🇿
+DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Cupa Asarbaideàn\nStaid
+ iam: City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-turan-tovuz-kapaz@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261201T150000Z
+DTEND:20261201T164500Z
+SUMMARY:Turan Tovuz 2-0 Kapaz
+DESCRIPTION:Cupa Asarbaideàn
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-zira-turan-tovuz-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:TURAN TOVUZ | Cupa Asarbaideàn | Cairteal-chuairtean-deireannach |
+  ✈️ | Zira 🇦🇿
+DESCRIPTION:Uair ri dhearbhadh · Cupa Asarbaideàn
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-zira-turan-tovuz@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Zira - Turan Tovuz · TBD
+DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
+ geil fhathast. · Cupa Asarbaideàn
+END:VEVENT
+END:VCALENDAR

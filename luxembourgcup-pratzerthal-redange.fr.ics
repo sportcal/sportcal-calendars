@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pratzerthal-Redange · Coupe de Luxembourg
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260902-pratzerthal-redange-biekerech-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:PRATZERTHAL-REDANGE | Coupe de Luxembourg | Tour préliminaire | 
+ 🏟️ | Biekerech 🇱🇺
+DESCRIPTION:Coupe de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260902-pratzerthal-redange-biekerech@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:Pratzerthal-Redange 2-0 Biekerech
+DESCRIPTION:Coupe de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-pratzerthal-redange-olympia-christnach-waldbilli
+ g-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:PRATZERTHAL-REDANGE | Coupe de Luxembourg | Premier tour | 🏟️ 
+ | Olympia Christnach-Waldbillig 🇱🇺
+DESCRIPTION:Coupe de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-pratzerthal-redange-olympia-christnach-waldbilli
+ g@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Pratzerthal-Redange 2-1 Olympia Christnach-Waldbillig
+DESCRIPTION:Coupe de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-pratzerthal-redange-us-rumelange-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:PRATZERTHAL-REDANGE | Coupe de Luxembourg | Deuxième tour | 🏟
+ ️ | US Rumelange 🇱🇺
+DESCRIPTION:Coupe de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-pratzerthal-redange-us-rumelange@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Pratzerthal-Redange 1-9 US Rumelange
+DESCRIPTION:Coupe de Luxembourg
+END:VEVENT
+END:VCALENDAR

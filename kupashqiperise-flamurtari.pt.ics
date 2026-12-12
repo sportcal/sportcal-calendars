@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flamurtari · Taça de Albânia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-flamurtari-gramshi-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:FLAMURTARI | Taça de Albânia | 32 avos de final | 🏟️ | Grams
+ hi 🇦🇱
+DESCRIPTION:Início: 13:30 (Europe/Madrid) · Taça de Albânia\nEstádio: 
+ Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-flamurtari-gramshi@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261006T113000Z
+DTEND:20261006T131500Z
+SUMMARY:Flamurtari 4-1 Gramshi
+DESCRIPTION:Taça de Albânia
+LOCATION:Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-flamurtari-butrinti-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:FLAMURTARI | Taça de Albânia | Dezasseis avos de final | 🏟️ 
+ | Butrinti 🇦🇱
+DESCRIPTION:Início: 13:00 (Europe/Madrid) · Taça de Albânia\nEstádio: 
+ Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-flamurtari-butrinti@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Flamurtari 6-1 Butrinti
+DESCRIPTION:Taça de Albânia
+LOCATION:Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FLAMURTARI | Taça de Albânia | Oitavos de final | ✈️ | Vora 
+ 🇦🇱
+DESCRIPTION:Hora por confirmar · Taça de Albânia
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vora - Flamurtari · TBD
+DESCRIPTION:A aguardar confirmação: a hora de início ainda não é ofici
+ al. · Taça de Albânia
+LOCATION:Vora Stadium\, Vorë
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tywyn Bryncrug · Welsh Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260725-tywyn-bryncrug-greenfield-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:TYWYN BRYNCRUG | Welsh Cup | Primera ronda de classificació | 🏟
+ ️ | Greenfield 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-tywyn-bryncrug-greenfield@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Tywyn Bryncrug - Greenfield · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-tywyn-bryncrug-prestatyn-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TYWYN BRYNCRUG | Welsh Cup | Segona ronda de classificació | 🏟
+ ️ | Prestatyn Town 🇬🇧
+DESCRIPTION:Welsh Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-tywyn-bryncrug-prestatyn-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Tywyn Bryncrug 0-1 Prestatyn Town
+DESCRIPTION:Welsh Cup
+END:VEVENT
+END:VCALENDAR

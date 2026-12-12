@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minsk · Coupe de Biélorussie
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260718-smorgon-minsk-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:MINSK | Coupe de Biélorussie | Seizièmes de finale | ✈️ | Smo
+ rgon 🇧🇾
+DESCRIPTION:Coup d'envoi: 04:30 (Europe/Madrid) · Coupe de Biélorussie\nS
+ tade: Yunost Stadium\, Smarhon
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260718-smorgon-minsk@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260718T023000Z
+DTEND:20260718T041500Z
+SUMMARY:Smorgon 3-4 Minsk
+DESCRIPTION:Coupe de Biélorussie
+LOCATION:Yunost Stadium\, Smarhon
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260725-belshina-bobruisk-minsk-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:MINSK | Coupe de Biélorussie | Huitièmes de finale | ✈️ | Bel
+ shina Bobruisk 🇧🇾
+DESCRIPTION:Coup d'envoi: 01:00 (Europe/Madrid) · Coupe de Biélorussie\nS
+ tade: Spartak Stadium\, Babruysk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260725-belshina-bobruisk-minsk@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260724T230000Z
+DTEND:20260725T004500Z
+SUMMARY:Belshina Bobruisk 1-2 Minsk
+DESCRIPTION:Coupe de Biélorussie
+LOCATION:Spartak Stadium\, Babruysk
+END:VEVENT
+END:VCALENDAR

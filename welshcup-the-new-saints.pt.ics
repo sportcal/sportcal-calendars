@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The New Saints · Taça de Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261016-airbus-uk-broughton-the-new-saints-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:TNS | Taça de Wales | Segunda ronda | ✈️ | Airbus UK Broughton
+  🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261016-airbus-uk-broughton-the-new-saints@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Airbus UK Broughton 1-2 The New Saints
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:TNS | Taça de Wales | Terceira ronda | 🏟️ | Briton Ferry Llan
+ sawel 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:The New Saints 5-0 Briton Ferry Llansawel
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-haverfordwest-county-the-new-saints-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:TNS | Taça de Wales | Quarta ronda | ✈️ | Haverfordwest County
+  🇬🇧
+DESCRIPTION:Hora por confirmar · Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-haverfordwest-county-the-new-saints@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Haverfordwest County - The New Saints · TBD
+DESCRIPTION:A aguardar confirmação: a hora de início ainda não é ofici
+ al. · Taça de Wales
+END:VEVENT
+END:VCALENDAR

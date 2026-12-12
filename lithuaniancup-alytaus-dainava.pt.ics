@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alytaus Dainava · Taça de Lituânia
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260410-kedainiu-nevezis-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:ALYTAUS DAINAVA | Taça de Lituânia | Primeira ronda | ✈️ | K
+ ėdainių Nevėžis 🇱🇹
+DESCRIPTION:Início: 17:00 (Europe/Madrid) · Taça de Lituânia\nEstádio:
+  Kėdainių miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260410-kedainiu-nevezis-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260410T150000Z
+DTEND:20260410T164500Z
+SUMMARY:Kėdainių Nevėžis 0-0 Alytaus Dainava
+DESCRIPTION:Taça de Lituânia
+LOCATION:Kėdainių miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260428-vilniaus-viltis-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:ALYTAUS DAINAVA | Taça de Lituânia | Dezasseis avos de final | 
+ ✈️ | Vilniaus Viltis 🇱🇹
+DESCRIPTION:Início: 20:00 (Europe/Madrid) · Taça de Lituânia\nEstádio:
+  RATO futbolo arena\, Kalinas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260428-vilniaus-viltis-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260428T180000Z
+DTEND:20260428T194500Z
+SUMMARY:Vilniaus Viltis 1-7 Alytaus Dainava
+DESCRIPTION:Taça de Lituânia
+LOCATION:RATO futbolo arena\, Kalinas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-klaipedos-fm-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:ALYTAUS DAINAVA | Taça de Lituânia | Oitavos de final | ✈️ | 
+ Klaipėdos FM 🇱🇹
+DESCRIPTION:Início: 17:00 (Europe/Madrid) · Taça de Lituânia\nEstádio:
+  Klaipėdos FM stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-klaipedos-fm-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260519T150000Z
+DTEND:20260519T164500Z
+SUMMARY:Klaipėdos FM 0-2 Alytaus Dainava
+DESCRIPTION:Taça de Lituânia
+LOCATION:Klaipėdos FM stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260901-minija-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ALYTAUS DAINAVA | Taça de Lituânia | Meias-finais | ✈️ | Mini
+ ja 🇱🇹
+DESCRIPTION:Início: 17:00 (Europe/Madrid) · Taça de Lituânia\nEstádio:
+  Kretingos šaulių stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260901-minija-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Minija 3-2 Alytaus Dainava
+DESCRIPTION:Taça de Lituânia
+LOCATION:Kretingos šaulių stadionas
+END:VEVENT
+END:VCALENDAR

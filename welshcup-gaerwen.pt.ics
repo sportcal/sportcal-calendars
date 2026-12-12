@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gaerwen · Taça de Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260725-gaerwen-llanidloes-town-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:GAERWEN | Taça de Wales | Primeira ronda de qualificação | 🏟
+ ️ | Llanidloes Town 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-gaerwen-llanidloes-town@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Gaerwen 5-2 Llanidloes Town
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-llanfairpwll-gaerwen-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:GAERWEN | Taça de Wales | Segunda ronda de qualificação | ✈️
+  | Llanfairpwll 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-llanfairpwll-gaerwen@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Llanfairpwll 3-3 Gaerwen
+DESCRIPTION:Taça de Wales\nApós prolongamento.
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260919-gaerwen-dolgellau-athletic-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:GAERWEN | Taça de Wales | Primeira ronda | 🏟️ | Dolgellau Ath
+ letic 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260919-gaerwen-dolgellau-athletic@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Gaerwen 3-4 Dolgellau Athletic
+DESCRIPTION:Taça de Wales
+END:VEVENT
+END:VCALENDAR

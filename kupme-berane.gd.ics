@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Berane · Cupa Am Monadh Neagrach
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20261015-berane-jedinstvo-bijelo-polje-dia@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:BERANE | Cupa Am Monadh Neagrach | Cuairt nan 16 | 🏟️ | Jedins
+ tvo Bijelo Polje 🇲🇪
+DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Cupa Am Monadh Neagrach\
+ nStaidiam: Gradski stadion Berane
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20261015-berane-jedinstvo-bijelo-polje@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART:20261015T130000Z
+DTEND:20261015T144500Z
+SUMMARY:Berane 0-5 Jedinstvo Bijelo Polje
+DESCRIPTION:Cupa Am Monadh Neagrach
+LOCATION:Gradski stadion Berane
+END:VEVENT
+END:VCALENDAR

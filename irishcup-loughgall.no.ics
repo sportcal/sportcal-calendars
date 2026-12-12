@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Loughgall · Northern Irelands cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20270109-loughgall-strabane-athletic-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LOUGHGALL | Northern Irelands cup | Sjette runde | 🏟️ | Straba
+ ne Athletic 🇬🇧
+DESCRIPTION:Tidspunkt venter på bekreftelse · Northern Irelands cup
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20270109-loughgall-strabane-athletic@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Loughgall - Strabane Athletic · TBD
+DESCRIPTION:Venter på bekreftelse: starttidspunktet er ennå ikke offisiel
+ t. · Northern Irelands cup
+END:VEVENT
+END:VCALENDAR

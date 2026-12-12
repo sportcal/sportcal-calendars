@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kozhuf · Coppa di Macedonia del Nord
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20260909-kozhuf-skopje-dia@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:KOZHUF | Coppa di Macedonia del Nord | Primo turno | 🏟️ | Skop
+ je 🇲🇰
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Macedonia de
+ l Nord\nStadio: Gradski stadion\, Gevgelija
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20260909-kozhuf-skopje@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART:20260909T140000Z
+DTEND:20260909T154500Z
+SUMMARY:Kozhuf 0-1 Skopje
+DESCRIPTION:Coppa di Macedonia del Nord
+LOCATION:Gradski stadion\, Gevgelija
+END:VEVENT
+END:VCALENDAR

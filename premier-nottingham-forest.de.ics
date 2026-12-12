@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Nottingham Forest · Premier League
+X-WR-CALNAME:Nottingham Forest · Belarus Premier League
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
@@ -11,8 +11,9 @@ UID:premier-hist-20260822-nottingham-forest-leeds-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:FOREST | Premier League | S1 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:Ergebnis: 0 – 1 · Premier League
+SUMMARY:FOREST | Belarus Premier League | S1 | 🏟️ | Leeds United 🇬
+ 🇧
+DESCRIPTION:Ergebnis: 0 – 1 · Belarus Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united@sportcal
@@ -20,7 +21,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Nottingham Forest 0-1 Leeds United
-DESCRIPTION:Ergebnis: 0 – 1 · Premier League
+DESCRIPTION:Ergebnis: 0 – 1 · Belarus Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -28,8 +29,8 @@ UID:premier-hist-20260829-liverpool-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:FOREST | Premier League | S2 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:Ergebnis: 2 – 2 · Premier League
+SUMMARY:FOREST | Belarus Premier League | S2 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Ergebnis: 2 – 2 · Belarus Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest@sportcal
@@ -37,7 +38,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Liverpool 2-2 Nottingham Forest
-DESCRIPTION:Ergebnis: 2 – 2 · Premier League
+DESCRIPTION:Ergebnis: 2 – 2 · Belarus Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -45,8 +46,9 @@ UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:FOREST | Premier League | S3 | 🏟️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:Ergebnis: 0 – 0 · Premier League
+SUMMARY:FOREST | Belarus Premier League | S3 | 🏟️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Ergebnis: 0 – 0 · Belarus Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur@sportcal
@@ -54,7 +56,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Nottingham Forest 0-0 Tottenham Hotspur
-DESCRIPTION:Ergebnis: 0 – 0 · Premier League
+DESCRIPTION:Ergebnis: 0 – 0 · Belarus Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -62,8 +64,9 @@ UID:premier-hist-20260912-aston-villa-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:FOREST | Premier League | S4 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:Ergebnis: 1 – 2 · Premier League
+SUMMARY:FOREST | Belarus Premier League | S4 | ✈️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Ergebnis: 1 – 2 · Belarus Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-aston-villa-nottingham-forest@sportcal
@@ -71,7 +74,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Aston Villa 1-2 Nottingham Forest
-DESCRIPTION:Ergebnis: 1 – 2 · Premier League
+DESCRIPTION:Ergebnis: 1 – 2 · Belarus Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -79,8 +82,9 @@ UID:premier-hist-20260919-nottingham-forest-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:FOREST | Premier League | S5 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:Ergebnis: 0 – 1 · Premier League
+SUMMARY:FOREST | Belarus Premier League | S5 | 🏟️ | Coventry City 🇬
+ 🇧
+DESCRIPTION:Ergebnis: 0 – 1 · Belarus Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-nottingham-forest-coventry-city@sportcal
@@ -88,7 +92,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nottingham Forest 0-1 Coventry City
-DESCRIPTION:Ergebnis: 0 – 1 · Premier League
+DESCRIPTION:Ergebnis: 0 – 1 · Belarus Premier League
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -96,9 +100,10 @@ UID:premier-hist-20261011-crystal-palace-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:FOREST | Premier League | S6 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:Anstoß: 15:00 (Europe/Madrid) · Premier League\nStadion: Selh
- urst Park
+SUMMARY:FOREST | Belarus Premier League | S6 | ✈️ | Crystal Palace 🇬
+ 🇧
+DESCRIPTION:Anstoß: 15:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-crystal-palace-nottingham-forest@sportcal
@@ -106,7 +111,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Crystal Palace 3-1 Nottingham Forest
-DESCRIPTION:Ergebnis: 3 – 1 · Stadion: Selhurst Park · Premier League
+DESCRIPTION:Ergebnis: 3 – 1 · Stadion: Selhurst Park · Belarus Premier 
+ League
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -115,9 +121,9 @@ UID:premier-hist-20261018-nottingham-forest-arsenal-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:FOREST | Premier League | S7 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:Anstoß: 17:30 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S7 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Anstoß: 17:30 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-nottingham-forest-arsenal@sportcal
@@ -125,7 +131,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Nottingham Forest 0-1 Arsenal
-DESCRIPTION:Ergebnis: 0 – 1 · Stadion: City Ground · Premier League
+DESCRIPTION:Ergebnis: 0 – 1 · Stadion: City Ground · Belarus Premier Le
+ ague
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -134,9 +141,10 @@ UID:premier-hist-20261023-ipswich-town-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
-SUMMARY:FOREST | Premier League | S8 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Premier League\nStadion: Port
- man Road
+SUMMARY:FOREST | Belarus Premier League | S8 | ✈️ | Ipswich Town 🇬
+ 🇧
+DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest@sportcal
@@ -144,7 +152,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261023T190000Z
 DTEND:20261023T204500Z
 SUMMARY:Ipswich Town 1-1 Nottingham Forest
-DESCRIPTION:Ergebnis: 1 – 1 · Stadion: Portman Road · Premier League
+DESCRIPTION:Ergebnis: 1 – 1 · Stadion: Portman Road · Belarus Premier L
+ eague
 LOCATION:Portman Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -153,9 +162,10 @@ UID:premier-hist-20261031-brentford-fc-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:FOREST | Premier League | S9 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Bren
- tford Community Stadium
+SUMMARY:FOREST | Belarus Premier League | S9 | ✈️ | Brentford FC 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Brentford Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-brentford-fc-nottingham-forest@sportcal
@@ -163,8 +173,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Brentford FC 2-0 Nottingham Forest
-DESCRIPTION:Ergebnis: 2 – 0 · Stadion: Brentford Community Stadium · Pr
- emier League
+DESCRIPTION:Ergebnis: 2 – 0 · Stadion: Brentford Community Stadium · Be
+ larus Premier League
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -173,9 +183,10 @@ UID:premier-hist-20261107-nottingham-forest-manchester-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:FOREST | Premier League | S10 | 🏟️ | Manchester City 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S10 | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-nottingham-forest-manchester-city@sportcal
@@ -183,7 +194,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Nottingham Forest 3-1 Manchester City
-DESCRIPTION:Ergebnis: 3 – 1 · Stadion: City Ground · Premier League
+DESCRIPTION:Ergebnis: 3 – 1 · Stadion: City Ground · Belarus Premier Le
+ ague
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -192,9 +204,10 @@ UID:premier-hist-20261121-afc-bournemouth-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:FOREST | Premier League | S11 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Dean
-  Court
+SUMMARY:FOREST | Belarus Premier League | S11 | ✈️ | AFC Bournemouth 
+ 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Dean Court
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-afc-bournemouth-nottingham-forest@sportcal
@@ -202,7 +215,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:AFC Bournemouth 2-0 Nottingham Forest
-DESCRIPTION:Ergebnis: 2 – 0 · Stadion: Dean Court · Premier League
+DESCRIPTION:Ergebnis: 2 – 0 · Stadion: Dean Court · Belarus Premier Lea
+ gue
 LOCATION:Dean Court
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -211,9 +225,9 @@ UID:premier-hist-20261128-nottingham-forest-chelsea-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:FOREST | Premier League | S12 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S12 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-nottingham-forest-chelsea@sportcal
@@ -221,7 +235,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Nottingham Forest 3-2 Chelsea
-DESCRIPTION:Ergebnis: 3 – 2 · Stadion: City Ground · Premier League
+DESCRIPTION:Ergebnis: 3 – 2 · Stadion: City Ground · Belarus Premier Le
+ ague
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -230,9 +245,9 @@ UID:premier-hist-20261202-hull-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:FOREST | Premier League | S13 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Premier League\nStadion: MKM 
- Stadium
+SUMMARY:FOREST | Belarus Premier League | S13 | ✈️ | Hull City 🇬🇧
+DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest@sportcal
@@ -240,7 +255,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Hull City 1-1 Nottingham Forest
-DESCRIPTION:Ergebnis: 1 – 1 · Stadion: MKM Stadium · Premier League
+DESCRIPTION:Ergebnis: 1 – 1 · Stadion: MKM Stadium · Belarus Premier Le
+ ague
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -250,10 +266,10 @@ UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc-dia@spo
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:FOREST | Premier League | S14 | 🏟️ | Brighton & Hove Albion FC
-  🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S14 | 🏟️ | Brighton & Hove A
+ lbion FC 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc@sportca
@@ -262,7 +278,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Nottingham Forest 0-0 Brighton & Hove Albion FC
-DESCRIPTION:Ergebnis: 0 – 0 · Stadion: City Ground · Premier League
+DESCRIPTION:Ergebnis: 0 – 0 · Stadion: City Ground · Belarus Premier Le
+ ague
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -271,9 +288,10 @@ UID:premier-20261212-sunderland-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:FOREST | Premier League | S15 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Stad
- ium of Light
+SUMMARY:FOREST | Belarus Premier League | S15 | ✈️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-sunderland-nottingham-forest@sportcal
@@ -281,7 +299,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Sunderland - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
@@ -289,9 +307,9 @@ UID:premier-20261219-nottingham-forest-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:FOREST | Premier League | S16 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S16 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-nottingham-forest-everton@sportcal
@@ -299,7 +317,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Nottingham Forest - Everton
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -307,9 +325,10 @@ UID:premier-20261227-manchester-united-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:FOREST | Premier League | S17 | ✈️ | Manchester United 🇬🇧
-DESCRIPTION:Anstoß: 17:30 (Europe/Madrid) · Premier League\nStadion: Old 
- Trafford
+SUMMARY:FOREST | Belarus Premier League | S17 | ✈️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Anstoß: 17:30 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest@sportcal
@@ -317,7 +336,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261227T163000Z
 DTEND:20261227T181500Z
 SUMMARY:Manchester United - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
@@ -325,9 +344,10 @@ UID:premier-20261230-newcastle-united-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:FOREST | Premier League | S18 | ✈️ | Newcastle United 🇬🇧
-DESCRIPTION:Anstoß: 20:30 (Europe/Madrid) · Premier League\nStadion: St J
- ames' Park
+SUMMARY:FOREST | Belarus Premier League | S18 | ✈️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Anstoß: 20:30 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-newcastle-united-nottingham-forest@sportcal
@@ -335,7 +355,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Newcastle United - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -343,9 +363,9 @@ UID:premier-20270102-nottingham-forest-fulham-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:FOREST | Premier League | S19 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S19 | 🏟️ | Fulham 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-nottingham-forest-fulham@sportcal
@@ -353,7 +373,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Nottingham Forest - Fulham
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -361,9 +381,10 @@ UID:premier-20270105-nottingham-forest-hull-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:FOREST | Premier League | S20 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:Anstoß: 20:30 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S20 | 🏟️ | Hull City 🇬
+ 🇧
+DESCRIPTION:Anstoß: 20:30 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city@sportcal
@@ -371,7 +392,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Nottingham Forest - Hull City
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -379,9 +400,10 @@ UID:premier-20270116-manchester-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:FOREST | Premier League | S21 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Etih
- ad Stadium
+SUMMARY:FOREST | Belarus Premier League | S21 | ✈️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-manchester-city-nottingham-forest@sportcal
@@ -389,7 +411,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Manchester City - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -397,9 +419,10 @@ UID:premier-20270123-nottingham-forest-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:FOREST | Premier League | S22 | 🏟️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S22 | 🏟️ | AFC Bournemouth 
+ 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-nottingham-forest-afc-bournemouth@sportcal
@@ -407,7 +430,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Nottingham Forest - AFC Bournemouth
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -415,9 +438,9 @@ UID:premier-20270130-chelsea-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:FOREST | Premier League | S23 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Stam
- ford Bridge
+SUMMARY:FOREST | Belarus Premier League | S23 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-chelsea-nottingham-forest@sportcal
@@ -425,7 +448,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Chelsea - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
@@ -433,9 +456,10 @@ UID:premier-20270206-nottingham-forest-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:FOREST | Premier League | S24 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S24 | 🏟️ | Brentford FC 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-nottingham-forest-brentford-fc@sportcal
@@ -443,7 +467,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Nottingham Forest - Brentford FC
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -451,9 +475,9 @@ UID:premier-20270210-fulham-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:FOREST | Premier League | S25 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Premier League\nStadion: Crav
- en Cottage
+SUMMARY:FOREST | Belarus Premier League | S25 | ✈️ | Fulham 🇬🇧
+DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-fulham-nottingham-forest@sportcal
@@ -461,7 +485,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Fulham - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
@@ -469,10 +493,10 @@ UID:premier-20270220-nottingham-forest-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:FOREST | Premier League | S26 | 🏟️ | Manchester United 🇬
- 🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S26 | 🏟️ | Manchester United
+  🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united@sportcal
@@ -480,7 +504,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Nottingham Forest - Manchester United
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -488,9 +512,9 @@ UID:premier-20270227-everton-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:FOREST | Premier League | S27 | ✈️ | Everton 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Hill
-  Dickinson Stadium
+SUMMARY:FOREST | Belarus Premier League | S27 | ✈️ | Everton 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-everton-nottingham-forest@sportcal
@@ -498,7 +522,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Everton - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -506,9 +530,10 @@ UID:premier-20270303-nottingham-forest-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:FOREST | Premier League | S28 | 🏟️ | Newcastle United 🇬🇧
-DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S28 | 🏟️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Anstoß: 21:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-nottingham-forest-newcastle-united@sportcal
@@ -516,7 +541,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Nottingham Forest - Newcastle United
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -524,9 +549,10 @@ UID:premier-20270313-tottenham-hotspur-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:FOREST | Premier League | S29 | ✈️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Tott
- enham Hotspur Stadium
+SUMMARY:FOREST | Belarus Premier League | S29 | ✈️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest@sportcal
@@ -534,7 +560,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Tottenham Hotspur - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -542,9 +568,10 @@ UID:premier-20270320-nottingham-forest-aston-villa-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:FOREST | Premier League | S30 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S30 | 🏟️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-nottingham-forest-aston-villa@sportcal
@@ -552,7 +579,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Nottingham Forest - Aston Villa
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -560,9 +587,10 @@ UID:premier-20270410-leeds-united-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:FOREST | Premier League | S31 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Ella
- nd Road
+SUMMARY:FOREST | Belarus Premier League | S31 | ✈️ | Leeds United 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-leeds-united-nottingham-forest@sportcal
@@ -570,7 +598,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Leeds United - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
@@ -578,9 +606,10 @@ UID:premier-20270417-nottingham-forest-liverpool-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:FOREST | Premier League | S32 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S32 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool@sportcal
@@ -588,7 +617,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Nottingham Forest - Liverpool
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -596,9 +625,10 @@ UID:premier-20270424-nottingham-forest-sunderland-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:FOREST | Premier League | S33 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S33 | 🏟️ | Sunderland 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-nottingham-forest-sunderland@sportcal
@@ -606,7 +636,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Nottingham Forest - Sunderland
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -614,10 +644,10 @@ UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:FOREST | Premier League | S34 | ✈️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Amer
- ican Express Stadium
+SUMMARY:FOREST | Belarus Premier League | S34 | ✈️ | Brighton & Hove Al
+ bion FC 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest@sportcal
@@ -625,7 +655,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Brighton & Hove Albion FC - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -633,9 +663,10 @@ UID:premier-20270508-nottingham-forest-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:FOREST | Premier League | S35 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S35 | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-nottingham-forest-crystal-palace@sportcal
@@ -643,7 +674,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Nottingham Forest - Crystal Palace
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -651,9 +682,9 @@ UID:premier-20270515-arsenal-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:FOREST | Premier League | S36 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: Emir
- ates Stadium
+SUMMARY:FOREST | Belarus Premier League | S36 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-arsenal-nottingham-forest@sportcal
@@ -661,7 +692,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Arsenal - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -669,9 +700,10 @@ UID:premier-20270523-nottingham-forest-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:FOREST | Premier League | S37 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Premier League\nStadion: City
-  Ground
+SUMMARY:FOREST | Belarus Premier League | S37 | 🏟️ | Ipswich Town 🇬
+ 🇧
+DESCRIPTION:Anstoß: 16:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town@sportcal
@@ -679,7 +711,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Nottingham Forest - Ipswich Town
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -687,9 +719,10 @@ UID:premier-20270530-coventry-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:FOREST | Premier League | S38 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:Anstoß: 17:00 (Europe/Madrid) · Premier League\nStadion: Cove
- ntry Building Society Arena
+SUMMARY:FOREST | Belarus Premier League | S38 | ✈️ | Coventry City 🇬
+ 🇧
+DESCRIPTION:Anstoß: 17:00 (Europe/Madrid) · Belarus Premier League\nStadi
+ on: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-coventry-city-nottingham-forest@sportcal
@@ -697,7 +730,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Coventry City - Nottingham Forest
-DESCRIPTION:Premier League
+DESCRIPTION:Belarus Premier League
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 END:VCALENDAR

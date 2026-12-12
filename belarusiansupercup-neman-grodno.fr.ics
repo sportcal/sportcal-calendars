@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neman Grodno · Supercoupe de Biélorussie
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org and ru.wikipedia.org)\, 
+ licensed under CC BY-SA 4.0
+BEGIN:VEVENT
+UID:belarusiansupercup-20250222-neman-grodno-dinamo-minsk-dia@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:NEMAN | Supercoupe de Biélorussie | Finale | 🏟️ | Dinamo Mins
+ k 🇧🇾
+DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Supercoupe de Biéloruss
+ ie\nStade: Stadyen FK Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20250222-neman-grodno-dinamo-minsk@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART:20250222T140000Z
+DTEND:20250222T154500Z
+SUMMARY:Neman Grodno 0-2 Dinamo Minsk
+DESCRIPTION:Supercoupe de Biélorussie
+LOCATION:Stadyen FK Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20260228-maxline-vitebsk-neman-grodno-dia@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:NEMAN | Supercoupe de Biélorussie | Finale | ✈️ | Maxline Vite
+ bsk 🇧🇾
+DESCRIPTION:Supercoupe de Biélorussie\nStade: Dinamo-Yuni\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20260228-maxline-vitebsk-neman-grodno@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:Maxline Vitebsk 2-2 Neman Grodno
+DESCRIPTION:Supercoupe de Biélorussie\nNeman Grodno won 5–4 on penalties
+ .
+LOCATION:Dinamo-Yuni\, Minsk
+END:VEVENT
+END:VCALENDAR

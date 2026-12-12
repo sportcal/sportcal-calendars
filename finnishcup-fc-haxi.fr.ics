@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Haxi · Coupe de Finlande
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260313-fc-haxi-valtti-2-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:FC HAXI | Coupe de Finlande | Group 2 (Capital region) | 🏟️ | 
+ Valtti/2 🇫🇮
+DESCRIPTION:Coup d'envoi: 20:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Hartwall Sport Areena TN\, Puotila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260313-fc-haxi-valtti-2@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260313T190000Z
+DTEND:20260313T204500Z
+SUMMARY:FC Haxi 4-3 Valtti/2
+DESCRIPTION:Coupe de Finlande
+LOCATION:Hartwall Sport Areena TN\, Puotila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-fc-haxi-fc-futura-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:FC HAXI | Coupe de Finlande | Tour 2 - Grup 1 | 🏟️ | FC Futura
+  🇫🇮
+DESCRIPTION:Coup d'envoi: 16:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Tikkurila TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-fc-haxi-fc-futura@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T140000Z
+DTEND:20260329T154500Z
+SUMMARY:FC Haxi 0-2 FC Futura
+DESCRIPTION:Coupe de Finlande
+LOCATION:Tikkurila TN\, Vantaa
+END:VEVENT
+END:VCALENDAR

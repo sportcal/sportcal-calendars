@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kerry · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FAI Cup\, Welsh Cup.
+X-SPORTCAL-COMBINED:faicup,welshcup
+BEGIN:VEVENT
+UID:faicup-20260717-kerry-shelbourne-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:KERRY | Taça de Irlanda | Segunda ronda | 🏟️ | Shelbourne 
+ 🇮🇪
+DESCRIPTION:Início: 20:45 (Europe/Madrid) · Taça de Irlanda\nEstádio: M
+ ounthawk Park\, Tralee\, County Kerry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-kerry-shelbourne@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260717T184500Z
+DTEND:20260717T203000Z
+SUMMARY:Kerry 2-2 Shelbourne
+DESCRIPTION:Taça de Irlanda\nKerry won 6–5 on penalties.
+LOCATION:Mounthawk Park\, Tralee\, County Kerry
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-kerry-cerrigydrudion-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:KERRY | Taça de Wales | Primeira ronda de qualificação | 🏟️
+  | Cerrigydrudion 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-kerry-cerrigydrudion@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Kerry 2-2 Cerrigydrudion
+DESCRIPTION:Taça de Wales\nCerrigydrudion won 3–1 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260815-sligo-rovers-kerry-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:KERRY | Taça de Irlanda | Terceira ronda | ✈️ | Sligo Rovers 
+ 🇮🇪
+DESCRIPTION:Início: 20:45 (Europe/Madrid) · Taça de Irlanda\nEstádio: T
+ he Showgrounds\, Sligo\, County Sligo
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260815-sligo-rovers-kerry@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260815T184500Z
+DTEND:20260815T203000Z
+SUMMARY:Sligo Rovers 4-0 Kerry
+DESCRIPTION:Taça de Irlanda
+LOCATION:The Showgrounds\, Sligo\, County Sligo
+END:VEVENT
+END:VCALENDAR

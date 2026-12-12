@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stjarnan · Beker van IJsland
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260405-stjarnan-selfoss-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:STJARNAN | Beker van IJsland | Zestiende finales | 🏟️ | Selfos
+ s 🇮🇸
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van IJsland\nStadion: Mi
+ ðgarður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260405-stjarnan-selfoss@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260405T150000Z
+DTEND:20260405T164500Z
+SUMMARY:Stjarnan 2-1 Selfoss
+DESCRIPTION:Beker van IJsland
+LOCATION:Miðgarður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-stjarnan-kr-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:STJARNAN | Beker van IJsland | Achtste finales | 🏟️ | KR 🇮
+ 🇸
+DESCRIPTION:Aftrap: 22:00 (Europe/Madrid) · Beker van IJsland\nStadion: Sa
+ msungvöllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-stjarnan-kr@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260513T200000Z
+DTEND:20260513T214500Z
+SUMMARY:Stjarnan 2-1 KR
+DESCRIPTION:Beker van IJsland
+LOCATION:Samsungvöllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260610-afturelding-stjarnan-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:STJARNAN | Beker van IJsland | Kwartfinales | ✈️ | Afturelding 
+ 🇮🇸
+DESCRIPTION:Aftrap: 21:30 (Europe/Madrid) · Beker van IJsland\nStadion: Ma
+ lbikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260610-afturelding-stjarnan@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260610T193000Z
+DTEND:20260610T211500Z
+SUMMARY:Afturelding 3-1 Stjarnan
+DESCRIPTION:Beker van IJsland
+LOCATION:Malbikstöðin að Varmá
+END:VEVENT
+END:VCALENDAR

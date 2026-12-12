@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FCM Ungheni · Copa de Moldavia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20260902-fcm-ungheni-olimp-comrat-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:FCM UNGHENI | Copa de Moldavia | Tercera ronda previa | 🏟️ | O
+ limp Comrat 🇲🇩
+DESCRIPTION:Inicio: 15:30 (Europe/Madrid) · Copa de Moldavia\nEstadio: Ung
+ heni Stadium\, Ungheni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20260902-fcm-ungheni-olimp-comrat@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20260902T133000Z
+DTEND:20260902T151500Z
+SUMMARY:FCM Ungheni 9-0 Olimp Comrat
+DESCRIPTION:Copa de Moldavia
+LOCATION:Ungheni Stadium\, Ungheni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261027-milsami-orhei-fcm-ungheni-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:FCM UNGHENI | Copa de Moldavia | Octavos de final | ✈️ | Milsam
+ i Orhei 🇲🇩
+DESCRIPTION:Inicio: 15:00 (Europe/Madrid) · Copa de Moldavia\nEstadio: Orh
+ ei Stadium\, Orhei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261027-milsami-orhei-fcm-ungheni@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261027T140000Z
+DTEND:20261027T154500Z
+SUMMARY:Milsami Orhei 7-0 FCM Ungheni
+DESCRIPTION:Copa de Moldavia
+LOCATION:Orhei Stadium\, Orhei
+END:VEVENT
+END:VCALENDAR

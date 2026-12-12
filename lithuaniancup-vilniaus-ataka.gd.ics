@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vilniaus Ataka · Cupa An Liotuain
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260412-nemencines-inter-vilniaus-ataka-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:VILNIAUS ATAKA | Cupa An Liotuain | Ciad chuairt | ✈️ | Nemenč
+ inės Inter 🇱🇹
+DESCRIPTION:Tòiseachadh: 17:00 (Europe/Madrid) · Cupa An Liotuain\nStaidi
+ am: Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260412-nemencines-inter-vilniaus-ataka@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260412T150000Z
+DTEND:20260412T164500Z
+SUMMARY:Nemenčinės Inter 0-6 Vilniaus Ataka
+DESCRIPTION:Cupa An Liotuain
+LOCATION:Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260421-vilniaus-ataka-birzu-sirvena-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:VILNIAUS ATAKA | Cupa An Liotuain | Cuairt nan 32 | 🏟️ | Birž
+ ų Širvėna 🇱🇹
+DESCRIPTION:Tòiseachadh: 19:00 (Europe/Madrid) · Cupa An Liotuain\nStaidi
+ am: Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260421-vilniaus-ataka-birzu-sirvena@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260421T170000Z
+DTEND:20260421T184500Z
+SUMMARY:Vilniaus Ataka 4-0 Biržų Širvėna
+DESCRIPTION:Cupa An Liotuain
+LOCATION:Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-vilniaus-ataka-fa-siauliai-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:VILNIAUS ATAKA | Cupa An Liotuain | Cuairt nan 16 | 🏟️ | FA Š
+ iauliai 🇱🇹
+DESCRIPTION:Tòiseachadh: 19:00 (Europe/Madrid) · Cupa An Liotuain\nStaidi
+ am: Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-vilniaus-ataka-fa-siauliai@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260520T170000Z
+DTEND:20260520T184500Z
+SUMMARY:Vilniaus Ataka 1-2 FA Šiauliai
+DESCRIPTION:Cupa An Liotuain
+LOCATION:Vilniaus Mykolo Biržiškos stadionas
+END:VEVENT
+END:VCALENDAR

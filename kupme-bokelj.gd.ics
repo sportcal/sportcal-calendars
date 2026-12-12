@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bokelj · Cupa Am Monadh Neagrach
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20261014-bokelj-buducnost-podgorica-dia@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:BOKELJ | Cupa Am Monadh Neagrach | Cuairt nan 16 | 🏟️ | Buduć
+ nost Podgorica 🇲🇪
+DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Cupa Am Monadh Neagrach\
+ nStaidiam: Stadion pod Vrmcem
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20261014-bokelj-buducnost-podgorica@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART:20261014T130000Z
+DTEND:20261014T144500Z
+SUMMARY:Bokelj 1-1 Budućnost Podgorica
+DESCRIPTION:Cupa Am Monadh Neagrach\nBudućnost Podgorica won 4–2 on pena
+ lties.
+LOCATION:Stadion pod Vrmcem
+END:VEVENT
+END:VCALENDAR

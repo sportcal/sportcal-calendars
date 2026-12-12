@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EBK · Coppa di Finlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260411-mps-ebk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:EBK | Coppa di Finlandia | Turno 3 - Grup 1 | ✈️ | MPS 🇫🇮
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: Mosan Wembley TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260411-mps-ebk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260411T140000Z
+DTEND:20260411T154500Z
+SUMMARY:MPS 0-7 EBK
+DESCRIPTION:Coppa di Finlandia
+LOCATION:Mosan Wembley TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260505-fc-pohu-cj-united-ebk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:EBK | Coppa di Finlandia | Turno 4 - Grup 1 | ✈️ | FC POHU/CJ U
+ nited 🇫🇮
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: POHU Areena TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260505-fc-pohu-cj-united-ebk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260505T150000Z
+DTEND:20260505T164500Z
+SUMMARY:FC POHU/CJ United 4-4 EBK
+DESCRIPTION:Coppa di Finlandia\nEBK won 5–4 on penalties.
+LOCATION:POHU Areena TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-ebk-tampere-united-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:EBK | Coppa di Finlandia | Turno 5 | 🏟️ | Tampere United 🇫
+ 🇮
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: Keski-Espoo 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-ebk-tampere-united@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260513T160000Z
+DTEND:20260513T174500Z
+SUMMARY:EBK 2-2 Tampere United
+DESCRIPTION:Coppa di Finlandia\nEBK won 4–3 on penalties.
+LOCATION:Keski-Espoo 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260526-fc-inter-ebk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:EBK | Coppa di Finlandia | Turno 6 | ✈️ | FC Inter 🇫🇮
+DESCRIPTION:Calcio d'inizio: 17:30 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260526-fc-inter-ebk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260526T153000Z
+DTEND:20260526T171500Z
+SUMMARY:FC Inter 2-1 EBK
+DESCRIPTION:Coppa di Finlandia
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+END:VCALENDAR

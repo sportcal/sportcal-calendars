@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LauTP · Beker van Finland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260317-rps-lions-lautp-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:LAUTP | Beker van Finland | Group 6 (Lahti\, Kymenlaakso\, South Ka
+ relia) | ✈️ | RPS Lions 🇫🇮
+DESCRIPTION:Aftrap: 19:15 (Europe/Madrid) · Beker van Finland\nStadion: Uk
+ onniemi-areena TN\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260317-rps-lions-lautp@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260317T181500Z
+DTEND:20260317T200000Z
+SUMMARY:RPS Lions 1-4 LauTP
+DESCRIPTION:Beker van Finland
+LOCATION:Ukonniemi-areena TN\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260324-kypa-lautp-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:LAUTP | Beker van Finland | Ronde 2 - Grup 4 | ✈️ | KyPa 🇫
+ 🇮
+DESCRIPTION:Aftrap: 19:00 (Europe/Madrid) · Beker van Finland\nStadion: Ur
+ heiluhalli TN\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260324-kypa-lautp@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260324T180000Z
+DTEND:20260324T194500Z
+SUMMARY:KyPa 2-2 LauTP
+DESCRIPTION:Beker van Finland\nKyPa won 5–3 on penalties.
+LOCATION:Urheiluhalli TN\, Kotka
+END:VEVENT
+END:VCALENDAR

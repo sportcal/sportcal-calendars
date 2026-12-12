@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sloga Doboj · Coppa di Bosnia ed Erzegovina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-romanija-pale-sloga-doboj-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SLOGA DOBOJ | Coppa di Bosnia ed Erzegovina | Sedicesimi di finale 
+ | ✈️ | Romanija Pale 🇧🇦
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Bosnia ed Er
+ zegovina\nStadio: SRC Vlajko Petrović\, Pale
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-romanija-pale-sloga-doboj@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Romanija Pale 0-4 Sloga Doboj
+DESCRIPTION:Coppa di Bosnia ed Erzegovina
+LOCATION:SRC Vlajko Petrović\, Pale
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:SLOGA DOBOJ | Coppa di Bosnia ed Erzegovina | Ottavi di finale | 
+ 🏟️ | BSK Banja Luka 🇧🇦
+DESCRIPTION:Orario da confermare · Coppa di Bosnia ed Erzegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sloga Doboj - BSK Banja Luka · TBD
+DESCRIPTION:In attesa di conferma: l'orario di inizio non è ancora ufficia
+ le. · Coppa di Bosnia ed Erzegovina
+END:VEVENT
+END:VCALENDAR

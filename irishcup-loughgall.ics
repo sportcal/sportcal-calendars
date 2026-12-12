@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Loughgall · Irish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20270109-loughgall-strabane-athletic-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LOUGHGALL | Irish Cup | Sisena ronda | 🏟️ | Strabane Athletic 
+ 🇬🇧
+DESCRIPTION:Hora pendent de confirmació · Irish Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20270109-loughgall-strabane-athletic@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Loughgall - Strabane Athletic · TBD
+DESCRIPTION:Pendent de confirmació: l’hora d’inici encara no és ofici
+ al. · Irish Cup
+END:VEVENT
+END:VCALENDAR
