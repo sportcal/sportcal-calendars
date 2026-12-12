@@ -3,41 +3,43 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Loughgall · Coupe de Royaume-Uni
+X-WR-CALNAME:Loughgall · Coupe de Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:LOUGHGALL | Coupe de Royaume-Uni | Premier tour | ✈️ | Institut
- e 🇬🇧
-DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Coupe de Royaume-Uni
+SUMMARY:LOUGHGALL | Coupe de Northern Ireland | Premier tour | ✈️ | Ins
+ titute 🇬🇧
+DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Coupe de Northern Irelan
+ d
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Institute 0-3 Loughgall
-DESCRIPTION:Coupe de Royaume-Uni
+DESCRIPTION:Coupe de Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:LOUGHGALL | Coupe de Royaume-Uni | Huitièmes de finale | 🏟️ |
-  Queen's University 🇬🇧
-DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Coupe de Royaume-Uni
+SUMMARY:LOUGHGALL | Coupe de Northern Ireland | Huitièmes de finale | 🏟
+ ️ | Queen's University 🇬🇧
+DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Coupe de Northern Irelan
+ d
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Loughgall 0-2 Queen's University
-DESCRIPTION:Coupe de Royaume-Uni
+DESCRIPTION:Coupe de Northern Ireland
 END:VEVENT
 END:VCALENDAR

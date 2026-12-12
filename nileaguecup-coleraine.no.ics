@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Coleraine · Storbritannias cup
+X-WR-CALNAME:Coleraine · Northern Irelands cup
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-dungannon-swifts-coleraine-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:COLERAINE | Storbritannias cup | Åttendedelsfinale | ✈️ | Dung
- annon Swifts 🇬🇧
-DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Storbritannias cup
+SUMMARY:COLERAINE | Northern Irelands cup | Åttendedelsfinale | ✈️ | D
+ ungannon Swifts 🇬🇧
+DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Northern Irelands cup
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-dungannon-swifts-coleraine@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Dungannon Swifts 1-5 Coleraine
-DESCRIPTION:Storbritannias cup
+DESCRIPTION:Northern Irelands cup
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-coleraine-carrick-rangers-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:COLERAINE | Storbritannias cup | Kvartfinaler | 🏟️ | Carrick R
- angers 🇬🇧
-DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Storbritannias cup
+SUMMARY:COLERAINE | Northern Irelands cup | Kvartfinaler | 🏟️ | Carric
+ k Rangers 🇬🇧
+DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Northern Irelands cup
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-coleraine-carrick-rangers@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Coleraine - Carrick Rangers
-DESCRIPTION:Storbritannias cup
+DESCRIPTION:Northern Irelands cup
 END:VEVENT
 END:VCALENDAR

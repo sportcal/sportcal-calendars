@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Larne · Vereinigtes Königreich-Pokal
+X-WR-CALNAME:Larne · Northern Ireland-Pokal
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:LARNE | Vereinigtes Königreich-Pokal | Achtelfinale | ✈️ | Gle
- ntoran 🇬🇧
-DESCRIPTION:Anstoß: 20:45 (Europe/Madrid) · Vereinigtes Königreich-Pokal
+SUMMARY:LARNE | Northern Ireland-Pokal | Achtelfinale | ✈️ | Glentoran 
+ 🇬🇧
+DESCRIPTION:Anstoß: 20:45 (Europe/Madrid) · Northern Ireland-Pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
-DESCRIPTION:Vereinigtes Königreich-Pokal
+DESCRIPTION:Northern Ireland-Pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:LARNE | Vereinigtes Königreich-Pokal | Viertelfinale | 🏟️ | L
- imavady United 🇬🇧
-DESCRIPTION:Anstoß: 20:45 (Europe/Madrid) · Vereinigtes Königreich-Pokal
+SUMMARY:LARNE | Northern Ireland-Pokal | Viertelfinale | 🏟️ | Limavady
+  United 🇬🇧
+DESCRIPTION:Anstoß: 20:45 (Europe/Madrid) · Northern Ireland-Pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United
-DESCRIPTION:Vereinigtes Königreich-Pokal
+DESCRIPTION:Northern Ireland-Pokal
 END:VEVENT
 END:VCALENDAR

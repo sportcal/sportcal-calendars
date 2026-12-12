@@ -3,42 +3,42 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Rathfriland Rangers · Storbritanniens cup
+X-WR-CALNAME:Rathfriland Rangers · Northern Irelands cup
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-rathfriland-rangers-ards-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:RATHFRILAND RANGERS | Storbritanniens cup | Första omgången | 
+SUMMARY:RATHFRILAND RANGERS | Northern Irelands cup | Första omgången | 
  🏟️ | Ards 🇬🇧
-DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Storbritanniens cup
+DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Northern Irelands cup
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-rathfriland-rangers-ards@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Rathfriland Rangers 0-0 Ards
-DESCRIPTION:Storbritanniens cup\nRathfriland Rangers won 6–5 on penalties
- .
+DESCRIPTION:Northern Irelands cup\nRathfriland Rangers won 6–5 on penalti
+ es.
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-limavady-united-rathfriland-rangers-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:RATHFRILAND RANGERS | Storbritanniens cup | Åttondelsfinal | ✈
+SUMMARY:RATHFRILAND RANGERS | Northern Irelands cup | Åttondelsfinal | ✈
  ️ | Limavady United 🇬🇧
-DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Storbritanniens cup
+DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Northern Irelands cup
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-limavady-united-rathfriland-rangers@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Limavady United 4-0 Rathfriland Rangers
-DESCRIPTION:Storbritanniens cup
+DESCRIPTION:Northern Irelands cup
 END:VEVENT
 END:VCALENDAR

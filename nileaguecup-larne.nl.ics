@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Larne · Beker van Verenigd Koninkrijk
+X-WR-CALNAME:Larne · Beker van Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:LARNE | Beker van Verenigd Koninkrijk | Achtste finales | ✈️ | 
- Glentoran 🇬🇧
-DESCRIPTION:Aftrap: 20:45 (Europe/Madrid) · Beker van Verenigd Koninkrijk
+SUMMARY:LARNE | Beker van Northern Ireland | Achtste finales | ✈️ | Gle
+ ntoran 🇬🇧
+DESCRIPTION:Aftrap: 20:45 (Europe/Madrid) · Beker van Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
-DESCRIPTION:Beker van Verenigd Koninkrijk
+DESCRIPTION:Beker van Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:LARNE | Beker van Verenigd Koninkrijk | Kwartfinales | 🏟️ | Li
- mavady United 🇬🇧
-DESCRIPTION:Aftrap: 20:45 (Europe/Madrid) · Beker van Verenigd Koninkrijk
+SUMMARY:LARNE | Beker van Northern Ireland | Kwartfinales | 🏟️ | Limav
+ ady United 🇬🇧
+DESCRIPTION:Aftrap: 20:45 (Europe/Madrid) · Beker van Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United
-DESCRIPTION:Beker van Verenigd Koninkrijk
+DESCRIPTION:Beker van Northern Ireland
 END:VEVENT
 END:VCALENDAR

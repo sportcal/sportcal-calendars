@@ -3,24 +3,24 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Newington · Storbritannias cup
+X-WR-CALNAME:Newington · Northern Irelands cup
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-newington-ballymena-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:NEWINGTON | Storbritannias cup | Første runde | 🏟️ | Ballymen
- a United 🇬🇧
-DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Storbritannias cup
+SUMMARY:NEWINGTON | Northern Irelands cup | Første runde | 🏟️ | Bally
+ mena United 🇬🇧
+DESCRIPTION:Avspark: 20:45 (Europe/Madrid) · Northern Irelands cup
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-newington-ballymena-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Newington 1-3 Ballymena United
-DESCRIPTION:Storbritannias cup
+DESCRIPTION:Northern Irelands cup
 END:VEVENT
 END:VCALENDAR

@@ -3,25 +3,24 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Portadown · Cupa An Rìoghachd Aonaichte
+X-WR-CALNAME:Portadown · Cupa Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-portadown-cliftonville-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:PORTADOWN | Cupa An Rìoghachd Aonaichte | Ciad chuairt | 🏟️ |
-  Cliftonville 🇬🇧
-DESCRIPTION:Tòiseachadh: 20:45 (Europe/Madrid) · Cupa An Rìoghachd Aonai
- chte
+SUMMARY:PORTADOWN | Cupa Northern Ireland | Ciad chuairt | 🏟️ | Clifto
+ nville 🇬🇧
+DESCRIPTION:Tòiseachadh: 20:45 (Europe/Madrid) · Cupa Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-portadown-cliftonville@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Portadown 0-2 Cliftonville
-DESCRIPTION:Cupa An Rìoghachd Aonaichte
+DESCRIPTION:Cupa Northern Ireland
 END:VEVENT
 END:VCALENDAR
