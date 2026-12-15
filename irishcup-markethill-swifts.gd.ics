@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-mossley-markethill-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:MARKETHILL SWIFTS | Cupa Northern Ireland | Ciad chuairt | ✈️ |
   Mossley 🇬🇧
-DESCRIPTION:Cupa Northern Ireland
+DESCRIPTION:Cupa Northern Ireland\nStaidiam: Seel Park\, Mossley
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-mossley-markethill-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Mossley 3-0 Markethill Swifts
 DESCRIPTION:Cupa Northern Ireland
+LOCATION:Seel Park\, Mossley
 END:VEVENT
 END:VCALENDAR

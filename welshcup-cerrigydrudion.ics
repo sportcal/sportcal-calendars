@@ -8,36 +8,38 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-kerry-cerrigydrudion-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:CERRIGYDRUDION | Welsh Cup | Primera ronda de classificació | ✈
  ️ | Kerry 🇬🇧
-DESCRIPTION:Welsh Cup
+DESCRIPTION:Welsh Cup\nEstadi: Mounthawk Park\, Tralee
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-kerry-cerrigydrudion@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Kerry 2-2 Cerrigydrudion
 DESCRIPTION:Welsh Cup\nCerrigydrudion won 3–1 on penalties.
+LOCATION:Mounthawk Park\, Tralee
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-meliden-cerrigydrudion-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CERRIGYDRUDION | Welsh Cup | Segona ronda de classificació | ✈
  ️ | Meliden 🇬🇧
-DESCRIPTION:Welsh Cup
+DESCRIPTION:Welsh Cup\nEstadi: The Mine
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-meliden-cerrigydrudion@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Meliden 2-2 Cerrigydrudion
 DESCRIPTION:Welsh Cup\nAfter extra time.
+LOCATION:The Mine
 END:VEVENT
 END:VCALENDAR

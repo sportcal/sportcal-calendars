@@ -8,38 +8,40 @@ X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LARNE | Copa de la Liga de Irlanda del Norte | Octavos de final | 
  ✈️ | Glentoran 🇬🇧
 DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de la Liga de Irlanda del
-  Norte
+  Norte\nEstadio: The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
 DESCRIPTION:Copa de la Liga de Irlanda del Norte
+LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:LARNE | Copa de la Liga de Irlanda del Norte | Cuartos de final | 
  🏟️ | Limavady United 🇬🇧
 DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de la Liga de Irlanda del
-  Norte
+  Norte\nEstadio: Inver Park\, Larne
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United
 DESCRIPTION:Copa de la Liga de Irlanda del Norte
+LOCATION:Inver Park\, Larne
 END:VEVENT
 END:VCALENDAR

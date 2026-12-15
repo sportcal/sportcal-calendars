@@ -3,63 +3,63 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Brentford · Coupe de la Ligue
+X-WR-CALNAME:Brentford FC · Coupe de la Ligue
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:leaguecup-20260825-birmingham-city-brentford-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
-SUMMARY:BRENTFORD | Coupe de la Ligue | Deuxième tour - Section sud | ✈
- ️ | Birmingham City 🇬🇧
+SUMMARY:BRENTFORD FC | Coupe de la Ligue | Deuxième tour - Section sud | 
+ ✈️ | Birmingham City 🇬🇧
 DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Coupe de la Ligue\nStade
  : St Andrew's\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-birmingham-city-brentford@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260825T190000Z
 DTEND:20260825T204500Z
-SUMMARY:Birmingham City 1-6 Brentford
+SUMMARY:Birmingham City 1-6 Brentford FC
 DESCRIPTION:Coupe de la Ligue
 LOCATION:St Andrew's\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-reading-brentford-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
-SUMMARY:BRENTFORD | Coupe de la Ligue | Troisième tour | ✈️ | Reading 
- 🇬🇧
+SUMMARY:BRENTFORD FC | Coupe de la Ligue | Troisième tour | ✈️ | Readi
+ ng 🇬🇧
 DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Coupe de la Ligue\nStade
  : Madejski Stadium\, Reading
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-reading-brentford@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260915T190000Z
 DTEND:20260915T204500Z
-SUMMARY:Reading 1-2 Brentford
+SUMMARY:Reading 1-2 Brentford FC
 DESCRIPTION:Coupe de la Ligue
 LOCATION:Madejski Stadium\, Reading
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-sunderland-brentford-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:BRENTFORD | Coupe de la Ligue | Quatrième tour | ✈️ | Sunderla
- nd 🇬🇧
+SUMMARY:BRENTFORD FC | Coupe de la Ligue | Quatrième tour | ✈️ | Sunde
+ rland 🇬🇧
 DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Coupe de la Ligue\nStade
  : Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-sunderland-brentford@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
-SUMMARY:Sunderland 3-2 Brentford
+SUMMARY:Sunderland 3-2 Brentford FC
 DESCRIPTION:Coupe de la Ligue
 LOCATION:Stadium of Light\, Sunderland
 END:VEVENT

@@ -8,41 +8,43 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20261017-flint-town-united-caernarfon-town-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CAERNARFON | Copa de Gales | Segunda ronda | ✈️ | Flint Town Un
  ited 🇬🇧
-DESCRIPTION:Copa de Gales
+DESCRIPTION:Copa de Gales\nEstadio: Essity Stadium\, [[Flint
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261017-flint-town-united-caernarfon-town@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Flint Town United 1-3 Caernarfon Town
 DESCRIPTION:Copa de Gales
+LOCATION:Essity Stadium\, [[Flint
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-caernarfon-town-holywell-town-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:CAERNARFON | Copa de Gales | Tercera ronda | 🏟️ | Holywell Tow
  n 🇬🇧
-DESCRIPTION:Copa de Gales
+DESCRIPTION:Copa de Gales\nEstadio: The Oval\, Caernarfon
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-caernarfon-town-holywell-town@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Caernarfon Town 4-0 Holywell Town
 DESCRIPTION:Copa de Gales
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CAERNARFON | Copa de Gales | Cuarta ronda | 🏟️ | Cambrian Unit
@@ -51,11 +53,12 @@ DESCRIPTION:Hora pendiente de confirmación · Copa de Gales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Caernarfon Town - Cambrian United · TBD
 DESCRIPTION:Pendiente de confirmación: la hora de inicio aún no es oficia
  l. · Copa de Gales
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 END:VCALENDAR

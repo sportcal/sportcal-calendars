@@ -9,24 +9,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou-dia@sportc
  al
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:OMONIA ARADIPPOU | Coupe de Chypre | Premier tour | 🏟️ | Digen
  is Akritas Morphou 🇨🇾
-DESCRIPTION:Coupe de Chypre
+DESCRIPTION:Coupe de Chypre\nStade: Aradippou Municipal Stadium\, Aradhippo
+ u
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Omonia Aradippou 6-3 Digenis Akritas Morphou
 DESCRIPTION:Coupe de Chypre
+LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:OMONIA ARADIPPOU | Coupe de Chypre | Deuxième tour | 🏟️ | Omo
@@ -35,11 +37,12 @@ DESCRIPTION:Heure à confirmer · Coupe de Chypre
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Omonia Aradippou - Omonia 29M · TBD
 DESCRIPTION:En attente de confirmation : l'heure de début n'est pas encore
   officielle. · Coupe de Chypre
+LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 END:VCALENDAR

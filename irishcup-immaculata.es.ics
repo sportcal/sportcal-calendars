@@ -8,36 +8,39 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-dromore-amateurs-immaculata-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:IMMACULATA | Copa de Irlanda (Irlanda del Norte) | Primera ronda | 
  ✈️ | Dromore Amateurs 🇬🇧
-DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nEstadio: Nelson Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-dromore-amateurs-immaculata@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Dromore Amateurs 1-4 Immaculata
 DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+LOCATION:Nelson Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-drumaness-mills-immaculata-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:IMMACULATA | Copa de Irlanda (Irlanda del Norte) | Segunda ronda | 
  ✈️ | Drumaness Mills 🇬🇧
-DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nEstadio: Meadowvale\, Drum
+ aness
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-drumaness-mills-immaculata@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Drumaness Mills 2-0 Immaculata
 DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+LOCATION:Meadowvale\, Drumaness
 END:VEVENT
 END:VCALENDAR

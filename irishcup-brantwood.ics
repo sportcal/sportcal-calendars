@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-shankill-united-brantwood-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:BRANTWOOD | Irish Cup | Primera ronda | ✈️ | Shankill United 
  🇬🇧
-DESCRIPTION:Irish Cup
+DESCRIPTION:Irish Cup\nEstadi: Hammer Playing Fields\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-shankill-united-brantwood@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Shankill United 3-1 Brantwood
 DESCRIPTION:Irish Cup
+LOCATION:Hammer Playing Fields\, Belfast
 END:VEVENT
 END:VCALENDAR
