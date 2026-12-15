@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vardar · Lìog na h-Eòrpa
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20170914-vardar-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:VARDAR | Lìog na h-Eòrpa | L1 | 🏟️ | Zenit Saint Petersburg
+DESCRIPTION:Tòiseachadh: 21:05 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-vardar-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170914T190500Z
+DTEND:20170914T205000Z
+SUMMARY:Vardar 0-5 Zenit Saint Petersburg
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-rosenborg-vardar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:VARDAR | Lìog na h-Eòrpa | L2 | ✈️ | Rosenborg
+DESCRIPTION:Tòiseachadh: 19:00 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-rosenborg-vardar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170928T170000Z
+DTEND:20170928T184500Z
+SUMMARY:Rosenborg 3-1 Vardar
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-vardar-real-sociedad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:VARDAR | Lìog na h-Eòrpa | L3 | 🏟️ | Real Sociedad 🇪🇸
+DESCRIPTION:Tòiseachadh: 19:00 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-vardar-real-sociedad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171019T170000Z
+DTEND:20171019T184500Z
+SUMMARY:Vardar 0-6 Real Sociedad
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-real-sociedad-vardar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:VARDAR | Lìog na h-Eòrpa | L4 | ✈️ | Real Sociedad 🇪🇸
+DESCRIPTION:Tòiseachadh: 21:05 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-real-sociedad-vardar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171102T200500Z
+DTEND:20171102T215000Z
+SUMMARY:Real Sociedad 3-0 Vardar
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-zenit-saint-petersburg-vardar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:VARDAR | Lìog na h-Eòrpa | L5 | ✈️ | Zenit Saint Petersburg
+DESCRIPTION:Tòiseachadh: 19:00 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Krestovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-zenit-saint-petersburg-vardar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171123T180000Z
+DTEND:20171123T194500Z
+SUMMARY:Zenit Saint Petersburg 2-1 Vardar
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Krestovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-vardar-rosenborg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:VARDAR | Lìog na h-Eòrpa | L6 | 🏟️ | Rosenborg
+DESCRIPTION:Tòiseachadh: 21:05 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-vardar-rosenborg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171207T200500Z
+DTEND:20171207T215000Z
+SUMMARY:Vardar 1-1 Rosenborg
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+END:VCALENDAR

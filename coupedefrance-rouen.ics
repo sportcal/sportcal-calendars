@@ -7,19 +7,22 @@ X-WR-CALNAME:Rouen · Coupe de France
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:coupedefrance-20261219-reims-rouen-dia@sportcal
-DTSTAMP:20261210T074716Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:ROUEN | Coupe de France | Group C | ✈️ | Reims 🇫🇷
-DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Coupe de France
+UID:coupedefrance-20241220-rouen-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:ROUEN | Coupe de France | Trenta-dosens de final - Grup B | 🏟️
+  | Lille 🇫🇷
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Coupe de France\nEstadi: Stade 
+ Robert Diochon\, Le Petit-Quevilly
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-20261219-reims-rouen@sportcal
-DTSTAMP:20261210T074716Z
-DTSTART:20261219T143000Z
-DTEND:20261219T161500Z
-SUMMARY:Reims - Rouen
+UID:coupedefrance-20241220-rouen-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241220T200000Z
+DTEND:20241220T214500Z
+SUMMARY:Rouen 0-1 Lille
 DESCRIPTION:Coupe de France
+LOCATION:Stade Robert Diochon\, Le Petit-Quevilly
 END:VEVENT
 END:VCALENDAR

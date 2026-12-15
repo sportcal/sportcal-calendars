@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Montpellier · Ligue de la jeunesse
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20190220-montpellier-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190220
+DTEND;VALUE=DATE:20190221
+SUMMARY:MONTPELLIER | Ligue de la jeunesse | Barrages | 🏟️ | Benfica 
+ 🇵🇹
+DESCRIPTION:Coup d'envoi: 16:00 (Europe/Madrid) · Ligue de la jeunesse de 
+ l'UEFA\nStade: Complexe Bernard-Gasset\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190220-montpellier-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190220T150000Z
+DTEND:20190220T164500Z
+SUMMARY:Montpellier 2-1 Benfica
+DESCRIPTION:Ligue de la jeunesse de l'UEFA
+LOCATION:Complexe Bernard-Gasset\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190313-chelsea-montpellier-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:MONTPELLIER | Ligue de la jeunesse | Huitièmes de finale | ✈️ 
+ | Chelsea
+DESCRIPTION:Coup d'envoi: 19:00 (Europe/Madrid) · Ligue de la jeunesse de 
+ l'UEFA\nStade: Cobham Training Centre\, Stoke d'Abernon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190313-chelsea-montpellier@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190313T180000Z
+DTEND:20190313T194500Z
+SUMMARY:Chelsea 2-1 Montpellier
+DESCRIPTION:Ligue de la jeunesse de l'UEFA
+LOCATION:Cobham Training Centre\, Stoke d'Abernon
+END:VEVENT
+END:VCALENDAR

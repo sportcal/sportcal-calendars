@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Derby County · Ligue de la jeunesse
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200211
+DTEND;VALUE=DATE:20200212
+SUMMARY:DERBY | Ligue de la jeunesse | Barrages | 🏟️ | Borussia Dortmu
+ nd 🇩🇪
+DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Ligue de la jeunesse de 
+ l'UEFA\nStade: Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200211T140000Z
+DTEND:20200211T154500Z
+SUMMARY:Derby County 3-1 Borussia Dortmund
+DESCRIPTION:Ligue de la jeunesse de l'UEFA
+LOCATION:Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:DERBY | Ligue de la jeunesse | Huitièmes de finale | ✈️ | Red 
+ Bull Salzburg
+DESCRIPTION:Coup d'envoi: 16:00 (Europe/Madrid) · Ligue de la jeunesse de 
+ l'UEFA\nStade: Untersberg-Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200304T150000Z
+DTEND:20200304T164500Z
+SUMMARY:Red Bull Salzburg 4-1 Derby County
+DESCRIPTION:Ligue de la jeunesse de l'UEFA
+LOCATION:Untersberg-Arena\, Grödig
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hereford United · Taça da Liga
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20110809-hereford-united-brentford-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110809
+DTEND;VALUE=DATE:20110810
+SUMMARY:HEREFORD UNITED | Taça da Liga | Primeira ronda - Zona sul | 🏟
+ ️ | Brentford FC 🇬🇧
+DESCRIPTION:Início: 20:45 (Europe/Madrid) · Taça da Liga\nEstádio: Edga
+ r Street\, Hereford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110809-hereford-united-brentford@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110809T184500Z
+DTEND:20110809T203000Z
+SUMMARY:Hereford United 1-0 Brentford FC
+DESCRIPTION:Taça da Liga
+LOCATION:Edgar Street\, Hereford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110823-aston-villa-hereford-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110823
+DTEND;VALUE=DATE:20110824
+SUMMARY:HEREFORD UNITED | Taça da Liga | Segunda ronda | ✈️ | Aston Vi
+ lla 🇬🇧
+DESCRIPTION:Início: 20:45 (Europe/Madrid) · Taça da Liga\nEstádio: Vill
+ a Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110823-aston-villa-hereford-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110823T184500Z
+DTEND:20110823T203000Z
+SUMMARY:Aston Villa 2-0 Hereford United
+DESCRIPTION:Taça da Liga
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+END:VCALENDAR
