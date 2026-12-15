@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Champions\, FA Cup\, League Cup\, Prem
 X-SPORTCAL-COMBINED:champions,facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260823-newcastle-united-liverpool-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L1 | ✈️ | Newcastle
@@ -18,7 +18,7 @@ DESCRIPTION:Toradh: 2 – 2 · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260823-newcastle-united-liverpool@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Newcastle United 2-2 Liverpool
@@ -27,7 +27,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L2 | 🏟️ | Nottingh
@@ -36,7 +36,7 @@ DESCRIPTION:Toradh: 2 – 2 · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Liverpool 2-2 Nottingham Forest
@@ -45,7 +45,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L3 | ✈️ | Ipswich T
@@ -54,7 +54,7 @@ DESCRIPTION:Toradh: 0 – 2 · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Ipswich Town 0-2 Liverpool
@@ -63,26 +63,26 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-liverpool-atletico-madrid-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L1 | 🏟️ | Atlético de Madr
  id 🇪🇸
 DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Anfield
+ Staidiam: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-liverpool-atletico-madrid@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260909T190000Z
 DTEND:20260909T204500Z
 SUMMARY:Liverpool 2-1 Atlético de Madrid
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-liverpool-fulham-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L4 | 🏟️ | Fulham 
@@ -91,7 +91,7 @@ DESCRIPTION:Toradh: 0 – 0 · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-liverpool-fulham@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Liverpool 0-0 Fulham
@@ -100,7 +100,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:LIVERPOOL | Cupa na Lìog | Treas chuairt | 🏟️ | Tottenham Hot
@@ -110,7 +110,7 @@ DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Cupa na Lìog\nStaidiam:
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260915T190000Z
 DTEND:20260915T204500Z
 SUMMARY:Liverpool 3-1 Tottenham Hotspur
@@ -119,7 +119,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-afc-bournemouth-liverpool-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L5 | ✈️ | AFC Bourn
@@ -128,7 +128,7 @@ DESCRIPTION:Toradh: 0 – 1 · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-afc-bournemouth-liverpool@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:AFC Bournemouth 0-1 Liverpool
@@ -137,7 +137,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-liverpool-manchester-city-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L6 | 🏟️ | Manchest
@@ -147,7 +147,7 @@ DESCRIPTION:Tòiseachadh: 17:30 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-liverpool-manchester-city@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261011T153000Z
 DTEND:20261011T171500Z
 SUMMARY:Liverpool 0-3 Manchester City
@@ -158,25 +158,25 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-lask-linz-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L2 | ✈️ | LASK Linz 🇦🇹
 DESCRIPTION:Tòiseachadh: 18:45 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Linzer Stadion
+ Staidiam: Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-lask-linz-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261014T164500Z
 DTEND:20261014T183000Z
 SUMMARY:LASK Linz 3-6 Liverpool
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Linzer Stadion
+LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-brentford-fc-liverpool-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L7 | ✈️ | Brentford
@@ -186,7 +186,7 @@ DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-brentford-fc-liverpool@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Brentford FC 1-2 Liverpool
@@ -197,26 +197,26 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-liverpool-villarreal-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L3 | 🏟️ | Villarreal 🇪
  🇸
 DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Anfield
+ Staidiam: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-liverpool-villarreal@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261020T190000Z
 DTEND:20261020T204500Z
 SUMMARY:Liverpool 4-3 Villarreal
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L8 | 🏟️ | Brighton
@@ -226,7 +226,7 @@ DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Liverpool 2-0 Brighton & Hove Albion FC
@@ -237,7 +237,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-liverpool-chelsea-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:LIVERPOOL | Cupa na Lìog | Ceathramh chuairt | 🏟️ | Chelsea 
@@ -247,7 +247,7 @@ DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Cupa na Lìog\nStaidiam:
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-liverpool-chelsea@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T200000Z
 DTEND:20261028T214500Z
 SUMMARY:Liverpool 1-1 Chelsea
@@ -256,7 +256,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261101-liverpool-arsenal-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L9 | 🏟️ | Arsenal 
@@ -266,7 +266,7 @@ DESCRIPTION:Tòiseachadh: 17:30 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261101-liverpool-arsenal@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261101T163000Z
 DTEND:20261101T181500Z
 SUMMARY:Liverpool 0-1 Arsenal
@@ -277,26 +277,26 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-fenerbahce-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L4 | ✈️ | Fenerbahçe 🇹
  🇷
 DESCRIPTION:Tòiseachadh: 18:45 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Chobani Stadyumu
+ Staidiam: Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-fenerbahce-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261104T174500Z
 DTEND:20261104T193000Z
 SUMMARY:Fenerbahçe 3-2 Liverpool
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Chobani Stadyumu
+LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-crystal-palace-liverpool-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L10 | ✈️ | Crystal 
@@ -306,7 +306,7 @@ DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-crystal-palace-liverpool@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Crystal Palace 1-3 Liverpool
@@ -317,7 +317,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L11 | 🏟️ | Manches
@@ -327,7 +327,7 @@ DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Liverpool 4-0 Manchester United
@@ -338,26 +338,26 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-club-brugge-kv-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L5 | ✈️ | Club Brugge KV 
  🇧🇪
 DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Jan Breydel Stadium
+ Staidiam: Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-club-brugge-kv-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261125T200000Z
 DTEND:20261125T214500Z
 SUMMARY:Club Brugge KV 0-3 Liverpool
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Jan Breydel Stadium
+LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-everton-liverpool-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L12 | ✈️ | Everton 
@@ -367,7 +367,7 @@ DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-everton-liverpool@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Everton 1-1 Liverpool
@@ -378,7 +378,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-liverpool-sunderland-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L13 | 🏟️ | Sunderl
@@ -388,7 +388,7 @@ DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-liverpool-sunderland@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Liverpool 2-1 Sunderland
@@ -399,7 +399,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-chelsea-liverpool-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L14 | ✈️ | Chelsea 
@@ -409,7 +409,7 @@ DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-chelsea-liverpool@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Chelsea 3-0 Liverpool
@@ -420,25 +420,25 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-liverpool-fc-porto-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L6 | 🏟️ | FC Porto 🇵🇹
 DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Anfield
+ Staidiam: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-liverpool-fc-porto@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261209T200000Z
 DTEND:20261209T214500Z
 SUMMARY:Liverpool 1-2 FC Porto
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-liverpool-leeds-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L15 | 🏟️ | Leeds U
@@ -448,7 +448,7 @@ DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-liverpool-leeds-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Liverpool 0-0 Leeds United
@@ -459,7 +459,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-liverpool-bournemouth-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:LIVERPOOL | Cupa na Lìog | Cairteal-chuairtean-deireannach | 🏟
@@ -469,7 +469,7 @@ DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Cupa na Lìog\nStaidiam:
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-liverpool-bournemouth@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261216T200000Z
 DTEND:20261216T214500Z
 SUMMARY:Liverpool - AFC Bournemouth
@@ -478,26 +478,26 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L16 | 🏟️ | Tottenh
  am Hotspur 🇬🇧
 DESCRIPTION:Tòiseachadh: 18:30 (Europe/Madrid) · Prìomh Lìog A’ Bheal
- aruis\nStaidiam: Anfield
+ aruis\nStaidiam: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261219T173000Z
 DTEND:20261219T191500Z
 SUMMARY:Liverpool - Tottenham Hotspur
 DESCRIPTION:Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L17 | ✈️ | Hull Cit
@@ -507,7 +507,7 @@ DESCRIPTION:Tòiseachadh: 18:30 (Europe/Madrid) · Prìomh Lìog A’ Bheal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261226T173000Z
 DTEND:20261226T191500Z
 SUMMARY:Hull City - Liverpool
@@ -516,64 +516,64 @@ LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-aston-villa-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L18 | ✈️ | Aston Vi
  lla 🇬🇧
 DESCRIPTION:Tòiseachadh: 21:15 (Europe/Madrid) · Prìomh Lìog A’ Bheal
- aruis\nStaidiam: Villa Park
+ aruis\nStaidiam: Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-aston-villa-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261230T201500Z
 DTEND:20261230T220000Z
 SUMMARY:Aston Villa - Liverpool
 DESCRIPTION:Prìomh Lìog A’ Bhealaruis
-LOCATION:Villa Park
+LOCATION:Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-liverpool-coventry-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L19 | 🏟️ | Coventr
  y City 🇬🇧
 DESCRIPTION:Tòiseachadh: 16:00 (Europe/Madrid) · Prìomh Lìog A’ Bheal
- aruis\nStaidiam: Anfield
+ aruis\nStaidiam: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-liverpool-coventry-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Liverpool - Coventry City
 DESCRIPTION:Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-sunderland-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L20 | ✈️ | Sunderla
  nd 🇬🇧
 DESCRIPTION:Tòiseachadh: 21:15 (Europe/Madrid) · Prìomh Lìog A’ Bheal
- aruis\nStaidiam: Stadium of Light
+ aruis\nStaidiam: Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-sunderland-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270105T201500Z
 DTEND:20270105T220000Z
 SUMMARY:Sunderland - Liverpool
 DESCRIPTION:Prìomh Lìog A’ Bhealaruis
-LOCATION:Stadium of Light
+LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LIVERPOOL | FA Cup | Treas chuairt | ✈️ | Nottingham Forest 
@@ -583,7 +583,7 @@ DESCRIPTION:Tòiseachadh: 18:15 (Europe/Madrid) · FA Cup\nStaidiam: City G
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270109T171500Z
 DTEND:20270109T190000Z
 SUMMARY:Nottingham Forest - Liverpool
@@ -592,7 +592,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-liverpool-crystal-palace-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L21 | 🏟️ | Crystal
@@ -601,35 +601,35 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-liverpool-crystal-palace@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Liverpool - Crystal Palace · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-inter-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L7 | ✈️ | Inter 🇮🇹
 DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Stadio Giuseppe Meazza
+ Staidiam: Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-inter-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:Inter - Liverpool
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Stadio Giuseppe Meazza
+LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L22 | ✈️ | Manchest
@@ -638,35 +638,35 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Manchester United - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-liverpool-lens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:LIVERPOOL | Lìog nan Curaidhean | L8 | 🏟️ | Lens 🇫🇷
 DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Lìog Churaidhean UEFA\n
- Staidiam: Anfield
+ Staidiam: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-liverpool-lens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Liverpool - Lens
 DESCRIPTION:Lìog Churaidhean UEFA
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-liverpool-everton-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L23 | 🏟️ | Everton
@@ -675,17 +675,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-liverpool-everton@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Liverpool - Everton · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-arsenal-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L24 | ✈️ | Arsenal 
@@ -694,17 +694,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-arsenal-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Arsenal - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Emirates Stadium
+LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-coventry-city-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L25 | ✈️ | Coventry
@@ -713,17 +713,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-coventry-city-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Coventry City - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Coventry Building Society Arena
+LOCATION:Coventry Building Society Arena\, Coventry
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L26 | 🏟️ | Hull Ci
@@ -732,17 +732,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Liverpool - Hull City · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L27 | ✈️ | Tottenha
@@ -751,17 +751,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Tottenham Hotspur - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Tottenham Hotspur Stadium
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-liverpool-aston-villa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L28 | 🏟️ | Aston V
@@ -770,17 +770,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-liverpool-aston-villa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Liverpool - Aston Villa · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L29 | 🏟️ | Ipswich
@@ -789,17 +789,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Liverpool - Ipswich Town · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-fulham-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L30 | ✈️ | Fulham 
@@ -808,17 +808,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-fulham-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Fulham - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Craven Cottage
+LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-liverpool-newcastle-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L31 | 🏟️ | Newcast
@@ -827,17 +827,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-liverpool-newcastle-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Liverpool - Newcastle United · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-leeds-united-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L33 | ✈️ | Leeds Un
@@ -846,17 +846,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-leeds-united-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Leeds United - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Elland Road
+LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L32 | ✈️ | Nottingh
@@ -865,17 +865,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Nottingham Forest - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:City Ground
+LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-liverpool-chelsea-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L34 | 🏟️ | Chelsea
@@ -884,17 +884,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-liverpool-chelsea@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Liverpool - Chelsea · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-manchester-city-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L35 | ✈️ | Manchest
@@ -903,17 +903,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-manchester-city-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Manchester City - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Etihad Stadium
+LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-liverpool-brentford-fc-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L36 | 🏟️ | Brentfo
@@ -922,17 +922,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-liverpool-brentford-fc@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Liverpool - Brentford FC · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L37 | ✈️ | Brighton
@@ -941,17 +941,17 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Brighton & Hove Albion FC - Liverpool · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-liverpool-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:LIVERPOOL | Prìomh Lìog A’ Bhealaruis | L38 | 🏟️ | AFC Bou
@@ -960,12 +960,12 @@ DESCRIPTION:Uair ri dhearbhadh · Prìomh Lìog A’ Bhealaruis
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-liverpool-afc-bournemouth@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Liverpool - AFC Bournemouth · TBD
 DESCRIPTION:A' feitheamh ri dearbhadh: chan eil an uair thòiseachaidh oifi
  geil fhathast. · Prìomh Lìog A’ Bhealaruis
-LOCATION:Anfield
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 END:VCALENDAR
