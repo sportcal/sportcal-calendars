@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nicos & Socratis Erimis · Cypriot Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20151028-nicos-socratis-erimis-othellos-athienou-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:NICOS & SOCRATIS ERIMIS | Cypriot Cup | Primera ronda | 🏟️ | O
+ thellos Athienou 🇨🇾
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Cypriot Cup\nEstadi: Erimi Comm
+ unity Stadium\, Erimi
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-nicos-socratis-erimis-othellos-athienou@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20151028T120000Z
+DTEND:20151028T134500Z
+SUMMARY:Nicos & Socratis Erimis 2-1 Othellos Athienou
+DESCRIPTION:Cypriot Cup\nMatch abandoned at 68' on 28 October 2015 due to b
+ ad weather\; resumed and completed on 4 November 2015.
+LOCATION:Erimi Community Stadium\, Erimi
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160106-aek-larnaca-nicos-socratis-erimis-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160106
+DTEND;VALUE=DATE:20160107
+SUMMARY:NICOS & SOCRATIS ERIMIS | Cypriot Cup | Segona ronda - Anada | ✈
+ ️ | AEK Larnaca 🇨🇾
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Cypriot Cup\nEstadi: GSZ Stadiu
+ m\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160106-aek-larnaca-nicos-socratis-erimis@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160106T130000Z
+DTEND:20160106T144500Z
+SUMMARY:AEK Larnaca 5-0 Nicos & Socratis Erimis
+DESCRIPTION:Cypriot Cup
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160113-nicos-socratis-erimis-aek-larnaca-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160113
+DTEND;VALUE=DATE:20160114
+SUMMARY:NICOS & SOCRATIS ERIMIS | Cypriot Cup | Segona ronda - Tornada | 
+ 🏟️ | AEK Larnaca 🇨🇾
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Cypriot Cup\nEstadi: Pafiako St
+ adium\, Pafos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160113-nicos-socratis-erimis-aek-larnaca@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160113T130000Z
+DTEND:20160113T144500Z
+SUMMARY:Nicos & Socratis Erimis 1-8 AEK Larnaca
+DESCRIPTION:Cypriot Cup
+LOCATION:Pafiako Stadium\, Pafos
+END:VEVENT
+END:VCALENDAR

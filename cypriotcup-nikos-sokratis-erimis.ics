@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nikos & Sokratis Erimis · Cypriot Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20131023-nikos-sokratis-erimis-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:NIKOS & SOKRATIS ERIMIS | Cypriot Cup | Primera ronda | 🏟️ | O
+ monia Nicosia 🇨🇾
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Cypriot Cup\nEstadi: Erimi Muni
+ cipal Stadium\, Erimi
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20131023-nikos-sokratis-erimis-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:Nikos & Sokratis Erimis 0-4 Omonia Nicosia
+DESCRIPTION:Cypriot Cup
+LOCATION:Erimi Municipal Stadium\, Erimi
+END:VEVENT
+END:VCALENDAR

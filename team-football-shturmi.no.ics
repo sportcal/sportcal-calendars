@@ -8,40 +8,42 @@ X-WR-CALDESC:Totes les competicions: Erovnuli Liga\, Georgian Cup.
 X-SPORTCAL-COMBINED:erovnulilige,georgiancup
 BEGIN:VEVENT
 UID:georgiancup-20260626-west-georgia-shturmi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:SHTURMI | Georgias cup | Andre runde | ✈️ | West Georgia 🇬
  🇪
-DESCRIPTION:Georgias cup
+DESCRIPTION:Georgias cup\nStadion: Leonidze football ground\, Batumi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260626-west-georgia-shturmi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:West Georgia 0-2 Shturmi
 DESCRIPTION:Georgias cup
+LOCATION:Leonidze football ground\, Batumi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-samtredia-shturmi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SHTURMI | Georgias cup | Tredje runde | ✈️ | Samtredia 🇬🇪
-DESCRIPTION:Georgias cup
+DESCRIPTION:Georgias cup\nStadion: Erosi Manjgaladze Stadium\, Samtredia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-samtredia-shturmi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Samtredia 2-1 Shturmi
 DESCRIPTION:Georgias cup
+LOCATION:Erosi Manjgaladze Stadium\, Samtredia
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261208-gagra-shturmi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:SHTURMI | Erovnuli Liga | R37 | ✈️ | Gagra 🇬🇪
@@ -49,7 +51,7 @@ DESCRIPTION:Erovnuli Liga\nStadion: Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261208-gagra-shturmi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Gagra 3-0 Shturmi
@@ -58,7 +60,7 @@ LOCATION:Mikheil Meskhi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261216-shturmi-gagra-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:SHTURMI | Erovnuli Liga | R37 | 🏟️ | Gagra 🇬🇪
@@ -66,11 +68,12 @@ DESCRIPTION:Tidspunkt venter på bekreftelse · Erovnuli Liga
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261216-shturmi-gagra@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Shturmi - Gagra · TBD
 DESCRIPTION:Venter på bekreftelse: starttidspunktet er ennå ikke offisiel
  t. · Erovnuli Liga
+LOCATION:Sartichala Central Stadium
 END:VEVENT
 END:VCALENDAR
