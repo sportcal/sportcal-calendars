@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gnúpverjar · Coppa di Islanda
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20120506-gnupverjar-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:GNÚPVERJAR | Coppa di Islanda | Primo turno | 🏟️ | Þróttur 
+ V. 🇮🇸
+DESCRIPTION:Coppa di Islanda
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120506-gnupverjar-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:Gnúpverjar 0-2 Þróttur V.
+DESCRIPTION:Coppa di Islanda
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130430-gnupverjar-elli-i-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130430
+DTEND;VALUE=DATE:20130501
+SUMMARY:GNÚPVERJAR | Coppa di Islanda | Primo turno | 🏟️ | Elliði 
+ 🇮🇸
+DESCRIPTION:Calcio d'inizio: 23:00 (Europe/Madrid) · Coppa di Islanda\nSta
+ dio: Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130430-gnupverjar-elli-i@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130430T210000Z
+DTEND:20130430T224500Z
+SUMMARY:Gnúpverjar 1-9 Elliði
+DESCRIPTION:Coppa di Islanda
+LOCATION:Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kfg-gnupverjar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:GNÚPVERJAR | Coppa di Islanda | Primo turno | ✈️ | KFG 🇮
+ 🇸
+DESCRIPTION:Calcio d'inizio: 22:00 (Europe/Madrid) · Coppa di Islanda\nSta
+ dio: Samsung völlurinn\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kfg-gnupverjar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T200000Z
+DTEND:20140503T214500Z
+SUMMARY:KFG 4-0 Gnúpverjar
+DESCRIPTION:Coppa di Islanda
+LOCATION:Samsung völlurinn\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-v-ngir-jupiters-gnupverjar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150501
+DTEND;VALUE=DATE:20150502
+SUMMARY:GNÚPVERJAR | Coppa di Islanda | Primo turno | ✈️ | Vængir Jú
+ piters 🇮🇸
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Islanda\nSta
+ dio: Fjölnisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-v-ngir-jupiters-gnupverjar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150501T150000Z
+DTEND:20150501T164500Z
+SUMMARY:Vængir Júpiters 3-1 Gnúpverjar
+DESCRIPTION:Coppa di Islanda
+LOCATION:Fjölnisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-hviti-riddarinn-gnupverjar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:GNÚPVERJAR | Coppa di Islanda | Primo turno | ✈️ | Hvíti ridd
+ arinn 🇮🇸
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Islanda\nSta
+ dio: Tungubakkavöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-hviti-riddarinn-gnupverjar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T150000Z
+DTEND:20160430T164500Z
+SUMMARY:Hvíti riddarinn 6-2 Gnúpverjar
+DESCRIPTION:Coppa di Islanda
+LOCATION:Tungubakkavöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-gnupverjar-kfr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170423
+DTEND;VALUE=DATE:20170424
+SUMMARY:GNÚPVERJAR | Coppa di Islanda | Primo turno | 🏟️ | KFR 🇮
+ 🇸
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Islanda\nSta
+ dio: Fagrilundur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-gnupverjar-kfr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170423T140000Z
+DTEND:20170423T154500Z
+SUMMARY:Gnúpverjar 1-2 KFR
+DESCRIPTION:Coppa di Islanda
+LOCATION:Fagrilundur\, Kópavogur
+END:VEVENT
+END:VCALENDAR

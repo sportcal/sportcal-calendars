@@ -7,8 +7,45 @@ X-WR-CALNAME:Delvina · Albanias cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:kupashqiperise-20230927-delvina-maliqi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:DELVINA | Albanias cup | Forrunde | 🏟️ | Maliqi 🇦🇱
+DESCRIPTION:Avspark: 15:00 (Europe/Madrid) · Albanias cup\nStadion: Panajo
+ t Pano Stadium\, Delvinë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20230927-delvina-maliqi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T130000Z
+DTEND:20230927T144500Z
+SUMMARY:Delvina 3-0 Maliqi
+DESCRIPTION:Albanias cup
+LOCATION:Panajot Pano Stadium\, Delvinë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-skenderbeu-delvina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:DELVINA | Albanias cup | 32-delsfinale | ✈️ | Skënderbeu 🇦
+ 🇱
+DESCRIPTION:Avspark: 13:30 (Europe/Madrid) · Albanias cup\nStadion: Skënd
+ erbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-skenderbeu-delvina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231018T113000Z
+DTEND:20231018T131500Z
+SUMMARY:Skënderbeu 3-0 Delvina
+DESCRIPTION:Albanias cup
+LOCATION:Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
 UID:kupashqiperise-20261007-pogradeci-delvina-dia@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:DELVINA | Albanias cup | 32-delsfinale | ✈️ | Pogradeci 🇦
@@ -18,7 +55,7 @@ DESCRIPTION:Avspark: 13:30 (Europe/Madrid) · Albanias cup\nStadion: Gjorgj
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20261007-pogradeci-delvina@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T113000Z
 DTEND:20261007T131500Z
 SUMMARY:Pogradeci 7-0 Delvina

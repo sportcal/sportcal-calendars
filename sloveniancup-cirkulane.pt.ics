@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cirkulane · Taça da Eslovénia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220914-hajdina-cirkulane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:CIRKULANE | Taça da Eslovénia | MNZ Ptuj | ✈️ | Hajdina 🇸
+ 🇮
+DESCRIPTION:Início: 16:45 (Europe/Madrid) · Taça da Eslovénia\nEstádio
+ : Spodnja Hajdina Sports Park\, Spodnja Hajdina
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-hajdina-cirkulane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T144500Z
+DTEND:20220914T163000Z
+SUMMARY:Hajdina 1-4 Cirkulane
+DESCRIPTION:Taça da Eslovénia
+LOCATION:Spodnja Hajdina Sports Park\, Spodnja Hajdina
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221019-cirkulane-polskava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:CIRKULANE | Taça da Eslovénia | MNZ Ptuj | 🏟️ | Polskava 
+ 🇸🇮
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Eslovénia\nEstádio
+ : Cirkulane Field\, Cirkulane
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221019-cirkulane-polskava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T140000Z
+DTEND:20221019T154500Z
+SUMMARY:Cirkulane 2-0 Polskava
+DESCRIPTION:Taça da Eslovénia
+LOCATION:Cirkulane Field\, Cirkulane
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221110-koper-cirkulane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:CIRKULANE | Taça da Eslovénia | Dezasseis avos de final | ✈️ 
+ | Koper 🇸🇮
+DESCRIPTION:Início: 20:00 (Europe/Madrid) · Taça da Eslovénia\nEstádio
+ : Bonifika Stadium\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221110-koper-cirkulane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221110T190000Z
+DTEND:20221110T204500Z
+SUMMARY:Koper 6-0 Cirkulane
+DESCRIPTION:Taça da Eslovénia
+LOCATION:Bonifika Stadium\, Koper
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-cirkulane-hajdose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:CIRKULANE | Taça da Eslovénia | Ronda preliminar | 🏟️ | Hajd
+ oše 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-cirkulane-hajdose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Cirkulane 3-1 Hajdoše
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-cirkulane-apace-ptuj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:CIRKULANE | Taça da Eslovénia | Primeira ronda | 🏟️ | Apače
+  (Ptuj) 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-cirkulane-apace-ptuj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:Cirkulane 0-5 Apače (Ptuj)
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240820-cirkulane-sredisce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240820
+DTEND;VALUE=DATE:20240821
+SUMMARY:CIRKULANE | Taça da Eslovénia | Ronda preliminar | 🏟️ | Sred
+ išče 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240820-cirkulane-sredisce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240820
+DTEND;VALUE=DATE:20240821
+SUMMARY:Cirkulane 0-5 Središče
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-cirkulane-gorisnica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:CIRKULANE | Taça da Eslovénia | MNZ Ptuj | 🏟️ | Gorišnica 
+ 🇸🇮
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-cirkulane-gorisnica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:Cirkulane 0-6 Gorišnica
+DESCRIPTION:Taça da Eslovénia
+END:VEVENT
+END:VCALENDAR

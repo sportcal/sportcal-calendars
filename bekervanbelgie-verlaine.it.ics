@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Verlaine · Coppa del Belgio
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:VERLAINE | Coppa del Belgio | Quinto turno | 🏟️ | Bambrugge 
+ 🇧🇪
+DESCRIPTION:Calcio d'inizio: 20:00 (Europe/Madrid) · Coppa del Belgio\nSta
+ dio: Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T180000Z
+DTEND:20190823T194500Z
+SUMMARY:Verlaine 1-1 Bambrugge
+DESCRIPTION:Coppa del Belgio\nVerlaine won 4–2 on penalties.
+LOCATION:Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:VERLAINE | Coppa del Belgio | Sesto turno | ✈️ | Union SG 🇧
+ 🇪
+DESCRIPTION:Calcio d'inizio: 20:00 (Europe/Madrid) · Coppa del Belgio\nSta
+ dio: Stade Joseph Marien\, Forest\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Union SG 3-0 Verlaine
+DESCRIPTION:Coppa del Belgio
+LOCATION:Stade Joseph Marien\, Forest\, Brussels
+END:VEVENT
+END:VCALENDAR

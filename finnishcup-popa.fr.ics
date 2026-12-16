@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PoPa · Coupe de Finlande
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240227-tyrwaan-palloseura-popa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:POPA | Coupe de Finlande | Ronda 0 - Grup 4 | ✈️ | Tyrwään Pa
+ lloseura 🇫🇮
+DESCRIPTION:Coup d'envoi: 17:30 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Kauppi 2\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240227-tyrwaan-palloseura-popa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240227T163000Z
+DTEND:20240227T181500Z
+SUMMARY:Tyrwään Palloseura 4-1 PoPa
+DESCRIPTION:Coupe de Finlande
+LOCATION:Kauppi 2\, Tampere
+END:VEVENT
+END:VCALENDAR

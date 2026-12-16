@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FK Liepājas Metalurgs · Coppa di Lettonia
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20130714-preilu-bjss-fk-liepajas-metalurgs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130714
+DTEND;VALUE=DATE:20130715
+SUMMARY:FK LIEPĀJAS METALURGS | Coppa di Lettonia | Secondo turno | ✈️
+  | Preiļu BJSS 🇱🇻
+DESCRIPTION:Coppa di Lettonia
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20130714-preilu-bjss-fk-liepajas-metalurgs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130714
+DTEND;VALUE=DATE:20130715
+SUMMARY:Preiļu BJSS 2-11 FK Liepājas Metalurgs
+DESCRIPTION:Coppa di Lettonia
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20130719-fk-spartaks-fk-liepajas-metalurgs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130719
+DTEND;VALUE=DATE:20130720
+SUMMARY:FK LIEPĀJAS METALURGS | Coppa di Lettonia | Terzo turno | ✈️ |
+  FK Spartaks 🇱🇻
+DESCRIPTION:Coppa di Lettonia
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20130719-fk-spartaks-fk-liepajas-metalurgs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130719
+DTEND;VALUE=DATE:20130720
+SUMMARY:FK Spartaks 2-4 FK Liepājas Metalurgs
+DESCRIPTION:Coppa di Lettonia
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20140404-fk-liepajas-metalurgs-fc-jurmala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140404
+DTEND;VALUE=DATE:20140405
+SUMMARY:FK LIEPĀJAS METALURGS | Coppa di Lettonia | Quarti di finale | 
+ 🏟️ | FC Jūrmala 🇱🇻
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Lettonia\nSt
+ adio: Daugava Stadium\, Liepāja
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20140404-fk-liepajas-metalurgs-fc-jurmala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140404T160000Z
+DTEND:20140404T174500Z
+SUMMARY:FK Liepājas Metalurgs 2-1 FC Jūrmala
+DESCRIPTION:Coppa di Lettonia
+LOCATION:Daugava Stadium\, Liepāja
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20140423-jelgava-fk-liepajas-metalurgs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140423
+DTEND;VALUE=DATE:20140424
+SUMMARY:FK LIEPĀJAS METALURGS | Coppa di Lettonia | Semifinali | ✈️ | 
+ Jelgava 🇱🇻
+DESCRIPTION:Calcio d'inizio: 16:30 (Europe/Madrid) · Coppa di Lettonia\nSt
+ adio: Zemgales Olimpiskais Sporta Centrs\, Jelgava
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20140423-jelgava-fk-liepajas-metalurgs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140423T143000Z
+DTEND:20140423T161500Z
+SUMMARY:Jelgava 1-0 FK Liepājas Metalurgs
+DESCRIPTION:Coppa di Lettonia
+LOCATION:Zemgales Olimpiskais Sporta Centrs\, Jelgava
+END:VEVENT
+END:VCALENDAR

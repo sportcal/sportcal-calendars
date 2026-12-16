@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cobh Wanderers · Beker van Ierland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20170430-edenderry-town-cobh-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:COBH WANDERERS | Beker van Ierland | Voorronde | ✈️ | Edenderry
+  Town 🇮🇪
+DESCRIPTION:Beker van Ierland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-edenderry-town-cobh-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:Edenderry Town 0-1 Cobh Wanderers
+DESCRIPTION:Beker van Ierland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170812-cobh-wanderers-killarney-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:COBH WANDERERS | Beker van Ierland | Eerste ronde | 🏟️ | Killa
+ rney Celtic 🇮🇪
+DESCRIPTION:Beker van Ierland\nStadion: Old Church Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170812-cobh-wanderers-killarney-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:Cobh Wanderers 3-0 Killarney Celtic
+DESCRIPTION:Beker van Ierland
+LOCATION:Old Church Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170825-drogheda-united-cobh-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170825
+DTEND;VALUE=DATE:20170826
+SUMMARY:COBH WANDERERS | Beker van Ierland | Tweede ronde | ✈️ | Droghe
+ da United 🇮🇪
+DESCRIPTION:Beker van Ierland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170825-drogheda-united-cobh-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170825
+DTEND;VALUE=DATE:20170826
+SUMMARY:Drogheda United 5-1 Cobh Wanderers
+DESCRIPTION:Beker van Ierland
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-cobh-wanderers-limerick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190809
+DTEND;VALUE=DATE:20190810
+SUMMARY:COBH WANDERERS | Beker van Ierland | Eerste ronde | 🏟️ | Limer
+ ick 🇮🇪
+DESCRIPTION:Aftrap: 20:00 (Europe/Madrid) · Beker van Ierland\nStadion: St
+  Colman's Park\, Cobh
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190809-cobh-wanderers-limerick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190809T180000Z
+DTEND:20190809T194500Z
+SUMMARY:Cobh Wanderers 0-1 Limerick
+DESCRIPTION:Beker van Ierland
+LOCATION:St Colman's Park\, Cobh
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240518-college-corinthians-cobh-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+SUMMARY:COBH WANDERERS | Beker van Ierland | Eerste ronde | ✈️ | Colleg
+ e Corinthians 🇮🇪
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Ierland\nStadion: Co
+ rinthians Park\, Douglas\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240518-college-corinthians-cobh-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240518T150000Z
+DTEND:20240518T164500Z
+SUMMARY:College Corinthians 4-5 Cobh Wanderers
+DESCRIPTION:Beker van Ierland
+LOCATION:Corinthians Park\, Douglas\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240721-sligo-rovers-cobh-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240721
+DTEND;VALUE=DATE:20240722
+SUMMARY:COBH WANDERERS | Beker van Ierland | Tweede ronde | ✈️ | Sligo 
+ Rovers 🇮🇪
+DESCRIPTION:Aftrap: 19:00 (Europe/Madrid) · Beker van Ierland\nStadion: Th
+ e Showgrounds\, Sligo\, County Sligo
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240721-sligo-rovers-cobh-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240721T170000Z
+DTEND:20240721T184500Z
+SUMMARY:Sligo Rovers 3-0 Cobh Wanderers
+DESCRIPTION:Beker van Ierland
+LOCATION:The Showgrounds\, Sligo\, County Sligo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SR Donaufeld Wien · Taça da Áustria
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20250725-sr-donaufeld-wien-floridsdorfer-ac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SR DONAUFELD WIEN | Taça da Áustria | Primeira ronda | 🏟️ | 
+ Floridsdorfer AC 🇦🇹
+DESCRIPTION:Taça da Áustria\nEstádio: Sportplatz Donaufeld\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sr-donaufeld-wien-floridsdorfer-ac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SR Donaufeld Wien 0-4 Floridsdorfer AC
+DESCRIPTION:Taça da Áustria
+LOCATION:Sportplatz Donaufeld\, Vienna
+END:VEVENT
+END:VCALENDAR

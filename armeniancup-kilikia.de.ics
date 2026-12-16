@@ -7,8 +7,82 @@ X-WR-CALNAME:Kilikia · Armenien-Pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:armeniancup-20231010-kilikia-falcons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231010
+DTEND;VALUE=DATE:20231011
+SUMMARY:KILIKIA | Armenien-Pokal | Erste Runde | 🏟️ | Falcons 🇦🇲
+DESCRIPTION:Anstoß: 17:00 (Europe/Madrid) · Armenien-Pokal\nStadion: FFA 
+ Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231010-kilikia-falcons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231010T150000Z
+DTEND:20231010T164500Z
+SUMMARY:Kilikia 9-1 Falcons
+DESCRIPTION:Armenien-Pokal
+LOCATION:FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231122-mika-kilikia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231122
+DTEND;VALUE=DATE:20231123
+SUMMARY:KILIKIA | Armenien-Pokal | Zweite Runde | ✈️ | Mika 🇦🇲
+DESCRIPTION:Anstoß: 11:00 (Europe/Madrid) · Armenien-Pokal\nStadion: Mika
+  Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231122-mika-kilikia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231122T100000Z
+DTEND:20231122T114500Z
+SUMMARY:Mika 1-2 Kilikia
+DESCRIPTION:Armenien-Pokal
+LOCATION:Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240310-kilikia-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:KILIKIA | Armenien-Pokal | Viertelfinale | 🏟️ | Shirak 🇦
+ 🇲
+DESCRIPTION:Anstoß: 12:00 (Europe/Madrid) · Armenien-Pokal\nStadion: Juni
+ or Sports Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240310-kilikia-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T110000Z
+DTEND:20240310T124500Z
+SUMMARY:Kilikia 0-1 Shirak
+DESCRIPTION:Armenien-Pokal
+LOCATION:Junior Sports Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240821-bkma-yerevan-kilikia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:KILIKIA | Armenien-Pokal | Erste Runde | ✈️ | BKMA Yerevan 🇦
+ 🇲
+DESCRIPTION:Anstoß: 17:00 (Europe/Madrid) · Armenien-Pokal\nStadion: Yere
+ van Football Academy\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240821-bkma-yerevan-kilikia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T150000Z
+DTEND:20240821T164500Z
+SUMMARY:BKMA Yerevan 6-1 Kilikia
+DESCRIPTION:Armenien-Pokal
+LOCATION:Yerevan Football Academy\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
 UID:armeniancup-20260824-avshar-ararat-kilikia-dia@sportcal
-DTSTAMP:20261212T025252Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:KILIKIA | Armenien-Pokal | Vorrunde | ✈️ | Avshar Ararat 🇦
@@ -18,7 +92,7 @@ DESCRIPTION:Anstoß: 14:00 (Europe/Madrid) · Armenien-Pokal\nStadion: City
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20260824-avshar-ararat-kilikia@sportcal
-DTSTAMP:20261212T025252Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260824T120000Z
 DTEND:20260824T134500Z
 SUMMARY:Avshar Ararat 4-2 Kilikia

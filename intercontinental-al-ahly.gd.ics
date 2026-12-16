@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Al Ahly · Cupa Eadar-mhòr-roinneach
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:intercontinental-20241029-al-ahly-al-ain-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:AL AHLY | Cupa Eadar-mhòr-roinneach | Dàrna chuairt | 🏟️ | A
+ l Ain
+DESCRIPTION:Cupa Eadar-mhòr-roinneach FIFA\nStaidiam: Cairo International 
+ Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241029-al-ahly-al-ain@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:Al Ahly 3-0 Al Ain
+DESCRIPTION:Cupa Eadar-mhòr-roinneach FIFA
+LOCATION:Cairo International Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241214-pachuca-al-ahly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:AL AHLY | Cupa Eadar-mhòr-roinneach | Geama dìbeartha | ✈️ | 
+ Pachuca
+DESCRIPTION:Tòiseachadh: 18:00 (Europe/Madrid) · Cupa Eadar-mhòr-roinnea
+ ch FIFA\nStaidiam: Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241214-pachuca-al-ahly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241214T170000Z
+DTEND:20241214T184500Z
+SUMMARY:Pachuca 0-0 Al Ahly
+DESCRIPTION:Cupa Eadar-mhòr-roinneach FIFA\nPachuca won 6–5 on penalties
+ .
+LOCATION:Stadium 974\, Doha
+END:VEVENT
+END:VCALENDAR

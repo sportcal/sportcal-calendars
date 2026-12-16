@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MRU · Coppa di Lituania
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20130819-mru-silas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130819
+DTEND;VALUE=DATE:20130820
+SUMMARY:MRU | Coppa di Lituania | Secondo turno | 🏟️ | Šilas 🇱🇹
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20130819-mru-silas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130819
+DTEND;VALUE=DATE:20130820
+SUMMARY:MRU 4-1 Šilas
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20130924-svyturys-mru-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:MRU | Coppa di Lituania | Terzo turno | ✈️ | Švyturys 🇱🇹
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20130924-svyturys-mru@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:Švyturys 1-5 MRU
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-mru-polonija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:MRU | Coppa di Lituania | Quarto turno | 🏟️ | Polonija 🇱
+ 🇹
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-mru-polonija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:MRU 4-3 Polonija
+DESCRIPTION:Coppa di Lituania\nDopo i tempi supplementari.
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131023-trakai-mru-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:MRU | Coppa di Lituania | First legs | ✈️ | Trakai 🇱🇹
+DESCRIPTION:Calcio d'inizio: 14:00 (Europe/Madrid) · Coppa di Lituania\nSt
+ adio: Trakų naujasis stadionas\, Trakai
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131023-trakai-mru@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:Trakai 3-0 MRU
+DESCRIPTION:Coppa di Lituania
+LOCATION:Trakų naujasis stadionas\, Trakai
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131106-mru-trakai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:MRU | Coppa di Lituania | Second legs | 🏟️ | Trakai 🇱🇹
+DESCRIPTION:Calcio d'inizio: 19:00 (Europe/Madrid) · Coppa di Lituania\nSt
+ adio: Trakų naujasis stadionas\, Trakai
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131106-mru-trakai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131106T180000Z
+DTEND:20131106T194500Z
+SUMMARY:MRU 2-3 Trakai
+DESCRIPTION:Coppa di Lituania
+LOCATION:Trakų naujasis stadionas\, Trakai
+END:VEVENT
+END:VCALENDAR

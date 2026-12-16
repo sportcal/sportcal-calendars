@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caerau · Taça de Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20160827-caerau-west-end-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160827
+DTEND;VALUE=DATE:20160828
+SUMMARY:CAERAU | Taça de Wales | Primeira ronda de qualificação | 🏟
+ ️ | West End 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160827-caerau-west-end@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160827
+DTEND;VALUE=DATE:20160828
+SUMMARY:Caerau 1-0 West End
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-caerau-briton-ferry-llansawel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:CAERAU | Taça de Wales | Segunda ronda de qualificação | 🏟️
+  | Briton Ferry Llansawel 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-caerau-briton-ferry-llansawel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:Caerau 2-0 Briton Ferry Llansawel
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161008-cwmamman-united-caerau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161008
+DTEND;VALUE=DATE:20161009
+SUMMARY:CAERAU | Taça de Wales | Primeira ronda | ✈️ | Cwmamman United
+  🇬🇧
+DESCRIPTION:Taça de Wales\nEstádio: Grenig ParkGlanaman
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161008-cwmamman-united-caerau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161008
+DTEND;VALUE=DATE:20161009
+SUMMARY:Cwmamman United 2-0 Caerau
+DESCRIPTION:Taça de Wales
+LOCATION:Grenig ParkGlanaman
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-caerau-pontyclun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:CAERAU | Taça de Wales | Primeira ronda de qualificação | 🏟
+ ️ | Pontyclun 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-caerau-pontyclun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:Caerau 3-3 Pontyclun
+DESCRIPTION:Taça de Wales
+END:VEVENT
+END:VCALENDAR

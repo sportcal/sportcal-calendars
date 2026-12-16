@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Janesboro F.C. · Beker van Ierland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20160820-ucd-janesboro-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160820
+DTEND;VALUE=DATE:20160821
+SUMMARY:JANESBORO F.C. | Beker van Ierland | Derde ronde | ✈️ | UCD 
+ 🇮🇪
+DESCRIPTION:Aftrap: 20:00 (Europe/Madrid) · Beker van Ierland\nStadion: UC
+ D Bowl
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160820-ucd-janesboro-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160820T180000Z
+DTEND:20160820T194500Z
+SUMMARY:UCD 3-1 Janesboro F.C.
+DESCRIPTION:Beker van Ierland
+LOCATION:UCD Bowl
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170402-st-john-bosco-janesboro-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170402
+DTEND;VALUE=DATE:20170403
+SUMMARY:JANESBORO F.C. | Beker van Ierland | Eerste ronde | ✈️ | St.Joh
+ n Bosco 🇮🇪
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Ierland\nStadion: Br
+ ickfields Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170402-st-john-bosco-janesboro-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170402T130000Z
+DTEND:20170402T144500Z
+SUMMARY:St.John Bosco 2-4 Janesboro F.C.
+DESCRIPTION:Beker van Ierland
+LOCATION:Brickfields Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170522-janesboro-f-c-sheriff-y-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170522
+DTEND;VALUE=DATE:20170523
+SUMMARY:JANESBORO F.C. | Beker van Ierland | Tweede ronde | 🏟️ | Sheri
+ ff Y.C. 🇮🇪
+DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · Beker van Ierland\nStadion: Pe
+ arse Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170522-janesboro-f-c-sheriff-y-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170522T140000Z
+DTEND:20170522T154500Z
+SUMMARY:Janesboro F.C. 2-1 Sheriff Y.C.
+DESCRIPTION:Beker van Ierland
+LOCATION:Pearse Stadium
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PAS Sparti · Taça da Grécia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20240901-erani-filiatra-pas-sparti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:PAS SPARTI | Taça da Grécia | Qualifying rounds | ✈️ | Erani 
+ Filiatra 🇬🇷
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça da Grécia\nEstádio: F
+ iliatra Municipal Stadium\, Filiatra
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240901-erani-filiatra-pas-sparti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240901T140000Z
+DTEND:20240901T154500Z
+SUMMARY:Erani Filiatra 4-2 PAS Sparti
+DESCRIPTION:Taça da Grécia
+LOCATION:Filiatra Municipal Stadium\, Filiatra
+END:VEVENT
+END:VCALENDAR

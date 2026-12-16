@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Almyros Gaziou · Greek Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20220914-aetos-loutron-almyros-gaziou-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:ALMYROS GAZIOU | Greek Cup | Qualifying rounds | ✈️ | Aetos Lou
+ tron 🇬🇷
+DESCRIPTION:Kick-off: 16:30 (Europe/Madrid) · Greek Cup\nStadium: Loutra L
+ esbos Municipal Stadium\, Loutra Lesbos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220914-aetos-loutron-almyros-gaziou@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T143000Z
+DTEND:20220914T161500Z
+SUMMARY:Aetos Loutron 2-5 Almyros Gaziou
+DESCRIPTION:Greek Cup
+LOCATION:Loutra Lesbos Municipal Stadium\, Loutra Lesbos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220925-almyros-gaziou-apollon-eupaliou-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:ALMYROS GAZIOU | Greek Cup | Qualifying rounds | 🏟️ | Apollon 
+ Eupaliou 🇬🇷
+DESCRIPTION:Kick-off: 15:15 (Europe/Madrid) · Greek Cup\nStadium: Gazi Mun
+ icipal Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220925-almyros-gaziou-apollon-eupaliou@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220925T131500Z
+DTEND:20220925T150000Z
+SUMMARY:Almyros Gaziou 1-0 Apollon Eupaliou
+DESCRIPTION:Greek Cup
+LOCATION:Gazi Municipal Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221002-almyros-gaziou-p-o-elassona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:ALMYROS GAZIOU | Greek Cup | Qualifying rounds | 🏟️ | P.O. Ela
+ ssona 🇬🇷
+DESCRIPTION:Kick-off: 15:15 (Europe/Madrid) · Greek Cup\nStadium: Gazi Mun
+ icipal Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221002-almyros-gaziou-p-o-elassona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221002T131500Z
+DTEND:20221002T150000Z
+SUMMARY:Almyros Gaziou 3-1 P.O. Elassona
+DESCRIPTION:Greek Cup
+LOCATION:Gazi Municipal Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221020-agios-nikolaos-almyros-gaziou-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221020
+DTEND;VALUE=DATE:20221021
+SUMMARY:ALMYROS GAZIOU | Greek Cup | Qualifying rounds | ✈️ | Agios Nik
+ olaos 🇬🇷
+DESCRIPTION:Kick-off: 15:00 (Europe/Madrid) · Greek Cup\nStadium: Agios Ni
+ kolaos Municipal Stadium\, Agios Nikolaos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20221020-agios-nikolaos-almyros-gaziou@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221020T130000Z
+DTEND:20221020T144500Z
+SUMMARY:Agios Nikolaos 2-0 Almyros Gaziou
+DESCRIPTION:Greek Cup
+LOCATION:Agios Nikolaos Municipal Stadium\, Agios Nikolaos
+END:VEVENT
+END:VCALENDAR

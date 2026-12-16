@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Savonlinnan Seudun Palloseura · Taça de Finlândia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230316-juniori-stps-savonlinnan-seudun-palloseura-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230316
+DTEND;VALUE=DATE:20230317
+SUMMARY:SAVONLINNAN SEUDUN PALLOSEURA | Taça de Finlândia | Ronda 1 - Gru
+ p 7 | ✈️ | Juniori STPS 🇫🇮
+DESCRIPTION:Taça de Finlândia\nEstádio: Tanhuvaara Halli\, Savonlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230316-juniori-stps-savonlinnan-seudun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230316
+DTEND;VALUE=DATE:20230317
+SUMMARY:Juniori STPS 1-7 Savonlinnan Seudun Palloseura
+DESCRIPTION:Taça de Finlândia
+LOCATION:Tanhuvaara Halli\, Savonlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-mp-savu-savonlinnan-seudun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:SAVONLINNAN SEUDUN PALLOSEURA | Taça de Finlândia | Ronda 2 - Gru
+ p 6 | ✈️ | MP/SavU 🇫🇮
+DESCRIPTION:Taça de Finlândia\nEstádio: Mikkelin-jp-halli\, Mikkeli
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-mp-savu-savonlinnan-seudun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:MP/SavU 1-4 Savonlinnan Seudun Palloseura
+DESCRIPTION:Taça de Finlândia
+LOCATION:Mikkelin-jp-halli\, Mikkeli
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-savonlinnan-seudun-palloseura-pepo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:SAVONLINNAN SEUDUN PALLOSEURA | Taça de Finlândia | Ronda 3 - Gru
+ p 3 | 🏟️ | PEPO 🇫🇮
+DESCRIPTION:Taça de Finlândia\nEstádio: Noblessa Areena\, Savonlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-savonlinnan-seudun-palloseura-pepo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Savonlinnan Seudun Palloseura 0-6 PEPO
+DESCRIPTION:Taça de Finlândia
+LOCATION:Noblessa Areena\, Savonlinna
+END:VEVENT
+END:VCALENDAR

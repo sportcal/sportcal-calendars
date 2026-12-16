@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saburtalo Tbilisi · Coppa di Georgia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20150817-saburtalo-tbilisi-wit-georgia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150817
+DTEND;VALUE=DATE:20150818
+SUMMARY:SABURTALO TBILISI | Coppa di Georgia | First legs | 🏟️ | WIT G
+ eorgia 🇬🇪
+DESCRIPTION:Coppa di Georgia\nStadio: Stadioni Bendela\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150817-saburtalo-tbilisi-wit-georgia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150817
+DTEND;VALUE=DATE:20150818
+SUMMARY:Saburtalo Tbilisi 0-2 WIT Georgia
+DESCRIPTION:Coppa di Georgia
+LOCATION:Stadioni Bendela\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150825-wit-georgia-saburtalo-tbilisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:SABURTALO TBILISI | Coppa di Georgia | Second legs | ✈️ | WIT G
+ eorgia 🇬🇪
+DESCRIPTION:Coppa di Georgia\nStadio: Mtskheta Park\, Mtskheta
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150825-wit-georgia-saburtalo-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:WIT Georgia 1-1 Saburtalo Tbilisi
+DESCRIPTION:Coppa di Georgia
+LOCATION:Mtskheta Park\, Mtskheta
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-chkherimela-kharagauli-saburtalo-tbilisi-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:SABURTALO TBILISI | Coppa di Georgia | Primo turno | ✈️ | Chkhe
+ rimela Kharagauli 🇬🇪
+DESCRIPTION:Coppa di Georgia\nStadio: Stadioni Erosi Manjgaladze\, Samtredi
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-chkherimela-kharagauli-saburtalo-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:Chkherimela Kharagauli 2-1 Saburtalo Tbilisi
+DESCRIPTION:Coppa di Georgia
+LOCATION:Stadioni Erosi Manjgaladze\, Samtredia
+END:VEVENT
+END:VCALENDAR

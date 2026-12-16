@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wallern · Taça da Áustria
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20120713-kalsdorf-wallern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:WALLERN | Taça da Áustria | Primeira ronda | ✈️ | Kalsdorf 
+ 🇦🇹
+DESCRIPTION:Taça da Áustria
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-kalsdorf-wallern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:Kalsdorf 3-1 Wallern
+DESCRIPTION:Taça da Áustria
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-wallern-union-st-florian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140711
+DTEND;VALUE=DATE:20140712
+SUMMARY:WALLERN | Taça da Áustria | Primeira ronda | 🏟️ | Union St. 
+ Florian 🇦🇹
+DESCRIPTION:Início: 20:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Sportplatz SV Zaunergroup Wallern\, Wallern an der Trattnach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-wallern-union-st-florian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140711T180000Z
+DTEND:20140711T194500Z
+SUMMARY:Wallern 1-1 Union St. Florian
+DESCRIPTION:Taça da Áustria\nWallern won 5–3 on penalties.
+LOCATION:Sportplatz SV Zaunergroup Wallern\, Wallern an der Trattnach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140924-wallern-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:WALLERN | Taça da Áustria | Segunda ronda | 🏟️ | Rapid Wien 
+ 🇦🇹
+DESCRIPTION:Início: 18:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Waldstadion\, Pasching
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140924-wallern-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T160000Z
+DTEND:20140924T174500Z
+SUMMARY:Wallern 0-1 Rapid Wien
+DESCRIPTION:Taça da Áustria
+LOCATION:Waldstadion\, Pasching
+END:VEVENT
+END:VCALENDAR

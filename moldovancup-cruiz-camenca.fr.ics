@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cruiz Camenca · Coupe de Moldavie
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20170722-cruiz-camenca-intersport-sanatauca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:CRUIZ CAMENCA | Coupe de Moldavie | Premier tour préliminaire | 
+ 🏟️ | Intersport Sănătăuca 🇲🇩
+DESCRIPTION:Coup d'envoi: 16:30 (Europe/Madrid) · Coupe de Moldavie\nStade
+ : Camenca Stadium\, Camenca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170722-cruiz-camenca-intersport-sanatauca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T143000Z
+DTEND:20170722T161500Z
+SUMMARY:Cruiz Camenca 0-4 Intersport Sănătăuca
+DESCRIPTION:Coupe de Moldavie
+LOCATION:Camenca Stadium\, Camenca
+END:VEVENT
+END:VCALENDAR

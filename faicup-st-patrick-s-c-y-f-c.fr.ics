@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St. Patrick's C.Y.F.C. · Coupe de Irlande
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20120525-dundalk-st-patrick-s-c-y-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:ST. PATRICK'S C.Y.F.C. | Coupe de Irlande | Deuxième tour | ✈️
+  | Dundalk 🇮🇪
+DESCRIPTION:Coupe de Irlande\nStade: Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-dundalk-st-patrick-s-c-y-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Dundalk 1-0 St. Patrick's C.Y.F.C.
+DESCRIPTION:Coupe de Irlande
+LOCATION:Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130330-st-patrick-s-c-y-f-c-carew-park-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130330
+DTEND;VALUE=DATE:20130331
+SUMMARY:ST. PATRICK'S C.Y.F.C. | Coupe de Irlande | Premier tour | 🏟️ 
+ | Carew Park F.C. 🇮🇪
+DESCRIPTION:Coupe de Irlande\nStade: Irishtown Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130330-st-patrick-s-c-y-f-c-carew-park-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130330
+DTEND;VALUE=DATE:20130331
+SUMMARY:St. Patrick's C.Y.F.C. 3-2 Carew Park F.C.
+DESCRIPTION:Coupe de Irlande
+LOCATION:Irishtown Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130601-st-patrick-s-c-y-f-c-cobh-ramblers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130601
+DTEND;VALUE=DATE:20130602
+SUMMARY:ST. PATRICK'S C.Y.F.C. | Coupe de Irlande | Deuxième tour | 🏟
+ ️ | Cobh Ramblers 🇮🇪
+DESCRIPTION:Coup d'envoi: 15:30 (Europe/Madrid) · Coupe de Irlande\nStade:
+  Frank Cooke Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130601-st-patrick-s-c-y-f-c-cobh-ramblers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130601T133000Z
+DTEND:20130601T151500Z
+SUMMARY:St. Patrick's C.Y.F.C. 3-4 Cobh Ramblers
+DESCRIPTION:Coupe de Irlande
+LOCATION:Frank Cooke Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150425-leixlip-united-st-patrick-s-c-y-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150425
+DTEND;VALUE=DATE:20150426
+SUMMARY:ST. PATRICK'S C.Y.F.C. | Coupe de Irlande | Premier tour | ✈️ |
+  Leixlip United 🇮🇪
+DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Coupe de Irlande
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150425-leixlip-united-st-patrick-s-c-y-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150425T184500Z
+DTEND:20150425T203000Z
+SUMMARY:Leixlip United 1-2 St. Patrick's C.Y.F.C.
+DESCRIPTION:Coupe de Irlande
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-st-patrick-s-c-y-f-c-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150606
+DTEND;VALUE=DATE:20150607
+SUMMARY:ST. PATRICK'S C.Y.F.C. | Coupe de Irlande | Deuxième tour | 🏟
+ ️ | St Patrick's Athletic 🇮🇪
+DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Coupe de Irlande\nStade:
+  Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-st-patrick-s-c-y-f-c-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150606T184500Z
+DTEND:20150606T203000Z
+SUMMARY:St. Patrick's C.Y.F.C. 0-3 St Patrick's Athletic
+DESCRIPTION:Coupe de Irlande
+LOCATION:Richmond Park
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,84 @@ X-WR-CALNAME:Yalova FK 77 · Cupa na Tuirce
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20250902-yalova-fk-77-bursa-nilufer-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:YALOVA 77 | Cupa na Tuirce | Ciad chuairt | 🏟️ | Bursa Nilüfe
+ r FK 🇹🇷
+DESCRIPTION:Tòiseachadh: 14:00 (Europe/Madrid) · Cupa na Tuirce\nStaidiam
+ : Yalova Atatürk Stadium\, Yalova
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250902-yalova-fk-77-bursa-nilufer-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250902T120000Z
+DTEND:20250902T134500Z
+SUMMARY:Yalova FK 77 2-0 Bursa Nilüfer FK
+DESCRIPTION:Cupa na Tuirce
+LOCATION:Yalova Atatürk Stadium\, Yalova
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-bal-kesirspor-yalova-fk-77-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:YALOVA 77 | Cupa na Tuirce | Dàrna chuairt | ✈️ | Balıkesirsp
+ or 🇹🇷
+DESCRIPTION:Tòiseachadh: 18:00 (Europe/Madrid) · Cupa na Tuirce\nStaidiam
+ : Balıkesir Atatürk Stadium\, Balıkesir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-bal-kesirspor-yalova-fk-77@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T160000Z
+DTEND:20250917T174500Z
+SUMMARY:Balıkesirspor 1-2 Yalova FK 77
+DESCRIPTION:Cupa na Tuirce
+LOCATION:Balıkesir Atatürk Stadium\, Balıkesir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-beykoz-anadolu-yalova-fk-77-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:YALOVA 77 | Cupa na Tuirce | Treas chuairt | ✈️ | Beykoz Anadol
+ u 🇹🇷
+DESCRIPTION:Tòiseachadh: 11:30 (Europe/Madrid) · Cupa na Tuirce\nStaidiam
+ : Maltepe Hasan Polat Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-beykoz-anadolu-yalova-fk-77@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T103000Z
+DTEND:20251029T121500Z
+SUMMARY:Beykoz Anadolu 1-3 Yalova FK 77
+DESCRIPTION:Cupa na Tuirce
+LOCATION:Maltepe Hasan Polat Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251204-yalova-fk-77-gaziantep-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:YALOVA 77 | Cupa na Tuirce | Ceathramh chuairt | 🏟️ | Gaziante
+ p FK 🇹🇷
+DESCRIPTION:Tòiseachadh: 11:00 (Europe/Madrid) · Cupa na Tuirce\nStaidiam
+ : Yalova Atatürk Stadium\, Yalova
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251204-yalova-fk-77-gaziantep@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251204T100000Z
+DTEND:20251204T114500Z
+SUMMARY:Yalova FK 77 0-2 Gaziantep FK
+DESCRIPTION:Cupa na Tuirce
+LOCATION:Yalova Atatürk Stadium\, Yalova
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20260916-galata-yalova-fk-77-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:YALOVA 77 | Cupa na Tuirce | Ciad chuairt | ✈️ | Galata 🇹
@@ -18,7 +94,7 @@ DESCRIPTION:Tòiseachadh: 14:00 (Europe/Madrid) · Cupa na Tuirce\nStaidiam
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20260916-galata-yalova-fk-77@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T120000Z
 DTEND:20260916T134500Z
 SUMMARY:Galata 2-1 Yalova FK 77

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Topolite · Coupe de Bulgarie
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20101028-samovodene-topolite-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101028
+DTEND;VALUE=DATE:20101029
+SUMMARY:TOPOLITE | Coupe de Bulgarie | Premier tour | ✈️ | Samovodene 
+ 🇧🇬
+DESCRIPTION:Coup d'envoi: 13:00 (Europe/Madrid) · Coupe de Bulgarie\nStade
+ : Ivaylo\, Veliko Tarnovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101028-samovodene-topolite@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101028T110000Z
+DTEND:20101028T124500Z
+SUMMARY:Samovodene 2-3 Topolite
+DESCRIPTION:Coupe de Bulgarie
+LOCATION:Ivaylo\, Veliko Tarnovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-topolite-chernomorets-pomorie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:TOPOLITE | Coupe de Bulgarie | Deuxième tour | 🏟️ | Chernomor
+ ets Pomorie 🇧🇬
+DESCRIPTION:Coup d'envoi: 12:30 (Europe/Madrid) · Coupe de Bulgarie\nStade
+ : Topoli\, Topoli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-topolite-chernomorets-pomorie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101120T113000Z
+DTEND:20101120T131500Z
+SUMMARY:Topolite 0-1 Chernomorets Pomorie
+DESCRIPTION:Coupe de Bulgarie
+LOCATION:Topoli\, Topoli
+END:VEVENT
+END:VCALENDAR

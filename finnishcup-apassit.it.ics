@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apassit · Coppa di Finlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230325-fish-united-apassit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:APASSIT | Coppa di Finlandia | Turno 1 - Grup 4 | ✈️ | Fish Uni
+ ted 🇫🇮
+DESCRIPTION:Coppa di Finlandia\nStadio: Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-fish-united-apassit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:Fish United 10-0 Apassit
+DESCRIPTION:Coppa di Finlandia
+LOCATION:Kauppi\, Tampere
+END:VEVENT
+END:VCALENDAR

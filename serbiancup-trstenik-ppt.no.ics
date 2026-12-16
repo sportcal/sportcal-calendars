@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trstenik PPT · Serbisk cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20130904-trstenik-ppt-timok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:TRSTENIK PPT | Serbisk cup | Forrunde | 🏟️ | Timok 🇷🇸
+DESCRIPTION:Avspark: 16:00 (Europe/Madrid) · Serbisk cup\nStadion: Gradski
+  stadion\, Trstenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130904-trstenik-ppt-timok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130904T140000Z
+DTEND:20130904T154500Z
+SUMMARY:Trstenik PPT 1-0 Timok
+DESCRIPTION:Serbisk cup
+LOCATION:Gradski stadion\, Trstenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-trstenik-ppt-novi-pazar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:TRSTENIK PPT | Serbisk cup | 16-delsfinale | 🏟️ | Novi Pazar 
+ 🇷🇸
+DESCRIPTION:Avspark: 16:00 (Europe/Madrid) · Serbisk cup\nStadion: Gradski
+  stadion\, Trstenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-trstenik-ppt-novi-pazar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T140000Z
+DTEND:20130925T154500Z
+SUMMARY:Trstenik PPT 0-2 Novi Pazar
+DESCRIPTION:Serbisk cup
+LOCATION:Gradski stadion\, Trstenik
+END:VEVENT
+END:VCALENDAR

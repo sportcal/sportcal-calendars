@@ -7,8 +7,145 @@ X-WR-CALNAME:Smári · Coupe de Islande
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20200605-smari-njar-vik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200605
+DTEND;VALUE=DATE:20200606
+SUMMARY:SMÁRI | Coupe de Islande | Premier tour | 🏟️ | Njarðvík 
+ 🇮🇸
+DESCRIPTION:Coup d'envoi: 21:15 (Europe/Madrid) · Coupe de Islande\nStade:
+  Fagrilundur Gervigras\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200605-smari-njar-vik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200605T191500Z
+DTEND:20200605T210000Z
+SUMMARY:Smári 0-4 Njarðvík
+DESCRIPTION:Coupe de Islande
+LOCATION:Fagrilundur Gervigras\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210423-smari-grindavik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210423
+DTEND;VALUE=DATE:20210424
+SUMMARY:SMÁRI | Coupe de Islande | Premier tour | 🏟️ | Grindavík 
+ 🇮🇸
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210423-smari-grindavik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210423
+DTEND;VALUE=DATE:20210424
+SUMMARY:Smári 1-4 Grindavík
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220410-smari-kfs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:SMÁRI | Coupe de Islande | Premier tour | 🏟️ | KFS 🇮🇸
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220410-smari-kfs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:Smári 2-4 KFS
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230331-knattspyrnufelagi-berserkir-smari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230331
+DTEND;VALUE=DATE:20230401
+SUMMARY:SMÁRI | Coupe de Islande | Premier tour | ✈️ | Knattspyrnufél
+ agið Berserkir 🇮🇸
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230331-knattspyrnufelagi-berserkir-smari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230331
+DTEND;VALUE=DATE:20230401
+SUMMARY:Knattspyrnufélagið Berserkir 1-2 Smári
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230408-smari-gir-orlakshofn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:SMÁRI | Coupe de Islande | Deuxième tour | 🏟️ | Ægir Þorl
+ ákshöfn 🇮🇸
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230408-smari-gir-orlakshofn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:Smári 1-6 Ægir Þorlákshöfn
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240405-smari-arb-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:SMÁRI | Coupe de Islande | Premier tour | 🏟️ | Árbær 🇮
+ 🇸
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240405-smari-arb-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:Smári 2-2 Árbær
+DESCRIPTION:Coupe de Islande\nÁrbær won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250329-smari-falkar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:SMÁRI | Coupe de Islande | Premier tour | 🏟️ | Fálkar 🇮
+ 🇸
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250329-smari-falkar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:Smári 4-0 Fálkar
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250409-vikingur-olafsvik-smari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:SMÁRI | Coupe de Islande | Deuxième tour | ✈️ | Víkingur Ól
+ afsvík 🇮🇸
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250409-vikingur-olafsvik-smari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:Víkingur Ólafsvík 5-1 Smári
+DESCRIPTION:Coupe de Islande
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260321-smari-skallagrimur-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:SMÁRI | Coupe de Islande | Trente-deuxièmes de finale | 🏟️ |
@@ -18,7 +155,7 @@ DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Coupe de Islande\nStade:
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260321-smari-skallagrimur@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260321T140000Z
 DTEND:20260321T154500Z
 SUMMARY:Smári 3-2 Skallagrímur
@@ -27,7 +164,7 @@ LOCATION:Fagrilundur - gervigras
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260328-leiknir-r-smari-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:SMÁRI | Coupe de Islande | Trente-deuxièmes de finale | ✈️ | 
@@ -37,7 +174,7 @@ DESCRIPTION:Coup d'envoi: 17:00 (Europe/Madrid) · Coupe de Islande\nStade:
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260328-leiknir-r-smari@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260328T160000Z
 DTEND:20260328T174500Z
 SUMMARY:Leiknir R. 3-0 Smári

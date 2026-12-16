@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sportunion Mauer · Coupe d'Autriche
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20240727-ask-klagenfurt-vii-sportunion-mauer-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:SPORTUNION MAUER | Coupe d'Autriche | Premier tour | ✈️ | ASK K
+ lagenfurt (VII) 🇦🇹
+DESCRIPTION:Coupe d'Autriche\nStade: ASK Sportzentrum Fischl\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240727-ask-klagenfurt-vii-sportunion-mauer@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:ASK Klagenfurt (VII) 0-14 Sportunion Mauer
+DESCRIPTION:Coupe d'Autriche
+LOCATION:ASK Sportzentrum Fischl\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240924-sportunion-mauer-lask-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:SPORTUNION MAUER | Coupe d'Autriche | Deuxième tour | 🏟️ | LA
+ SK 🇦🇹
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Coupe d'Autriche\nStade:
+  Sportplatz Union Mauer\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240924-sportunion-mauer-lask@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T160000Z
+DTEND:20240924T174500Z
+SUMMARY:Sportunion Mauer 0-4 LASK
+DESCRIPTION:Coupe d'Autriche
+LOCATION:Sportplatz Union Mauer\, Vienna
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Wild · Coppa di Finlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240316-fc-wild-japs-u23-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:FC WILD | Coppa di Finlandia | Turno 1 - Grup 5 | 🏟️ | JäPS/U
+ 23 🇫🇮
+DESCRIPTION:Calcio d'inizio: 15:00 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: Monitoimihalli\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-fc-wild-japs-u23@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240316T140000Z
+DTEND:20240316T154500Z
+SUMMARY:FC Wild 1-2 JäPS/U23
+DESCRIPTION:Coppa di Finlandia
+LOCATION:Monitoimihalli\, Järvenpää
+END:VEVENT
+END:VCALENDAR

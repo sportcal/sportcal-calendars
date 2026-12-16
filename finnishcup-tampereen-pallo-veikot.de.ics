@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tampereen Pallo-Veikot · Finnland-Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220313-viialan-peli-veikot-tampereen-pallo-veikot-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:TAMPEREEN PALLO-VEIKOT | Finnland-Pokal | Erste Runde - Grup 5 | 
+ ✈️ | Viialan Peli-Veikot 🇫🇮
+DESCRIPTION:Anstoß: 11:45 (Europe/Madrid) · Finnland-Pokal\nStadion: Pirk
+ kahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220313-viialan-peli-veikot-tampereen-pallo-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220313T104500Z
+DTEND:20220313T123000Z
+SUMMARY:Viialan Peli-Veikot 0-15 Tampereen Pallo-Veikot
+DESCRIPTION:Finnland-Pokal
+LOCATION:Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220327-saaksjarven-loiske-tampereen-pallo-veikot-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220327
+DTEND;VALUE=DATE:20220328
+SUMMARY:TAMPEREEN PALLO-VEIKOT | Finnland-Pokal | Zweite Runde - Grup 4 | 
+ ✈️ | Sääksjärven Loiske 🇫🇮
+DESCRIPTION:Anstoß: 16:15 (Europe/Madrid) · Finnland-Pokal\nStadion: Valk
+ eakosken Palloiluhalli\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220327-saaksjarven-loiske-tampereen-pallo-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220327T141500Z
+DTEND:20220327T160000Z
+SUMMARY:Sääksjärven Loiske 0-14 Tampereen Pallo-Veikot
+DESCRIPTION:Finnland-Pokal
+LOCATION:Valkeakosken Palloiluhalli\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220406-tampereen-pallo-veikot-ekenas-if-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:TAMPEREEN PALLO-VEIKOT | Finnland-Pokal | Dritte Runde - Grup 1 | 
+ 🏟️ | Ekenäs IF 🇫🇮
+DESCRIPTION:Anstoß: 18:00 (Europe/Madrid) · Finnland-Pokal\nStadion: Kaup
+ in urheilupuisto 3\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220406-tampereen-pallo-veikot-ekenas-if@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T160000Z
+DTEND:20220406T174500Z
+SUMMARY:Tampereen Pallo-Veikot 0-6 Ekenäs IF
+DESCRIPTION:Finnland-Pokal
+LOCATION:Kaupin urheilupuisto 3\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-fc-kangasala-tampereen-pallo-veikot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:TAMPEREEN PALLO-VEIKOT | Finnland-Pokal | Runde 1 - Grup 4 | ✈️
+  | FC Kangasala 🇫🇮
+DESCRIPTION:Finnland-Pokal\nStadion: Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-fc-kangasala-tampereen-pallo-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:FC Kangasala 1-9 Tampereen Pallo-Veikot
+DESCRIPTION:Finnland-Pokal
+LOCATION:Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230410-nokian-palloseura-tampereen-pallo-veikot-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230410
+DTEND;VALUE=DATE:20230411
+SUMMARY:TAMPEREEN PALLO-VEIKOT | Finnland-Pokal | Runde 2 - Grup 3 | ✈️
+  | Nokian Palloseura 🇫🇮
+DESCRIPTION:Finnland-Pokal\nStadion: Menkala\, Nokia
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230410-nokian-palloseura-tampereen-pallo-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230410
+DTEND;VALUE=DATE:20230411
+SUMMARY:Nokian Palloseura 2-1 Tampereen Pallo-Veikot
+DESCRIPTION:Finnland-Pokal
+LOCATION:Menkala\, Nokia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Myllypuro · Coupe de Finlande
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150307
+DTEND;VALUE=DATE:20150308
+SUMMARY:FC MYLLYPURO | Coupe de Finlande | Troisième tour | ✈️ | FC Ko
+ ntu 🇫🇮
+DESCRIPTION:Coup d'envoi: 09:45 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150307T084500Z
+DTEND:20150307T103000Z
+SUMMARY:FC Kontu 1-6 FC Myllypuro
+DESCRIPTION:Coupe de Finlande
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-fc-myllypuro-pk-keski-uusimaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:FC MYLLYPURO | Coupe de Finlande | Quatrième tour | 🏟️ | PK K
+ eski-Uusimaa 🇫🇮
+DESCRIPTION:Coup d'envoi: 17:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Kartano TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-fc-myllypuro-pk-keski-uusimaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150314T160000Z
+DTEND:20150314T174500Z
+SUMMARY:FC Myllypuro 0-1 PK Keski-Uusimaa
+DESCRIPTION:Coupe de Finlande
+LOCATION:Kartano TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İrəvan · Coupe de Azerbaïdjan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20231128-araz-saatl-ir-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231128
+DTEND;VALUE=DATE:20231129
+SUMMARY:İRƏVAN | Coupe de Azerbaïdjan | Deuxième tour | ✈️ | Araz-S
+ aatlı 🇦🇿
+DESCRIPTION:Coup d'envoi: 10:30 (Europe/Madrid) · Coupe de Azerbaïdjan\nS
+ tade: OIK Stadium\, Saatlı
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231128-araz-saatl-ir-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231128T093000Z
+DTEND:20231128T111500Z
+SUMMARY:Araz-Saatlı 1-4 İrəvan
+DESCRIPTION:Coupe de Azerbaïdjan
+LOCATION:OIK Stadium\, Saatlı
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231219-ir-van-araz-naxc-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231219
+DTEND;VALUE=DATE:20231220
+SUMMARY:İRƏVAN | Coupe de Azerbaïdjan | Last 16 | 🏟️ | Araz-Naxçı
+ van 🇦🇿
+DESCRIPTION:Coup d'envoi: 10:00 (Europe/Madrid) · Coupe de Azerbaïdjan\nS
+ tade: ASK Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231219-ir-van-araz-naxc-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231219T090000Z
+DTEND:20231219T104500Z
+SUMMARY:İrəvan 2-8 Araz-Naxçıvan
+DESCRIPTION:Coupe de Azerbaïdjan
+LOCATION:ASK Arena\, Baku
+END:VEVENT
+END:VCALENDAR

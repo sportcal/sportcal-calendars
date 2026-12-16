@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Levski Lom · Taça da Bulgária
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20210908-partizan-cherven-bryag-levski-lom-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:LEVSKI LOM | Taça da Bulgária | Ronda preliminar | ✈️ | Parti
+ zan Cherven Bryag 🇧🇬
+DESCRIPTION:Início: 15:00 (Europe/Madrid) · Taça da Bulgária\nEstádio:
+  Gradski stadion\, Cherven Bryag
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210908-partizan-cherven-bryag-levski-lom@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210908T130000Z
+DTEND:20210908T144500Z
+SUMMARY:Partizan Cherven Bryag 0-4 Levski Lom
+DESCRIPTION:Taça da Bulgária
+LOCATION:Gradski stadion\, Cherven Bryag
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20211008-levski-lom-lokomotiv-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211008
+DTEND;VALUE=DATE:20211009
+SUMMARY:LEVSKI LOM | Taça da Bulgária | Dezasseis avos de final | 🏟️
+  | Lokomotiv Sofia 🇧🇬
+DESCRIPTION:Início: 14:00 (Europe/Madrid) · Taça da Bulgária\nEstádio:
+  Stadion Dunavski Yunak\, Lom
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20211008-levski-lom-lokomotiv-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211008T120000Z
+DTEND:20211008T134500Z
+SUMMARY:Levski Lom 0-1 Lokomotiv Sofia
+DESCRIPTION:Taça da Bulgária
+LOCATION:Stadion Dunavski Yunak\, Lom
+END:VEVENT
+END:VCALENDAR

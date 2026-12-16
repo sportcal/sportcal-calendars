@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Temse · Taça da Bélgica
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-lommel-temse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190824
+DTEND;VALUE=DATE:20190825
+SUMMARY:TEMSE | Taça da Bélgica | Quinta ronda | ✈️ | Lommel 🇧🇪
+DESCRIPTION:Início: 20:00 (Europe/Madrid) · Taça da Bélgica\nEstádio: 
+ Soevereinstadion\, Lommel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-lommel-temse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190824T180000Z
+DTEND:20190824T194500Z
+SUMMARY:Lommel 4-0 Temse
+DESCRIPTION:Taça da Bélgica
+LOCATION:Soevereinstadion\, Lommel
+END:VEVENT
+END:VCALENDAR

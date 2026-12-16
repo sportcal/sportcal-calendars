@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pallohonka · Coppa di Finlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20130327-if-gnistan-pallohonka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130327
+DTEND;VALUE=DATE:20130328
+SUMMARY:PALLOHONKA | Coppa di Finlandia | Turno 4 | ✈️ | IF Gnistan 
+ 🇫🇮
+DESCRIPTION:Calcio d'inizio: 18:30 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: Fair Pay Areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130327-if-gnistan-pallohonka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130327T173000Z
+DTEND:20130327T191500Z
+SUMMARY:IF Gnistan 1-1 Pallohonka
+DESCRIPTION:Coppa di Finlandia\nPallohonka won 2–1 on penalties.
+LOCATION:Fair Pay Areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130417-fc-kooteepee-pallohonka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:PALLOHONKA | Coppa di Finlandia | Turno 5 | ✈️ | FC KooTeePee 
+ 🇫🇮
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Finlandia\nS
+ tadio: Karhulan keskuskenttä\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130417-fc-kooteepee-pallohonka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T150000Z
+DTEND:20130417T164500Z
+SUMMARY:FC KooTeePee 2-1 Pallohonka
+DESCRIPTION:Coppa di Finlandia
+LOCATION:Karhulan keskuskenttä\, Kotka
+END:VEVENT
+END:VCALENDAR

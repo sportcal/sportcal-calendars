@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wilton United · Irland-Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20240519-wilton-united-glebe-north-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240519
+DTEND;VALUE=DATE:20240520
+SUMMARY:WILTON UNITED | Irland-Pokal | Erste Runde | 🏟️ | Glebe North 
+ 🇮🇪
+DESCRIPTION:Anstoß: 15:30 (Europe/Madrid) · Irland-Pokal\nStadion: Pat Bo
+ wdren Park\, Wilton\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-wilton-united-glebe-north@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240519T133000Z
+DTEND:20240519T151500Z
+SUMMARY:Wilton United 1-0 Glebe North
+DESCRIPTION:Irland-Pokal
+LOCATION:Pat Bowdren Park\, Wilton\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-wilton-united-carrigaline-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240719
+DTEND;VALUE=DATE:20240720
+SUMMARY:WILTON UNITED | Irland-Pokal | Zweite Runde | 🏟️ | Carrigaline
+  United 🇮🇪
+DESCRIPTION:Anstoß: 20:45 (Europe/Madrid) · Irland-Pokal\nStadion: Ballea
+  Park\, Carrigaline\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240719-wilton-united-carrigaline-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240719T184500Z
+DTEND:20240719T203000Z
+SUMMARY:Wilton United 2-1 Carrigaline United
+DESCRIPTION:Irland-Pokal
+LOCATION:Ballea Park\, Carrigaline\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-drogheda-united-wilton-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:WILTON UNITED | Irland-Pokal | Dritte Runde | ✈️ | Drogheda Uni
+ ted 🇮🇪
+DESCRIPTION:Anstoß: 20:45 (Europe/Madrid) · Irland-Pokal\nStadion: Weaver
+ s Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240816-drogheda-united-wilton-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240816T184500Z
+DTEND:20240816T203000Z
+SUMMARY:Drogheda United 9-0 Wilton United
+DESCRIPTION:Irland-Pokal
+LOCATION:Weavers Park\, Drogheda\, County Louth
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Finn Harps F.C. · Beker van Ierland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20140822-wexford-youths-finn-harps-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:FINN HARPS F.C. | Beker van Ierland | Derde ronde | ✈️ | Wexfor
+ d Youths 🇮🇪
+DESCRIPTION:Beker van Ierland\nStadion: Ferrycarrig Park\, Crossabeg
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-wexford-youths-finn-harps-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:Wexford Youths 1-2 Finn Harps F.C.
+DESCRIPTION:Beker van Ierland
+LOCATION:Ferrycarrig Park\, Crossabeg
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140914-avondale-united-finn-harps-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140914
+DTEND;VALUE=DATE:20140915
+SUMMARY:FINN HARPS F.C. | Beker van Ierland | Kwartfinales | ✈️ | Avond
+ ale United 🇮🇪
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Ierland\nStadion: Av
+ ondale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140914-avondale-united-finn-harps-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140914T130000Z
+DTEND:20140914T144500Z
+SUMMARY:Avondale United 1-1 Finn Harps F.C.
+DESCRIPTION:Beker van Ierland
+LOCATION:Avondale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140917-finn-harps-f-c-avondale-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140917
+DTEND;VALUE=DATE:20140918
+SUMMARY:FINN HARPS F.C. | Beker van Ierland | Replays | 🏟️ | Avondale 
+ United 🇮🇪
+DESCRIPTION:Aftrap: 20:45 (Europe/Madrid) · Beker van Ierland\nStadion: Fi
+ nn Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140917-finn-harps-f-c-avondale-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140917T184500Z
+DTEND:20140917T203000Z
+SUMMARY:Finn Harps F.C. 4-1 Avondale United
+DESCRIPTION:Beker van Ierland
+LOCATION:Finn Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20141005-st-patrick-s-athletic-finn-harps-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141005
+DTEND;VALUE=DATE:20141006
+SUMMARY:FINN HARPS F.C. | Beker van Ierland | Halve finales | ✈️ | St. 
+ Patrick's Athletic 🇮🇪
+DESCRIPTION:Aftrap: 14:45 (Europe/Madrid) · Beker van Ierland\nStadion: Ri
+ chmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20141005-st-patrick-s-athletic-finn-harps-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141005T124500Z
+DTEND:20141005T143000Z
+SUMMARY:St. Patrick's Athletic 6-1 Finn Harps F.C.
+DESCRIPTION:Beker van Ierland
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-belgrove-finn-harps-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150606
+DTEND;VALUE=DATE:20150607
+SUMMARY:FINN HARPS F.C. | Beker van Ierland | Tweede ronde | ✈️ | Belgr
+ ove 🇮🇪
+DESCRIPTION:Aftrap: 20:30 (Europe/Madrid) · Beker van Ierland\nStadion: Fr
+ ank Cooke Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-belgrove-finn-harps-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150606T183000Z
+DTEND:20150606T201500Z
+SUMMARY:Belgrove 0-1 Finn Harps F.C.
+DESCRIPTION:Beker van Ierland
+LOCATION:Frank Cooke Park\, Dublin
+END:VEVENT
+END:VCALENDAR

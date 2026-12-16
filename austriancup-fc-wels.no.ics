@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Wels · Østerriksk cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20100730-fc-wels-spg-neuhofen-ried-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:FC WELS | Østerriksk cup | Forrunde | 🏟️ | SPG Neuhofen Ried 
+ 🇦🇹
+DESCRIPTION:Østerriksk cup
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100730-fc-wels-spg-neuhofen-ried@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:FC Wels 1-2 SPG Neuhofen Ried
+DESCRIPTION:Østerriksk cup
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150718-sc-schwarz-wei-bregenz-fc-wels-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:FC WELS | Østerriksk cup | Første runde | ✈️ | SC Schwarz-Wei
+ ß Bregenz 🇦🇹
+DESCRIPTION:Avspark: 17:00 (Europe/Madrid) · Østerriksk cup\nStadion: Cas
+ inostadion\, Bregenz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150718-sc-schwarz-wei-bregenz-fc-wels@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T150000Z
+DTEND:20150718T164500Z
+SUMMARY:SC Schwarz-Weiß Bregenz 0-1 FC Wels
+DESCRIPTION:Østerriksk cup
+LOCATION:Casinostadion\, Bregenz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150923-fc-wels-fk-austria-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:FC WELS | Østerriksk cup | Andre runde | 🏟️ | FK Austria Wien
+  🇦🇹
+DESCRIPTION:Avspark: 19:00 (Europe/Madrid) · Østerriksk cup\nStadion: ASK
+ Ö-Stadion\, Wels
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150923-fc-wels-fk-austria-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T170000Z
+DTEND:20150923T184500Z
+SUMMARY:FC Wels 0-7 FK Austria Wien
+DESCRIPTION:Østerriksk cup
+LOCATION:ASKÖ-Stadion\, Wels
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210717-fc-wels-sc-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210717
+DTEND;VALUE=DATE:20210718
+SUMMARY:FC WELS | Østerriksk cup | Første runde | 🏟️ | SC Austria Lu
+ stenau 🇦🇹
+DESCRIPTION:Avspark: 16:00 (Europe/Madrid) · Østerriksk cup\nStadion: ASK
+ Ö Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210717-fc-wels-sc-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210717T140000Z
+DTEND:20210717T154500Z
+SUMMARY:FC Wels 1-3 SC Austria Lustenau
+DESCRIPTION:Østerriksk cup
+LOCATION:ASKÖ Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220716-fc-wels-fk-austria-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:FC WELS | Østerriksk cup | Første runde | 🏟️ | FK Austria Wi
+ en 🇦🇹
+DESCRIPTION:Avspark: 17:15 (Europe/Madrid) · Østerriksk cup\nStadion: HUB
+ ER Arena\, Wels
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220716-fc-wels-fk-austria-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220716T151500Z
+DTEND:20220716T170000Z
+SUMMARY:FC Wels 0-7 FK Austria Wien
+DESCRIPTION:Østerriksk cup
+LOCATION:HUBER Arena\, Wels
+END:VEVENT
+END:VCALENDAR

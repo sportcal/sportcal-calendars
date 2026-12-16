@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Darwen · FA Cup femminile
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-darwen-barnsley-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:DARWEN | FA Cup femminile | First round proper | 🏟️ | Barnsley
+  🇬🇧
+DESCRIPTION:FA Cup femminile\nStadio: Anchor Ground\, Darwen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-darwen-barnsley@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Darwen 1-5 Barnsley
+DESCRIPTION:FA Cup femminile
+LOCATION:Anchor Ground\, Darwen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-leeds-modernians-darwen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:DARWEN | FA Cup femminile | First round proper | ✈️ | Leeds Mod
+ ernians 🇬🇧
+DESCRIPTION:FA Cup femminile\nStadio: Leeds Modernians Sports Club\, Cookri
+ dge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-leeds-modernians-darwen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Leeds Modernians 2-4 Darwen
+DESCRIPTION:FA Cup femminile
+LOCATION:Leeds Modernians Sports Club\, Cookridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-darwen-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:DARWEN | FA Cup femminile | Second round proper | 🏟️ | Leeds U
+ nited 🇬🇧
+DESCRIPTION:FA Cup femminile\nStadio: Multevo Anchor Ground\, Darwen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-darwen-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Darwen 1-1 Leeds United
+DESCRIPTION:FA Cup femminile\nDarwen won 4–3 on penalties.
+LOCATION:Multevo Anchor Ground\, Darwen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-darwen-blackburn-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:DARWEN | FA Cup femminile | Third round proper | 🏟️ | Blackbur
+ n Rovers 🇬🇧
+DESCRIPTION:FA Cup femminile\nStadio: Anchor Ground\, Darwen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-darwen-blackburn-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:Darwen 0-4 Blackburn Rovers
+DESCRIPTION:FA Cup femminile
+LOCATION:Anchor Ground\, Darwen
+END:VEVENT
+END:VCALENDAR

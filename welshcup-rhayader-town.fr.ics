@@ -7,8 +7,97 @@ X-WR-CALNAME:Rhayader Town · Coupe de Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20160910-rhayader-town-machynlleth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:RHAYADER TOWN | Coupe de Wales | Deuxième tour de qualification | 
+ 🏟️ | Machynlleth 🇬🇧
+DESCRIPTION:Coupe de Wales\nStade: The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-rhayader-town-machynlleth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:Rhayader Town 6-2 Machynlleth
+DESCRIPTION:Coupe de Wales
+LOCATION:The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161004-rhayader-town-caerau-ely-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161004
+DTEND;VALUE=DATE:20161005
+SUMMARY:RHAYADER TOWN | Coupe de Wales | Premier tour | 🏟️ | Caerau (E
+ ly) 🇬🇧
+DESCRIPTION:Coupe de Wales\nStade: The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161004-rhayader-town-caerau-ely@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161004
+DTEND;VALUE=DATE:20161005
+SUMMARY:Rhayader Town 4-3 Caerau (Ely)
+DESCRIPTION:Coupe de Wales
+LOCATION:The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161105-rhayader-town-goytre-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161105
+DTEND;VALUE=DATE:20161106
+SUMMARY:RHAYADER TOWN | Coupe de Wales | Deuxième tour | 🏟️ | Goytre 
+ 🇬🇧
+DESCRIPTION:Coupe de Wales\nStade: The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161105-rhayader-town-goytre@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161105
+DTEND;VALUE=DATE:20161106
+SUMMARY:Rhayader Town 1-2 Goytre
+DESCRIPTION:Coupe de Wales
+LOCATION:The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-abermule-rhayader-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:RHAYADER TOWN | Coupe de Wales | Premier tour de qualification | 
+ ✈️ | Abermule 🇬🇧
+DESCRIPTION:Coupe de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-abermule-rhayader-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:Abermule 3-2 Rhayader Town
+DESCRIPTION:Coupe de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210710-rhayader-town-builth-wells-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:RHAYADER TOWN | Coupe de Wales | Central | 🏟️ | Builth Wells 
+ 🇬🇧
+DESCRIPTION:Coupe de Wales\nStade: The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210710-rhayader-town-builth-wells@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:Rhayader Town 1-2 Builth Wells
+DESCRIPTION:Coupe de Wales
+LOCATION:The WeirgloddRhayaderPowys
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-rhayader-town-castell-alun-colts-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:RHAYADER TOWN | Coupe de Wales | Premier tour de qualification | 
@@ -17,7 +106,7 @@ DESCRIPTION:Coupe de Wales\nStade: The WeirgloddRhayaderPowys
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-rhayader-town-castell-alun-colts@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Rhayader Town 1-3 Castell Alun Colts

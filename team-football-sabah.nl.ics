@@ -8,8 +8,500 @@ X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Champions\, Premier L
  eague.
 X-SPORTCAL-COMBINED:azerbaijancup,champions,premierleagueaz
 BEGIN:VEVENT
+UID:azerbaijancup-20171129-sumgayit-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:SABAH | Beker van Azerbeidzjan | Tweede ronde | ✈️ | Sumgayit 
+ 🇦🇿
+DESCRIPTION:Aftrap: 13:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Kapital Bank Arena\, Sumgayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-sumgayit-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T120000Z
+DTEND:20171129T134500Z
+SUMMARY:Sumgayit 3-0 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Kapital Bank Arena\, Sumgayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-agsu-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181206
+DTEND;VALUE=DATE:20181207
+SUMMARY:SABAH | Beker van Azerbeidzjan | Eerste ronde | ✈️ | Ağsu 🇦
+ 🇿
+DESCRIPTION:Aftrap: 10:30 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Agsu City Stadium\, Agsu
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-agsu-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181206T093000Z
+DTEND:20181206T111500Z
+SUMMARY:Ağsu 0-3 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Agsu City Stadium\, Agsu
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181216-gabala-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181216
+DTEND;VALUE=DATE:20181217
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | ✈️ | Gabala 
+ 🇦🇿
+DESCRIPTION:Aftrap: 11:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Gabala City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181216-gabala-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181216T100000Z
+DTEND:20181216T114500Z
+SUMMARY:Gabala 1-0 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Gabala City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181220-sabah-gabala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181220
+DTEND;VALUE=DATE:20181221
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | 🏟️ | Gabala 
+ 🇦🇿
+DESCRIPTION:Aftrap: 13:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Alinja Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181220-sabah-gabala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181220T120000Z
+DTEND:20181220T134500Z
+SUMMARY:Sabah 0-1 Gabala
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Alinja Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210125-sabah-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210125
+DTEND;VALUE=DATE:20210126
+SUMMARY:SABAH | Beker van Azerbeidzjan | Eerste ronde | 🏟️ | Kapaz 
+ 🇦🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210125-sabah-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210125T130000Z
+DTEND:20210125T144500Z
+SUMMARY:Sabah 1-2 Kapaz
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20211211-sabah-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211211
+DTEND;VALUE=DATE:20211212
+SUMMARY:SABAH | Beker van Azerbeidzjan | Eerste ronde | 🏟️ | Kapaz 
+ 🇦🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20211211-sabah-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211211T140000Z
+DTEND:20211211T154500Z
+SUMMARY:Sabah 3-0 Kapaz
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220201-neftci-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220201
+DTEND;VALUE=DATE:20220202
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | ✈️ | Neftçi 
+ 🇦🇿
+DESCRIPTION:Aftrap: 16:45 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Eighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220201-neftci-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220201T154500Z
+DTEND:20220201T173000Z
+SUMMARY:Neftçi 1-1 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Eighth Kilometer District Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220212-sabah-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | 🏟️ | Neftçi 
+ 🇦🇿
+DESCRIPTION:Aftrap: 13:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220212-sabah-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220212T120000Z
+DTEND:20220212T134500Z
+SUMMARY:Sabah 1-3 Neftçi
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-sabah-qaradag-lokbatan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221123
+DTEND;VALUE=DATE:20221124
+SUMMARY:SABAH | Beker van Azerbeidzjan | Eerste ronde | 🏟️ | Qaradağ 
+ Lökbatan 🇦🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-sabah-qaradag-lokbatan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221123T130000Z
+DTEND:20221123T144500Z
+SUMMARY:Sabah 5-0 Qaradağ Lökbatan
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221209-sabail-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221209
+DTEND;VALUE=DATE:20221210
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | ✈️ | Sabail 
+ 🇦🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bayil Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221209-sabail-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221209T130000Z
+DTEND:20221209T144500Z
+SUMMARY:Sabail 3-2 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bayil Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221219-sabah-sabail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221219
+DTEND;VALUE=DATE:20221220
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | 🏟️ | Sabail 
+ 🇦🇿
+DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221219-sabah-sabail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221219T150000Z
+DTEND:20221219T164500Z
+SUMMARY:Sabah 0-1 Sabail
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231218-kapaz-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231218
+DTEND;VALUE=DATE:20231219
+SUMMARY:SABAH | Beker van Azerbeidzjan | Last 16 | ✈️ | Kapaz 🇦🇿
+DESCRIPTION:Aftrap: 11:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231218-kapaz-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231218T100000Z
+DTEND:20231218T114500Z
+SUMMARY:Kapaz 3-4 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240130-sabah-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240130
+DTEND;VALUE=DATE:20240131
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | 🏟️ | Qarabağ 
+ 🇦🇿
+DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240130-sabah-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240130T150000Z
+DTEND:20240130T164500Z
+SUMMARY:Sabah 1-7 Qarabağ
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240208-qarabag-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240208
+DTEND;VALUE=DATE:20240209
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | ✈️ | Qarabağ 
+ 🇦🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240208-qarabag-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240208T160000Z
+DTEND:20240208T174500Z
+SUMMARY:Qarabağ 3-4 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241203-turan-tovuz-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:SABAH | Beker van Azerbeidzjan | Last 16 | ✈️ | Turan Tovuz 
+ 🇦🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241203-turan-tovuz-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241203T140000Z
+DTEND:20241203T154500Z
+SUMMARY:Turan Tovuz 2-2 Sabah
+DESCRIPTION:Beker van Azerbeidzjan\nSabah won 3–1 on penalties.
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-sabah-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | 🏟️ | Sumgayit 
+ 🇦🇿
+DESCRIPTION:Aftrap: 15:30 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-sabah-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250205T143000Z
+DTEND:20250205T161500Z
+SUMMARY:Sabah 0-0 Sumgayit
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250227-sumgayit-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | ✈️ | Sumgayit 
+ 🇦🇿
+DESCRIPTION:Aftrap: 16:30 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250227-sumgayit-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T153000Z
+DTEND:20250227T171500Z
+SUMMARY:Sumgayit 0-4 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250402-neftci-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:SABAH | Beker van Azerbeidzjan | Halve finales | ✈️ | Neftçi 
+ 🇦🇿
+DESCRIPTION:Aftrap: 17:30 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250402-neftci-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T153000Z
+DTEND:20250402T171500Z
+SUMMARY:Neftçi 1-2 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250423-sabah-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:SABAH | Beker van Azerbeidzjan | Halve finales | 🏟️ | Neftçi 
+ 🇦🇿
+DESCRIPTION:Aftrap: 19:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250423-sabah-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250423T170000Z
+DTEND:20250423T184500Z
+SUMMARY:Sabah 1-1 Neftçi
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250531-qarabag-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250531
+DTEND;VALUE=DATE:20250601
+SUMMARY:SABAH | Beker van Azerbeidzjan | Finale | ✈️ | Qarabağ 🇦
+ 🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Sumgayit City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250531-qarabag-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250531T150000Z
+DTEND:20250531T164500Z
+SUMMARY:Qarabağ 2-3 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Sumgayit City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251203-imisli-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:SABAH | Beker van Azerbeidzjan | Last 16 | ✈️ | İmişli 🇦
+ 🇿
+DESCRIPTION:Aftrap: 11:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Lökbatan Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251203-imisli-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T100000Z
+DTEND:20251203T114500Z
+SUMMARY:İmişli 1-2 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Lökbatan Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260204-sabah-qabala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | 🏟️ | Qabala 
+ 🇦🇿
+DESCRIPTION:Aftrap: 16:30 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260204-sabah-qabala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260204T153000Z
+DTEND:20260204T171500Z
+SUMMARY:Sabah 0-0 Qabala
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260305-qabala-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | ✈️ | Qabala 
+ 🇦🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260305-qabala-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260305T140000Z
+DTEND:20260305T154500Z
+SUMMARY:Qabala 3-3 Sabah
+DESCRIPTION:Beker van Azerbeidzjan\nSabah won 4–2 on penalties.
+LOCATION:City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260403-qarabag-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:SABAH | Beker van Azerbeidzjan | Halve finales | ✈️ | Qarabağ 
+ 🇦🇿
+DESCRIPTION:Aftrap: 18:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260403-qarabag-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260403T160000Z
+DTEND:20260403T174500Z
+SUMMARY:Qarabağ 2-2 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260422-sabah-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:SABAH | Beker van Azerbeidzjan | Halve finales | 🏟️ | Qarabağ
+  🇦🇿
+DESCRIPTION:Aftrap: 18:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Bank Respublika Arena\, Masazir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260422-sabah-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260422T160000Z
+DTEND:20260422T174500Z
+SUMMARY:Sabah 2-1 Qarabağ
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Bank Respublika Arena\, Masazir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260513-zira-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:SABAH | Beker van Azerbeidzjan | Finale | ✈️ | Zira 🇦🇿
+DESCRIPTION:Aftrap: 18:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
+ n: Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260513-zira-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260513T160000Z
+DTEND:20260513T174500Z
+SUMMARY:Zira 1-2 Sabah
+DESCRIPTION:Beker van Azerbeidzjan
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
 UID:premierleagueaz-20260815-sabah-kapaz-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:SABAH | Premier League van Belarus | S1 | 🏟️ | Kapaz 🇦🇿
@@ -18,7 +510,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260815-sabah-kapaz@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Sabah 2-0 Kapaz
@@ -27,7 +519,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260831-araz-naxc-van-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:SABAH | Premier League van Belarus | S3 | ✈️ | Araz-Naxçıvan 
@@ -37,7 +529,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: City Stadium\, Shamki
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260831-araz-naxc-van-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Araz-Naxçıvan 0-1 Sabah
@@ -46,7 +538,7 @@ LOCATION:City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260905-sabah-zira-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:SABAH | Premier League van Belarus | S4 | 🏟️ | Zira 🇦🇿
@@ -55,7 +547,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260905-sabah-zira@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Sabah 5-0 Zira
@@ -64,7 +556,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-manchester-united-sabah-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:SABAH | Champions League | S1 | ✈️ | Manchester United 🇬🇧
@@ -73,7 +565,7 @@ DESCRIPTION:Aftrap: 21:00 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-manchester-united-sabah@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260910T190000Z
 DTEND:20260910T204500Z
 SUMMARY:Manchester United 4-0 Sabah
@@ -82,7 +574,7 @@ LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260914-shafa-baku-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:SABAH | Premier League van Belarus | S5 | ✈️ | Shafa Baku 🇦
@@ -92,7 +584,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Kapital Bank Arena\,
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260914-shafa-baku-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Shafa Baku 0-3 Sabah
@@ -101,7 +593,7 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260919-sabah-imishli-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:SABAH | Premier League van Belarus | S6 | 🏟️ | Imishli 🇦
@@ -111,7 +603,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260919-sabah-imishli@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Sabah 3-1 Imishli
@@ -120,7 +612,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261009-neftci-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:SABAH | Premier League van Belarus | S7 | ✈️ | Neftçi 🇦🇿
@@ -128,7 +620,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261009-neftci-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Neftçi 0-0 Sabah
@@ -137,7 +629,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-sabah-sk-slavia-praha-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:SABAH | Champions League | S2 | 🏟️ | SK Slavia Praha 🇨🇿
@@ -146,7 +638,7 @@ DESCRIPTION:Aftrap: 18:45 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-sabah-sk-slavia-praha@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261013T164500Z
 DTEND:20261013T183000Z
 SUMMARY:Sabah 2-0 SK Slavia Praha
@@ -155,7 +647,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261017-qabala-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SABAH | Premier League van Belarus | S8 | ✈️ | Qabala 🇦🇿
@@ -163,7 +655,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261017-qabala-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Qabala 0-4 Sabah
@@ -172,7 +664,7 @@ LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-sabah-borussia-dortmund-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:SABAH | Champions League | S3 | 🏟️ | Borussia Dortmund 🇩
@@ -182,7 +674,7 @@ DESCRIPTION:Aftrap: 18:45 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-sabah-borussia-dortmund@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261020T164500Z
 DTEND:20261020T183000Z
 SUMMARY:Sabah 1-2 Borussia Dortmund
@@ -191,7 +683,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261025-sabah-qarabag-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:SABAH | Premier League van Belarus | S9 | 🏟️ | Qarabağ 🇦
@@ -201,7 +693,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261025-sabah-qarabag@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Sabah 0-0 Qarabağ
@@ -210,7 +702,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261030-turan-tovuz-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:SABAH | Premier League van Belarus | S10 | ✈️ | Turan Tovuz 
@@ -219,7 +711,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261030-turan-tovuz-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Turan Tovuz 3-2 Sabah
@@ -228,7 +720,7 @@ LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-viking-fk-sabah-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:SABAH | Champions League | S4 | ✈️ | Viking FK 🇳🇴
@@ -237,7 +729,7 @@ DESCRIPTION:Aftrap: 21:00 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-viking-fk-sabah@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261104T200000Z
 DTEND:20261104T214500Z
 SUMMARY:Viking FK 4-1 Sabah
@@ -246,7 +738,7 @@ LOCATION:Lyse Arena\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261108-sabah-shamakhi-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SABAH | Premier League van Belarus | S11 | 🏟️ | Shamakhi 🇦
@@ -256,7 +748,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261108-sabah-shamakhi@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Sabah 2-2 Shamakhi
@@ -265,7 +757,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261120-sumgayit-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:SABAH | Premier League van Belarus | S12 | ✈️ | Sumgayit 🇦
@@ -275,7 +767,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: City Stadium\, Sumgai
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261120-sumgayit-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Sumgayit 1-5 Sabah
@@ -284,7 +776,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-sabah-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:SABAH | Champions League | S5 | 🏟️ | FC Barcelona 🇪🇸
@@ -293,7 +785,7 @@ DESCRIPTION:Aftrap: 18:45 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-sabah-fc-barcelona@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261125T174500Z
 DTEND:20261125T193000Z
 SUMMARY:Sabah 1-4 FC Barcelona
@@ -302,7 +794,7 @@ LOCATION:Baku Olympic Stadium\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261128-sabah-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SABAH | Premier League van Belarus | S13 | 🏟️ | Araz-Naxçıva
@@ -312,7 +804,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261128-sabah-araz-naxc-van@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Sabah 2-0 Araz-Naxçıvan
@@ -321,7 +813,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261201-sabah-imishli-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:SABAH | Beker van Azerbeidzjan | Last 16 | 🏟️ | Imishli 🇦
@@ -331,7 +823,7 @@ DESCRIPTION:Aftrap: 13:00 (Europe/Madrid) · Beker van Azerbeidzjan\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261201-sabah-imishli@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261201T120000Z
 DTEND:20261201T134500Z
 SUMMARY:Sabah 1-1 Imishli
@@ -340,7 +832,7 @@ LOCATION:Dalga Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261204-zira-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:SABAH | Premier League van Belarus | S14 | ✈️ | Zira 🇦🇿
@@ -349,7 +841,7 @@ DESCRIPTION:Premier League van Azerbeidzjan\nStadion: Zira Olympic Sport Co
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261204-zira-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Zira 0-1 Sabah
@@ -358,7 +850,7 @@ LOCATION:Zira Olympic Sport Complex Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-villarreal-sabah-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:SABAH | Champions League | S6 | ✈️ | Villarreal 🇪🇸
@@ -367,7 +859,7 @@ DESCRIPTION:Aftrap: 18:45 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-villarreal-sabah@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261208T174500Z
 DTEND:20261208T193000Z
 SUMMARY:Villarreal 4-2 Sabah
@@ -376,7 +868,7 @@ LOCATION:Estadio de la Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261217-sabah-sumgayit-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:SABAH | Premier League van Belarus | S2 | 🏟️ | Sumgayit 🇦
@@ -385,7 +877,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261217-sabah-sumgayit@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Sabah - Sumgayit · TBD
@@ -395,7 +887,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261221-imishli-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:SABAH | Premier League van Belarus | S16 | ✈️ | Imishli 🇦
@@ -404,7 +896,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261221-imishli-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Imishli - Sabah · TBD
@@ -414,7 +906,7 @@ LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-sabah-napoli-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:SABAH | Champions League | S7 | 🏟️ | Napoli 🇮🇹
@@ -423,7 +915,7 @@ DESCRIPTION:Aftrap: 18:45 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-sabah-napoli@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270120T174500Z
 DTEND:20270120T193000Z
 SUMMARY:Sabah - Napoli
@@ -432,7 +924,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270123-sabah-neftci-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:SABAH | Premier League van Belarus | S17 | 🏟️ | Neftçi 🇦
@@ -441,7 +933,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270123-sabah-neftci@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Sabah - Neftçi · TBD
@@ -451,7 +943,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-arsenal-sabah-dia@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:SABAH | Champions League | S8 | ✈️ | Arsenal 🇬🇧
@@ -460,7 +952,7 @@ DESCRIPTION:Aftrap: 21:00 (Europe/Madrid) · UEFA Champions League\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-arsenal-sabah@sportcal
-DTSTAMP:20261215T170328Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Arsenal - Sabah
@@ -469,7 +961,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-sabah-qabala-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SABAH | Premier League van Belarus | S18 | 🏟️ | Qabala 🇦
@@ -478,7 +970,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-sabah-qabala@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Sabah - Qabala · TBD
@@ -488,7 +980,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20270202-araz-naxc-van-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:SABAH | Beker van Azerbeidzjan | Kwartfinales | ✈️ | Araz-Naxç
@@ -497,7 +989,7 @@ DESCRIPTION:Tijd nog te bevestigen · Beker van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20270202-araz-naxc-van-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Araz-Naxçıvan - Sabah · TBD
@@ -507,7 +999,7 @@ LOCATION:City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-qarabag-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SABAH | Premier League van Belarus | S19 | ✈️ | Qarabağ 🇦
@@ -516,7 +1008,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-qarabag-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Qarabağ - Sabah · TBD
@@ -526,7 +1018,7 @@ LOCATION:Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-sabah-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SABAH | Premier League van Belarus | S20 | 🏟️ | Turan Tovuz 
@@ -535,7 +1027,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-sabah-turan-tovuz@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sabah - Turan Tovuz · TBD
@@ -545,7 +1037,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-shamakhi-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SABAH | Premier League van Belarus | S21 | ✈️ | Shamakhi 🇦
@@ -554,7 +1046,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-shamakhi-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Shamakhi - Sabah · TBD
@@ -564,7 +1056,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-kapaz-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SABAH | Premier League van Belarus | S22 | ✈️ | Kapaz 🇦🇿
@@ -572,7 +1064,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-kapaz-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kapaz - Sabah · TBD
@@ -582,7 +1074,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-sumgayit-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SABAH | Premier League van Belarus | S23 | ✈️ | Sumgayit 🇦
@@ -591,7 +1083,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-sumgayit-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Sumgayit - Sabah · TBD
@@ -601,7 +1093,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-turan-tovuz-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SABAH | Premier League van Belarus | S24 | ✈️ | Turan Tovuz 
@@ -610,7 +1102,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-turan-tovuz-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Turan Tovuz - Sabah · TBD
@@ -620,7 +1112,7 @@ LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-sabah-kapaz-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:SABAH | Premier League van Belarus | S25 | 🏟️ | Kapaz 🇦🇿
@@ -628,7 +1120,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-sabah-kapaz@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Sabah - Kapaz · TBD
@@ -638,7 +1130,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-araz-naxc-van-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:SABAH | Premier League van Belarus | S26 | ✈️ | Araz-Naxçıvan
@@ -647,7 +1139,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-araz-naxc-van-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Araz-Naxçıvan - Sabah · TBD
@@ -657,7 +1149,7 @@ LOCATION:City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-sabah-qabala-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:SABAH | Premier League van Belarus | S27 | 🏟️ | Qabala 🇦
@@ -666,7 +1158,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-sabah-qabala@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sabah - Qabala · TBD
@@ -676,7 +1168,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-shafa-baku-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:SABAH | Premier League van Belarus | S28 | ✈️ | Shafa Baku 🇦
@@ -685,7 +1177,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-shafa-baku-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Shafa Baku - Sabah · TBD
@@ -695,7 +1187,7 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-sabah-qarabag-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SABAH | Premier League van Belarus | S29 | 🏟️ | Qarabağ 🇦
@@ -704,7 +1196,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-sabah-qarabag@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Sabah - Qarabağ · TBD
@@ -714,7 +1206,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-imishli-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:SABAH | Premier League van Belarus | S30 | ✈️ | Imishli 🇦
@@ -723,7 +1215,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-imishli-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Imishli - Sabah · TBD
@@ -733,7 +1225,7 @@ LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-sabah-neftci-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:SABAH | Premier League van Belarus | S31 | 🏟️ | Neftçi 🇦
@@ -742,7 +1234,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-sabah-neftci@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Sabah - Neftçi · TBD
@@ -752,7 +1244,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-zira-sabah-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:SABAH | Premier League van Belarus | S32 | ✈️ | Zira 🇦🇿
@@ -760,7 +1252,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-zira-sabah@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Zira - Sabah · TBD
@@ -770,7 +1262,7 @@ LOCATION:Zira Olympic Sport Complex Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-sabah-shamakhi-dia@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:SABAH | Premier League van Belarus | S33 | 🏟️ | Shamakhi 🇦
@@ -779,7 +1271,7 @@ DESCRIPTION:Tijd nog te bevestigen · Premier League van Azerbeidzjan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-sabah-shamakhi@sportcal
-DTSTAMP:20261215T162212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Sabah - Shamakhi · TBD

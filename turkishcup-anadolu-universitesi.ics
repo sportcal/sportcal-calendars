@@ -4,21 +4,64 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Anadolu Üniversitesi · Turkish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
 BEGIN:VEVENT
-UID:turkishcup-20261202-anadolu-universitesi-samsunspor-tc-dia@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:ANADOLU ÜNIVERSITESI | Turkish Cup | 🏟️ | Samsunspor [TC] 
- 🇹🇷
-DESCRIPTION:Inici: 12:00 (Europe/Madrid) · Turkish Cup
+UID:turkishcup-20230927-anadolu-universitesi-sincan-belediyespor-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:ANADOLU ÜNIVERSITESI | Turkish Cup | Primera ronda | 🏟️ | Sin
+ can Belediyespor 🇹🇷
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · Turkish Cup\nEstadi: Osmangazi 
+ Üniversitesi\, Eskisehir
 END:VEVENT
 BEGIN:VEVENT
-UID:turkishcup-20261202-anadolu-universitesi-samsunspor-tc@sportcal
-DTSTAMP:20261202T205035Z
-DTSTART:20261202T110000Z
-DTEND:20261202T124500Z
-SUMMARY:Anadolu Üniversitesi - Samsunspor [TC]
+UID:turkishcup-20230927-anadolu-universitesi-sincan-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T113000Z
+DTEND:20230927T131500Z
+SUMMARY:Anadolu Üniversitesi 1-2 Sincan Belediyespor
 DESCRIPTION:Turkish Cup
+LOCATION:Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241030-aliaga-anadolu-universitesi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:ANADOLU ÜNIVERSITESI | Turkish Cup | Tercera ronda | ✈️ | Alia
+ ğa 🇹🇷
+DESCRIPTION:Inici: 11:30 (Europe/Madrid) · Turkish Cup\nEstadi: Aliağa At
+ atürk\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241030-aliaga-anadolu-universitesi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T103000Z
+DTEND:20241030T121500Z
+SUMMARY:Aliağa 2-3 Anadolu Üniversitesi
+DESCRIPTION:Turkish Cup
+LOCATION:Aliağa Atatürk\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-anadolu-universitesi-bucaspor-1928-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:ANADOLU ÜNIVERSITESI | Turkish Cup | Quarta ronda | 🏟️ | Buca
+ spor 1928 🇹🇷
+DESCRIPTION:Inici: 11:30 (Europe/Madrid) · Turkish Cup\nEstadi: Osmangazi 
+ Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-anadolu-universitesi-bucaspor-1928@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T103000Z
+DTEND:20241204T121500Z
+SUMMARY:Anadolu Üniversitesi 1-2 Bucaspor 1928
+DESCRIPTION:Turkish Cup
+LOCATION:Osmangazi Üniversitesi\, Eskisehir
 END:VEVENT
 END:VCALENDAR

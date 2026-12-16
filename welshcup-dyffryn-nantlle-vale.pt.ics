@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dyffryn Nantlle Vale · Taça de Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20161001-dyffryn-nantlle-vale-holyhead-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161001
+DTEND;VALUE=DATE:20161002
+SUMMARY:DYFFRYN NANTLLE VALE | Taça de Wales | Primeira ronda | 🏟️ | 
+ Holyhead Hotspur 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161001-dyffryn-nantlle-vale-holyhead-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161001
+DTEND;VALUE=DATE:20161002
+SUMMARY:Dyffryn Nantlle Vale 0-3 Holyhead Hotspur
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-dyffryn-nantlle-vale-gaerwen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:DYFFRYN NANTLLE VALE | Taça de Wales | Primeira ronda de qualifica
+ ção | 🏟️ | Gaerwen 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-dyffryn-nantlle-vale-gaerwen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:Dyffryn Nantlle Vale 9-1 Gaerwen
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-dyffryn-nantlle-vale-mynydd-llandegai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:DYFFRYN NANTLLE VALE | Taça de Wales | Segunda ronda de qualifica
+ ção | 🏟️ | Mynydd Llandegai 🇬🇧
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-dyffryn-nantlle-vale-mynydd-llandegai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:Dyffryn Nantlle Vale 2-2 Mynydd Llandegai
+DESCRIPTION:Taça de Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-llandudno-amateurs-dyffryn-nantlle-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:DYFFRYN NANTLLE VALE | Taça de Wales | Primeira ronda | ✈️ | L
+ landudno Amateurs 🇬🇧
+DESCRIPTION:Taça de Wales\nEstádio: Maesdu Park[[Llandudno\, Wales|Llandu
+ dno]]
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-llandudno-amateurs-dyffryn-nantlle-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:Llandudno Amateurs 2-4 Dyffryn Nantlle Vale
+DESCRIPTION:Taça de Wales
+LOCATION:Maesdu Park[[Llandudno\, Wales|Llandudno]]
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,100 @@ X-WR-CALNAME:SJK-j · Coupe de Finlande
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20220305-lapuan-virkia-sjk-j-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:SJK-J | Coupe de Finlande | Premier tour - Grup 6 | ✈️ | Lapuan
+  Virkiä 🇫🇮
+DESCRIPTION:Coup d'envoi: 13:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Urheiluopiston Palloiluhalli\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220305-lapuan-virkia-sjk-j@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220305T120000Z
+DTEND:20220305T134500Z
+SUMMARY:Lapuan Virkiä 0-3 SJK-j
+DESCRIPTION:Coupe de Finlande
+LOCATION:Urheiluopiston Palloiluhalli\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230321-bollklubben-48-sjk-j-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230321
+DTEND;VALUE=DATE:20230322
+SUMMARY:SJK-J | Coupe de Finlande | Tour 1 - Grup 9 | ✈️ | Bollklubben-
+ 48 🇫🇮
+DESCRIPTION:Coupe de Finlande\nStade: Fennia-Areena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230321-bollklubben-48-sjk-j@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230321
+DTEND;VALUE=DATE:20230322
+SUMMARY:Bollklubben-48 1-4 SJK-j
+DESCRIPTION:Coupe de Finlande
+LOCATION:Fennia-Areena\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230406-sjk-j-fc-kiisto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230406
+DTEND;VALUE=DATE:20230407
+SUMMARY:SJK-J | Coupe de Finlande | Tour 2 - Grup 7 | 🏟️ | FC Kiisto 
+ 🇫🇮
+DESCRIPTION:Coupe de Finlande\nStade: OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230406-sjk-j-fc-kiisto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230406
+DTEND;VALUE=DATE:20230407
+SUMMARY:SJK-j 2-2 FC Kiisto
+DESCRIPTION:Coupe de Finlande\nSJK-j won 4–3 on penalties.
+LOCATION:OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230506-sjk-j-kemin-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230506
+DTEND;VALUE=DATE:20230507
+SUMMARY:SJK-J | Coupe de Finlande | Tour 3 - Grup 4 | 🏟️ | Kemin Pallo
+ seura 🇫🇮
+DESCRIPTION:Coupe de Finlande\nStade: OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230506-sjk-j-kemin-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230506
+DTEND;VALUE=DATE:20230507
+SUMMARY:SJK-j 1-3 Kemin Palloseura
+DESCRIPTION:Coupe de Finlande
+LOCATION:OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-sjk-j-sisu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:SJK-J | Coupe de Finlande | Tour 1 - Grup 9 | 🏟️ | Sisu 🇫
+ 🇮
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : WallSport-Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-sjk-j-sisu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240302T170000Z
+DTEND:20240302T184500Z
+SUMMARY:SJK-j 0-2 Sisu
+DESCRIPTION:Coupe de Finlande
+LOCATION:WallSport-Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260307-esse-ik-sjk-j-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:SJK-J | Coupe de Finlande | Group 9 (Ostrobothnia\, South Ostroboth
@@ -18,7 +110,7 @@ DESCRIPTION:Coup d'envoi: 14:30 (Europe/Madrid) · Coupe de Finlande\nStade
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260307-esse-ik-sjk-j@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260307T133000Z
 DTEND:20260307T151500Z
 SUMMARY:Esse IK 3-5 SJK-j
@@ -27,7 +119,7 @@ LOCATION:LKI Arena TN\, Bennäs
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260326-sjk-j-vpv-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
 SUMMARY:SJK-J | Coupe de Finlande | Tour 2 - Grup 6 | 🏟️ | VPV 🇫
@@ -37,7 +129,7 @@ DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Coupe de Finlande\nStade
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260326-sjk-j-vpv@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260326T170000Z
 DTEND:20260326T184500Z
 SUMMARY:SJK-j 1-1 VPV

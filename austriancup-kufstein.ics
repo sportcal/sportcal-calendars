@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kufstein · Austrian Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110723-grodig-kufstein-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:KUFSTEIN | Austrian Cup | Ronda prèvia | ✈️ | Grödig 🇦🇹
+DESCRIPTION:Austrian Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110723-grodig-kufstein@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:Grödig 2-1 Kufstein
+DESCRIPTION:Austrian Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120714-kufstein-ried-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120714
+DTEND;VALUE=DATE:20120715
+SUMMARY:KUFSTEIN | Austrian Cup | Primera ronda | 🏟️ | Ried 🇦🇹
+DESCRIPTION:Austrian Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120714-kufstein-ried@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120714
+DTEND;VALUE=DATE:20120715
+SUMMARY:Kufstein 1-4 Ried
+DESCRIPTION:Austrian Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140713-gleisdorf-kufstein-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140713
+DTEND;VALUE=DATE:20140714
+SUMMARY:KUFSTEIN | Austrian Cup | Primera ronda | ✈️ | Gleisdorf 🇦
+ 🇹
+DESCRIPTION:Inici: 10:30 (Europe/Madrid) · Austrian Cup\nEstadi: Solarstad
+ ion\, Gleisdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140713-gleisdorf-kufstein@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140713T083000Z
+DTEND:20140713T101500Z
+SUMMARY:Gleisdorf 1-2 Kufstein
+DESCRIPTION:Austrian Cup
+LOCATION:Solarstadion\, Gleisdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140923-kufstein-fac-team-fur-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140923
+DTEND;VALUE=DATE:20140924
+SUMMARY:KUFSTEIN | Austrian Cup | Segona ronda | 🏟️ | FAC Team für Wi
+ en 🇦🇹
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Austrian Cup\nEstadi: Kufstein 
+ Arena\, Kufstein
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140923-kufstein-fac-team-fur-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140923T170000Z
+DTEND:20140923T184500Z
+SUMMARY:Kufstein 1-6 FAC Team für Wien
+DESCRIPTION:Austrian Cup
+LOCATION:Kufstein Arena\, Kufstein
+END:VEVENT
+END:VCALENDAR

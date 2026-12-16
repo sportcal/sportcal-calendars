@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. FFC Erfurt · DFB-Pokal femminile
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20200927-1-ffc-erfurt-phoenix-leipzig-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:1. FFC ERFURT | DFB-Pokal femminile | Primo turno | 🏟️ | Phoen
+ ix Leipzig 🇩🇪
+DESCRIPTION:Calcio d'inizio: 14:00 (Europe/Madrid) · DFB-Pokal femminile\n
+ Stadio: Sportforum Johannesplatz\, Erfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20200927-1-ffc-erfurt-phoenix-leipzig@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200927T120000Z
+DTEND:20200927T134500Z
+SUMMARY:1. FFC Erfurt 3-1 Phoenix Leipzig
+DESCRIPTION:DFB-Pokal femminile
+LOCATION:Sportforum Johannesplatz\, Erfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20201101-sv-67-weinberg-1-ffc-erfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201101
+DTEND;VALUE=DATE:20201102
+SUMMARY:1. FFC ERFURT | DFB-Pokal femminile | Secondo turno | ✈️ | SV 6
+ 7 Weinberg 🇩🇪
+DESCRIPTION:Calcio d'inizio: 14:00 (Europe/Madrid) · DFB-Pokal femminile\n
+ Stadio: Sportplatz Weinberg\, Weinberg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20201101-sv-67-weinberg-1-ffc-erfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201101T130000Z
+DTEND:20201101T144500Z
+SUMMARY:SV 67 Weinberg 5-0 1. FFC Erfurt
+DESCRIPTION:DFB-Pokal femminile
+LOCATION:Sportplatz Weinberg\, Weinberg
+END:VEVENT
+END:VCALENDAR

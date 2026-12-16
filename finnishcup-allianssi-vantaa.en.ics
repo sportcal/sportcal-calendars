@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allianssi Vantaa · Finnish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150214-fc-honka-3-allianssi-vantaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150214
+DTEND;VALUE=DATE:20150215
+SUMMARY:ALLIANSSI VANTAA | Finnish Cup | second round | ✈️ | FC Honka/3
+  🇫🇮
+DESCRIPTION:Kick-off: 13:00 (Europe/Madrid) · Finnish Cup\nStadium: Tapiol
+ a 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150214-fc-honka-3-allianssi-vantaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150214T120000Z
+DTEND:20150214T134500Z
+SUMMARY:FC Honka/3 0-2 Allianssi Vantaa
+DESCRIPTION:Finnish Cup
+LOCATION:Tapiola 1 TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150308-allianssi-vantaa-bk-46-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150308
+DTEND;VALUE=DATE:20150309
+SUMMARY:ALLIANSSI VANTAA | Finnish Cup | third round | 🏟️ | BK-46 🇫
+ 🇮
+DESCRIPTION:Kick-off: 18:00 (Europe/Madrid) · Finnish Cup\nStadium: Tuusul
+ a UK TN\, Tuusula
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150308-allianssi-vantaa-bk-46@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150308T170000Z
+DTEND:20150308T184500Z
+SUMMARY:Allianssi Vantaa 0-1 BK-46
+DESCRIPTION:Finnish Cup
+LOCATION:Tuusula UK TN\, Tuusula
+END:VEVENT
+END:VCALENDAR

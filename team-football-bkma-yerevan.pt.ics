@@ -7,8 +7,213 @@ X-WR-CALNAME:BKMA Yerevan · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Armenian Cup\, Premier League.
 X-SPORTCAL-COMBINED:armeniancup,premierleagueam
 BEGIN:VEVENT
+UID:armeniancup-20200919-bkma-yerevan-lori-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200919
+DTEND;VALUE=DATE:20200920
+SUMMARY:BKMA | Taça de Armênia | Primeira ronda | 🏟️ | Lori 🇦🇲
+DESCRIPTION:Início: 14:30 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200919-bkma-yerevan-lori@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200919T123000Z
+DTEND:20200919T141500Z
+SUMMARY:BKMA Yerevan 0-0 Lori
+DESCRIPTION:Taça de Armênia
+LOCATION:FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20201122-lori-bkma-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201122
+DTEND;VALUE=DATE:20201123
+SUMMARY:BKMA | Taça de Armênia | Primeira ronda | ✈️ | Lori 🇦🇲
+DESCRIPTION:Início: 11:30 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Vanadzor Football Academy\, Vanadzor
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20201122-lori-bkma-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201122T103000Z
+DTEND:20201122T121500Z
+SUMMARY:Lori 2-2 BKMA Yerevan
+DESCRIPTION:Taça de Armênia
+LOCATION:Vanadzor Football Academy\, Vanadzor
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210311-alashkert-bkma-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210311
+DTEND;VALUE=DATE:20210312
+SUMMARY:BKMA | Taça de Armênia | Quartos de final | ✈️ | Alashkert 
+ 🇦🇲
+DESCRIPTION:Início: 13:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210311-alashkert-bkma-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210311T120000Z
+DTEND:20210311T134500Z
+SUMMARY:Alashkert 4-0 BKMA Yerevan
+DESCRIPTION:Taça de Armênia
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210405-bkma-yerevan-alashkert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210405
+DTEND;VALUE=DATE:20210406
+SUMMARY:BKMA | Taça de Armênia | Quartos de final | 🏟️ | Alashkert 
+ 🇦🇲
+DESCRIPTION:Início: 13:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210405-bkma-yerevan-alashkert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210405T110000Z
+DTEND:20210405T124500Z
+SUMMARY:BKMA Yerevan 1-2 Alashkert
+DESCRIPTION:Taça de Armênia
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210917-bkma-yerevan-pyunik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:BKMA | Taça de Armênia | Primeira ronda | 🏟️ | Pyunik 🇦
+ 🇲
+DESCRIPTION:Início: 17:30 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210917-bkma-yerevan-pyunik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210917T153000Z
+DTEND:20210917T171500Z
+SUMMARY:BKMA Yerevan 1-2 Pyunik
+DESCRIPTION:Taça de Armênia
+LOCATION:FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221006-bkma-yerevan-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:BKMA | Taça de Armênia | Primeira ronda | 🏟️ | Noah 🇦🇲
+DESCRIPTION:Início: 14:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221006-bkma-yerevan-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221006T120000Z
+DTEND:20221006T134500Z
+SUMMARY:BKMA Yerevan 0-1 Noah
+DESCRIPTION:Taça de Armênia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231008-bkma-yerevan-andranik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231008
+DTEND;VALUE=DATE:20231009
+SUMMARY:BKMA | Taça de Armênia | Primeira ronda | 🏟️ | Andranik 🇦
+ 🇲
+DESCRIPTION:Início: 17:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231008-bkma-yerevan-andranik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231008T150000Z
+DTEND:20231008T164500Z
+SUMMARY:BKMA Yerevan 6-0 Andranik
+DESCRIPTION:Taça de Armênia
+LOCATION:FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231126-syunik-bkma-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:BKMA | Taça de Armênia | Segunda ronda | ✈️ | Syunik 🇦🇲
+DESCRIPTION:Início: 11:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Gandzasar Stadium\, Kapan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231126-syunik-bkma-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231126T100000Z
+DTEND:20231126T114500Z
+SUMMARY:Syunik 0-1 BKMA Yerevan
+DESCRIPTION:Taça de Armênia
+LOCATION:Gandzasar Stadium\, Kapan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240312-urartu-bkma-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240312
+DTEND;VALUE=DATE:20240313
+SUMMARY:BKMA | Taça de Armênia | Quartos de final | ✈️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Início: 15:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240312-urartu-bkma-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240312T140000Z
+DTEND:20240312T154500Z
+SUMMARY:Urartu 4-0 BKMA Yerevan
+DESCRIPTION:Taça de Armênia
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240821-bkma-yerevan-kilikia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:BKMA | Taça de Armênia | Primeira ronda | 🏟️ | Kilikia 🇦
+ 🇲
+DESCRIPTION:Início: 17:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Yerevan Football Academy\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240821-bkma-yerevan-kilikia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T150000Z
+DTEND:20240821T164500Z
+SUMMARY:BKMA Yerevan 6-1 Kilikia
+DESCRIPTION:Taça de Armênia
+LOCATION:Yerevan Football Academy\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241003-bkma-yerevan-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:BKMA | Taça de Armênia | Segunda ronda | 🏟️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Início: 16:00 (Europe/Madrid) · Taça de Armênia\nEstádio: 
+ Abovyan City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241003-bkma-yerevan-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241003T140000Z
+DTEND:20241003T154500Z
+SUMMARY:BKMA Yerevan 0-4 Urartu
+DESCRIPTION:Taça de Armênia
+LOCATION:Abovyan City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
 UID:premierleagueam-20260801-bkma-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J1 | 🏟️ | Shirak 🇦
@@ -18,7 +223,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260801-bkma-yerevan-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:BKMA Yerevan 0-0 Shirak
@@ -27,7 +232,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260810-alashkert-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J2 | ✈️ | Alashkert 🇦
@@ -36,7 +241,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260810-alashkert-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Alashkert 3-0 BKMA Yerevan
@@ -45,7 +250,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260815-bkma-yerevan-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J3 | 🏟️ | Ararat Yereva
@@ -55,7 +260,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260815-bkma-yerevan-ararat-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BKMA Yerevan 1-2 Ararat Yerevan
@@ -64,7 +269,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J4 | 🏟️ | Noah 🇦🇲
@@ -73,7 +278,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BKMA Yerevan 0-1 Noah
@@ -82,7 +287,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-gandzasar-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J5 | ✈️ | Gandzasar 🇦
@@ -91,7 +296,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-gandzasar-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Gandzasar 0-3 BKMA Yerevan
@@ -100,7 +305,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-bkma-yerevan-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J6 | 🏟️ | Urartu 🇦
@@ -110,7 +315,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-bkma-yerevan-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:BKMA Yerevan 2-1 Urartu
@@ -119,7 +324,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260911-van-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J7 | ✈️ | Van 🇦🇲
@@ -127,7 +332,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260911-van-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Van 2-1 BKMA Yerevan
@@ -136,7 +341,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260919-bkma-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J8 | 🏟️ | Sardarapat 
@@ -146,7 +351,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260919-bkma-yerevan-sardarapat@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BKMA Yerevan 1-1 Sardarapat
@@ -155,7 +360,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261012-pyunik-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J9 | ✈️ | Pyunik 🇦
@@ -164,7 +369,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261012-pyunik-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Pyunik 5-0 BKMA Yerevan
@@ -173,7 +378,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-bkma-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J10 | 🏟️ | FC Ararat-Ar
@@ -183,7 +388,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-bkma-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BKMA Yerevan 0-1 FC Ararat-Armenia
@@ -192,7 +397,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261025-syunik-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J11 | ✈️ | Syunik 🇦
@@ -201,7 +406,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261025-syunik-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Syunik 4-1 BKMA Yerevan
@@ -210,7 +415,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261028-alashkert-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:BKMA | Taça de Armênia | Oitavos de final | ✈️ | Alashkert 
@@ -220,7 +425,7 @@ DESCRIPTION:Início: 15:00 (Europe/Madrid) · Taça de Armênia\nEstádio:
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261028-alashkert-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T140000Z
 DTEND:20261028T154500Z
 SUMMARY:Alashkert 4-0 BKMA Yerevan
@@ -229,7 +434,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261031-shirak-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J12 | ✈️ | Shirak 🇦
@@ -238,7 +443,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261031-shirak-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Shirak 2-1 BKMA Yerevan
@@ -247,7 +452,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261106-bkma-yerevan-alashkert-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J13 | 🏟️ | Alashkert 
@@ -257,7 +462,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261106-bkma-yerevan-alashkert@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:BKMA Yerevan 4-1 Alashkert
@@ -266,7 +471,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261121-ararat-yerevan-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J14 | ✈️ | Ararat Yereva
@@ -276,7 +481,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Republican Stadium\, Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261121-ararat-yerevan-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Ararat Yerevan 1-1 BKMA Yerevan
@@ -285,7 +490,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J15 | ✈️ | Noah 🇦🇲
@@ -294,7 +499,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Vahagn Tumasyan Stadium\, A
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Noah 4-0 BKMA Yerevan
@@ -303,7 +508,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261204-bkma-yerevan-gandzasar-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J16 | 🏟️ | Gandzasar 
@@ -313,7 +518,7 @@ DESCRIPTION:Liga Premier de Armênia\nEstádio: Yerevan Football Academy St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261204-bkma-yerevan-gandzasar@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:BKMA Yerevan 0-0 Gandzasar
@@ -322,7 +527,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-bkma-yerevan-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J18 | 🏟️ | Van 🇦🇲
@@ -330,7 +535,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-bkma-yerevan-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BKMA Yerevan - Van · TBD
@@ -340,7 +545,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-sardarapat-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J19 | ✈️ | Sardarapat 
@@ -349,7 +554,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-sardarapat-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Sardarapat - BKMA Yerevan · TBD
@@ -359,7 +564,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-bkma-yerevan-pyunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J20 | 🏟️ | Pyunik 🇦
@@ -368,7 +573,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-bkma-yerevan-pyunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:BKMA Yerevan - Pyunik · TBD
@@ -378,7 +583,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-fc-ararat-armenia-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J21 | ✈️ | FC Ararat-Arm
@@ -387,7 +592,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-fc-ararat-armenia-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:FC Ararat-Armenia - BKMA Yerevan · TBD
@@ -397,7 +602,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-bkma-yerevan-syunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J22 | 🏟️ | Syunik 🇦
@@ -406,7 +611,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-bkma-yerevan-syunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:BKMA Yerevan - Syunik · TBD
@@ -416,7 +621,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-bkma-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J23 | 🏟️ | Shirak 🇦
@@ -425,7 +630,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-bkma-yerevan-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:BKMA Yerevan - Shirak · TBD
@@ -435,7 +640,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-alashkert-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J24 | ✈️ | Alashkert 
@@ -444,7 +649,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-alashkert-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Alashkert - BKMA Yerevan · TBD
@@ -454,7 +659,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-bkma-yerevan-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J25 | 🏟️ | Ararat Yerev
@@ -463,7 +668,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-bkma-yerevan-ararat-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:BKMA Yerevan - Ararat Yerevan · TBD
@@ -473,7 +678,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J26 | 🏟️ | Noah 🇦
@@ -482,7 +687,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BKMA Yerevan - Noah · TBD
@@ -492,7 +697,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-gandzasar-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J27 | ✈️ | Gandzasar 
@@ -501,7 +706,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-gandzasar-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Gandzasar - BKMA Yerevan · TBD
@@ -511,7 +716,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-bkma-yerevan-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J28 | 🏟️ | Urartu 🇦
@@ -520,7 +725,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-bkma-yerevan-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:BKMA Yerevan - Urartu · TBD
@@ -530,7 +735,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-van-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J29 | ✈️ | Van 🇦🇲
@@ -538,7 +743,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-van-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Van - BKMA Yerevan · TBD
@@ -548,7 +753,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-bkma-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J30 | 🏟️ | Sardarapat 
@@ -557,7 +762,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-bkma-yerevan-sardarapat@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:BKMA Yerevan - Sardarapat · TBD
@@ -567,7 +772,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-pyunik-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J31 | ✈️ | Pyunik 🇦
@@ -576,7 +781,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-pyunik-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Pyunik - BKMA Yerevan · TBD
@@ -586,7 +791,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-bkma-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J32 | 🏟️ | FC Ararat-Ar
@@ -595,7 +800,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-bkma-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:BKMA Yerevan - FC Ararat-Armenia · TBD
@@ -605,7 +810,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-syunik-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:BKMA | Liga Premier de Bielorrússia | J33 | ✈️ | Syunik 🇦
@@ -614,7 +819,7 @@ DESCRIPTION:Hora por confirmar · Liga Premier de Armênia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-syunik-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Syunik - BKMA Yerevan · TBD

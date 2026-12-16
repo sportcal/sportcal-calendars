@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ritzing · Taça da Áustria
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110723-stinatz-ritzing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:RITZING | Taça da Áustria | Ronda preliminar | ✈️ | Stinatz 
+ 🇦🇹
+DESCRIPTION:Taça da Áustria
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110723-stinatz-ritzing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:Stinatz 2-2 Ritzing
+DESCRIPTION:Taça da Áustria\nStinatz won 7–5 on penalties. After extra 
+ time.
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-hard-ritzing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140711
+DTEND;VALUE=DATE:20140712
+SUMMARY:RITZING | Taça da Áustria | Primeira ronda | ✈️ | Hard 🇦
+ 🇹
+DESCRIPTION:Início: 19:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Waldstadion Hard\, Hard
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-hard-ritzing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140711T170000Z
+DTEND:20140711T184500Z
+SUMMARY:Hard 1-2 Ritzing
+DESCRIPTION:Taça da Áustria
+LOCATION:Waldstadion Hard\, Hard
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140923-ritzing-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140923
+DTEND;VALUE=DATE:20140924
+SUMMARY:RITZING | Taça da Áustria | Segunda ronda | 🏟️ | Horn 🇦
+ 🇹
+DESCRIPTION:Início: 19:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Sonnensee Stadion\, Ritzing
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140923-ritzing-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140923T170000Z
+DTEND:20140923T184500Z
+SUMMARY:Ritzing 2-0 Horn
+DESCRIPTION:Taça da Áustria
+LOCATION:Sonnensee Stadion\, Ritzing
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20141028-ritzing-fac-team-fur-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:RITZING | Taça da Áustria | Terceira ronda | 🏟️ | FAC Team f
+ ür Wien 🇦🇹
+DESCRIPTION:Início: 19:30 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Sonnensee Stadion\, Ritzing
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20141028-ritzing-fac-team-fur-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T183000Z
+DTEND:20141028T201500Z
+SUMMARY:Ritzing 1-3 FAC Team für Wien
+DESCRIPTION:Taça da Áustria
+LOCATION:Sonnensee Stadion\, Ritzing
+END:VEVENT
+END:VCALENDAR

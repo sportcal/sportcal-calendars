@@ -7,8 +7,118 @@ X-WR-CALNAME:Panevėžys · Coppa di Lituania
 X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:lithuaniancup-20170427-juventa-99-panevezys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170427
+DTEND;VALUE=DATE:20170428
+SUMMARY:PANEVĖŽYS | Coppa di Lituania | Primo turno | ✈️ | Juventa-99
+  🇱🇹
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Lituania\nSt
+ adio: Gytariai Stadium\, Šiauliai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170427-juventa-99-panevezys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170427T160000Z
+DTEND:20170427T174500Z
+SUMMARY:Juventa-99 0-1 Panevėžys
+DESCRIPTION:Coppa di Lituania
+LOCATION:Gytariai Stadium\, Šiauliai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-panevezys-kauno-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:PANEVĖŽYS | Coppa di Lituania | Sedicesimi di finale | 🏟️ | 
+ Kauno Žalgiris 🇱🇹
+DESCRIPTION:Calcio d'inizio: 12:00 (Europe/Madrid) · Coppa di Lituania\nSt
+ adio: Aukštaitija Stadium\, Panevėžys\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-panevezys-kauno-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T100000Z
+DTEND:20170527T114500Z
+SUMMARY:Panevėžys 3-0 Kauno Žalgiris
+DESCRIPTION:Coppa di Lituania
+LOCATION:Aukštaitija Stadium\, Panevėžys\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170624-panevezys-dziugas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170624
+DTEND;VALUE=DATE:20170625
+SUMMARY:PANEVĖŽYS | Coppa di Lituania | Ottavi di finale | 🏟️ | Dži
+ ugas 🇱🇹
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Lituania\nSt
+ adio: Aukštaitija Stadium\, Panevėžys\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170624-panevezys-dziugas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170624T110000Z
+DTEND:20170624T124500Z
+SUMMARY:Panevėžys 2-1 Džiugas
+DESCRIPTION:Coppa di Lituania
+LOCATION:Aukštaitija Stadium\, Panevėžys\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-panevezys-vilniaus-vytis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:PANEVĖŽYS | Coppa di Lituania | Quarti di finale | 🏟️ | Viln
+ iaus Vytis 🇱🇹
+DESCRIPTION:Calcio d'inizio: 15:00 (Europe/Madrid) · Coppa di Lituania\nSt
+ adio: Aukštaitija Stadium\, Panevėžys\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-panevezys-vilniaus-vytis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T130000Z
+DTEND:20170827T144500Z
+SUMMARY:Panevėžys 0-1 Vilniaus Vytis
+DESCRIPTION:Coppa di Lituania
+LOCATION:Aukštaitija Stadium\, Panevėžys\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230507-neptunas-panevezys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:PANEVĖŽYS | Coppa di Lituania | Sedicesimi di finale | ✈️ | N
+ eptūnas 🇱🇹
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230507-neptunas-panevezys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:Neptūnas 1-1 Panevėžys
+DESCRIPTION:Coppa di Lituania\nNeptūnas won 3–1 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240506-zalgiris-panevezys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+SUMMARY:PANEVĖŽYS | Coppa di Lituania | Sedicesimi di finale | ✈️ | 
+ Žalgiris 🇱🇹
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240506-zalgiris-panevezys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+SUMMARY:Žalgiris 2-1 Panevėžys
+DESCRIPTION:Coppa di Lituania
+END:VEVENT
+BEGIN:VEVENT
 UID:lithuaniancup-20260429-fsk-radviliskis-panevezys-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:PANEVĖŽYS | Coppa di Lituania | Sedicesimi di finale | ✈️ | F
@@ -18,7 +128,7 @@ DESCRIPTION:Calcio d'inizio: 18:30 (Europe/Madrid) · Coppa di Lituania\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260429-fsk-radviliskis-panevezys@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260429T163000Z
 DTEND:20260429T181500Z
 SUMMARY:FSK Radviliškis 0-2 Panevėžys
@@ -27,7 +137,7 @@ LOCATION:Aukštaitijos stadionas\, Panevėžys
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260520-atmosfera-panevezys-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:PANEVĖŽYS | Coppa di Lituania | Ottavi di finale | ✈️ | Atmos
@@ -37,7 +147,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Lituania\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260520-atmosfera-panevezys@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260520T160000Z
 DTEND:20260520T174500Z
 SUMMARY:Atmosfera 0-3 Panevėžys
@@ -46,7 +156,7 @@ LOCATION:Mažeikių miesto centrinis stadionas
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260623-minija-panevezys-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:PANEVĖŽYS | Coppa di Lituania | Quarti di finale | ✈️ | Minij
@@ -56,7 +166,7 @@ DESCRIPTION:Calcio d'inizio: 17:30 (Europe/Madrid) · Coppa di Lituania\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260623-minija-panevezys@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260623T153000Z
 DTEND:20260623T171500Z
 SUMMARY:Minija 2-1 Panevėžys

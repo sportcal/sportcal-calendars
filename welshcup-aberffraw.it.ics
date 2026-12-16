@@ -7,8 +7,59 @@ X-WR-CALNAME:Aberffraw · Coppa di Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20180908-bodedern-athletic-aberffraw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:ABERFFRAW | Coppa di Wales | Primo turno di qualificazione | ✈️
+  | Bodedern Athletic 🇬🇧
+DESCRIPTION:Coppa di Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-bodedern-athletic-aberffraw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:Bodedern Athletic 1-2 Aberffraw
+DESCRIPTION:Coppa di Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-aberffraw-rhostyllen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:ABERFFRAW | Coppa di Wales | Secondo turno di qualificazione | 🏟
+ ️ | Rhostyllen 🇬🇧
+DESCRIPTION:Coppa di Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-aberffraw-rhostyllen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:Aberffraw 0-0 Rhostyllen
+DESCRIPTION:Coppa di Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-aberffraw-penrhyndeudraeth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:ABERFFRAW | Coppa di Wales | North West | 🏟️ | Penrhyndeudraet
+ h 🇬🇧
+DESCRIPTION:Coppa di Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-aberffraw-penrhyndeudraeth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Aberffraw 3-4 Penrhyndeudraeth
+DESCRIPTION:Coppa di Wales
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-aberffraw-chirk-aaa-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:ABERFFRAW | Coppa di Wales | Primo turno di qualificazione | 🏟
@@ -17,7 +68,7 @@ DESCRIPTION:Coppa di Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-aberffraw-chirk-aaa@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Aberffraw 0-1 Chirk AAA

@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Tarzan · Finnland-Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-tarzan-pk-37-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:FC TARZAN | Finnland-Pokal | Erste Runde - Grup 8 | 🏟️ | PK-37
+  🇫🇮
+DESCRIPTION:Anstoß: 16:30 (Europe/Madrid) · Finnland-Pokal\nStadion: Lipp
+ umäki\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-tarzan-pk-37@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220226T153000Z
+DTEND:20220226T171500Z
+SUMMARY:FC Tarzan 0-7 PK-37
+DESCRIPTION:Finnland-Pokal
+LOCATION:Lippumäki\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-fc-tarzan-savon-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:FC TARZAN | Finnland-Pokal | Runde 1 - Grup 8 | 🏟️ | Savon Pal
+ lo 🇫🇮
+DESCRIPTION:Finnland-Pokal\nStadion: Lippumäki Ylipainehalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-fc-tarzan-savon-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:FC Tarzan 3-1 Savon Pallo
+DESCRIPTION:Finnland-Pokal
+LOCATION:Lippumäki Ylipainehalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230326-fc-tarzan-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:FC TARZAN | Finnland-Pokal | Runde 2 - Grup 6 | 🏟️ | Rangers 
+ 🇫🇮
+DESCRIPTION:Anstoß: 16:30 (Europe/Madrid) · Finnland-Pokal\nStadion: Vär
+ e-areena\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230326-fc-tarzan-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230326T143000Z
+DTEND:20230326T161500Z
+SUMMARY:FC Tarzan 0-9 Rangers
+DESCRIPTION:Finnland-Pokal
+LOCATION:Väre-areena\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-raiku-fc-tarzan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:FC TARZAN | Finnland-Pokal | Runde 1 - Grup 8 | ✈️ | Raiku 🇫
+ 🇮
+DESCRIPTION:Anstoß: 15:00 (Europe/Madrid) · Finnland-Pokal\nStadion: Lipp
+ umäki Ylipainehalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-raiku-fc-tarzan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T140000Z
+DTEND:20240310T154500Z
+SUMMARY:Raiku 0-6 FC Tarzan
+DESCRIPTION:Finnland-Pokal
+LOCATION:Lippumäki Ylipainehalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240325-fc-tarzan-vipa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240325
+DTEND;VALUE=DATE:20240326
+SUMMARY:FC TARZAN | Finnland-Pokal | Runde 2 - Grup 6 | 🏟️ | ViPa 🇫
+ 🇮
+DESCRIPTION:Anstoß: 18:30 (Europe/Madrid) · Finnland-Pokal\nStadion: Lipp
+ umäki Ylipainehalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240325-fc-tarzan-vipa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240325T173000Z
+DTEND:20240325T191500Z
+SUMMARY:FC Tarzan 1-3 ViPa
+DESCRIPTION:Finnland-Pokal
+LOCATION:Lippumäki Ylipainehalli\, Kuopio
+END:VEVENT
+END:VCALENDAR

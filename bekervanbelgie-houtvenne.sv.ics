@@ -7,8 +7,44 @@ X-WR-CALNAME:Houtvenne · Belgiska cupen
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20240908-lierse-kempenzonen-houtvenne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:HOUTVENNE | Belgiska cupen | Sjätte omgången | ✈️ | Lierse Ke
+ mpenzonen 🇧🇪
+DESCRIPTION:Avspark: 16:00 (Europe/Madrid) · Belgiska cupen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-lierse-kempenzonen-houtvenne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T140000Z
+DTEND:20240908T154500Z
+SUMMARY:Lierse Kempenzonen 3-2 Houtvenne
+DESCRIPTION:Belgiska cupen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250905-houtvenne-seraing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250905
+DTEND;VALUE=DATE:20250906
+SUMMARY:HOUTVENNE | Belgiska cupen | Sjätte omgången | 🏟️ | Seraing 
+ 🇧🇪
+DESCRIPTION:Avspark: 20:30 (Europe/Madrid) · Belgiska cupen\nStadion: Camp
+  Westel Terrain 1\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250905-houtvenne-seraing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250905T183000Z
+DTEND:20250905T201500Z
+SUMMARY:Houtvenne 0-2 Seraing
+DESCRIPTION:Belgiska cupen
+LOCATION:Camp Westel Terrain 1\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260926-lokeren-houtvenne-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:HOUTVENNE | Belgiska cupen | Sjätte omgången | ✈️ | Lokeren 
@@ -18,7 +54,7 @@ DESCRIPTION:Avspark: 20:00 (Europe/Madrid) · Belgiska cupen\nStadion: Dakn
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260926-lokeren-houtvenne@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T180000Z
 DTEND:20260926T194500Z
 SUMMARY:Lokeren 5-0 Houtvenne

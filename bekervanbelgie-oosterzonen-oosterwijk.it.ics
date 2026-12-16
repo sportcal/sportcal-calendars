@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oosterzonen Oosterwijk · Coppa del Belgio
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-gent-oosterzonen-oosterwijk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:OOSTERZONEN OOSTERWIJK | Coppa del Belgio | Turno 6 | ✈️ | Gent
+  🇧🇪
+DESCRIPTION:Calcio d'inizio: 20:00 (Europe/Madrid) · Coppa del Belgio\nSta
+ dio: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-gent-oosterzonen-oosterwijk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Gent 4-0 Oosterzonen Oosterwijk
+DESCRIPTION:Coppa del Belgio
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-spouwen-mopertingen-oosterzonen-oosterwijk-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:OOSTERZONEN OOSTERWIJK | Coppa del Belgio | Quinto turno | ✈️ |
+  Spouwen-Mopertingen 🇧🇪
+DESCRIPTION:Coppa del Belgio\nStadio: Complex Blookstraat\, Mopertingen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-spouwen-mopertingen-oosterzonen-oosterwijk@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Spouwen-Mopertingen 3-2 Oosterzonen Oosterwijk
+DESCRIPTION:Coppa del Belgio
+LOCATION:Complex Blookstraat\, Mopertingen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-waasland-beveren-oosterzonen-oosterwijk-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:OOSTERZONEN OOSTERWIJK | Coppa del Belgio | Sesto turno | ✈️ | 
+ Waasland-Beveren 🇧🇪
+DESCRIPTION:Calcio d'inizio: 20:00 (Europe/Madrid) · Coppa del Belgio\nSta
+ dio: Freethiel Stadion\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-waasland-beveren-oosterzonen-oosterwijk@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T180000Z
+DTEND:20160921T194500Z
+SUMMARY:Waasland-Beveren 2-0 Oosterzonen Oosterwijk
+DESCRIPTION:Coppa del Belgio
+LOCATION:Freethiel Stadion\, Beveren
+END:VEVENT
+END:VCALENDAR

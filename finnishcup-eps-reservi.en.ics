@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EPS/Reservi · Finnish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220218-ac-stasi-eps-reservi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220218
+DTEND;VALUE=DATE:20220219
+SUMMARY:EPS/RESERVI | Finnish Cup | first round - Grup 2 | ✈️ | AC StaS
+ i 🇫🇮
+DESCRIPTION:Kick-off: 19:00 (Europe/Madrid) · Finnish Cup\nStadium: Kartan
+ o 2\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220218-ac-stasi-eps-reservi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220218T180000Z
+DTEND:20220218T194500Z
+SUMMARY:AC StaSi 0-15 EPS/Reservi
+DESCRIPTION:Finnish Cup
+LOCATION:Kartano 2\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220402
+DTEND;VALUE=DATE:20220403
+SUMMARY:EPS/RESERVI | Finnish Cup | second round - Grup 2 | 🏟️ | FC Ko
+ ntu 🇫🇮
+DESCRIPTION:Kick-off: 16:00 (Europe/Madrid) · Finnish Cup\nStadium: Espoon
+ lahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220402T140000Z
+DTEND:20220402T154500Z
+SUMMARY:EPS/Reservi 4-0 FC Kontu
+DESCRIPTION:Finnish Cup
+LOCATION:Espoonlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-laaksolahden-jalkapalloseura-eps-reservi-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:EPS/RESERVI | Finnish Cup | third round - Grup 2 | ✈️ | Laaksol
+ ahden Jalkapalloseura 🇫🇮
+DESCRIPTION:Kick-off: 18:05 (Europe/Madrid) · Finnish Cup\nStadium: Esport
+  Arena\, Tapiola\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220412-laaksolahden-jalkapalloseura-eps-reservi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T160500Z
+DTEND:20220412T175000Z
+SUMMARY:Laaksolahden Jalkapalloseura 0-3 EPS/Reservi
+DESCRIPTION:Finnish Cup
+LOCATION:Esport Arena\, Tapiola\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220508-eps-reservi-espoon-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:EPS/RESERVI | Finnish Cup | fourth round - Grup 2 | 🏟️ | Espoo
+ n Palloseura 🇫🇮
+DESCRIPTION:Kick-off: 16:00 (Europe/Madrid) · Finnish Cup\nStadium: Espoon
+ lahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220508-eps-reservi-espoon-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220508T140000Z
+DTEND:20220508T154500Z
+SUMMARY:EPS/Reservi 0-3 Espoon Palloseura
+DESCRIPTION:Finnish Cup
+LOCATION:Espoonlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240224-eps-reservi-ppj-lauttasaari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:EPS/RESERVI | Finnish Cup | Round 1 - Grup 1 | 🏟️ | PPJ/Lautta
+ saari 🇫🇮
+DESCRIPTION:Kick-off: 13:00 (Europe/Madrid) · Finnish Cup\nStadium: Espoon
+ lahti 2\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240224-eps-reservi-ppj-lauttasaari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240224T120000Z
+DTEND:20240224T134500Z
+SUMMARY:EPS/Reservi 3-1 PPJ/Lauttasaari
+DESCRIPTION:Finnish Cup
+LOCATION:Espoonlahti 2\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240408-stapa-de-royale-eps-reservi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240408
+DTEND;VALUE=DATE:20240409
+SUMMARY:EPS/RESERVI | Finnish Cup | Round 2 - Grup 1 | ✈️ | StaPa De Ro
+ yale 🇫🇮
+DESCRIPTION:Kick-off: 18:15 (Europe/Madrid) · Finnish Cup\nStadium: Tööl
+ ö PK 1\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240408-stapa-de-royale-eps-reservi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240408T161500Z
+DTEND:20240408T180000Z
+SUMMARY:StaPa De Royale 1-2 EPS/Reservi
+DESCRIPTION:Finnish Cup
+LOCATION:Töölö PK 1\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240424-lps-eps-reservi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:EPS/RESERVI | Finnish Cup | Round 3 - Grup 1 | ✈️ | LPS 🇫
+ 🇮
+DESCRIPTION:Kick-off: 19:10 (Europe/Madrid) · Finnish Cup\nStadium: Saari 
+ Areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240424-lps-eps-reservi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T171000Z
+DTEND:20240424T185500Z
+SUMMARY:LPS 4-0 EPS/Reservi
+DESCRIPTION:Finnish Cup
+LOCATION:Saari Areena\, Helsinki
+END:VEVENT
+END:VCALENDAR

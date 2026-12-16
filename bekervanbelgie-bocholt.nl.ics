@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bocholt · Belgische beker
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150822-virton-bocholt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:BOCHOLT | Belgische beker | Vijfde ronde | ✈️ | Virton 🇧🇪
+DESCRIPTION:Belgische beker\nStadion: Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150822-virton-bocholt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:Virton 0-1 Bocholt
+DESCRIPTION:Belgische beker
+LOCATION:Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-sint-truiden-bocholt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:BOCHOLT | Belgische beker | 6th Round | ✈️ | Sint-Truiden 🇧
+ 🇪
+DESCRIPTION:Aftrap: 20:30 (Europe/Madrid) · Belgische beker\nStadion: Stay
+ en\, Sint-Truiden
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-sint-truiden-bocholt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T183000Z
+DTEND:20150923T201500Z
+SUMMARY:Sint-Truiden 1-0 Bocholt
+DESCRIPTION:Belgische beker
+LOCATION:Stayen\, Sint-Truiden
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-charleroi-bocholt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:BOCHOLT | Belgische beker | Zesde ronde | ✈️ | Charleroi 🇧
+ 🇪
+DESCRIPTION:Aftrap: 20:30 (Europe/Madrid) · Belgische beker\nStadion: Stad
+ e du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-charleroi-bocholt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T183000Z
+DTEND:20160921T201500Z
+SUMMARY:Charleroi 5-0 Bocholt
+DESCRIPTION:Belgische beker
+LOCATION:Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-kv-mechelen-bocholt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:BOCHOLT | Belgische beker | Zesde ronde | ✈️ | KV Mechelen 🇧
+ 🇪
+DESCRIPTION:Aftrap: 20:00 (Europe/Madrid) · Belgische beker\nStadion: AFAS
+ -stadion Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-kv-mechelen-bocholt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T180000Z
+DTEND:20170920T194500Z
+SUMMARY:KV Mechelen 3-0 Bocholt
+DESCRIPTION:Belgische beker
+LOCATION:AFAS-stadion Achter de Kazerne\, Mechelen
+END:VEVENT
+END:VCALENDAR

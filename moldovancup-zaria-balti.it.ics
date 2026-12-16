@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zaria Bălți · Coppa di Moldavia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20171024-zaria-balti-singerei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:ZARIA BĂLȚI | Coppa di Moldavia | Ottavi di finale | 🏟️ | S
+ îngerei 🇲🇩
+DESCRIPTION:Calcio d'inizio: 12:30 (Europe/Madrid) · Coppa di Moldavia\nSt
+ adio: Stadionul Orășenesc\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20171024-zaria-balti-singerei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171024T103000Z
+DTEND:20171024T121500Z
+SUMMARY:Zaria Bălți 6-1 Sîngerei
+DESCRIPTION:Coppa di Moldavia
+LOCATION:Stadionul Orășenesc\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20180418-zimbru-chisinau-zaria-balti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:ZARIA BĂLȚI | Coppa di Moldavia | Quarti di finale | ✈️ | Zim
+ bru Chișinău 🇲🇩
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Moldavia\nSt
+ adio: Zimbru Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20180418-zimbru-chisinau-zaria-balti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Zimbru Chișinău 1-0 Zaria Bălți
+DESCRIPTION:Coppa di Moldavia
+LOCATION:Zimbru Stadium\, Chișinău
+END:VEVENT
+END:VCALENDAR

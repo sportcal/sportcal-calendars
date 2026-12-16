@@ -7,8 +7,136 @@ X-WR-CALNAME:KajHa · Finnish Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20150227-tervarit-j-jupa-kajha-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150227
+DTEND;VALUE=DATE:20150228
+SUMMARY:KAJHA | Finnish Cup | third round | ✈️ | Tervarit-j Jupa 🇫
+ 🇮
+DESCRIPTION:Kick-off: 18:00 (Europe/Madrid) · Finnish Cup\nStadium: Heinä
+ pään jalkapallohalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150227-tervarit-j-jupa-kajha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150227T170000Z
+DTEND:20150227T184500Z
+SUMMARY:Tervarit-j Jupa 1-2 KajHa
+DESCRIPTION:Finnish Cup
+LOCATION:Heinäpään jalkapallohalli\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150313-kajha-sips-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150313
+DTEND;VALUE=DATE:20150314
+SUMMARY:KAJHA | Finnish Cup | fourth round | 🏟️ | SiPS 🇫🇮
+DESCRIPTION:Kick-off: 18:30 (Europe/Madrid) · Finnish Cup\nStadium: Kajaan
+ in Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150313-kajha-sips@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150313T173000Z
+DTEND:20150313T191500Z
+SUMMARY:KajHa 2-0 SiPS
+DESCRIPTION:Finnish Cup
+LOCATION:Kajaanin Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150328-kajha-kpv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150328
+DTEND;VALUE=DATE:20150329
+SUMMARY:KAJHA | Finnish Cup | fifth round | 🏟️ | KPV 🇫🇮
+DESCRIPTION:Kick-off: 15:00 (Europe/Madrid) · Finnish Cup\nStadium: Kajaan
+ in Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150328-kajha-kpv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150328T140000Z
+DTEND:20150328T154500Z
+SUMMARY:KajHa 0-5 KPV
+DESCRIPTION:Finnish Cup
+LOCATION:Kajaanin Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170826-sjk-j-apollo-kajha-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170826
+DTEND;VALUE=DATE:20170827
+SUMMARY:KAJHA | Finnish Cup | second round | ✈️ | SJK-j Apollo 🇫🇮
+DESCRIPTION:Kick-off: 14:30 (Europe/Madrid) · Finnish Cup\nStadium: OmaSp 
+ Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170826-sjk-j-apollo-kajha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170826T123000Z
+DTEND:20170826T141500Z
+SUMMARY:SJK-j Apollo 1-2 KajHa
+DESCRIPTION:Finnish Cup
+LOCATION:OmaSp Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170909-kuopion-elo-kajha-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170909
+DTEND;VALUE=DATE:20170910
+SUMMARY:KAJHA | Finnish Cup | third round | ✈️ | Kuopion Elo 🇫🇮
+DESCRIPTION:Kick-off: 17:00 (Europe/Madrid) · Finnish Cup\nStadium: Litmas
+ en tekonurmi\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170909-kuopion-elo-kajha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170909T150000Z
+DTEND:20170909T164500Z
+SUMMARY:Kuopion Elo 1-3 KajHa
+DESCRIPTION:Finnish Cup
+LOCATION:Litmasen tekonurmi\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20171007-fc-honka-akatemia-kajha-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171007
+DTEND;VALUE=DATE:20171008
+SUMMARY:KAJHA | Finnish Cup | fourth round | ✈️ | FC Honka/Akatemia 
+ 🇫🇮
+DESCRIPTION:Kick-off: 14:00 (Europe/Madrid) · Finnish Cup\nStadium: Tapiol
+ a Sports Park\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20171007-fc-honka-akatemia-kajha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171007T120000Z
+DTEND:20171007T134500Z
+SUMMARY:FC Honka/Akatemia 5-1 KajHa
+DESCRIPTION:Finnish Cup
+LOCATION:Tapiola Sports Park\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240223-kapa-kajha-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240223
+DTEND;VALUE=DATE:20240224
+SUMMARY:KAJHA | Finnish Cup | Round 1 - Grup 8 | ✈️ | KaPa 🇫🇮
+DESCRIPTION:Kick-off: 18:00 (Europe/Madrid) · Finnish Cup\nStadium: Palloh
+ alli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240223-kapa-kajha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240223T170000Z
+DTEND:20240223T184500Z
+SUMMARY:KaPa 2-0 KajHa
+DESCRIPTION:Finnish Cup
+LOCATION:Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260221-kings-sc-kajha-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260221
 DTEND;VALUE=DATE:20260222
 SUMMARY:KAJHA | Finnish Cup | Group 8 (North Savo\, Kainuu) | ✈️ | King
@@ -18,7 +146,7 @@ DESCRIPTION:Kick-off: 16:30 (Europe/Madrid) · Finnish Cup\nStadium: Lippum
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260221-kings-sc-kajha@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260221T153000Z
 DTEND:20260221T171500Z
 SUMMARY:Kings SC 1-2 KajHa
@@ -27,7 +155,7 @@ LOCATION:Lippumäki Ylipainehalli TN\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260328-komeetat-kajha-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:KAJHA | Finnish Cup | Round 2 - Grup 5 | ✈️ | Komeetat 🇫🇮
@@ -36,7 +164,7 @@ DESCRIPTION:Kick-off: 17:30 (Europe/Madrid) · Finnish Cup\nStadium: Huhtah
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260328-komeetat-kajha@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260328T163000Z
 DTEND:20260328T181500Z
 SUMMARY:Komeetat 1-3 KajHa
@@ -45,7 +173,7 @@ LOCATION:Huhtahalli TN\, Jyväskylä
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260415-kajha-vps-akatemia-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
 SUMMARY:KAJHA | Finnish Cup | Round 3 - Grup 4 | 🏟️ | VPS Akatemia 
@@ -55,7 +183,7 @@ DESCRIPTION:Kick-off: 18:00 (Europe/Madrid) · Finnish Cup\nStadium: Liikun
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260415-kajha-vps-akatemia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260415T160000Z
 DTEND:20260415T174500Z
 SUMMARY:KajHa 0-4 VPS Akatemia

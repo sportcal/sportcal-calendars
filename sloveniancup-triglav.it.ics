@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Triglav · Coppa di Slovenia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20110824-britof-triglav-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110824
+DTEND;VALUE=DATE:20110825
+SUMMARY:TRIGLAV | Coppa di Slovenia | Primo turno | ✈️ | Britof 🇸
+ 🇮
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Slovenia\nSt
+ adio: NK Britof Stadium\, Britof
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110824-britof-triglav@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110824T150000Z
+DTEND:20110824T164500Z
+SUMMARY:Britof 1-2 Triglav
+DESCRIPTION:Coppa di Slovenia
+LOCATION:NK Britof Stadium\, Britof
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150819-stojnci-triglav-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150819
+DTEND;VALUE=DATE:20150820
+SUMMARY:TRIGLAV | Coppa di Slovenia | Primo turno | ✈️ | Stojnci 🇸
+ 🇮
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Slovenia\nSt
+ adio: Stojnci Sports Park\, Stojnci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150819-stojnci-triglav@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150819T140000Z
+DTEND:20150819T154500Z
+SUMMARY:Stojnci 0-1 Triglav
+DESCRIPTION:Coppa di Slovenia
+LOCATION:Stojnci Sports Park\, Stojnci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150909-drava-ptuj-triglav-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150909
+DTEND;VALUE=DATE:20150910
+SUMMARY:TRIGLAV | Coppa di Slovenia | Ottavi di finale | ✈️ | Drava Ptu
+ j 🇸🇮
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Slovenia\nSt
+ adio: Ptuj City Stadium\, Ptuj
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20150909-drava-ptuj-triglav@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150909T140000Z
+DTEND:20150909T154500Z
+SUMMARY:Drava Ptuj 1-1 Triglav
+DESCRIPTION:Coppa di Slovenia\nDrava Ptuj won 5–3 on penalties.
+LOCATION:Ptuj City Stadium\, Ptuj
+END:VEVENT
+END:VCALENDAR

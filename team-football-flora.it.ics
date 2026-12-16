@@ -8,8 +8,636 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Estonian Cup\, Est
  onian Super Cup\, Premium liiga.
 X-SPORTCAL-COMBINED:conference,estoniancup,estoniansupercup,meistriliiga
 BEGIN:VEVENT
+UID:estoniancup-20100804-kumake-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:FLORA | Coppa di Estonia | Secondo turno | ✈️ | Kumake 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100804-kumake-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:Kumake 0-5 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100831-flora-rakvere-ii-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100831
+DTEND;VALUE=DATE:20100901
+SUMMARY:FLORA | Coppa di Estonia | Terzo turno | 🏟️ | Rakvere II 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100831-flora-rakvere-ii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100831
+DTEND;VALUE=DATE:20100901
+SUMMARY:Flora 5-0 Rakvere II
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20101006-flora-lootos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101006
+DTEND;VALUE=DATE:20101007
+SUMMARY:FLORA | Coppa di Estonia | Quarto turno | 🏟️ | Lootos 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20101006-flora-lootos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101006
+DTEND;VALUE=DATE:20101007
+SUMMARY:Flora 4-1 Lootos
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110426-flora-lasnamae-ajax-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110426
+DTEND;VALUE=DATE:20110427
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | 🏟️ | Lasnamäe Ajax 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110426-flora-lasnamae-ajax@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110426
+DTEND;VALUE=DATE:20110427
+SUMMARY:Flora 6-0 Lasnamäe Ajax
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110510-narva-trans-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110510
+DTEND;VALUE=DATE:20110511
+SUMMARY:FLORA | Coppa di Estonia | Finale | ✈️ | Narva Trans 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110510-narva-trans-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110510
+DTEND;VALUE=DATE:20110511
+SUMMARY:Narva Trans 0-2 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110727-jalgpallihaigla-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110727
+DTEND;VALUE=DATE:20110728
+SUMMARY:FLORA | Coppa di Estonia | Primo turno | ✈️ | Jalgpallihaigla 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110727-jalgpallihaigla-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110727
+DTEND;VALUE=DATE:20110728
+SUMMARY:Jalgpallihaigla 0-17 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110803-flora-lelle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110803
+DTEND;VALUE=DATE:20110804
+SUMMARY:FLORA | Coppa di Estonia | Secondo turno | 🏟️ | Lelle 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110803-flora-lelle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110803
+DTEND;VALUE=DATE:20110804
+SUMMARY:Flora 13-0 Lelle
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110907-puuma-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:FLORA | Coppa di Estonia | Terzo turno | ✈️ | Puuma 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110907-puuma-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:Puuma 1-4 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20111005-lootos-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:FLORA | Coppa di Estonia | Quarto turno | ✈️ | Lootos 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20111005-lootos-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:Lootos 0-9 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120424-flora-viljandi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120424
+DTEND;VALUE=DATE:20120425
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | 🏟️ | Viljandi 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120424-flora-viljandi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120424
+DTEND;VALUE=DATE:20120425
+SUMMARY:Flora 3-0 Viljandi
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120508-levadia-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | ✈️ | Levadia 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Maarjamäe staadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20120508-levadia-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:Levadia 0-0 Flora
+DESCRIPTION:Coppa di Estonia\nLevadia won 5–4 on penalties.
+LOCATION:Maarjamäe staadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130417-parnu-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | ✈️ | Pärnu 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Pärnu kunstmuru\, Pärnu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130417-parnu-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:Pärnu 0-6 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Pärnu kunstmuru\, Pärnu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130430-narva-trans-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130430
+DTEND;VALUE=DATE:20130501
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | ✈️ | Narva Trans 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Kalevi kunstmurustaadion\, Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130430-narva-trans-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130430
+DTEND;VALUE=DATE:20130501
+SUMMARY:Narva Trans 0-3 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Kalevi kunstmurustaadion\, Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130518-nomme-kalju-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130518
+DTEND;VALUE=DATE:20130519
+SUMMARY:FLORA | Coppa di Estonia | Finale | ✈️ | Nõmme Kalju 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130518-nomme-kalju-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130518
+DTEND;VALUE=DATE:20130519
+SUMMARY:Nõmme Kalju 1-3 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150428-flora-sillamae-kalev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150428
+DTEND;VALUE=DATE:20150429
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | 🏟️ | Sillamäe K
+ alev 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150428-flora-sillamae-kalev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150428
+DTEND;VALUE=DATE:20150429
+SUMMARY:Flora 2-1 Sillamäe Kalev
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150513-flora-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150513
+DTEND;VALUE=DATE:20150514
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | 🏟️ | Nõmme Kalju 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150513-flora-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150513
+DTEND;VALUE=DATE:20150514
+SUMMARY:Flora 1-2 Nõmme Kalju
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170717-flora-tartu-fc-helios-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170717
+DTEND;VALUE=DATE:20170718
+SUMMARY:FLORA | Coppa di Estonia | First Round (1/64) | 🏟️ | Tartu FC 
+ Helios 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170717-flora-tartu-fc-helios@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170717
+DTEND;VALUE=DATE:20170718
+SUMMARY:Flora 17-1 Tartu FC Helios
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170802-tartu-jk-tammeka-u21-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170802
+DTEND;VALUE=DATE:20170803
+SUMMARY:FLORA | Coppa di Estonia | Second round (1/32) | ✈️ | Tartu JK 
+ Tammeka U21 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170802-tartu-jk-tammeka-u21-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170802
+DTEND;VALUE=DATE:20170803
+SUMMARY:Tartu JK Tammeka U21 0-7 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170808-narva-united-fc-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170808
+DTEND;VALUE=DATE:20170809
+SUMMARY:FLORA | Coppa di Estonia | Third round (1/16) | ✈️ | Narva Unit
+ ed FC 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170808-narva-united-fc-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170808
+DTEND;VALUE=DATE:20170809
+SUMMARY:Narva United FC 0-8 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170919-flora-fc-elva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:FLORA | Coppa di Estonia | Fourth round  (1/8) | 🏟️ | FC Elva 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170919-flora-fc-elva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Flora 2-0 FC Elva
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180418-kuressaare-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | ✈️ | Kuressaare 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Kuressaare kunstmurustaadion\, Kuress
+ aare
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180418-kuressaare-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:Kuressaare 0-7 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Kuressaare kunstmurustaadion\, Kuressaare
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180509-flora-u21-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | ✈️ | Flora U21 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Flora Lilleküla Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180509-flora-u21-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:Flora U21 3-9 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Flora Lilleküla Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180519-fci-levadia-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180519
+DTEND;VALUE=DATE:20180520
+SUMMARY:FLORA | Coppa di Estonia | Finale | ✈️ | FCI Levadia 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180519-fci-levadia-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180519
+DTEND;VALUE=DATE:20180520
+SUMMARY:FCI Levadia 1-0 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180704-tartu-fc-helios-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180704
+DTEND;VALUE=DATE:20180705
+SUMMARY:FLORA | Coppa di Estonia | Second round (1/32) | ✈️ | Tartu FC 
+ Helios 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180704-tartu-fc-helios-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180704
+DTEND;VALUE=DATE:20180705
+SUMMARY:Tartu FC Helios 0-13 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180816-flora-valga-fc-warrior-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180816
+DTEND;VALUE=DATE:20180817
+SUMMARY:FLORA | Coppa di Estonia | Third round (1/16) | 🏟️ | Valga FC 
+ Warrior 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180816-flora-valga-fc-warrior@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180816
+DTEND;VALUE=DATE:20180817
+SUMMARY:Flora 13-0 Valga FC Warrior
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180925-fci-levadia-tallinn-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:FLORA | Coppa di Estonia | Fourth round  (1/8) | ✈️ | FCI Levad
+ ia Tallinn 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180925-fci-levadia-tallinn-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:FCI Levadia Tallinn 2-1 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20190820-flora-kohtla-nomme-rl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190820
+DTEND;VALUE=DATE:20190821
+SUMMARY:FLORA | Coppa di Estonia | Second round (1/32) | 🏟️ | Kohtla-N
+ õmme (RL) 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20190820-flora-kohtla-nomme-rl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190820
+DTEND;VALUE=DATE:20190821
+SUMMARY:Flora 12-0 Kohtla-Nõmme (RL)
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20191023-maardu-linnameeskond-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191023
+DTEND;VALUE=DATE:20191024
+SUMMARY:FLORA | Coppa di Estonia | Third round (1/16) | ✈️ | Maardu Lin
+ nameeskond 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20191023-maardu-linnameeskond-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191023
+DTEND;VALUE=DATE:20191024
+SUMMARY:Maardu Linnameeskond 0-7 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20191030-paide-linnameeskond-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:FLORA | Coppa di Estonia | Fourth round  (1/8) | ✈️ | Paide Lin
+ nameeskond 🇪🇪
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20191030-paide-linnameeskond-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:Paide Linnameeskond 1-3 Flora
+DESCRIPTION:Coppa di Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200311-tartu-jk-tammeka-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | ✈️ | Tartu JK Tam
+ meka 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sepa Staadion\, Tartu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200311-tartu-jk-tammeka-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:Tartu JK Tammeka 0-3 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sepa Staadion\, Tartu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200620-fc-elva-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200620
+DTEND;VALUE=DATE:20200621
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | ✈️ | FC Elva 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Nike Arena Elva\, Elva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200620-fc-elva-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200620
+DTEND;VALUE=DATE:20200621
+SUMMARY:FC Elva 2-4 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Nike Arena Elva\, Elva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200704-flora-jk-narva-trans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200704
+DTEND;VALUE=DATE:20200705
+SUMMARY:FLORA | Coppa di Estonia | Finale | 🏟️ | JK Narva Trans 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200704-flora-jk-narva-trans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200704
+DTEND;VALUE=DATE:20200705
+SUMMARY:Flora 2-1 JK Narva Trans
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210123-kuressaare-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210123
+DTEND;VALUE=DATE:20210124
+SUMMARY:FLORA | Coppa di Estonia | Fourth round (1/8) | ✈️ | Kuressaare
+  🇪🇪
+DESCRIPTION:Calcio d'inizio: 12:00 (Europe/Madrid) · Coppa di Estonia\nSta
+ dio: Kuressaare kunstmurustaadion\, Kuressaare
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210123-kuressaare-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210123T110000Z
+DTEND:20210123T124500Z
+SUMMARY:Kuressaare 0-4 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Kuressaare kunstmurustaadion\, Kuressaare
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210309-flora-tammeka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210309
+DTEND;VALUE=DATE:20210310
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | 🏟️ | Tammeka 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: EJL jalgpallihall\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210309-flora-tammeka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210309
+DTEND;VALUE=DATE:20210310
+SUMMARY:Flora 2-1 Tammeka
+DESCRIPTION:Coppa di Estonia
+LOCATION:EJL jalgpallihall\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210511-flora-narva-trans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210511
+DTEND;VALUE=DATE:20210512
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | 🏟️ | Narva Trans 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210511-flora-narva-trans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210511
+DTEND;VALUE=DATE:20210512
+SUMMARY:Flora 2-1 Narva Trans
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210522-fci-levadia-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210522
+DTEND;VALUE=DATE:20210523
+SUMMARY:FLORA | Coppa di Estonia | Finale | ✈️ | FCI Levadia 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210522-fci-levadia-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210522
+DTEND;VALUE=DATE:20210523
+SUMMARY:FCI Levadia 1-0 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20210916-fc-flora-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:FC FLORA | Conference League | G1 | 🏟️ | KAA Gent 🇧🇪
@@ -18,7 +646,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-fc-flora-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210916T164500Z
 DTEND:20210916T183000Z
 SUMMARY:FC Flora 0-1 KAA Gent
@@ -26,7 +654,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-partizan-belgrade-fc-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:FC FLORA | Conference League | G2 | ✈️ | Partizan Belgrade
@@ -35,7 +663,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-partizan-belgrade-fc-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Partizan Belgrade 2-0 FC Flora
@@ -43,7 +671,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-anorthosis-famagusta-fc-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:FC FLORA | Conference League | G3 | ✈️ | Anorthosis Famagusta
@@ -52,7 +680,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-anorthosis-famagusta-fc-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211021T164500Z
 DTEND:20211021T183000Z
 SUMMARY:Anorthosis Famagusta 2-2 FC Flora
@@ -60,7 +688,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-fc-flora-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:FC FLORA | Conference League | G4 | 🏟️ | Anorthosis Famagusta
@@ -69,7 +697,7 @@ DESCRIPTION:Calcio d'inizio: 16:30 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-fc-flora-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211104T153000Z
 DTEND:20211104T171500Z
 SUMMARY:FC Flora 2-2 Anorthosis Famagusta
@@ -77,7 +705,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-fc-flora-partizan-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:FC FLORA | Conference League | G5 | 🏟️ | Partizan Belgrade
@@ -86,7 +714,7 @@ DESCRIPTION:Calcio d'inizio: 16:30 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-fc-flora-partizan-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211125T153000Z
 DTEND:20211125T171500Z
 SUMMARY:FC Flora 1-0 Partizan Belgrade
@@ -94,7 +722,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-kaa-gent-fc-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:FC FLORA | Conference League | G6 | ✈️ | KAA Gent 🇧🇪
@@ -103,7 +731,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-kaa-gent-fc-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:KAA Gent 1-0 FC Flora
@@ -111,8 +739,265 @@ DESCRIPTION:UEFA Conference League
 LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:estoniancup-20211212-fc-flora-u19-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:FLORA | Coppa di Estonia | Third round (1/16) | ✈️ | FC Flora U
+ 19 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20211212-fc-flora-u19-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:FC Flora U19 0-14 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220309-flora-fci-levadia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220309
+DTEND;VALUE=DATE:20220310
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | 🏟️ | FCI Levadia
+  🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220309-flora-fci-levadia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220309
+DTEND;VALUE=DATE:20220310
+SUMMARY:Flora 2-0 FCI Levadia
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220505-flora-paide-linnameeskond-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220505
+DTEND;VALUE=DATE:20220506
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | 🏟️ | Paide Linnameesko
+ nd 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220505-flora-paide-linnameeskond@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220505
+DTEND;VALUE=DATE:20220506
+SUMMARY:Flora 0-0 Paide Linnameeskond
+DESCRIPTION:Coppa di Estonia\nPaide Linnameeskond won 5–4 on penalties.
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220817-flora-tallinna-jk-legion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220817
+DTEND;VALUE=DATE:20220818
+SUMMARY:FLORA | Coppa di Estonia | Third round (1/16) | 🏟️ | Tallinna 
+ JK Legion 🇪🇪
+DESCRIPTION:Calcio d'inizio: 19:00 (Europe/Madrid) · Coppa di Estonia\nSta
+ dio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220817-flora-tallinna-jk-legion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220817T170000Z
+DTEND:20220817T184500Z
+SUMMARY:Flora 6-0 Tallinna JK Legion
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20221012-flora-fc-elva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221012
+DTEND;VALUE=DATE:20221013
+SUMMARY:FLORA | Coppa di Estonia | Fourth round (1/8) | 🏟️ | FC Elva 
+ 🇪🇪
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Estonia\nSta
+ dio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20221012-flora-fc-elva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221012T160000Z
+DTEND:20221012T174500Z
+SUMMARY:Flora 6-0 FC Elva
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230411-fc-kuressaare-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230411
+DTEND;VALUE=DATE:20230412
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | ✈️ | FC Kuressaar
+ e 🇪🇪
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Estonia\nSta
+ dio: Kuressaare kunstmurustaadion\, Kuressaare
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230411-fc-kuressaare-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230411T160000Z
+DTEND:20230411T174500Z
+SUMMARY:FC Kuressaare 1-1 Flora
+DESCRIPTION:Coppa di Estonia\nFlora won 5–3 on penalties.
+LOCATION:Kuressaare kunstmurustaadion\, Kuressaare
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230510-flora-tartu-jk-tammeka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230510
+DTEND;VALUE=DATE:20230511
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | 🏟️ | Tartu JK Tammeka 
+ 🇪🇪
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Estonia\nSta
+ dio: Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230510-flora-tartu-jk-tammeka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230510T160000Z
+DTEND:20230510T174500Z
+SUMMARY:Flora 1-0 Tartu JK Tammeka
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230603-flora-jk-narva-trans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:FLORA | Coppa di Estonia | Finale | 🏟️ | JK Narva Trans 🇪
+ 🇪
+DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Coppa di Estonia\nSta
+ dio: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230603-flora-jk-narva-trans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230603T160000Z
+DTEND:20230603T174500Z
+SUMMARY:Flora 1-2 JK Narva Trans
+DESCRIPTION:Coppa di Estonia
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231125-flora-vaprus-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:FLORA | Coppa di Estonia | Sedicesimi di finale | 🏟️ | Vaprus 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231125-flora-vaprus@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:Flora 1-0 Vaprus
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231203-flora-elva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:FLORA | Coppa di Estonia | Ottavi di finale | 🏟️ | Elva 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231203-flora-elva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:Flora 10-0 Elva
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240409-fci-levadia-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240409
+DTEND;VALUE=DATE:20240410
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | ✈️ | FCI Levadia 
+ 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240409-fci-levadia-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240409
+DTEND;VALUE=DATE:20240410
+SUMMARY:FCI Levadia 2-1 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241030-flora-paide-linnameeskond-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:FLORA | Coppa di Estonia | Sedicesimi di finale | 🏟️ | Paide L
+ innameeskond 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241030-flora-paide-linnameeskond@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:Flora 0-2 Paide Linnameeskond
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250820-flora-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:FLORA | Coppa di Estonia | Sedicesimi di finale | 🏟️ | Tartu T
+ eam Helm 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250820-flora-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:Flora 14-0 Tartu Team Helm
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20251029-flora-fci-levadia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:FLORA | Coppa di Estonia | Ottavi di finale | 🏟️ | FCI Levadia
+  🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20251029-flora-fci-levadia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:Flora 3-1 FCI Levadia
+DESCRIPTION:Coppa di Estonia\nDopo i tempi supplementari.
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniansupercup-20260228-flora-nomme-kalju-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20260301
 SUMMARY:FLORA | Supercoppa di Estonia | Finale | 🏟️ | Nõmme Kalju 
@@ -121,7 +1006,7 @@ DESCRIPTION:Supercoppa di Estonia\nStadio: Paide Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniansupercup-20260228-flora-nomme-kalju@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20260301
 SUMMARY:Flora 1-3 Nõmme Kalju
@@ -130,7 +1015,7 @@ LOCATION:Paide Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260307-flora-fc-nomme-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:FLORA | Premium liiga | G1 | 🏟️ | FC Nõmme United 🇪🇪
@@ -139,7 +1024,7 @@ DESCRIPTION:Calcio d'inizio: 11:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260307-flora-fc-nomme-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260307T103000Z
 DTEND:20260307T121500Z
 SUMMARY:Flora 3-0 FC Nõmme United
@@ -147,8 +1032,26 @@ DESCRIPTION:Premium liiga
 LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
+UID:estoniancup-20260310-flora-nomme-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:FLORA | Coppa di Estonia | Quarti di finale | 🏟️ | Nõmme Unit
+ ed 🇪🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20260310-flora-nomme-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Flora 3-1 Nõmme United
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
 UID:meistriliiga-20260315-flora-nomme-kalju-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:FLORA | Premium liiga | G2 | 🏟️ | Nõmme Kalju 🇪🇪
@@ -157,7 +1060,7 @@ DESCRIPTION:Calcio d'inizio: 13:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260315-flora-nomme-kalju@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260315T123000Z
 DTEND:20260315T141500Z
 SUMMARY:Flora 0-1 Nõmme Kalju
@@ -166,7 +1069,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260322-harju-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:FLORA | Premium liiga | G3 | ✈️ | Harju 🇪🇪
@@ -175,7 +1078,7 @@ DESCRIPTION:Calcio d'inizio: 11:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260322-harju-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260322T103000Z
 DTEND:20260322T121500Z
 SUMMARY:Harju 2-0 Flora
@@ -184,7 +1087,7 @@ LOCATION:Laagri kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260403-tammeka-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:FLORA | Premium liiga | G4 | ✈️ | Tammeka 🇪🇪
@@ -193,7 +1096,7 @@ DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260403-tammeka-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260403T140000Z
 DTEND:20260403T154500Z
 SUMMARY:Tammeka 3-1 Flora
@@ -202,7 +1105,7 @@ LOCATION:Tartu Coop staadioni kunstmuruväljak
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260407-flora-fc-kuressaare-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:FLORA | Premium liiga | G5 | 🏟️ | FC Kuressaare 🇪🇪
@@ -211,7 +1114,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260407-flora-fc-kuressaare@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260407T160000Z
 DTEND:20260407T174500Z
 SUMMARY:Flora 2-1 FC Kuressaare
@@ -220,7 +1123,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260412-flora-parnu-jk-vaprus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:FLORA | Premium liiga | G6 | 🏟️ | Pärnu JK Vaprus 🇪🇪
@@ -229,7 +1132,7 @@ DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260412-flora-parnu-jk-vaprus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260412T140000Z
 DTEND:20260412T154500Z
 SUMMARY:Flora 2-0 Pärnu JK Vaprus
@@ -238,7 +1141,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260419-fci-levadia-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:FLORA | Premium liiga | G7 | ✈️ | FCI Levadia 🇪🇪
@@ -247,7 +1150,7 @@ DESCRIPTION:Calcio d'inizio: 13:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260419-fci-levadia-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260419T113000Z
 DTEND:20260419T131500Z
 SUMMARY:FCI Levadia 4-0 Flora
@@ -256,7 +1159,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260422-flora-narva-trans-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:FLORA | Premium liiga | G8 | 🏟️ | Narva Trans 🇪🇪
@@ -265,7 +1168,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260422-flora-narva-trans@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260422T160000Z
 DTEND:20260422T174500Z
 SUMMARY:Flora 6-0 Narva Trans
@@ -274,7 +1177,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260426-paide-linnameeskond-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:FLORA | Premium liiga | G9 | ✈️ | Paide Linnameeskond 🇪🇪
@@ -283,7 +1186,7 @@ DESCRIPTION:Calcio d'inizio: 13:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260426-paide-linnameeskond-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260426T113000Z
 DTEND:20260426T131500Z
 SUMMARY:Paide Linnameeskond 1-2 Flora
@@ -292,7 +1195,7 @@ LOCATION:Paide kunstmuruväljak
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260430-flora-harju-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
 SUMMARY:FLORA | Premium liiga | G10 | 🏟️ | Harju 🇪🇪
@@ -301,7 +1204,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260430-flora-harju@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260430T160000Z
 DTEND:20260430T174500Z
 SUMMARY:Flora 5-0 Harju
@@ -309,8 +1212,26 @@ DESCRIPTION:Premium liiga
 LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
+UID:estoniancup-20260505-flora-narva-trans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:FLORA | Coppa di Estonia | Semifinali | 🏟️ | Narva Trans 🇪
+ 🇪
+DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20260505-flora-narva-trans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:Flora 1-0 Narva Trans
+DESCRIPTION:Coppa di Estonia
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
 UID:meistriliiga-20260510-nomme-kalju-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:FLORA | Premium liiga | G11 | ✈️ | Nõmme Kalju 🇪🇪
@@ -319,7 +1240,7 @@ DESCRIPTION:Calcio d'inizio: 13:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260510-nomme-kalju-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260510T113000Z
 DTEND:20260510T131500Z
 SUMMARY:Nõmme Kalju 0-1 Flora
@@ -328,7 +1249,7 @@ LOCATION:Hiiu kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260516-narva-trans-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:FLORA | Premium liiga | G12 | ✈️ | Narva Trans 🇪🇪
@@ -337,7 +1258,7 @@ DESCRIPTION:Calcio d'inizio: 13:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260516-narva-trans-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260516T113000Z
 DTEND:20260516T131500Z
 SUMMARY:Narva Trans 0-3 Flora
@@ -345,8 +1266,27 @@ DESCRIPTION:Premium liiga
 LOCATION:Narva Kalev-Fama staadion
 END:VEVENT
 BEGIN:VEVENT
+UID:estoniancup-20260523-paide-linnameeskond-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:FLORA | Coppa di Estonia | Finale | ✈️ | Paide Linnameeskond 
+ 🇪🇪
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Estonia\nSta
+ dio: Pärnu Rannastaadion\, Pärnu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20260523-paide-linnameeskond-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260523T140000Z
+DTEND:20260523T154500Z
+SUMMARY:Paide Linnameeskond 1-5 Flora
+DESCRIPTION:Coppa di Estonia
+LOCATION:Pärnu Rannastaadion\, Pärnu
+END:VEVENT
+BEGIN:VEVENT
 UID:meistriliiga-20260529-fc-nomme-united-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:FLORA | Premium liiga | G14 | ✈️ | FC Nõmme United 🇪🇪
@@ -355,7 +1295,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260529-fc-nomme-united-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260529T160000Z
 DTEND:20260529T174500Z
 SUMMARY:FC Nõmme United 0-4 Flora
@@ -364,7 +1304,7 @@ LOCATION:Männiku staadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260613-flora-fci-levadia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:FLORA | Premium liiga | G15 | 🏟️ | FCI Levadia 🇪🇪
@@ -373,7 +1313,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260613-flora-fci-levadia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260613T160000Z
 DTEND:20260613T174500Z
 SUMMARY:Flora 1-3 FCI Levadia
@@ -382,7 +1322,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260616-parnu-jk-vaprus-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
 SUMMARY:FLORA | Premium liiga | G16 | ✈️ | Pärnu JK Vaprus 🇪🇪
@@ -391,7 +1331,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260616-parnu-jk-vaprus-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260616T160000Z
 DTEND:20260616T174500Z
 SUMMARY:Pärnu JK Vaprus 1-2 Flora
@@ -400,7 +1340,7 @@ LOCATION:Pärnu Rannastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260621-flora-paide-linnameeskond-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:FLORA | Premium liiga | G17 | 🏟️ | Paide Linnameeskond 🇪
@@ -410,7 +1350,7 @@ DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260621-flora-paide-linnameeskond@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260621T140000Z
 DTEND:20260621T154500Z
 SUMMARY:Flora 1-2 Paide Linnameeskond
@@ -419,7 +1359,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260628-fci-levadia-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:FLORA | Premium liiga | G19 | ✈️ | FCI Levadia 🇪🇪
@@ -428,7 +1368,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260628-fci-levadia-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260628T160000Z
 DTEND:20260628T174500Z
 SUMMARY:FCI Levadia 1-2 Flora
@@ -437,7 +1377,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260702-fc-kuressaare-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:FLORA | Premium liiga | G18 | ✈️ | FC Kuressaare 🇪🇪
@@ -446,7 +1386,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260702-fc-kuressaare-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260702T160000Z
 DTEND:20260702T174500Z
 SUMMARY:FC Kuressaare 0-3 Flora
@@ -455,7 +1395,7 @@ LOCATION:Kuressaare linnastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260717-flora-fc-nomme-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:FLORA | Premium liiga | G20 | 🏟️ | FC Nõmme United 🇪🇪
@@ -464,7 +1404,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260717-flora-fc-nomme-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T160000Z
 DTEND:20260717T174500Z
 SUMMARY:Flora 1-2 FC Nõmme United
@@ -473,7 +1413,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260802-flora-harju-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:FLORA | Premium liiga | G21 | 🏟️ | Harju 🇪🇪
@@ -482,7 +1422,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260802-flora-harju@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260802T160000Z
 DTEND:20260802T174500Z
 SUMMARY:Flora 1-0 Harju
@@ -491,7 +1431,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260816-flora-fc-kuressaare-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:FLORA | Premium liiga | G23 | 🏟️ | FC Kuressaare 🇪🇪
@@ -500,7 +1440,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260816-flora-fc-kuressaare@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T160000Z
 DTEND:20260816T174500Z
 SUMMARY:Flora 2-3 FC Kuressaare
@@ -509,7 +1449,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260823-parnu-jk-vaprus-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:FLORA | Premium liiga | G24 | ✈️ | Pärnu JK Vaprus 🇪🇪
@@ -518,7 +1458,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260823-parnu-jk-vaprus-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T160000Z
 DTEND:20260823T174500Z
 SUMMARY:Pärnu JK Vaprus 1-2 Flora
@@ -527,7 +1467,7 @@ LOCATION:Pärnu Rannastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260826-tammeka-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:FLORA | Premium liiga | G13 | ✈️ | Tammeka 🇪🇪
@@ -536,7 +1476,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260826-tammeka-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260826T160000Z
 DTEND:20260826T174500Z
 SUMMARY:Tammeka 3-1 Flora
@@ -545,7 +1485,7 @@ LOCATION:Tartu Tamme staadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260830-flora-paide-linnameeskond-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:FLORA | Premium liiga | G25 | 🏟️ | Paide Linnameeskond 🇪
@@ -555,7 +1495,7 @@ DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260830-flora-paide-linnameeskond@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T140000Z
 DTEND:20260830T154500Z
 SUMMARY:Flora 1-2 Paide Linnameeskond
@@ -564,7 +1504,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260902-flora-tammeka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:FLORA | Premium liiga | G22 | 🏟️ | Tammeka 🇪🇪
@@ -573,7 +1513,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260902-flora-tammeka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T160000Z
 DTEND:20260902T174500Z
 SUMMARY:Flora 3-2 Tammeka
@@ -582,7 +1522,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260905-flora-nomme-kalju-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:FLORA | Premium liiga | G26 | 🏟️ | Nõmme Kalju 🇪🇪
@@ -591,7 +1531,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260905-flora-nomme-kalju@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T160000Z
 DTEND:20260905T174500Z
 SUMMARY:Flora 2-1 Nõmme Kalju
@@ -600,7 +1540,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260908-narva-trans-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:FLORA | Premium liiga | G27 | ✈️ | Narva Trans 🇪🇪
@@ -609,7 +1549,7 @@ DESCRIPTION:Calcio d'inizio: 16:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260908-narva-trans-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260908T143000Z
 DTEND:20260908T161500Z
 SUMMARY:Narva Trans 2-2 Flora
@@ -618,7 +1558,7 @@ LOCATION:Narva Kalev-Fama staadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260912-fc-nomme-united-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:FLORA | Premium liiga | G28 | ✈️ | FC Nõmme United 🇪🇪
@@ -627,7 +1567,7 @@ DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260912-fc-nomme-united-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:FC Nõmme United 2-3 Flora
@@ -636,7 +1576,7 @@ LOCATION:Männiku staadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260920-flora-parnu-jk-vaprus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:FLORA | Premium liiga | G29 | 🏟️ | Pärnu JK Vaprus 🇪🇪
@@ -645,7 +1585,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20260920-flora-parnu-jk-vaprus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260920T160000Z
 DTEND:20260920T174500Z
 SUMMARY:Flora 3-2 Pärnu JK Vaprus
@@ -654,7 +1594,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261011-fc-kuressaare-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:FLORA | Premium liiga | G30 | ✈️ | FC Kuressaare 🇪🇪
@@ -663,7 +1603,7 @@ DESCRIPTION:Calcio d'inizio: 15:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261011-fc-kuressaare-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T133000Z
 DTEND:20261011T151500Z
 SUMMARY:FC Kuressaare 2-0 Flora
@@ -672,7 +1612,7 @@ LOCATION:Kuressaare linnastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261015-flora-fci-levadia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:FLORA | Premium liiga | G31 | 🏟️ | FCI Levadia 🇪🇪
@@ -681,7 +1621,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261015-flora-fci-levadia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261015T160000Z
 DTEND:20261015T174500Z
 SUMMARY:Flora 1-3 FCI Levadia
@@ -690,7 +1630,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261018-flora-tammeka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:FLORA | Premium liiga | G32 | 🏟️ | Tammeka 🇪🇪
@@ -699,7 +1639,7 @@ DESCRIPTION:Calcio d'inizio: 18:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261018-flora-tammeka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:Flora 2-0 Tammeka
@@ -708,7 +1648,7 @@ LOCATION:A. Le Coq Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261021-harju-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:FLORA | Premium liiga | G34 | ✈️ | Harju 🇪🇪
@@ -717,7 +1657,7 @@ DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261021-harju-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261021T150000Z
 DTEND:20261021T164500Z
 SUMMARY:Harju 3-1 Flora
@@ -726,7 +1666,7 @@ LOCATION:Laagri kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261025-nomme-kalju-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:FLORA | Premium liiga | G33 | ✈️ | Nõmme Kalju 🇪🇪
@@ -735,7 +1675,7 @@ DESCRIPTION:Calcio d'inizio: 13:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261025-nomme-kalju-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T123000Z
 DTEND:20261025T141500Z
 SUMMARY:Nõmme Kalju 2-1 Flora
@@ -744,7 +1684,7 @@ LOCATION:Hiiu kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20261029-flora-tallinna-kalev-u21-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:FLORA | Coppa di Estonia | Sedicesimi di finale | 🏟️ | Tallinn
@@ -753,7 +1693,7 @@ DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20261029-flora-tallinna-kalev-u21@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Flora 10-1 Tallinna Kalev U21
@@ -762,7 +1702,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261101-flora-narva-trans-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:FLORA | Premium liiga | G35 | 🏟️ | Narva Trans 🇪🇪
@@ -771,7 +1711,7 @@ DESCRIPTION:Calcio d'inizio: 13:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261101-flora-narva-trans@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261101T123000Z
 DTEND:20261101T141500Z
 SUMMARY:Flora 2-0 Narva Trans
@@ -780,7 +1720,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20261104-flora-tartu-welco-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:FLORA | Coppa di Estonia | Ottavi di finale | 🏟️ | Tartu Welco
@@ -789,7 +1729,7 @@ DESCRIPTION:Coppa di Estonia\nStadio: Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20261104-flora-tartu-welco@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Flora 7-2 Tartu Welco
@@ -798,7 +1738,7 @@ LOCATION:Sportland Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261107-paide-linnameeskond-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:FLORA | Premium liiga | G36 | ✈️ | Paide Linnameeskond 🇪🇪
@@ -807,7 +1747,7 @@ DESCRIPTION:Calcio d'inizio: 11:30 (Europe/Madrid) · Premium liiga\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:meistriliiga-20261107-paide-linnameeskond-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T103000Z
 DTEND:20261107T121500Z
 SUMMARY:Paide Linnameeskond 2-2 Flora

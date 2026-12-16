@@ -7,8 +7,84 @@ X-WR-CALNAME:SV Seekirchen · Taça da Áustria
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20150718-fc-hochst-sv-seekirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:SEEKIRCHEN | Taça da Áustria | Primeira ronda | ✈️ | FC Höch
+ st 🇦🇹
+DESCRIPTION:Início: 18:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Rheinaustadion\, Höchst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150718-fc-hochst-sv-seekirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T160000Z
+DTEND:20150718T174500Z
+SUMMARY:FC Höchst 1-2 SV Seekirchen
+DESCRIPTION:Taça da Áustria
+LOCATION:Rheinaustadion\, Höchst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150922-sv-seekirchen-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:SEEKIRCHEN | Taça da Áustria | Segunda ronda | 🏟️ | SK Sturm
+  Graz 🇦🇹
+DESCRIPTION:Início: 19:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Sportzentrum Aug\, Seekirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150922-sv-seekirchen-sk-sturm-graz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150922T170000Z
+DTEND:20150922T184500Z
+SUMMARY:SV Seekirchen 0-7 SK Sturm Graz
+DESCRIPTION:Taça da Áustria
+LOCATION:Sportzentrum Aug\, Seekirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200830-grazer-ak-sv-seekirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200830
+DTEND;VALUE=DATE:20200831
+SUMMARY:SEEKIRCHEN | Taça da Áustria | Primeira ronda | ✈️ | Grazer A
+ K 🇦🇹
+DESCRIPTION:Início: 18:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200830-grazer-ak-sv-seekirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200830T160000Z
+DTEND:20200830T174500Z
+SUMMARY:Grazer AK 0-1 SV Seekirchen
+DESCRIPTION:Taça da Áustria
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201017-scr-altach-sv-seekirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201017
+DTEND;VALUE=DATE:20201018
+SUMMARY:SEEKIRCHEN | Taça da Áustria | Segunda ronda | ✈️ | SCR Altac
+ h 🇦🇹
+DESCRIPTION:Início: 17:00 (Europe/Madrid) · Taça da Áustria\nEstádio: 
+ Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201017-scr-altach-sv-seekirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201017T150000Z
+DTEND:20201017T164500Z
+SUMMARY:SCR Altach 7-0 SV Seekirchen
+DESCRIPTION:Taça da Áustria
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260724-sv-seekirchen-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:SEEKIRCHEN | Taça da Áustria | Primeira ronda | 🏟️ | SK Stur
@@ -18,7 +94,7 @@ DESCRIPTION:Início: 20:30 (Europe/Madrid) · Taça da Áustria\nEstádio:
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260724-sv-seekirchen-sk-sturm-graz@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260724T183000Z
 DTEND:20260724T201500Z
 SUMMARY:SV Seekirchen 0-3 SK Sturm Graz

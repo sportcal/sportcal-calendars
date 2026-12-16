@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dulwich Hamlet · Cupa FA nam Ban
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-aylesford-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:DULWICH HAMLET | Cupa FA nam Ban | First round proper | ✈️ | Ay
+ lesford 🇬🇧
+DESCRIPTION:Cupa FA nam Ban\nStaidiam: Cobdown Sports & Social Club\, Ayles
+ ford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-aylesford-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Aylesford 1-3 Dulwich Hamlet
+DESCRIPTION:Cupa FA nam Ban
+LOCATION:Cobdown Sports & Social Club\, Aylesford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-dulwich-hamlet-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:DULWICH HAMLET | Cupa FA nam Ban | Second round proper | 🏟️ | 
+ Gillingham 🇬🇧
+DESCRIPTION:Cupa FA nam Ban\nStaidiam: Champion Hill\, East Dulwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-dulwich-hamlet-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Dulwich Hamlet 1-2 Gillingham
+DESCRIPTION:Cupa FA nam Ban
+LOCATION:Champion Hill\, East Dulwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-dulwich-hamlet-london-bees-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:DULWICH HAMLET | Cupa FA nam Ban | First round proper | 🏟️ | L
+ ondon Bees 🇬🇧
+DESCRIPTION:Cupa FA nam Ban\nStaidiam: Champion Hill\, East Dulwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-dulwich-hamlet-london-bees@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Dulwich Hamlet 2-0 London Bees
+DESCRIPTION:Cupa FA nam Ban
+LOCATION:Champion Hill\, East Dulwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-billericay-town-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:DULWICH HAMLET | Cupa FA nam Ban | Second round proper | ✈️ | B
+ illericay Town 🇬🇧
+DESCRIPTION:Cupa FA nam Ban\nStaidiam: New Lodge\, Billericay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-billericay-town-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Billericay Town 2-1 Dulwich Hamlet
+DESCRIPTION:Cupa FA nam Ban
+LOCATION:New Lodge\, Billericay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-lewes-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:DULWICH HAMLET | Cupa FA nam Ban | First round proper | ✈️ | Le
+ wes 🇬🇧
+DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Cupa FA nam Ban\nStaidia
+ m: The Dripping Pan\, Lewes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-lewes-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Lewes 1-1 Dulwich Hamlet
+DESCRIPTION:Cupa FA nam Ban\nLewes won 6–5 on penalties.
+LOCATION:The Dripping Pan\, Lewes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:DULWICH HAMLET | Cupa FA nam Ban | First round proper | ✈️ | Sw
+ indon Town 🇬🇧
+DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Cupa FA nam Ban\nStaidia
+ m: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Swindon Town 1-0 Dulwich Hamlet
+DESCRIPTION:Cupa FA nam Ban
+LOCATION:County Ground\, Swindon
+END:VEVENT
+END:VCALENDAR

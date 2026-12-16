@@ -3,12 +3,560 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Aktobe · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Premier League.
-X-SPORTCAL-COMBINED:kazcup,premierleaguekz
+X-WR-CALNAME:FC Aktobe · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Kazakhstan Super Cup\
+ , Premier League.
+X-SPORTCAL-COMBINED:kazcup,kazsupercup,premierleaguekz
+BEGIN:VEVENT
+UID:kazsupercup-20100314-fc-aktobe-fc-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100314
+DTEND;VALUE=DATE:20100315
+SUMMARY:FC AKTOBE | Supercup van Kazachstan | Finale | 🏟️ | FC Atyrau 
+ 🇰🇿
+DESCRIPTION:Supercup van Kazachstan\nStadion: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20100314-fc-aktobe-fc-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100314
+DTEND;VALUE=DATE:20100315
+SUMMARY:FC Aktobe 2-0 FC Atyrau
+DESCRIPTION:Supercup van Kazachstan
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-kaisar-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140514
+DTEND;VALUE=DATE:20140515
+SUMMARY:AKTOBE | Beker van Kazachstan | Tweede ronde | ✈️ | Kaisar 🇰
+ 🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Gany Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-kaisar-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140514T120000Z
+DTEND:20140514T134500Z
+SUMMARY:Kaisar 0-3 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Gany Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140618-aktobe-taraz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140618
+DTEND;VALUE=DATE:20140619
+SUMMARY:AKTOBE | Beker van Kazachstan | Kwartfinales | 🏟️ | Taraz 🇰
+ 🇿
+DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140618-aktobe-taraz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140618T140000Z
+DTEND:20140618T154500Z
+SUMMARY:Aktobe 2-1 Taraz
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140816-aktobe-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:AKTOBE | Beker van Kazachstan | Halve finales | 🏟️ | Astana 
+ 🇰🇿
+DESCRIPTION:Beker van Kazachstan\nStadion: Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140816-aktobe-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:Aktobe 1-1 Astana
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140924-astana-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:AKTOBE | Beker van Kazachstan | Halve finales | ✈️ | Astana 
+ 🇰🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140924-astana-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T120000Z
+DTEND:20140924T134500Z
+SUMMARY:Astana 1-1 Aktobe
+DESCRIPTION:Beker van Kazachstan\nAktobe won 4–3 on penalties.
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20141122-kairat-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141122
+DTEND;VALUE=DATE:20141123
+SUMMARY:AKTOBE | Beker van Kazachstan | Finale | ✈️ | Kairat 🇰🇿
+DESCRIPTION:Aftrap: 10:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20141122-kairat-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141122T090000Z
+DTEND:20141122T104500Z
+SUMMARY:Kairat 4-1 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150429-akzhayik-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:AKTOBE | Beker van Kazachstan | Tweede ronde | ✈️ | Akzhayik 
+ 🇰🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150429-akzhayik-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150429T120000Z
+DTEND:20150429T134500Z
+SUMMARY:Akzhayik 0-5 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150520-okzhetpes-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150520
+DTEND;VALUE=DATE:20150521
+SUMMARY:AKTOBE | Beker van Kazachstan | Quarter finals | ✈️ | Okzhetpes
+  🇰🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Okzhetpes Stadium\, Kokshetau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150520-okzhetpes-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150520T120000Z
+DTEND:20150520T134500Z
+SUMMARY:Okzhetpes 2-3 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Okzhetpes Stadium\, Kokshetau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150602-aktobe-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150602
+DTEND;VALUE=DATE:20150603
+SUMMARY:AKTOBE | Beker van Kazachstan | Halve finales | 🏟️ | Astana 
+ 🇰🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150602-aktobe-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150602T130000Z
+DTEND:20150602T144500Z
+SUMMARY:Aktobe 0-2 Astana
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150923-astana-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:AKTOBE | Beker van Kazachstan | Halve finales | ✈️ | Astana 
+ 🇰🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150923-astana-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T120000Z
+DTEND:20150923T134500Z
+SUMMARY:Astana 1-1 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-aktobe-zhetysu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:AKTOBE | Beker van Kazachstan | Last 16 | 🏟️ | Zhetysu 🇰
+ 🇿
+DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-aktobe-zhetysu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T140000Z
+DTEND:20160427T154500Z
+SUMMARY:Aktobe 0-1 Zhetysu
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-akzhayik-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:AKTOBE | Beker van Kazachstan | Last 16 | ✈️ | Akzhayik 🇰
+ 🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-akzhayik-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170419T120000Z
+DTEND:20170419T134500Z
+SUMMARY:Akzhayik 0-0 Aktobe
+DESCRIPTION:Beker van Kazachstan\nAktobe won 5–4 on penalties.
+LOCATION:Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170510-atyrau-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170510
+DTEND;VALUE=DATE:20170511
+SUMMARY:AKTOBE | Beker van Kazachstan | Kwartfinales | ✈️ | Atyrau 🇰
+ 🇿
+DESCRIPTION:Aftrap: 14:30 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170510-atyrau-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170510T123000Z
+DTEND:20170510T141500Z
+SUMMARY:Atyrau 1-0 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-kaisar-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:AKTOBE | Beker van Kazachstan | Last 16 | ✈️ | Kaisar 🇰🇿
+DESCRIPTION:Aftrap: 12:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-kaisar-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T100000Z
+DTEND:20180418T114500Z
+SUMMARY:Kaisar 2-0 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-aktobe-irtysh-pavlodar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:AKTOBE | Beker van Kazachstan | Last 16 | 🏟️ | Irtysh Pavlodar
+  🇰🇿
+DESCRIPTION:Aftrap: 10:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-aktobe-irtysh-pavlodar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190410T080000Z
+DTEND:20190410T094500Z
+SUMMARY:Aktobe 3-3 Irtysh Pavlodar
+DESCRIPTION:Beker van Kazachstan\nIrtysh Pavlodar won 3–1 on penalties.
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210711-aktobe-akzhayik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210711
+DTEND;VALUE=DATE:20210712
+SUMMARY:AKTOBE | Beker van Kazachstan | Grup stages - Groep C | 🏟️ | A
+ kzhayik 🇰🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210711-aktobe-akzhayik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210711T130000Z
+DTEND:20210711T144500Z
+SUMMARY:Aktobe 0-2 Akzhayik
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210716-astana-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:AKTOBE | Beker van Kazachstan | Grup stages - Groep C | ✈️ | As
+ tana 🇰🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210716-astana-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T130000Z
+DTEND:20210716T144500Z
+SUMMARY:Astana 3-2 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210724-aktobe-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:AKTOBE | Beker van Kazachstan | Grup stages - Groep C | 🏟️ | K
+ aisar 🇰🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210724-aktobe-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T150000Z
+DTEND:20210724T164500Z
+SUMMARY:Aktobe 1-2 Kaisar
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210731-kaisar-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210731
+DTEND;VALUE=DATE:20210801
+SUMMARY:AKTOBE | Beker van Kazachstan | Grup stages - Groep C | ✈️ | Ka
+ isar 🇰🇿
+DESCRIPTION:Aftrap: 18:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210731-kaisar-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210731T160000Z
+DTEND:20210731T174500Z
+SUMMARY:Kaisar 1-0 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210807-akzhayik-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210807
+DTEND;VALUE=DATE:20210808
+SUMMARY:AKTOBE | Beker van Kazachstan | Grup stages - Groep C | ✈️ | Ak
+ zhayik 🇰🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210807-akzhayik-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210807T130000Z
+DTEND:20210807T144500Z
+SUMMARY:Akzhayik 2-1 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210815-aktobe-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210815
+DTEND;VALUE=DATE:20210816
+SUMMARY:AKTOBE | Beker van Kazachstan | Grup stages - Groep C | 🏟️ | A
+ stana 🇰🇿
+DESCRIPTION:Aftrap: 14:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210815-aktobe-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210815T120000Z
+DTEND:20210815T134500Z
+SUMMARY:Aktobe 1-1 Astana
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220709-maktaaral-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220709
+DTEND;VALUE=DATE:20220710
+SUMMARY:AKTOBE | Beker van Kazachstan | Groepsfase - Groep C | ✈️ | Mak
+ taaral 🇰🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220709-maktaaral-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220709T150000Z
+DTEND:20220709T164500Z
+SUMMARY:Maktaaral 3-2 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-tobol-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:AKTOBE | Beker van Kazachstan | Groepsfase - Groep C | ✈️ | Tob
+ ol 🇰🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-tobol-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220716T130000Z
+DTEND:20220716T144500Z
+SUMMARY:Tobol 2-1 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220722-taraz-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220722
+DTEND;VALUE=DATE:20220723
+SUMMARY:AKTOBE | Beker van Kazachstan | Groepsfase - Groep C | ✈️ | Tar
+ az 🇰🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220722-taraz-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220722T150000Z
+DTEND:20220722T164500Z
+SUMMARY:Taraz 0-0 Aktobe
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220730-aktobe-taraz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220730
+DTEND;VALUE=DATE:20220731
+SUMMARY:AKTOBE | Beker van Kazachstan | Groepsfase - Groep C | 🏟️ | Ta
+ raz 🇰🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220730-aktobe-taraz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220730T150000Z
+DTEND:20220730T164500Z
+SUMMARY:Aktobe 1-1 Taraz
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220806-aktobe-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220806
+DTEND;VALUE=DATE:20220807
+SUMMARY:AKTOBE | Beker van Kazachstan | Groepsfase - Groep C | 🏟️ | Ma
+ ktaaral 🇰🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220806-aktobe-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220806T150000Z
+DTEND:20220806T164500Z
+SUMMARY:Aktobe 1-0 Maktaaral
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220814-aktobe-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220814
+DTEND;VALUE=DATE:20220815
+SUMMARY:AKTOBE | Beker van Kazachstan | Groepsfase - Groep C | 🏟️ | To
+ bol 🇰🇿
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220814-aktobe-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220814T150000Z
+DTEND:20220814T164500Z
+SUMMARY:Aktobe 1-0 Tobol
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-aktobe-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:AKTOBE | Beker van Kazachstan | Achtste finales | 🏟️ | Atyrau 
+ 🇰🇿
+DESCRIPTION:Aftrap: 13:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-aktobe-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230419T110000Z
+DTEND:20230419T124500Z
+SUMMARY:Aktobe 2-2 Atyrau
+DESCRIPTION:Beker van Kazachstan
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230429-atyrau-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:AKTOBE | Beker van Kazachstan | Achtste finales | ✈️ | Atyrau 
+ 🇰🇿
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230429-atyrau-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230429T130000Z
+DTEND:20230429T144500Z
+SUMMARY:Atyrau 0-0 Aktobe
+DESCRIPTION:Beker van Kazachstan\nAtyrau won 9–8 on penalties.
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260307-aktobe-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:AKTOBE | Premier League van Belarus | S1 | 🏟️ | Tobol 🇰🇿
@@ -16,7 +564,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260307-aktobe-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:Aktobe 4-1 Tobol
@@ -25,7 +573,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-kairat-almaty-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:AKTOBE | Premier League van Belarus | S2 | ✈️ | Kairat Almaty 
@@ -34,7 +582,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-kairat-almaty-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Kairat Almaty 1-0 Aktobe
@@ -43,7 +591,7 @@ LOCATION:Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260321-aktobe-yelimay-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:AKTOBE | Premier League van Belarus | S3 | 🏟️ | Yelimay 🇰
@@ -52,7 +600,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260321-aktobe-yelimay@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Aktobe 1-4 Yelimay
@@ -61,7 +609,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260405-ulytau-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:AKTOBE | Premier League van Belarus | S4 | ✈️ | Ulytau 🇰🇿
@@ -69,7 +617,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260405-ulytau-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:Ulytau 1-1 Aktobe
@@ -77,7 +625,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260409-arys-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
 SUMMARY:AKTOBE | Beker van Kazachstan | Eerste ronde | ✈️ | Arys 🇰
@@ -86,7 +634,7 @@ DESCRIPTION:Aftrap: 12:00 (Europe/Madrid) · Beker van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260409-arys-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260409T100000Z
 DTEND:20260409T114500Z
 SUMMARY:Arys 0-4 Aktobe
@@ -94,7 +642,7 @@ DESCRIPTION:Beker van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260412-aktobe-kaspiy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:AKTOBE | Premier League van Belarus | S5 | 🏟️ | Kaspiy 🇰
@@ -103,7 +651,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260412-aktobe-kaspiy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:Aktobe 1-0 Kaspiy
@@ -112,7 +660,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-zhenis-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:AKTOBE | Premier League van Belarus | S6 | ✈️ | Zhenis 🇰🇿
@@ -120,7 +668,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-zhenis-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:Zhenis 1-0 Aktobe
@@ -129,7 +677,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-aktobe-irtysh-pavlodar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:AKTOBE | Premier League van Belarus | S7 | 🏟️ | Irtysh Pavloda
@@ -138,7 +686,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-aktobe-irtysh-pavlodar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Aktobe 1-0 Irtysh Pavlodar
@@ -147,7 +695,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260430-aktobe-yelimay-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
 SUMMARY:AKTOBE | Beker van Kazachstan | Tweede ronde | 🏟️ | Yelimay 
@@ -157,7 +705,7 @@ DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260430-aktobe-yelimay@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260430T140000Z
 DTEND:20260430T154500Z
 SUMMARY:Aktobe 2-1 Yelimay
@@ -166,7 +714,7 @@ LOCATION:Central Stadium\, Aktobe
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-ordabasy-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:AKTOBE | Premier League van Belarus | S8 | ✈️ | Ordabasy 🇰
@@ -176,7 +724,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Kazhymukan Munaitpasov
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-ordabasy-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:Ordabasy 2-0 Aktobe
@@ -185,7 +733,7 @@ LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260510-aktobe-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:AKTOBE | Premier League van Belarus | S9 | 🏟️ | Kaisar 🇰
@@ -194,7 +742,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260510-aktobe-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Aktobe 3-0 Kaisar
@@ -203,7 +751,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-aktobe-altai-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:AKTOBE | Beker van Kazachstan | Kwartfinales | 🏟️ | Altai 🇰
@@ -213,7 +761,7 @@ DESCRIPTION:Aftrap: 16:00 (Europe/Madrid) · Beker van Kazachstan\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-aktobe-altai@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260513T140000Z
 DTEND:20260513T154500Z
 SUMMARY:Aktobe 1-1 Altai
@@ -222,7 +770,7 @@ LOCATION:Central Stadium\, Aktobe
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-aktobe-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:AKTOBE | Premier League van Belarus | S21 | 🏟️ | Atyrau 🇰
@@ -231,7 +779,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-aktobe-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Aktobe 1-1 Atyrau
@@ -240,7 +788,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-aktobe-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:AKTOBE | Premier League van Belarus | S11 | 🏟️ | Kyzylzhar 
@@ -249,7 +797,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-aktobe-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Aktobe 0-0 Kyzylzhar
@@ -258,7 +806,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-okzhetpes-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:AKTOBE | Premier League van Belarus | S12 | ✈️ | Okzhetpes 🇰
@@ -267,7 +815,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-okzhetpes-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:Okzhetpes 2-2 Aktobe
@@ -276,7 +824,7 @@ LOCATION:Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-aktobe-altai-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:AKTOBE | Premier League van Belarus | S13 | 🏟️ | Altai 🇰
@@ -285,7 +833,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-aktobe-altai@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:Aktobe 2-0 Altai
@@ -294,7 +842,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-aktobe-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:AKTOBE | Premier League van Belarus | S14 | 🏟️ | Astana 🇰
@@ -303,7 +851,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-aktobe-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Aktobe 2-0 Astana
@@ -312,7 +860,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260627-zhetysu-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:AKTOBE | Premier League van Belarus | S15 | ✈️ | Zhetysu 🇰
@@ -321,7 +869,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260627-zhetysu-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Zhetysu 1-0 Aktobe
@@ -329,7 +877,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-aktobe-zhetysu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:AKTOBE | Premier League van Belarus | S16 | 🏟️ | Zhetysu 🇰
@@ -338,7 +886,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-aktobe-zhetysu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:Aktobe 2-1 Zhetysu
@@ -347,7 +895,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-astana-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:AKTOBE | Premier League van Belarus | S17 | ✈️ | Astana 🇰
@@ -356,7 +904,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-astana-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:Astana 3-2 Aktobe
@@ -365,7 +913,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260719-altai-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:AKTOBE | Premier League van Belarus | S18 | ✈️ | Altai 🇰🇿
@@ -373,7 +921,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260719-altai-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:Altai 2-4 Aktobe
@@ -382,7 +930,7 @@ LOCATION:Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260725-aktobe-okzhetpes-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:AKTOBE | Premier League van Belarus | S19 | 🏟️ | Okzhetpes 
@@ -391,7 +939,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260725-aktobe-okzhetpes@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Aktobe 2-1 Okzhetpes
@@ -400,7 +948,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260801-kyzylzhar-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:AKTOBE | Premier League van Belarus | S20 | ✈️ | Kyzylzhar 🇰
@@ -409,7 +957,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260801-kyzylzhar-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Kyzylzhar 3-1 Aktobe
@@ -417,7 +965,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260809-atyrau-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:AKTOBE | Premier League van Belarus | S10 | ✈️ | Atyrau 🇰
@@ -426,7 +974,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260809-atyrau-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Atyrau 1-1 Aktobe
@@ -435,7 +983,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260815-kaisar-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:AKTOBE | Premier League van Belarus | S22 | ✈️ | Kaisar 🇰
@@ -444,7 +992,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260815-kaisar-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Kaisar 1-2 Aktobe
@@ -453,7 +1001,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-irtysh-pavlodar-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:AKTOBE | Premier League van Belarus | S24 | ✈️ | Irtysh Pavloda
@@ -462,7 +1010,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-irtysh-pavlodar-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Irtysh Pavlodar 2-1 Aktobe
@@ -471,7 +1019,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-aktobe-zhenis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:AKTOBE | Premier League van Belarus | S25 | 🏟️ | Zhenis 🇰
@@ -480,7 +1028,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-aktobe-zhenis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Aktobe 1-0 Zhenis
@@ -489,7 +1037,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-kaspiy-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:AKTOBE | Premier League van Belarus | S26 | ✈️ | Kaspiy 🇰
@@ -498,7 +1046,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-kaspiy-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Kaspiy 1-2 Aktobe
@@ -506,7 +1054,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260918-aktobe-ulytau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:AKTOBE | Premier League van Belarus | S27 | 🏟️ | Ulytau 🇰
@@ -515,7 +1063,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260918-aktobe-ulytau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Aktobe 2-2 Ulytau
@@ -524,7 +1072,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-yelimay-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:AKTOBE | Premier League van Belarus | S28 | ✈️ | Yelimay 🇰
@@ -533,7 +1081,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-yelimay-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Yelimay 1-3 Aktobe
@@ -541,7 +1089,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-aktobe-ordabasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:AKTOBE | Premier League van Belarus | S23 | 🏟️ | Ordabasy 🇰
@@ -550,7 +1098,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-aktobe-ordabasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Aktobe 1-3 Ordabasy
@@ -559,7 +1107,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-aktobe-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:AKTOBE | Premier League van Belarus | S29 | 🏟️ | Kairat Almaty
@@ -568,7 +1116,7 @@ DESCRIPTION:Premier League van Kazachstan\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-aktobe-kairat-almaty@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Aktobe 2-2 Kairat Almaty
@@ -577,7 +1125,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-tobol-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:AKTOBE | Premier League van Belarus | S30 | ✈️ | Tobol 🇰🇿
@@ -585,7 +1133,7 @@ DESCRIPTION:Premier League van Kazachstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-tobol-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Tobol 2-3 Aktobe

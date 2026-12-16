@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belita-Viteks Uzda · Coupe de Biélorussie
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20140525-osipovichi-belita-viteks-uzda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140525
+DTEND;VALUE=DATE:20140526
+SUMMARY:BELITA-VITEKS UZDA | Coupe de Biélorussie | Premier tour | ✈️ 
+ | Osipovichi 🇧🇾
+DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Coupe de Biélorussie\nS
+ tade: Yunost Stadium\, Osipovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140525-osipovichi-belita-viteks-uzda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140525T130000Z
+DTEND:20140525T144500Z
+SUMMARY:Osipovichi 1-2 Belita-Viteks Uzda
+DESCRIPTION:Coupe de Biélorussie
+LOCATION:Yunost Stadium\, Osipovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-belita-viteks-uzda-zvezda-bgu-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140611
+DTEND;VALUE=DATE:20140612
+SUMMARY:BELITA-VITEKS UZDA | Coupe de Biélorussie | Deuxième tour | 🏟
+ ️ | Zvezda-BGU Minsk 🇧🇾
+DESCRIPTION:Coup d'envoi: 17:00 (Europe/Madrid) · Coupe de Biélorussie\nS
+ tade: City Stadium\, Uzda
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-belita-viteks-uzda-zvezda-bgu-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140611T150000Z
+DTEND:20140611T164500Z
+SUMMARY:Belita-Viteks Uzda 0-5 Zvezda-BGU Minsk
+DESCRIPTION:Coupe de Biélorussie
+LOCATION:City Stadium\, Uzda
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-spartak-shklov-belita-viteks-uzda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150610
+DTEND;VALUE=DATE:20150611
+SUMMARY:BELITA-VITEKS UZDA | Coupe de Biélorussie | Deuxième tour | ✈
+ ️ | Spartak Shklov 🇧🇾
+DESCRIPTION:Coup d'envoi: 16:30 (Europe/Madrid) · Coupe de Biélorussie\nS
+ tade: Spartak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-spartak-shklov-belita-viteks-uzda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150610T143000Z
+DTEND:20150610T161500Z
+SUMMARY:Spartak Shklov 2-1 Belita-Viteks Uzda
+DESCRIPTION:Coupe de Biélorussie
+LOCATION:Spartak Stadium\, Shklov
+END:VEVENT
+END:VCALENDAR

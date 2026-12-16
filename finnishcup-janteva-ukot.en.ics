@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jäntevä/Ukot · Finnish Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240225-lahden-united-janteva-ukot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:JÄNTEVÄ/UKOT | Finnish Cup | Ronda 0 - Grup 6 | ✈️ | Lahden U
+ nited 🇫🇮
+DESCRIPTION:Kick-off: 18:15 (Europe/Madrid) · Finnish Cup\nStadium: Mukkul
+ a Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-lahden-united-janteva-ukot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240225T171500Z
+DTEND:20240225T190000Z
+SUMMARY:Lahden United 2-2 Jäntevä/Ukot
+DESCRIPTION:Finnish Cup\nJäntevä/Ukot won 6–5 on penalties.
+LOCATION:Mukkula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-janteva-ukot-siu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:JÄNTEVÄ/UKOT | Finnish Cup | Round 1 - Grup 6 | 🏟️ | SiU 
+ 🇫🇮
+DESCRIPTION:Kick-off: 13:00 (Europe/Madrid) · Finnish Cup\nStadium: Arto T
+ olsa Areena\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-janteva-ukot-siu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240317T120000Z
+DTEND:20240317T134500Z
+SUMMARY:Jäntevä/Ukot 0-1 SiU
+DESCRIPTION:Finnish Cup
+LOCATION:Arto Tolsa Areena\, Kotka
+END:VEVENT
+END:VCALENDAR

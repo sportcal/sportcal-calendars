@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MKP Szczecinek · Coppa di Polonia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20170715-mkp-szczecinek-b-ekitni-stargard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170715
+DTEND;VALUE=DATE:20170716
+SUMMARY:MKP SZCZECINEK | Coppa di Polonia | Turno preliminare | 🏟️ | B
+ łękitni Stargard 🇵🇱
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Polonia\nSta
+ dio: Stadion Miejski\, Szczecinek
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170715-mkp-szczecinek-b-ekitni-stargard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170715T140000Z
+DTEND:20170715T154500Z
+SUMMARY:MKP Szczecinek 0-7 Błękitni Stargard
+DESCRIPTION:Coppa di Polonia
+LOCATION:Stadion Miejski\, Szczecinek
+END:VEVENT
+END:VCALENDAR

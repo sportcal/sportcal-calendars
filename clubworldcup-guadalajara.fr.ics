@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guadalajara · Coupe du monde des clubs
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20181215-kashima-antlers-guadalajara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181215
+DTEND;VALUE=DATE:20181216
+SUMMARY:GUADALAJARA | Coupe du monde des clubs | Deuxième tour | ✈️ | 
+ Kashima Antlers
+DESCRIPTION:Coup d'envoi: 14:00 (Europe/Madrid) · Coupe du monde des clubs
+  de la FIFA\nStade: Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181215-kashima-antlers-guadalajara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181215T130000Z
+DTEND:20181215T144500Z
+SUMMARY:Kashima Antlers 3-2 Guadalajara
+DESCRIPTION:Coupe du monde des clubs de la FIFA
+LOCATION:Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181218-esperance-de-tunis-guadalajara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181218
+DTEND;VALUE=DATE:20181219
+SUMMARY:GUADALAJARA | Coupe du monde des clubs | Match for fifth place | 
+ ✈️ | Espérance de Tunis
+DESCRIPTION:Coup d'envoi: 14:30 (Europe/Madrid) · Coupe du monde des clubs
+  de la FIFA\nStade: Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181218-esperance-de-tunis-guadalajara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181218T133000Z
+DTEND:20181218T151500Z
+SUMMARY:Espérance de Tunis 1-1 Guadalajara
+DESCRIPTION:Coupe du monde des clubs de la FIFA\nEspérance de Tunis won 6
+ –5 on penalties.
+LOCATION:Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+END:VCALENDAR

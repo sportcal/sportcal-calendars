@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Korićani · Coppa di Serbia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20250910-koricani-sloboda-uzice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:KORIĆANI | Coppa di Serbia | Turno preliminare | 🏟️ | Sloboda
+  Užice 🇷🇸
+DESCRIPTION:Calcio d'inizio: 15:30 (Europe/Madrid) · Coppa di Serbia\nStad
+ io: Stadion FK Korićani\, Kragujevac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20250910-koricani-sloboda-uzice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T133000Z
+DTEND:20250910T151500Z
+SUMMARY:Korićani 1-1 Sloboda Užice
+DESCRIPTION:Coppa di Serbia\nSloboda Užice won 5–4 on penalties.
+LOCATION:Stadion FK Korićani\, Kragujevac
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,46 @@ X-WR-CALNAME:SC Poltava · Ukrainischer Pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:ukrainiancup-20250823-iron-zaporizhzhia-sc-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:POLTAVA | Ukrainischer Pokal | Zweiunddreißigstelfinale | ✈️ |
+  Iron Zaporizhzhia 🇺🇦
+DESCRIPTION:Anstoß: 11:00 (Europe/Madrid) · Ukrainischer Pokal\nStadion: 
+ Slavutych-Arena\, Zaporizhzhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-iron-zaporizhzhia-sc-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250823T090000Z
+DTEND:20250823T104500Z
+SUMMARY:Iron Zaporizhzhia 1-5 SC Poltava
+DESCRIPTION:Ukrainischer Pokal
+LOCATION:Slavutych-Arena\, Zaporizhzhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-nyva-ternopil-sc-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:POLTAVA | Ukrainischer Pokal | Sechzehntelfinale | ✈️ | Nyva Te
+ rnopil 🇺🇦
+DESCRIPTION:Anstoß: 17:30 (Europe/Madrid) · Ukrainischer Pokal\nStadion: 
+ Miskyi imeni Shukhevycha\, Ternopil
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-nyva-ternopil-sc-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250918T153000Z
+DTEND:20250918T171500Z
+SUMMARY:Nyva Ternopil 3-0 SC Poltava
+DESCRIPTION:Ukrainischer Pokal
+LOCATION:Miskyi imeni Shukhevycha\, Ternopil
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainiancup-20260822-mayak-sarny-sc-poltava-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:POLTAVA | Ukrainischer Pokal | Zweiunddreißigstelfinale | ✈️ |
@@ -18,7 +56,7 @@ DESCRIPTION:Anstoß: 12:00 (Europe/Madrid) · Ukrainischer Pokal\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-mayak-sarny-sc-poltava@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T100000Z
 DTEND:20260822T114500Z
 SUMMARY:Mayak Sarny 0-0 SC Poltava

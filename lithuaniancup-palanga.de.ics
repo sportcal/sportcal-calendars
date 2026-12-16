@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Palanga · Litauen-Pokal
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20130924-kupsc-palanga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:PALANGA | Litauen-Pokal | Dritte Runde | ✈️ | Kupsc 🇱🇹
+DESCRIPTION:Litauen-Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20130924-kupsc-palanga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:Kupsc 0-5 Palanga
+DESCRIPTION:Litauen-Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-palanga-kruoja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:PALANGA | Litauen-Pokal | Vierte Runde | 🏟️ | Kruoja 🇱🇹
+DESCRIPTION:Litauen-Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-palanga-kruoja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:Palanga 1-4 Kruoja
+DESCRIPTION:Litauen-Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-prienai-palanga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:PALANGA | Litauen-Pokal | Erste Runde | ✈️ | Prienai 🇱🇹
+DESCRIPTION:Anstoß: 14:00 (Europe/Madrid) · Litauen-Pokal\nStadion: Birš
+ tonas Stadium\, Birštonas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-prienai-palanga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T120000Z
+DTEND:20170429T134500Z
+SUMMARY:Prienai 2-5 Palanga
+DESCRIPTION:Litauen-Pokal
+LOCATION:Birštonas Stadium\, Birštonas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-palanga-utenis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170528
+DTEND;VALUE=DATE:20170529
+SUMMARY:PALANGA | Litauen-Pokal | Sechzehntelfinale | 🏟️ | Utenis 🇱
+ 🇹
+DESCRIPTION:Anstoß: 17:30 (Europe/Madrid) · Litauen-Pokal\nStadion: Palan
+ ga Stadium\, Palanga\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-palanga-utenis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170528T153000Z
+DTEND:20170528T171500Z
+SUMMARY:Palanga 1-0 Utenis
+DESCRIPTION:Litauen-Pokal
+LOCATION:Palanga Stadium\, Palanga\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-panerys-palanga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170623
+DTEND;VALUE=DATE:20170624
+SUMMARY:PALANGA | Litauen-Pokal | Achtelfinale | ✈️ | Panerys 🇱🇹
+DESCRIPTION:Anstoß: 19:00 (Europe/Madrid) · Litauen-Pokal\nStadion: Senva
+ gė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-panerys-palanga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170623T170000Z
+DTEND:20170623T184500Z
+SUMMARY:Panerys 3-2 Palanga
+DESCRIPTION:Litauen-Pokal
+LOCATION:Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+END:VCALENDAR

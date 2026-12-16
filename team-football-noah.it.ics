@@ -8,8 +8,289 @@ X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Con
  ference League\, Premier League.
 X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,conference,premierleagueam
 BEGIN:VEVENT
+UID:armeniancup-20191103-noah-ararat-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191103
+DTEND;VALUE=DATE:20191104
+SUMMARY:NOAH | Coppa di Armenia | Secondo turno | 🏟️ | Ararat Yerevan 
+ 🇦🇲
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191103-noah-ararat-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191103T120000Z
+DTEND:20191103T134500Z
+SUMMARY:Noah 1-0 Ararat Yerevan
+DESCRIPTION:Coppa di Armenia
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191127-van-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191127
+DTEND;VALUE=DATE:20191128
+SUMMARY:NOAH | Coppa di Armenia | Quarter–finals | ✈️ | Van 🇦🇲
+DESCRIPTION:Calcio d'inizio: 11:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191127-van-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191127T100000Z
+DTEND:20191127T114500Z
+SUMMARY:Van 0-1 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200311-urartu-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:NOAH | Coppa di Armenia | Semi–finals | ✈️ | Urartu 🇦🇲
+DESCRIPTION:Calcio d'inizio: 15:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200311-urartu-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200311T140000Z
+DTEND:20200311T154500Z
+SUMMARY:Urartu 0-1 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200624-noah-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200624
+DTEND;VALUE=DATE:20200625
+SUMMARY:NOAH | Coppa di Armenia | Semi–finals | 🏟️ | Urartu 🇦🇲
+DESCRIPTION:Calcio d'inizio: 15:30 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200624-noah-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200624T133000Z
+DTEND:20200624T151500Z
+SUMMARY:Noah 2-1 Urartu
+DESCRIPTION:Coppa di Armenia
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200710-noah-ararat-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200710
+DTEND;VALUE=DATE:20200711
+SUMMARY:NOAH | Coppa di Armenia | Finale | 🏟️ | Ararat-Armenia 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200710-noah-ararat-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200710T150000Z
+DTEND:20200710T164500Z
+SUMMARY:Noah 5-5 Ararat-Armenia
+DESCRIPTION:Coppa di Armenia\nNoah won 7–6 on penalties.
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20200809-noah-fc-ararat-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200809
+DTEND;VALUE=DATE:20200810
+SUMMARY:NOAH | Supercoppa di Armenia | Finale | 🏟️ | FC Ararat-Armenia
+  🇦🇲
+DESCRIPTION:Supercoppa di Armenia\nStadio: Yerevan Football Academy Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20200809-noah-fc-ararat-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200809
+DTEND;VALUE=DATE:20200810
+SUMMARY:Noah 2-1 FC Ararat-Armenia
+DESCRIPTION:Supercoppa di Armenia
+LOCATION:Yerevan Football Academy Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210312-urartu-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210312
+DTEND;VALUE=DATE:20210313
+SUMMARY:NOAH | Coppa di Armenia | Quarti di finale | ✈️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 14:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210312-urartu-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210312T130000Z
+DTEND:20210312T144500Z
+SUMMARY:Urartu 0-2 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Urartu Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210403-noah-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:NOAH | Coppa di Armenia | Quarti di finale | 🏟️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210403-noah-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T110000Z
+DTEND:20210403T124500Z
+SUMMARY:Noah 2-2 Urartu
+DESCRIPTION:Coppa di Armenia
+LOCATION:FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210420-alashkert-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210420
+DTEND;VALUE=DATE:20210421
+SUMMARY:NOAH | Coppa di Armenia | Semi–finals | ✈️ | Alashkert 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210420-alashkert-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210420T110000Z
+DTEND:20210420T124500Z
+SUMMARY:Alashkert 1-1 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210430-noah-alashkert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:NOAH | Coppa di Armenia | Semi–finals | 🏟️ | Alashkert 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210430-noah-alashkert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210430T110000Z
+DTEND:20210430T124500Z
+SUMMARY:Noah 1-3 Alashkert
+DESCRIPTION:Coppa di Armenia
+LOCATION:FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20211125-ararat-yerevan-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211125
+DTEND;VALUE=DATE:20211126
+SUMMARY:NOAH | Coppa di Armenia | Quarti di finale | ✈️ | Ararat Yereva
+ n 🇦🇲
+DESCRIPTION:Calcio d'inizio: 15:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20211125-ararat-yerevan-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211125T140000Z
+DTEND:20211125T154500Z
+SUMMARY:Ararat Yerevan 1-0 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221006-bkma-yerevan-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:NOAH | Coppa di Armenia | Primo turno | ✈️ | BKMA Yerevan 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 14:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221006-bkma-yerevan-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221006T120000Z
+DTEND:20221006T134500Z
+SUMMARY:BKMA Yerevan 0-1 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221126-pyunik-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:NOAH | Coppa di Armenia | Quarti di finale | ✈️ | Pyunik 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221126-pyunik-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T150000Z
+DTEND:20221126T164500Z
+SUMMARY:Pyunik 3-0 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231125-alashkert-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:NOAH | Coppa di Armenia | Secondo turno | ✈️ | Alashkert 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 11:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231125-alashkert-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T100000Z
+DTEND:20231125T114500Z
+SUMMARY:Alashkert 0-0 Noah
+DESCRIPTION:Coppa di Armenia\nNoah won 9–8 on penalties.
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240311-noah-ararat-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240311
+DTEND;VALUE=DATE:20240312
+SUMMARY:NOAH | Coppa di Armenia | Quarti di finale | 🏟️ | Ararat-Armen
+ ia 🇦🇲
+DESCRIPTION:Calcio d'inizio: 15:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240311-noah-ararat-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240311T140000Z
+DTEND:20240311T154500Z
+SUMMARY:Noah 2-3 Ararat-Armenia
+DESCRIPTION:Coppa di Armenia
+LOCATION:City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241003-fc-noah-mlada-boleslav-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:FC NOAH | Conference League | G1 | 🏟️ | Mladá Boleslav
@@ -18,7 +299,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-fc-noah-mlada-boleslav@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:FC Noah 2-0 Mladá Boleslav
@@ -26,7 +307,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-rapid-wien-fc-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:FC NOAH | Conference League | G2 | ✈️ | Rapid Wien
@@ -35,7 +316,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-rapid-wien-fc-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Rapid Wien 1-0 FC Noah
@@ -43,7 +324,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-chelsea-fc-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:FC NOAH | Conference League | G3 | ✈️ | Chelsea
@@ -52,7 +333,7 @@ DESCRIPTION:Calcio d'inizio: 21:00 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-chelsea-fc-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:Chelsea 8-0 FC Noah
@@ -60,7 +341,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-fc-noah-vikingur-reykjavik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:FC NOAH | Conference League | G4 | 🏟️ | Víkingur Reykjavík
@@ -69,7 +350,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-fc-noah-vikingur-reykjavik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:FC Noah 0-0 Víkingur Reykjavík
@@ -77,7 +358,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-fc-noah-apoel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:FC NOAH | Conference League | G5 | 🏟️ | APOEL
@@ -86,7 +367,7 @@ DESCRIPTION:Calcio d'inizio: 18:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-fc-noah-apoel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:FC Noah 1-3 APOEL
@@ -94,7 +375,7 @@ DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-tsc-backa-topola-fc-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:FC NOAH | Conference League | G6 | ✈️ | TSC Bačka Topola
@@ -103,15 +384,127 @@ DESCRIPTION:Calcio d'inizio: 21:00 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-tsc-backa-topola-fc-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:TSC Bačka Topola 4-3 FC Noah
 DESCRIPTION:UEFA Conference League
 END:VEVENT
 BEGIN:VEVENT
+UID:armeniancup-20250219-noah-alashkert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250219
+DTEND;VALUE=DATE:20250220
+SUMMARY:NOAH | Coppa di Armenia | Secondo turno | 🏟️ | Alashkert 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Junior Sport Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250219-noah-alashkert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250219T120000Z
+DTEND:20250219T134500Z
+SUMMARY:Noah 2-0 Alashkert
+DESCRIPTION:Coppa di Armenia
+LOCATION:Junior Sport Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250306-gandzasar-kapan-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250306
+DTEND;VALUE=DATE:20250307
+SUMMARY:NOAH | Coppa di Armenia | Quarti di finale | ✈️ | Gandzasar Kap
+ an 🇦🇲
+DESCRIPTION:Calcio d'inizio: 15:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Junior Sport Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250306-gandzasar-kapan-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250306T140000Z
+DTEND:20250306T154500Z
+SUMMARY:Gandzasar Kapan 0-3 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Junior Sport Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250402-noah-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:NOAH | Coppa di Armenia | Quarti di finale | 🏟️ | Gandzasar Ka
+ pan 🇦🇲
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250402-noah-gandzasar-kapan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T140000Z
+DTEND:20250402T154500Z
+SUMMARY:Noah 4-0 Gandzasar Kapan
+DESCRIPTION:Coppa di Armenia
+LOCATION:City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250416-noah-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250416
+DTEND;VALUE=DATE:20250417
+SUMMARY:NOAH | Coppa di Armenia | Semifinali | 🏟️ | Van 🇦🇲
+DESCRIPTION:Calcio d'inizio: 16:30 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250416-noah-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250416T143000Z
+DTEND:20250416T161500Z
+SUMMARY:Noah 2-0 Van
+DESCRIPTION:Coppa di Armenia
+LOCATION:City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250430-van-noah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250430
+DTEND;VALUE=DATE:20250501
+SUMMARY:NOAH | Coppa di Armenia | Semifinali | ✈️ | Van 🇦🇲
+DESCRIPTION:Calcio d'inizio: 13:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250430-van-noah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250430T110000Z
+DTEND:20250430T124500Z
+SUMMARY:Van 1-0 Noah
+DESCRIPTION:Coppa di Armenia
+LOCATION:Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250513-noah-ararat-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250513
+DTEND;VALUE=DATE:20250514
+SUMMARY:NOAH | Coppa di Armenia | Finale | 🏟️ | Ararat-Armenia 🇦
+ 🇲
+DESCRIPTION:Calcio d'inizio: 17:00 (Europe/Madrid) · Coppa di Armenia\nSta
+ dio: Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250513-noah-ararat-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250513T150000Z
+DTEND:20250513T164500Z
+SUMMARY:Noah 3-1 Ararat-Armenia
+DESCRIPTION:Coppa di Armenia
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20251002-fc-noah-rijeka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:FC NOAH | Conference League | G1 | 🏟️ | Rijeka
@@ -120,7 +513,7 @@ DESCRIPTION:Calcio d'inizio: 16:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-fc-noah-rijeka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251002T144500Z
 DTEND:20251002T163000Z
 SUMMARY:FC Noah 1-0 Rijeka
@@ -129,7 +522,7 @@ LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-cs-universitatea-craiova-fc-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:FC NOAH | Conference League | G2 | ✈️ | CS Universitatea Craiov
@@ -139,7 +532,7 @@ DESCRIPTION:Calcio d'inizio: 20:00 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-cs-universitatea-craiova-fc-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251023T180000Z
 DTEND:20251023T194500Z
 SUMMARY:CS Universitatea Craiova 1-1 FC Noah
@@ -148,7 +541,7 @@ LOCATION:Ion Oblemenco Stadium\, Craiova
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-fc-noah-sigma-olomouc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:FC NOAH | Conference League | G3 | 🏟️ | Sigma Olomouc
@@ -157,7 +550,7 @@ DESCRIPTION:Calcio d'inizio: 15:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-fc-noah-sigma-olomouc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251106T144500Z
 DTEND:20251106T163000Z
 SUMMARY:FC Noah 1-2 Sigma Olomouc
@@ -166,7 +559,7 @@ LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-aberdeen-fc-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:FC NOAH | Conference League | G4 | ✈️ | Aberdeen
@@ -175,7 +568,7 @@ DESCRIPTION:Calcio d'inizio: 22:00 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-aberdeen-fc-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251127T210000Z
 DTEND:20251127T224500Z
 SUMMARY:Aberdeen 1-1 FC Noah
@@ -184,7 +577,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-fc-noah-legia-warszawa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:FC NOAH | Conference League | G5 | 🏟️ | Legia Warszawa
@@ -193,7 +586,7 @@ DESCRIPTION:Calcio d'inizio: 15:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-fc-noah-legia-warszawa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251211T144500Z
 DTEND:20251211T163000Z
 SUMMARY:FC Noah 2-1 Legia Warszawa
@@ -202,7 +595,7 @@ LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-dynamo-kyiv-fc-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:FC NOAH | Conference League | G6 | ✈️ | Dynamo Kyiv
@@ -211,7 +604,7 @@ DESCRIPTION:Calcio d'inizio: 21:00 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-dynamo-kyiv-fc-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251218T200000Z
 DTEND:20251218T214500Z
 SUMMARY:Dynamo Kyiv 2-0 FC Noah
@@ -220,7 +613,7 @@ LOCATION:Arena Lublin\, Lublin\, Poland
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-fc-noah-az-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:FC NOAH | Conference League | Playoff | 🏟️ | AZ 🇳🇱
@@ -229,7 +622,7 @@ DESCRIPTION:Calcio d'inizio: 15:45 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-fc-noah-az@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260219T144500Z
 DTEND:20260219T163000Z
 SUMMARY:FC Noah 1-0 AZ
@@ -238,7 +631,7 @@ LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-az-fc-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:FC NOAH | Conference League | Playoff | ✈️ | AZ 🇳🇱
@@ -247,7 +640,7 @@ DESCRIPTION:Calcio d'inizio: 21:00 (Europe/Madrid) · UEFA Conference Leagu
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-az-fc-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260226T200000Z
 DTEND:20260226T214500Z
 SUMMARY:AZ 4-0 FC Noah
@@ -256,7 +649,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:NOAH | Supercoppa di Armenia | Finale | 🏟️ | FC Ararat-Armenia
@@ -266,7 +659,7 @@ DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Supercoppa di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260312T150000Z
 DTEND:20260312T164500Z
 SUMMARY:Noah 1-1 FC Ararat-Armenia
@@ -275,7 +668,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:NOAH | Premier League di Bielorussia | G1 | 🏟️ | Syunik 🇦
@@ -285,7 +678,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Noah 3-0 Syunik
@@ -294,7 +687,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:NOAH | Premier League di Bielorussia | G2 | ✈️ | Shirak 🇦
@@ -303,7 +696,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shirak 3-4 Noah
@@ -312,7 +705,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:NOAH | Premier League di Bielorussia | G3 | 🏟️ | Alashkert 
@@ -322,7 +715,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Noah 1-0 Alashkert
@@ -331,7 +724,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:NOAH | Premier League di Bielorussia | G4 | ✈️ | BKMA Yerevan 
@@ -341,7 +734,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Yerevan Football Academy Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BKMA Yerevan 0-1 Noah
@@ -350,7 +743,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:NOAH | Premier League di Bielorussia | G5 | 🏟️ | Ararat Yereva
@@ -360,7 +753,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Noah 4-0 Ararat Yerevan
@@ -369,7 +762,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:NOAH | Premier League di Bielorussia | G6 | 🏟️ | Gandzasar 
@@ -379,7 +772,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Noah 3-2 Gandzasar
@@ -388,7 +781,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NOAH | Premier League di Bielorussia | G7 | ✈️ | Urartu 🇦
@@ -397,7 +790,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Urartu 0-3 Noah
@@ -406,7 +799,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:NOAH | Premier League di Bielorussia | G8 | 🏟️ | Van 🇦🇲
@@ -415,7 +808,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Noah 2-0 Van
@@ -424,7 +817,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:NOAH | Premier League di Bielorussia | G9 | ✈️ | Sardarapat 
@@ -433,7 +826,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Sardarapat 1-5 Noah
@@ -442,7 +835,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:NOAH | Premier League di Bielorussia | G10 | 🏟️ | Pyunik 🇦
@@ -452,7 +845,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Noah 1-1 Pyunik
@@ -461,7 +854,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:NOAH | Premier League di Bielorussia | G11 | ✈️ | FC Ararat-Arm
@@ -471,7 +864,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Football Academy Stadium (Ye
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:FC Ararat-Armenia 2-1 Noah
@@ -480,7 +873,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:NOAH | Coppa di Armenia | Ottavi di finale | 🏟️ | Syunik 🇦
@@ -490,7 +883,7 @@ DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Armenia\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261029T150000Z
 DTEND:20261029T164500Z
 SUMMARY:Noah 4-3 Syunik
@@ -499,7 +892,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NOAH | Premier League di Bielorussia | G12 | ✈️ | Syunik 🇦
@@ -508,7 +901,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Syunik 1-3 Noah
@@ -517,7 +910,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NOAH | Premier League di Bielorussia | G13 | 🏟️ | Shirak 🇦
@@ -527,7 +920,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Noah 1-0 Shirak
@@ -536,7 +929,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NOAH | Premier League di Bielorussia | G14 | ✈️ | Alashkert 
@@ -545,7 +938,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Alashkert 0-1 Noah
@@ -554,7 +947,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NOAH | Premier League di Bielorussia | G15 | 🏟️ | BKMA Yerevan
@@ -564,7 +957,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Vahagn Tumasyan Stadium\, Ab
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Noah 4-0 BKMA Yerevan
@@ -573,7 +966,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:NOAH | Premier League di Bielorussia | G16 | ✈️ | Ararat Yereva
@@ -582,7 +975,7 @@ DESCRIPTION:Premier League di Armenia\nStadio: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ararat Yerevan 0-2 Noah
@@ -591,7 +984,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:NOAH | Premier League di Bielorussia | G18 | 🏟️ | Urartu 🇦
@@ -600,7 +993,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Noah - Urartu · TBD
@@ -610,7 +1003,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:NOAH | Premier League di Bielorussia | G19 | ✈️ | Van 🇦🇲
@@ -618,7 +1011,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Van - Noah · TBD
@@ -628,7 +1021,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:NOAH | Premier League di Bielorussia | G20 | 🏟️ | Sardarapat 
@@ -637,7 +1030,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Noah - Sardarapat · TBD
@@ -647,7 +1040,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:NOAH | Premier League di Bielorussia | G21 | ✈️ | Pyunik 🇦
@@ -656,7 +1049,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Pyunik - Noah · TBD
@@ -666,7 +1059,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:NOAH | Premier League di Bielorussia | G22 | 🏟️ | FC Ararat-Ar
@@ -675,7 +1068,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Noah - FC Ararat-Armenia · TBD
@@ -685,7 +1078,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:NOAH | Premier League di Bielorussia | G23 | 🏟️ | Syunik 🇦
@@ -694,7 +1087,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Noah - Syunik · TBD
@@ -704,7 +1097,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:NOAH | Premier League di Bielorussia | G24 | ✈️ | Shirak 🇦
@@ -713,7 +1106,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Shirak - Noah · TBD
@@ -723,7 +1116,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:NOAH | Premier League di Bielorussia | G25 | 🏟️ | Alashkert 
@@ -732,7 +1125,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Noah - Alashkert · TBD
@@ -742,7 +1135,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:NOAH | Premier League di Bielorussia | G26 | ✈️ | BKMA Yerevan 
@@ -751,7 +1144,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BKMA Yerevan - Noah · TBD
@@ -761,7 +1154,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:NOAH | Premier League di Bielorussia | G27 | 🏟️ | Ararat Yerev
@@ -770,7 +1163,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Noah - Ararat Yerevan · TBD
@@ -780,7 +1173,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NOAH | Premier League di Bielorussia | G28 | 🏟️ | Gandzasar 
@@ -789,7 +1182,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Noah - Gandzasar · TBD
@@ -799,7 +1192,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:NOAH | Premier League di Bielorussia | G29 | ✈️ | Urartu 🇦
@@ -808,7 +1201,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Urartu - Noah · TBD
@@ -818,7 +1211,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:NOAH | Premier League di Bielorussia | G30 | 🏟️ | Van 🇦🇲
@@ -826,7 +1219,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Noah - Van · TBD
@@ -836,7 +1229,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:NOAH | Premier League di Bielorussia | G31 | ✈️ | Sardarapat 
@@ -845,7 +1238,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Sardarapat - Noah · TBD
@@ -855,7 +1248,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:NOAH | Premier League di Bielorussia | G32 | 🏟️ | Pyunik 🇦
@@ -864,7 +1257,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Noah - Pyunik · TBD
@@ -874,7 +1267,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:NOAH | Premier League di Bielorussia | G33 | ✈️ | FC Ararat-Arm
@@ -883,7 +1276,7 @@ DESCRIPTION:Orario da confermare · Premier League di Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:FC Ararat-Armenia - Noah · TBD

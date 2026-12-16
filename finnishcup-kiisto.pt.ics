@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kiisto · Taça de Finlândia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160129-kiisto-kps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160129
+DTEND;VALUE=DATE:20160130
+SUMMARY:KIISTO | Taça de Finlândia | Segunda ronda | 🏟️ | KPS 🇫
+ 🇮
+DESCRIPTION:Início: 18:30 (Europe/Madrid) · Taça de Finlândia\nEstádio
+ : Botniahalli\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160129-kiisto-kps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160129T173000Z
+DTEND:20160129T191500Z
+SUMMARY:Kiisto 3-2 KPS
+DESCRIPTION:Taça de Finlândia
+LOCATION:Botniahalli\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160220-tervarit-j-jupa-kiisto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160220
+DTEND;VALUE=DATE:20160221
+SUMMARY:KIISTO | Taça de Finlândia | Terceira ronda | ✈️ | Tervarit-j
+ /JuPa 🇫🇮
+DESCRIPTION:Início: 15:00 (Europe/Madrid) · Taça de Finlândia\nEstádio
+ : Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160220-tervarit-j-jupa-kiisto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160220T140000Z
+DTEND:20160220T154500Z
+SUMMARY:Tervarit-j/JuPa 0-2 Kiisto
+DESCRIPTION:Taça de Finlândia
+LOCATION:Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160319-kiisto-hercules-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160319
+DTEND;VALUE=DATE:20160320
+SUMMARY:KIISTO | Taça de Finlândia | Quarta ronda | 🏟️ | Hercules 
+ 🇫🇮
+DESCRIPTION:Início: 13:00 (Europe/Madrid) · Taça de Finlândia\nEstádio
+ : Botniahalli\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160319-kiisto-hercules@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160319T120000Z
+DTEND:20160319T134500Z
+SUMMARY:Kiisto 2-2 Hercules
+DESCRIPTION:Taça de Finlândia\nHercules won 5–3 on penalties.
+LOCATION:Botniahalli\, Kokkola
+END:VEVENT
+END:VCALENDAR

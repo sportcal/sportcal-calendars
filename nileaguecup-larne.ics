@@ -7,8 +7,62 @@ X-WR-CALNAME:Larne · NI League Cup
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
+UID:nileaguecup-20130813-larne-portstewart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:LARNE | NI League Cup | Primera ronda | 🏟️ | Portstewart 🇬
+ 🇧
+DESCRIPTION:Northern Ireland League Cup\nEstadi: Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-larne-portstewart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Larne 5-3 Portstewart
+DESCRIPTION:Northern Ireland League Cup
+LOCATION:Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-larne-dungannon-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:LARNE | NI League Cup | Segona ronda | 🏟️ | Dungannon Swifts 
+ 🇬🇧
+DESCRIPTION:Northern Ireland League Cup\nEstadi: Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-larne-dungannon-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:Larne 0-1 Dungannon Swifts
+DESCRIPTION:Northern Ireland League Cup
+LOCATION:Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-coleraine-larne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:LARNE | NI League Cup | Segona ronda | ✈️ | Coleraine 🇬🇧
+DESCRIPTION:Northern Ireland League Cup\nEstadi: The Showgrounds\, Colerain
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-coleraine-larne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:Coleraine 3-0 Larne
+DESCRIPTION:Northern Ireland League Cup
+LOCATION:The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261215T213316Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LARNE | NI League Cup | Vuitens de final | ✈️ | Glentoran 🇬
@@ -18,7 +72,7 @@ DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Northern Ireland League Cup\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261215T213316Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
@@ -27,7 +81,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261215T213316Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:LARNE | NI League Cup | Quarts de final | 🏟️ | Limavady United
@@ -37,7 +91,7 @@ DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Northern Ireland League Cup\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261215T213316Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United

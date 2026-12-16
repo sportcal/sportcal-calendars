@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tralee Dynamos · Cupa Èirinn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20110416-tralee-dynamos-youghal-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110416
+DTEND;VALUE=DATE:20110417
+SUMMARY:TRALEE DYNAMOS | Cupa Èirinn | Dàrna chuairt | 🏟️ | Youghal 
+ United 🇮🇪
+DESCRIPTION:Cupa Èirinn\nStaidiam: Mount Hawk Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110416-tralee-dynamos-youghal-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110416
+DTEND;VALUE=DATE:20110417
+SUMMARY:Tralee Dynamos 0-0 Youghal United
+DESCRIPTION:Cupa Èirinn
+LOCATION:Mount Hawk Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110423-youghal-united-tralee-dynamos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110423
+DTEND;VALUE=DATE:20110424
+SUMMARY:TRALEE DYNAMOS | Cupa Èirinn | Dàrna chuairt | ✈️ | Youghal U
+ nited 🇮🇪
+DESCRIPTION:Cupa Èirinn\nStaidiam: Ardrath Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110423-youghal-united-tralee-dynamos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110423
+DTEND;VALUE=DATE:20110424
+SUMMARY:Youghal United 2-1 Tralee Dynamos
+DESCRIPTION:Cupa Èirinn
+LOCATION:Ardrath Park
+END:VEVENT
+END:VCALENDAR

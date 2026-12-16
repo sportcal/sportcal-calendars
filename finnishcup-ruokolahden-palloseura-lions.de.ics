@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ruokolahden Palloseura Lions · Finnland-Pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220326-kajaanin-palloilijat-ruokolahden-palloseura-lions-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220326
+DTEND;VALUE=DATE:20220327
+SUMMARY:RUOKOLAHDEN PALLOSEURA LIONS | Finnland-Pokal | Zweite Runde - Grup
+  7 | ✈️ | Kajaanin Palloilijat 🇫🇮
+DESCRIPTION:Anstoß: 14:15 (Europe/Madrid) · Finnland-Pokal\nStadion: Pall
+ ohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220326-kajaanin-palloilijat-ruokolahden-palloseura-lions@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220326T131500Z
+DTEND:20220326T150000Z
+SUMMARY:Kajaanin Palloilijat 4-0 Ruokolahden Palloseura Lions
+DESCRIPTION:Finnland-Pokal
+LOCATION:Pallohalli\, Kajaani
+END:VEVENT
+END:VCALENDAR

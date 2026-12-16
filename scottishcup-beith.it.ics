@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beith · Coppa di Scozia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20180811-threave-rovers-beith-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:BEITH | Coppa di Scozia | Preliminary rounds | ✈️ | Threave Rov
+ ers 🇬🇧
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Scozia\nStad
+ io: Meadow Park\, Castle Douglas
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180811-threave-rovers-beith@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T140000Z
+DTEND:20180811T154500Z
+SUMMARY:Threave Rovers 0-3 Beith
+DESCRIPTION:Coppa di Scozia
+LOCATION:Meadow Park\, Castle Douglas
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180901-beith-lothian-thistle-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180901
+DTEND;VALUE=DATE:20180902
+SUMMARY:BEITH | Coppa di Scozia | Preliminary rounds | 🏟️ | Lothian Th
+ istle Hutchison Vale 🇬🇧
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Scozia\nStad
+ io: Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180901-beith-lothian-thistle-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180901T140000Z
+DTEND:20180901T154500Z
+SUMMARY:Beith 3-2 Lothian Thistle Hutchison Vale
+DESCRIPTION:Coppa di Scozia
+LOCATION:Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180922-nairn-county-beith-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180922
+DTEND;VALUE=DATE:20180923
+SUMMARY:BEITH | Coppa di Scozia | Primo turno | ✈️ | Nairn County 🇬
+ 🇧
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Scozia\nStad
+ io: Station Park\, Nairn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180922-nairn-county-beith@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180922T140000Z
+DTEND:20180922T154500Z
+SUMMARY:Nairn County 1-3 Beith
+DESCRIPTION:Coppa di Scozia
+LOCATION:Station Park\, Nairn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-beith-linlithgow-rose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:BEITH | Coppa di Scozia | Secondo turno | 🏟️ | Linlithgow Rose
+  🇬🇧
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Scozia\nStad
+ io: Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-beith-linlithgow-rose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181020T140000Z
+DTEND:20181020T154500Z
+SUMMARY:Beith 4-0 Linlithgow Rose
+DESCRIPTION:Coppa di Scozia
+LOCATION:Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-beith-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:BEITH | Coppa di Scozia | Terzo turno | 🏟️ | Ayr United 🇬
+ 🇧
+DESCRIPTION:Calcio d'inizio: 14:30 (Europe/Madrid) · Coppa di Scozia\nStad
+ io: Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-beith-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T133000Z
+DTEND:20181124T151500Z
+SUMMARY:Beith 0-3 Ayr United
+DESCRIPTION:Coppa di Scozia
+LOCATION:Bellsdale Park\, Beith
+END:VEVENT
+END:VCALENDAR

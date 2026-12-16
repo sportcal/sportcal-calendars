@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Duffel · Belgiska cupen
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-duffel-union-sg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:DUFFEL | Belgiska cupen | Femte omgången | 🏟️ | Union SG 🇧
+ 🇪
+DESCRIPTION:Belgiska cupen\nStadion: Gemeentelijk sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-duffel-union-sg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Duffel 1-3 Union SG
+DESCRIPTION:Belgiska cupen
+LOCATION:Gemeentelijk sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190825-duffel-knokke-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:DUFFEL | Belgiska cupen | Femte omgången | 🏟️ | Knokke 🇧
+ 🇪
+DESCRIPTION:Avspark: 16:00 (Europe/Madrid) · Belgiska cupen\nStadion: Geme
+ entelijk Sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190825-duffel-knokke@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T140000Z
+DTEND:20190825T154500Z
+SUMMARY:Duffel 2-1 Knokke
+DESCRIPTION:Belgiska cupen
+LOCATION:Gemeentelijk Sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-zulte-waregem-duffel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:DUFFEL | Belgiska cupen | Sjätte omgången | ✈️ | Zulte Warege
+ m 🇧🇪
+DESCRIPTION:Avspark: 20:00 (Europe/Madrid) · Belgiska cupen\nStadion: Rege
+ nboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-zulte-waregem-duffel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Zulte Waregem 4-2 Duffel
+DESCRIPTION:Belgiska cupen
+LOCATION:Regenboogstadion\, Waregem
+END:VEVENT
+END:VCALENDAR

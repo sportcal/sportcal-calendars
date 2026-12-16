@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Örninn · Beker van IJsland
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20140503-elli-i-orninn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:ÖRNINN | Beker van IJsland | Eerste ronde | ✈️ | Elliði 🇮
+ 🇸
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van IJsland\nStadion: Fy
+ lkisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-elli-i-orninn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T150000Z
+DTEND:20140503T164500Z
+SUMMARY:Elliði 2-1 Örninn
+DESCRIPTION:Beker van IJsland
+LOCATION:Fylkisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-ih-orninn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:ÖRNINN | Beker van IJsland | Eerste ronde | ✈️ | ÍH 🇮🇸
+DESCRIPTION:Aftrap: 17:00 (Europe/Madrid) · Beker van IJsland\nStadion: Ka
+ plakrikavöllur\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-ih-orninn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T150000Z
+DTEND:20150502T164500Z
+SUMMARY:ÍH 0-2 Örninn
+DESCRIPTION:Beker van IJsland
+LOCATION:Kaplakrikavöllur\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150519-orninn-kari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150519
+DTEND;VALUE=DATE:20150520
+SUMMARY:ÖRNINN | Beker van IJsland | Tweede ronde | 🏟️ | Kári 🇮
+ 🇸
+DESCRIPTION:Aftrap: 23:00 (Europe/Madrid) · Beker van IJsland\nStadion: K
+ órinn Gervigrasvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150519-orninn-kari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150519T210000Z
+DTEND:20150519T224500Z
+SUMMARY:Örninn 2-4 Kári
+DESCRIPTION:Beker van IJsland
+LOCATION:Kórinn Gervigrasvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-ymir-orninn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:ÖRNINN | Beker van IJsland | Eerste ronde | ✈️ | Ýmir 🇮
+ 🇸
+DESCRIPTION:Aftrap: 15:00 (Europe/Madrid) · Beker van IJsland\nStadion: K
+ órinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-ymir-orninn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T130000Z
+DTEND:20160430T144500Z
+SUMMARY:Ýmir 0-4 Örninn
+DESCRIPTION:Beker van IJsland
+LOCATION:Kórinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-orninn-grindavik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:ÖRNINN | Beker van IJsland | Tweede ronde | 🏟️ | Grindavík 
+ 🇮🇸
+DESCRIPTION:Beker van IJsland
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-orninn-grindavik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:Örninn 0-1 Grindavík
+DESCRIPTION:Beker van IJsland
+END:VEVENT
+END:VCALENDAR

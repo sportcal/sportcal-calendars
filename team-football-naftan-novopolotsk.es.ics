@@ -4,11 +4,638 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Naftan Novopolotsk · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Premier League.
-X-SPORTCAL-COMBINED:belarusiancup,premierleagueby
+X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Belarusian Super Cup\
+ , Premier League.
+X-SPORTCAL-COMBINED:belarusiancup,belarusiansupercup,premierleagueby
+BEGIN:VEVENT
+UID:belarusiansupercup-20100308-bate-borisov-naftan-novopolotsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100308
+DTEND;VALUE=DATE:20100309
+SUMMARY:NAFTAN | Supercopa de Bielorrusia | Final | ✈️ | BATE Borisov 
+ 🇧🇾
+DESCRIPTION:Supercopa de Bielorrusia\nEstadio: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20100308-bate-borisov-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100308
+DTEND;VALUE=DATE:20100309
+SUMMARY:BATE Borisov 0-0 Naftan Novopolotsk
+DESCRIPTION:Supercopa de Bielorrusia\nBATE Borisov won 3–2 on penalties.
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100718-slavia-mozyr-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | ✈️ | Sl
+ avia Mozyr 🇧🇾
+DESCRIPTION:Copa de Bielorrusia\nEstadio: Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100718-slavia-mozyr-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:Slavia Mozyr 0-1 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-naftan-novopolotsk-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:NAFTAN | Copa de Bielorrusia | Octavos de final | 🏟️ | Gorodey
+ a 🇧🇾
+DESCRIPTION:Copa de Bielorrusia\nEstadio: Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-naftan-novopolotsk-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Naftan Novopolotsk 4-2 Gorodeya
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110302-neman-grodno-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:NAFTAN | Copa de Bielorrusia | Cuartos de final - Ida | ✈️ | Ne
+ man Grodno 🇧🇾
+DESCRIPTION:Copa de Bielorrusia\nEstadio: Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110302-neman-grodno-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:Neman Grodno 1-1 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110306-naftan-novopolotsk-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:NAFTAN | Copa de Bielorrusia | Cuartos de final - Vuelta | 🏟️ 
+ | Neman Grodno 🇧🇾
+DESCRIPTION:Copa de Bielorrusia\nEstadio: SDYuSShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110306-naftan-novopolotsk-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:Naftan Novopolotsk 0-2 Neman Grodno
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:SDYuSShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-beltransgaz-slonim-naftan-novopolotsk-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | ✈️ | Be
+ ltransgaz Slonim 🇧🇾
+DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-beltransgaz-slonim-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110629T150000Z
+DTEND:20110629T164500Z
+SUMMARY:Beltransgaz Slonim 2-4 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110921-naftan-novopolotsk-partizan-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:NAFTAN | Copa de Bielorrusia | Octavos de final | 🏟️ | Partiza
+ n Minsk 🇧🇾
+DESCRIPTION:Inicio: 15:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110921-naftan-novopolotsk-partizan-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T130000Z
+DTEND:20110921T144500Z
+SUMMARY:Naftan Novopolotsk 2-1 Partizan Minsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120317-lida-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120317
+DTEND;VALUE=DATE:20120318
+SUMMARY:NAFTAN | Copa de Bielorrusia | Cuartos de final | ✈️ | Lida 
+ 🇧🇾
+DESCRIPTION:Inicio: 10:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120317-lida-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120317T090000Z
+DTEND:20120317T104500Z
+SUMMARY:Lida 1-2 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120425-naftan-novopolotsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120425
+DTEND;VALUE=DATE:20120426
+SUMMARY:NAFTAN | Copa de Bielorrusia | Semifinales | 🏟️ | Gomel 🇧
+ 🇾
+DESCRIPTION:Inicio: 15:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120425-naftan-novopolotsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120425T130000Z
+DTEND:20120425T144500Z
+SUMMARY:Naftan Novopolotsk 0-0 Gomel
+DESCRIPTION:Copa de Bielorrusia\nNaftan Novopolotsk won 3–1 on penalties.
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120520-minsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:NAFTAN | Copa de Bielorrusia | Final | ✈️ | Minsk 🇧🇾
+DESCRIPTION:Copa de Bielorrusia\nEstadio: Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120520-minsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:Minsk 2-2 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia\nNaftan Novopolotsk won 4–3 on penalties.
+LOCATION:Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120906-volna-pinsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120906
+DTEND;VALUE=DATE:20120907
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | ✈️ | Vo
+ lna Pinsk 🇧🇾
+DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Volna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120906-volna-pinsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120906T150000Z
+DTEND:20120906T164500Z
+SUMMARY:Volna Pinsk 0-0 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia\nVolna Pinsk won 3–2 on penalties.
+LOCATION:Volna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20130317-naftan-novopolotsk-bate-borisov-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:NAFTAN | Supercopa de Bielorrusia | Final | 🏟️ | BATE Borisov 
+ 🇧🇾
+DESCRIPTION:Supercopa de Bielorrusia\nEstadio: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20130317-naftan-novopolotsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:Naftan Novopolotsk 0-1 BATE Borisov
+DESCRIPTION:Supercopa de Bielorrusia
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130727-granit-mikashevichi-naftan-novopolotsk-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130727
+DTEND;VALUE=DATE:20130728
+SUMMARY:NAFTAN | Copa de Bielorrusia | Segunda ronda | ✈️ | Granit Mika
+ shevichi 🇧🇾
+DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130727-granit-mikashevichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130727T150000Z
+DTEND:20130727T164500Z
+SUMMARY:Granit Mikashevichi 2-0 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-ak-zhdanovichi-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | ✈️ | AK
+  Zhdanovichi 🇧🇾
+DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-ak-zhdanovichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140726T150000Z
+DTEND:20140726T164500Z
+SUMMARY:AK Zhdanovichi 0-4 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140823-naftan-novopolotsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:NAFTAN | Copa de Bielorrusia | Octavos de final | 🏟️ | Vitebsk
+  🇧🇾
+DESCRIPTION:Inicio: 15:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140823-naftan-novopolotsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T130000Z
+DTEND:20140823T144500Z
+SUMMARY:Naftan Novopolotsk 1-2 Vitebsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150716-dnepr-mogilev-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150716
+DTEND;VALUE=DATE:20150717
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final - Ida | ✈
+ ️ | Dnepr Mogilev 🇧🇾
+DESCRIPTION:Inicio: 18:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150716-dnepr-mogilev-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150716T163000Z
+DTEND:20150716T181500Z
+SUMMARY:Dnepr Mogilev 0-4 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-naftan-novopolotsk-dnepr-mogilev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final - Vuelta | 
+ 🏟️ | Dnepr Mogilev 🇧🇾
+DESCRIPTION:Inicio: 14:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-naftan-novopolotsk-dnepr-mogilev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T123000Z
+DTEND:20150801T141500Z
+SUMMARY:Naftan Novopolotsk 3-2 Dnepr Mogilev
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151112-naftan-novopolotsk-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151112
+DTEND;VALUE=DATE:20151113
+SUMMARY:NAFTAN | Copa de Bielorrusia | Octavos de final - Ida | 🏟️ | D
+ inamo Brest 🇧🇾
+DESCRIPTION:Inicio: 12:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151112-naftan-novopolotsk-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151112T110000Z
+DTEND:20151112T124500Z
+SUMMARY:Naftan Novopolotsk 3-1 Dinamo Brest
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151116-dinamo-brest-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151116
+DTEND;VALUE=DATE:20151117
+SUMMARY:NAFTAN | Copa de Bielorrusia | Octavos de final - Vuelta | ✈️ |
+  Dinamo Brest 🇧🇾
+DESCRIPTION:Inicio: 11:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ OSK Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151116-dinamo-brest-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151116T100000Z
+DTEND:20151116T114500Z
+SUMMARY:Dinamo Brest 1-0 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:OSK Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160320-naftan-novopolotsk-belshina-bobruisk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160320
+DTEND;VALUE=DATE:20160321
+SUMMARY:NAFTAN | Copa de Bielorrusia | Cuartos de final - Ida | 🏟️ | B
+ elshina Bobruisk 🇧🇾
+DESCRIPTION:Inicio: 14:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160320-naftan-novopolotsk-belshina-bobruisk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160320T130000Z
+DTEND:20160320T144500Z
+SUMMARY:Naftan Novopolotsk 1-1 Belshina Bobruisk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-belshina-bobruisk-naftan-novopolotsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:NAFTAN | Copa de Bielorrusia | Cuartos de final - Vuelta | ✈️ |
+  Belshina Bobruisk 🇧🇾
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-belshina-bobruisk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T140000Z
+DTEND:20160406T154500Z
+SUMMARY:Belshina Bobruisk 1-3 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-naftan-novopolotsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:NAFTAN | Copa de Bielorrusia | Semifinales - Ida | 🏟️ | BATE B
+ orisov 🇧🇾
+DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-naftan-novopolotsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160420T150000Z
+DTEND:20160420T164500Z
+SUMMARY:Naftan Novopolotsk 2-2 BATE Borisov
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-bate-borisov-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:NAFTAN | Copa de Bielorrusia | Semifinales - Vuelta | ✈️ | BATE
+  Borisov 🇧🇾
+DESCRIPTION:Inicio: 18:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-bate-borisov-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T163000Z
+DTEND:20160504T181500Z
+SUMMARY:BATE Borisov 0-0 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-senno-a-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160709
+DTEND;VALUE=DATE:20160710
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | ✈️ | Se
+ nno (A) 🇧🇾
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ City Stadium\, Beshenkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-senno-a-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160709T140000Z
+DTEND:20160709T154500Z
+SUMMARY:Senno (A) 0-1 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:City Stadium\, Beshenkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-dinamo-brest-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:NAFTAN | Copa de Bielorrusia | Octavos de final | ✈️ | Dinamo B
+ rest 🇧🇾
+DESCRIPTION:Inicio: 17:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-dinamo-brest-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T153000Z
+DTEND:20160921T171500Z
+SUMMARY:Dinamo Brest 2-1 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-baranovichi-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170708
+DTEND;VALUE=DATE:20170709
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | ✈️ | Ba
+ ranovichi 🇧🇾
+DESCRIPTION:Inicio: 15:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-baranovichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170708T133000Z
+DTEND:20170708T151500Z
+SUMMARY:Baranovichi 0-1 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170722-naftan-novopolotsk-krumkachy-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:NAFTAN | Copa de Bielorrusia | Octavos de final | 🏟️ | Krumkac
+ hy Minsk 🇧🇾
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170722-naftan-novopolotsk-krumkachy-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T140000Z
+DTEND:20170722T154500Z
+SUMMARY:Naftan Novopolotsk 1-2 Krumkachy Minsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180611-montazhnik-mozyr-a-naftan-novopolotsk-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180611
+DTEND;VALUE=DATE:20180612
+SUMMARY:NAFTAN | Copa de Bielorrusia | Segunda ronda | ✈️ | Montazhnik 
+ Mozyr (A) 🇧🇾
+DESCRIPTION:Inicio: 16:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Polesye Stadium\, Kozenki
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180611-montazhnik-mozyr-a-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180611T143000Z
+DTEND:20180611T161500Z
+SUMMARY:Montazhnik Mozyr (A) 0-0 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia\nNaftan Novopolotsk won 4–1 on penalties.
+LOCATION:Polesye Stadium\, Kozenki
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180728
+DTEND;VALUE=DATE:20180729
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | 🏟️ | S
+ lutsk 🇧🇾
+DESCRIPTION:Inicio: 16:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180728T143000Z
+DTEND:20180728T161500Z
+SUMMARY:Naftan Novopolotsk 0-1 Slutsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-spartak-shklov-a-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:NAFTAN | Copa de Bielorrusia | Segunda ronda | ✈️ | Spartak Shk
+ lov (A) 🇧🇾
+DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Spartak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-spartak-shklov-a-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T150000Z
+DTEND:20200606T164500Z
+SUMMARY:Spartak Shklov (A) 0-4 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Spartak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-naftan-novopolotsk-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | 🏟️ | G
+ orodeya 🇧🇾
+DESCRIPTION:Inicio: 14:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-naftan-novopolotsk-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T120000Z
+DTEND:20200829T134500Z
+SUMMARY:Naftan Novopolotsk 0-2 Gorodeya
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-gazovik-vitebsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:NAFTAN | Copa de Bielorrusia | Segunda ronda | ✈️ | Gazovik Vit
+ ebsk 🇧🇾
+DESCRIPTION:Inicio: 14:00 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-gazovik-vitebsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T120000Z
+DTEND:20210529T134500Z
+SUMMARY:Gazovik Vitebsk 1-8 Naftan Novopolotsk
+DESCRIPTION:Copa de Bielorrusia
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210710-naftan-novopolotsk-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:NAFTAN | Copa de Bielorrusia | Tercera ronda | 🏟️ | Dinamo Bre
+ st 🇧🇾
+DESCRIPTION:Inicio: 15:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210710-naftan-novopolotsk-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210710T133000Z
+DTEND:20210710T151500Z
+SUMMARY:Naftan Novopolotsk 2-2 Dinamo Brest
+DESCRIPTION:Copa de Bielorrusia\nDinamo Brest won 5–4 on penalties.
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260322-naftan-novopolotsk-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J1 | 🏟️ | Dnepr Mogilev
@@ -18,7 +645,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260322-naftan-novopolotsk-dnepr-mogilev@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:Naftan Novopolotsk 0-0 Dnepr Mogilev
@@ -28,7 +655,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-arsenal-dzerzhinsk-naftan-novopolotsk-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J2 | ✈️ | Arsenal Dzerzh
@@ -38,7 +665,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Haradski Stadium\, Barysa
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-arsenal-dzerzhinsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Arsenal Dzerzhinsk 2-0 Naftan Novopolotsk
@@ -47,7 +674,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-naftan-novopolotsk-gomel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J3 | 🏟️ | Gomel 🇧
@@ -57,7 +684,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-naftan-novopolotsk-gomel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Naftan Novopolotsk 0-2 Gomel
@@ -66,7 +693,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J4 | ✈️ | Neman Grodno 
@@ -75,7 +702,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Neman Grodno 3-1 Naftan Novopolotsk
@@ -84,7 +711,7 @@ LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J5 | 🏟️ | Vitebsk 🇧
@@ -94,7 +721,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Naftan Novopolotsk 1-1 Vitebsk
@@ -103,7 +730,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J6 | ✈️ | Minsk 🇧🇾
@@ -111,7 +738,7 @@ DESCRIPTION:Liga Premier de Bielorrusia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Minsk 4-2 Naftan Novopolotsk
@@ -119,7 +746,7 @@ DESCRIPTION:Liga Premier de Bielorrusia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J7 | 🏟️ | BATE Borisov 
@@ -129,7 +756,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Naftan Novopolotsk 0-0 BATE Borisov
@@ -138,7 +765,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-naftan-novopolotsk-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J8 | 🏟️ | Slavia Mozyr 
@@ -148,7 +775,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-naftan-novopolotsk-slavia-mozyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Naftan Novopolotsk 0-1 Slavia Mozyr
@@ -158,7 +785,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk-dia@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J9 | ✈️ | Belshina Bobru
@@ -168,7 +795,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Spartak Stadium\, Babruys
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Belshina Bobruisk 5-1 Naftan Novopolotsk
@@ -178,7 +805,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino-dia@s
  portcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J10 | 🏟️ | Torpedo-BelA
@@ -189,7 +816,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Naftan Novopolotsk 0-4 Torpedo-BelAZ Zhodino
@@ -199,7 +826,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-isloch-minsk-raion-naftan-novopolotsk-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J11 | ✈️ | Isloch Minsk 
@@ -209,7 +836,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Olympic Sports and Recrea
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-isloch-minsk-raion-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Isloch Minsk Raion 3-1 Naftan Novopolotsk
@@ -218,7 +845,7 @@ LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260619-naftan-novopolotsk-baranovichi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J12 | 🏟️ | Baranovichi 
@@ -228,7 +855,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260619-naftan-novopolotsk-baranovichi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Naftan Novopolotsk 1-0 Baranovichi
@@ -238,7 +865,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-maxline-vitebsk-naftan-novopolotsk-dia@sportca
  l
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J13 | ✈️ | Maxline Viteb
@@ -247,7 +874,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-maxline-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Maxline Vitebsk 2-1 Naftan Novopolotsk
@@ -256,7 +883,7 @@ LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260703-naftan-novopolotsk-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J14 | 🏟️ | Dynamo Brest
@@ -266,7 +893,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260703-naftan-novopolotsk-dynamo-brest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Naftan Novopolotsk 2-4 Dynamo Brest
@@ -275,7 +902,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260719-orsha-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:NAFTAN | Copa de Bielorrusia | Dieciseisavos de final | ✈️ | Or
@@ -285,7 +912,7 @@ DESCRIPTION:Inicio: 03:30 (Europe/Madrid) · Copa de Bielorrusia\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260719-orsha-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260719T013000Z
 DTEND:20260719T031500Z
 SUMMARY:Orsha 2-2 Naftan Novopolotsk
@@ -294,7 +921,7 @@ LOCATION:City Stadium\, Orsha
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260731-dnepr-mogilev-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J16 | ✈️ | Dnepr Mogilev
@@ -304,7 +931,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Spartak Stadium\, Mogilev
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260731-dnepr-mogilev-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Dnepr Mogilev 3-3 Naftan Novopolotsk
@@ -314,7 +941,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260807-naftan-novopolotsk-arsenal-dzerzhinsk-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J17 | 🏟️ | Arsenal Dzer
@@ -324,7 +951,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260807-naftan-novopolotsk-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Naftan Novopolotsk 3-0 Arsenal Dzerzhinsk
@@ -333,7 +960,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-gomel-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J18 | ✈️ | Gomel 🇧
@@ -342,7 +969,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-gomel-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Gomel 6-0 Naftan Novopolotsk
@@ -351,7 +978,7 @@ LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J19 | 🏟️ | Neman Grodno
@@ -361,7 +988,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Naftan Novopolotsk 0-2 Neman Grodno
@@ -370,7 +997,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J20 | ✈️ | Vitebsk 🇧
@@ -379,7 +1006,7 @@ DESCRIPTION:Liga Premier de Bielorrusia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Vitebsk 2-0 Naftan Novopolotsk
@@ -387,7 +1014,7 @@ DESCRIPTION:Liga Premier de Bielorrusia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-dinamo-minsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J15 | ✈️ | Dinamo Minsk 
@@ -396,7 +1023,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-dinamo-minsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:Dinamo Minsk 5-1 Naftan Novopolotsk
@@ -405,7 +1032,7 @@ LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J21 | 🏟️ | Minsk 🇧
@@ -415,7 +1042,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Naftan Novopolotsk 0-3 Minsk
@@ -424,7 +1051,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J22 | ✈️ | BATE Borisov 
@@ -434,7 +1061,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Haradski Stadium\, Barysa
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BATE Borisov 2-2 Naftan Novopolotsk
@@ -443,7 +1070,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-slavia-mozyr-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J23 | ✈️ | Slavia Mozyr 
@@ -452,7 +1079,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-slavia-mozyr-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Slavia Mozyr 0-1 Naftan Novopolotsk
@@ -462,7 +1089,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk-dia@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J24 | 🏟️ | Belshina Bob
@@ -472,7 +1099,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Naftan Novopolotsk 4-1 Belshina Bobruisk
@@ -482,7 +1109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk-dia@s
  portcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J25 | ✈️ | Torpedo-BelAZ
@@ -493,7 +1120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Torpedo-BelAZ Zhodino 1-0 Naftan Novopolotsk
@@ -503,7 +1130,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-naftan-novopolotsk-isloch-minsk-raion-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J26 | 🏟️ | Isloch Minsk
@@ -513,7 +1140,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-naftan-novopolotsk-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Naftan Novopolotsk 0-6 Isloch Minsk Raion
@@ -522,7 +1149,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-baranovichi-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J27 | ✈️ | Baranovichi 
@@ -531,7 +1158,7 @@ DESCRIPTION:Liga Premier de Bielorrusia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-baranovichi-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Baranovichi 3-0 Naftan Novopolotsk
@@ -540,7 +1167,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-naftan-novopolotsk-maxline-vitebsk-dia@sportca
  l
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J28 | 🏟️ | Maxline Vite
@@ -550,7 +1177,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-naftan-novopolotsk-maxline-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Naftan Novopolotsk 0-5 Maxline Vitebsk
@@ -559,7 +1186,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dynamo-brest-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J29 | ✈️ | Dynamo Brest 
@@ -569,7 +1196,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Regional Sport Complex Br
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dynamo-brest-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Dynamo Brest 4-1 Naftan Novopolotsk
@@ -578,7 +1205,7 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-naftan-novopolotsk-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NAFTAN | Liga Premier de Bielorrusia | J30 | 🏟️ | Dinamo Minsk
@@ -588,7 +1215,7 @@ DESCRIPTION:Liga Premier de Bielorrusia\nEstadio: Atlant Stadium\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-naftan-novopolotsk-dinamo-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Naftan Novopolotsk 1-2 Dinamo Minsk

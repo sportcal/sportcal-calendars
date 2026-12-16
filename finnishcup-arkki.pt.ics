@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arkki · Taça de Finlândia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230317-arkki-toolon-taisto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230317
+DTEND;VALUE=DATE:20230318
+SUMMARY:ARKKI | Taça de Finlândia | Ronda 1 - Grup 2 | 🏟️ | Töölö
+ n Taisto 🇫🇮
+DESCRIPTION:Taça de Finlândia\nEstádio: Töölön Pallokenttä\, Helsink
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230317-arkki-toolon-taisto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230317
+DTEND;VALUE=DATE:20230318
+SUMMARY:Arkki 2-5 Töölön Taisto
+DESCRIPTION:Taça de Finlândia
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+END:VCALENDAR

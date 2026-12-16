@@ -7,8 +7,81 @@ X-WR-CALNAME:Loughgall · Taça de Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
+UID:nileaguecup-20130813-moyola-park-loughgall-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:LOUGHGALL | Taça de Northern Ireland | Primeira ronda | ✈️ | M
+ oyola Park 🇬🇧
+DESCRIPTION:Taça de Northern Ireland\nEstádio: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-moyola-park-loughgall@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Moyola Park 2-3 Loughgall
+DESCRIPTION:Taça de Northern Ireland
+LOCATION:Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-coleraine-loughgall-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:LOUGHGALL | Taça de Northern Ireland | Segunda ronda | ✈️ | Co
+ leraine 🇬🇧
+DESCRIPTION:Taça de Northern Ireland\nEstádio: The Showgrounds\, Colerain
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-coleraine-loughgall@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:Coleraine 2-1 Loughgall
+DESCRIPTION:Taça de Northern Ireland
+LOCATION:The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-loughgall-tobermore-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:LOUGHGALL | Taça de Northern Ireland | Primeira ronda | 🏟️ | 
+ Tobermore United 🇬🇧
+DESCRIPTION:Taça de Northern Ireland\nEstádio: Lakeview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-loughgall-tobermore-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:Loughgall 8-2 Tobermore United
+DESCRIPTION:Taça de Northern Ireland
+LOCATION:Lakeview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-loughgall-dungannon-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:LOUGHGALL | Taça de Northern Ireland | Segunda ronda | 🏟️ | D
+ ungannon Swifts 🇬🇧
+DESCRIPTION:Taça de Northern Ireland\nEstádio: Lakeview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-loughgall-dungannon-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:Loughgall 0-1 Dungannon Swifts
+DESCRIPTION:Taça de Northern Ireland
+LOCATION:Lakeview Park
+END:VEVENT
+BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:LOUGHGALL | Taça de Northern Ireland | Primeira ronda | ✈️ | I
@@ -17,7 +90,7 @@ DESCRIPTION:Início: 20:45 (Europe/Madrid) · Taça de Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Institute 0-3 Loughgall
@@ -25,7 +98,7 @@ DESCRIPTION:Taça de Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LOUGHGALL | Taça de Northern Ireland | Oitavos de final | 🏟️ 
@@ -35,7 +108,7 @@ DESCRIPTION:Início: 20:45 (Europe/Madrid) · Taça de Northern Ireland\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Loughgall 0-2 Queen's University

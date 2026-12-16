@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dimitrovgrad · Taça da Bulgária
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20101027-dimitrovgrad-ludogorets-razgrad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:DIMITROVGRAD | Taça da Bulgária | Primeira ronda | 🏟️ | Ludo
+ gorets Razgrad 🇧🇬
+DESCRIPTION:Início: 13:00 (Europe/Madrid) · Taça da Bulgária\nEstádio:
+  Minyor\, Dimitrovgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101027-dimitrovgrad-ludogorets-razgrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T110000Z
+DTEND:20101027T124500Z
+SUMMARY:Dimitrovgrad 0-2 Ludogorets Razgrad
+DESCRIPTION:Taça da Bulgária
+LOCATION:Minyor\, Dimitrovgrad
+END:VEVENT
+END:VCALENDAR

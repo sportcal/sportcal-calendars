@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austria Lustenau (2L) · Coupe d'Autriche
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20180925-bruck-leitha-r-austria-lustenau-2l-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:AUSTRIA LUSTENAU (2L) | Coupe d'Autriche | Deuxième tour | ✈️ 
+ | Bruck/Leitha (R) 🇦🇹
+DESCRIPTION:Coup d'envoi: 19:00 (Europe/Madrid) · Coupe d'Autriche\nStade:
+  Parkstadion Bruck\, Bruck
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180925-bruck-leitha-r-austria-lustenau-2l@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T170000Z
+DTEND:20180925T184500Z
+SUMMARY:Bruck/Leitha (R) 1-3 Austria Lustenau (2L)
+DESCRIPTION:Coupe d'Autriche
+LOCATION:Parkstadion Bruck\, Bruck
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20181030-austria-lustenau-2l-red-bull-salzburg-b1-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:AUSTRIA LUSTENAU (2L) | Coupe d'Autriche | Troisième tour | 🏟
+ ️ | Red Bull Salzburg (B1) 🇦🇹
+DESCRIPTION:Coupe d'Autriche\nStade: Planet Pure Stadium\, Lustenau
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20181030-austria-lustenau-2l-red-bull-salzburg-b1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Austria Lustenau (2L) 0-1 Red Bull Salzburg (B1)
+DESCRIPTION:Coupe d'Autriche
+LOCATION:Planet Pure Stadium\, Lustenau
+END:VEVENT
+END:VCALENDAR

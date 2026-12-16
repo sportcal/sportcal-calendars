@@ -8,8 +8,258 @@ X-WR-CALDESC:Totes les competicions: Irish Cup\, NIFL Premiership\, NI Leag
  ue Cup.
 X-SPORTCAL-COMBINED:irishcup,niflprem,nileaguecup
 BEGIN:VEVENT
+UID:irishcup-20121208-lurgan-celtic-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Cuarta ronda | ✈
+ ️ | Lurgan Celtic 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-lurgan-celtic-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Lurgan Celtic 1-0 Carrick Rangers
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-knockbreda-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:CARRICK | Copa de la Liga de Irlanda del Norte | Primera ronda | 
+ ✈️ | Knockbreda 🇬🇧
+DESCRIPTION:Copa de la Liga de Irlanda del Norte
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-knockbreda-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Knockbreda 1-0 Carrick Rangers
+DESCRIPTION:Copa de la Liga de Irlanda del Norte
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-coagh-united-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Cuarta ronda | ✈
+ ️ | Coagh United 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nEstadio: Hagan Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-coagh-united-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Coagh United 0-2 Carrick Rangers
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nTras la prórroga.
+LOCATION:Hagan Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-carrick-rangers-dundela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140111
+DTEND;VALUE=DATE:20140112
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Quinta ronda | 🏟
+ ️ | Dundela 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Irlanda (Irlanda del N
+ orte)\nEstadio: Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-carrick-rangers-dundela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140111T150000Z
+DTEND:20140111T164500Z
+SUMMARY:Carrick Rangers 3-2 Dundela
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+LOCATION:Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140208-ballyclare-comrades-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140208
+DTEND;VALUE=DATE:20140209
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Sexta ronda | ✈
+ ️ | Ballyclare Comrades 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Irlanda (Irlanda del N
+ orte)\nEstadio: Dixon Park\, Ballyclare
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140208-ballyclare-comrades-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140208T150000Z
+DTEND:20140208T164500Z
+SUMMARY:Ballyclare Comrades 2-1 Carrick Rangers
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+LOCATION:Dixon Park\, Ballyclare
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-coagh-united-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:CARRICK | Copa de la Liga de Irlanda del Norte | Primera ronda | 
+ ✈️ | Coagh United 🇬🇧
+DESCRIPTION:Copa de la Liga de Irlanda del Norte
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-coagh-united-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:Coagh United 1-3 Carrick Rangers
+DESCRIPTION:Copa de la Liga de Irlanda del Norte
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-dundela-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:CARRICK | Copa de la Liga de Irlanda del Norte | Segunda ronda | 
+ ✈️ | Dundela 🇬🇧
+DESCRIPTION:Copa de la Liga de Irlanda del Norte\nEstadio: Wilgar Park\, Be
+ lfast
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140825-dundela-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140825
+DTEND;VALUE=DATE:20140826
+SUMMARY:Dundela 0-3 Carrick Rangers
+DESCRIPTION:Copa de la Liga de Irlanda del Norte
+LOCATION:Wilgar Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20141007-cliftonville-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141007
+DTEND;VALUE=DATE:20141008
+SUMMARY:CARRICK | Copa de la Liga de Irlanda del Norte | Tercera ronda | 
+ ✈️ | Cliftonville 🇬🇧
+DESCRIPTION:Inicio: 21:45 (Europe/Madrid) · Copa de la Liga de Irlanda del
+  Norte\nEstadio: Solitude\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20141007-cliftonville-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141007T194500Z
+DTEND:20141007T213000Z
+SUMMARY:Cliftonville 4-1 Carrick Rangers
+DESCRIPTION:Copa de la Liga de Irlanda del Norte
+LOCATION:Solitude\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-carrick-rangers-portadown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Quinta ronda | 🏟
+ ️ | Portadown 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-carrick-rangers-portadown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:Carrick Rangers 1-1 Portadown
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nPortadown won 5–4 on pen
+ alties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-carrick-rangers-newry-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Quinta ronda | 🏟
+ ️ | Newry City 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-carrick-rangers-newry-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:Carrick Rangers 4-3 Newry City
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-ballinamallard-united-carrick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Sexta ronda | ✈
+ ️ | Ballinamallard United 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nEstadio: Ferney Park\, Bal
+ linamallard
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-ballinamallard-united-carrick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:Ballinamallard United 0-3 Carrick Rangers
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+LOCATION:Ferney Park\, Ballinamallard
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250301-carrick-rangers-dungannon-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Cuartos de final | 
+ 🏟️ | Dungannon Swifts 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250301-carrick-rangers-dungannon-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Carrick Rangers 1-3 Dungannon Swifts
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260110-carrick-rangers-queen-s-university-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Quinta ronda | 🏟
+ ️ | Queen's University 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260110-carrick-rangers-queen-s-university@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Carrick Rangers 5-1 Queen's University
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260207-carrick-rangers-coleraine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Sexta ronda | 🏟
+ ️ | Coleraine 🇬🇧
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260207-carrick-rangers-coleraine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:Carrick Rangers 1-4 Coleraine
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nTras la prórroga.
+END:VEVENT
+BEGIN:VEVENT
 UID:niflprem-20260808-carrick-rangers-portadown-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J1 | 🏟️ | Por
@@ -19,7 +269,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260808-carrick-rangers-portadown@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Carrick Rangers 1-0 Portadown
@@ -28,7 +278,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260815-limavady-united-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J2 | ✈️ | Lima
@@ -38,7 +288,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260815-limavady-united-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260815T140000Z
 DTEND:20260815T154500Z
 SUMMARY:Limavady United 1-2 Carrick Rangers
@@ -47,7 +297,7 @@ LOCATION:The Showgrounds\, Limavady County Londonderry
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260822-carrick-rangers-coleraine-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J3 | 🏟️ | Col
@@ -57,7 +307,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260822-carrick-rangers-coleraine@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Carrick Rangers 0-2 Coleraine
@@ -66,7 +316,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260829-bangor-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J4 | ✈️ | Bang
@@ -76,7 +326,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260829-bangor-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260829T140000Z
 DTEND:20260829T154500Z
 SUMMARY:Bangor 0-4 Carrick Rangers
@@ -85,7 +335,7 @@ LOCATION:Clandeboye Park\, Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260905-linfield-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J5 | ✈️ | Linf
@@ -95,7 +345,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260905-linfield-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T140000Z
 DTEND:20260905T154500Z
 SUMMARY:Linfield 1-0 Carrick Rangers
@@ -104,7 +354,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260912-carrick-rangers-cliftonville-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J6 | 🏟️ | Cli
@@ -114,7 +364,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260912-carrick-rangers-cliftonville@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Carrick Rangers 1-3 Cliftonville
@@ -123,7 +373,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260915-ballymena-united-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J7 | ✈️ | Ball
@@ -133,7 +383,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260915-ballymena-united-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260915T184500Z
 DTEND:20260915T203000Z
 SUMMARY:Ballymena United 1-1 Carrick Rangers
@@ -142,7 +392,7 @@ LOCATION:Ballymena Showgrounds\, Ballymena
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260919-carrick-rangers-larne-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J8 | 🏟️ | Lar
@@ -152,7 +402,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260919-carrick-rangers-larne@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T140000Z
 DTEND:20260919T154500Z
 SUMMARY:Carrick Rangers 2-5 Larne
@@ -161,7 +411,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260926-glentoran-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J9 | ✈️ | Glen
@@ -171,7 +421,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260926-glentoran-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T140000Z
 DTEND:20260926T154500Z
 SUMMARY:Glentoran 2-0 Carrick Rangers
@@ -180,7 +430,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261003-carrick-rangers-crusaders-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J10 | 🏟️ | Cr
@@ -190,7 +440,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261003-carrick-rangers-crusaders@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261003T140000Z
 DTEND:20261003T154500Z
 SUMMARY:Carrick Rangers 4-0 Crusaders
@@ -199,7 +449,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261010-dungannon-swifts-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J11 | ✈️ | Dun
@@ -209,7 +459,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261010-dungannon-swifts-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Dungannon Swifts 2-4 Carrick Rangers
@@ -218,7 +468,7 @@ LOCATION:Stangmore Park\, Dungannon
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261017-carrick-rangers-linfield-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J12 | 🏟️ | Li
@@ -228,7 +478,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261017-carrick-rangers-linfield@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Carrick Rangers 2-2 Linfield
@@ -237,7 +487,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-carrick-rangers-newry-city-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:CARRICK | Copa de la Liga de Irlanda del Norte | Primera ronda | 
@@ -247,7 +497,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de la Liga de Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-carrick-rangers-newry-city@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Carrick Rangers 3-0 Newry City
@@ -256,7 +506,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261024-carrick-rangers-limavady-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J13 | 🏟️ | Li
@@ -266,7 +516,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261024-carrick-rangers-limavady-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Carrick Rangers 1-1 Limavady United
@@ -275,7 +525,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261031-cliftonville-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J14 | ✈️ | Cli
@@ -285,7 +535,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261031-cliftonville-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Cliftonville 7-1 Carrick Rangers
@@ -294,7 +544,7 @@ LOCATION:Solitude\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261107-carrick-rangers-glentoran-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J15 | 🏟️ | Gl
@@ -304,7 +554,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261107-carrick-rangers-glentoran@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Carrick Rangers 0-0 Glentoran
@@ -313,7 +563,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261113-carrick-rangers-crusaders-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J32 | 🏟️ | Cr
@@ -323,7 +573,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261113-carrick-rangers-crusaders@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261113T194500Z
 DTEND:20261113T213000Z
 SUMMARY:Carrick Rangers 1-1 Crusaders
@@ -332,7 +582,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261121-carrick-rangers-coleraine-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J17 | 🏟️ | Co
@@ -342,7 +592,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261121-carrick-rangers-coleraine@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Carrick Rangers 1-3 Coleraine
@@ -351,7 +601,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-carrick-rangers-glenavon-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:CARRICK | Copa de la Liga de Irlanda del Norte | Octavos de final |
@@ -361,7 +611,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de la Liga de Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-carrick-rangers-glenavon@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Carrick Rangers 2-2 Glenavon
@@ -371,7 +621,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261128-bangor-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J18 | ✈️ | Ban
@@ -381,7 +631,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261128-bangor-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Bangor 1-2 Carrick Rangers
@@ -390,7 +640,7 @@ LOCATION:Clandeboye Park\, Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261205-carrick-rangers-ballymena-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J19 | 🏟️ | Ba
@@ -400,7 +650,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261205-carrick-rangers-ballymena-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Carrick Rangers 1-3 Ballymena United
@@ -409,7 +659,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-coleraine-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:CARRICK | Copa de la Liga de Irlanda del Norte | Cuartos de final |
@@ -419,7 +669,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de la Liga de Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-coleraine-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Coleraine - Carrick Rangers
@@ -428,7 +678,7 @@ LOCATION:The Showgrounds\, Coleraine
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261219-portadown-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J21 | ✈️ | Por
@@ -438,7 +688,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261219-portadown-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Portadown - Carrick Rangers
@@ -447,7 +697,7 @@ LOCATION:Shamrock Park\, Portadown
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261226-larne-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J22 | ✈️ | Lar
@@ -457,7 +707,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261226-larne-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Larne - Carrick Rangers
@@ -466,7 +716,7 @@ LOCATION:Inver Park\, Larne
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261230-carrick-rangers-glentoran-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J23 | 🏟️ | Gl
@@ -476,7 +726,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261230-carrick-rangers-glentoran@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261230T194500Z
 DTEND:20261230T213000Z
 SUMMARY:Carrick Rangers - Glentoran
@@ -485,7 +735,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270102-coleraine-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J24 | ✈️ | Col
@@ -495,7 +745,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270102-coleraine-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Coleraine - Carrick Rangers
@@ -504,7 +754,7 @@ LOCATION:The Showgrounds\, Coleraine
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-limavady-united-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:CARRICK | Copa de Irlanda (Irlanda del Norte) | Sexta ronda | ✈
@@ -514,7 +764,7 @@ DESCRIPTION:Hora pendiente de confirmación · Copa de Irlanda (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-limavady-united-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Limavady United - Carrick Rangers · TBD
@@ -524,7 +774,7 @@ LOCATION:The Showgrounds\, Limavady County Londonderry
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270116-carrick-rangers-bangor-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J25 | 🏟️ | Ba
@@ -534,7 +784,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270116-carrick-rangers-bangor@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Carrick Rangers - Bangor
@@ -543,7 +793,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270123-cliftonville-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J26 | ✈️ | Cli
@@ -553,7 +803,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270123-cliftonville-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Cliftonville - Carrick Rangers
@@ -562,7 +812,7 @@ LOCATION:Solitude\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270130-dungannon-swifts-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J27 | ✈️ | Dun
@@ -572,7 +822,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270130-dungannon-swifts-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Dungannon Swifts - Carrick Rangers
@@ -581,7 +831,7 @@ LOCATION:Stangmore Park\, Dungannon
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270205-carrick-rangers-larne-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J28 | 🏟️ | La
@@ -591,7 +841,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270205-carrick-rangers-larne@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270205T194500Z
 DTEND:20270205T213000Z
 SUMMARY:Carrick Rangers - Larne
@@ -600,7 +850,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270220-linfield-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J29 | ✈️ | Lin
@@ -610,7 +860,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270220-linfield-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Linfield - Carrick Rangers
@@ -619,7 +869,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270226-carrick-rangers-ballymena-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J30 | 🏟️ | Ba
@@ -629,7 +879,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270226-carrick-rangers-ballymena-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270226T194500Z
 DTEND:20270226T213000Z
 SUMMARY:Carrick Rangers - Ballymena United
@@ -638,7 +888,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270306-limavady-united-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J31 | ✈️ | Lim
@@ -648,7 +898,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270306-limavady-united-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270306T150000Z
 DTEND:20270306T164500Z
 SUMMARY:Limavady United - Carrick Rangers
@@ -657,7 +907,7 @@ LOCATION:The Showgrounds\, Limavady County Londonderry
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270320-crusaders-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J16 | ✈️ | Cru
@@ -667,7 +917,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270320-crusaders-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Crusaders - Carrick Rangers
@@ -676,7 +926,7 @@ LOCATION:Rugby League Park\, Canterbury Region
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270327-portadown-carrick-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:CARRICK | NIFL Premiership (Irlanda del Norte) | J33 | ✈️ | Por
@@ -686,7 +936,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NIFL Premiership (Irlanda del
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270327-portadown-carrick-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270327T150000Z
 DTEND:20270327T164500Z
 SUMMARY:Portadown - Carrick Rangers

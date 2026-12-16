@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agia Paraskevi · Gresk cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20100905-agia-paraskevi-chania-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:AGIA PARASKEVI | Gresk cup | Første runde | 🏟️ | Chania 🇬
+ 🇷
+DESCRIPTION:Avspark: 16:45 (Europe/Madrid) · Gresk cup\nStadion: Agia Para
+ skevi Stadium\, Agia Paraskevi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100905-agia-paraskevi-chania@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100905T144500Z
+DTEND:20100905T163000Z
+SUMMARY:Agia Paraskevi 3-2 Chania
+DESCRIPTION:Gresk cup
+LOCATION:Agia Paraskevi Stadium\, Agia Paraskevi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100915-agia-paraskevi-ethnikos-asteras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:AGIA PARASKEVI | Gresk cup | Andre runde | 🏟️ | Ethnikos Aster
+ as 🇬🇷
+DESCRIPTION:Avspark: 17:00 (Europe/Madrid) · Gresk cup\nStadion: Agia Para
+ skevi Stadium\, Agia Paraskevi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100915-agia-paraskevi-ethnikos-asteras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T150000Z
+DTEND:20100915T164500Z
+SUMMARY:Agia Paraskevi 0-1 Ethnikos Asteras
+DESCRIPTION:Gresk cup
+LOCATION:Agia Paraskevi Stadium\, Agia Paraskevi
+END:VEVENT
+END:VCALENDAR

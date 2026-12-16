@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eendracht Aalst Lede · Belgiska cupen
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-eendracht-aalst-lede-eendracht-termien-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:EENDRACHT AALST LEDE | Belgiska cupen | Sjätte omgången | 🏟️
+  | Eendracht Termien 🇧🇪
+DESCRIPTION:Avspark: 16:00 (Europe/Madrid) · Belgiska cupen\nStadion: Pier
+ re Cornelisstadion\, Aalst
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-eendracht-aalst-lede-eendracht-termien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250907T140000Z
+DTEND:20250907T154500Z
+SUMMARY:Eendracht Aalst Lede 0-0 Eendracht Termien
+DESCRIPTION:Belgiska cupen\nEendracht Aalst Lede won 6–5 on penalties.
+LOCATION:Pierre Cornelisstadion\, Aalst
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251029-club-brugge-eendracht-aalst-lede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:EENDRACHT AALST LEDE | Belgiska cupen | Sjunde omgången | ✈️ |
+  Club Brugge 🇧🇪
+DESCRIPTION:Avspark: 20:30 (Europe/Madrid) · Belgiska cupen\nStadion: Jan 
+ Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251029-club-brugge-eendracht-aalst-lede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T193000Z
+DTEND:20251029T211500Z
+SUMMARY:Club Brugge 6-1 Eendracht Aalst Lede
+DESCRIPTION:Belgiska cupen
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+END:VCALENDAR

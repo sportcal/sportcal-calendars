@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Qaradağ · Coupe de Azerbaïdjan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20131023-moik-baku-qaradag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:QARADAĞ | Coupe de Azerbaïdjan | Premier tour | ✈️ | MOIK Bak
+ u 🇦🇿
+DESCRIPTION:Coup d'envoi: 10:00 (Europe/Madrid) · Coupe de Azerbaïdjan\nS
+ tade: Tofik Bakhramov Stadium Training Ground\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20131023-moik-baku-qaradag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131023T080000Z
+DTEND:20131023T094500Z
+SUMMARY:MOIK Baku 1-3 Qaradağ
+DESCRIPTION:Coupe de Azerbaïdjan
+LOCATION:Tofik Bakhramov Stadium Training Ground\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20141022-qaradag-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:QARADAĞ | Coupe de Azerbaïdjan | Premier tour | 🏟️ | Zira 
+ 🇦🇿
+DESCRIPTION:Coup d'envoi: 11:00 (Europe/Madrid) · Coupe de Azerbaïdjan\nS
+ tade: Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20141022-qaradag-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T090000Z
+DTEND:20141022T104500Z
+SUMMARY:Qaradağ 1-0 Zira
+DESCRIPTION:Coupe de Azerbaïdjan
+LOCATION:Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20141203-neftchi-baku-qaradag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:QARADAĞ | Coupe de Azerbaïdjan | Deuxième tour | ✈️ | Neftch
+ i Baku 🇦🇿
+DESCRIPTION:Coup d'envoi: 10:00 (Europe/Madrid) · Coupe de Azerbaïdjan\nS
+ tade: Ismat Gayibov Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20141203-neftchi-baku-qaradag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T090000Z
+DTEND:20141203T104500Z
+SUMMARY:Neftchi Baku 3-0 Qaradağ
+DESCRIPTION:Coupe de Azerbaïdjan
+LOCATION:Ismat Gayibov Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

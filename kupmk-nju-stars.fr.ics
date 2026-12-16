@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nju Stars · Coupe de Macédoine du Nord
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20210922-nju-stars-borec-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:NJU STARS | Coupe de Macédoine du Nord | Premier tour | 🏟️ | 
+ Borec 🇲🇰
+DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Coupe de Macédoine du N
+ ord\nStade: Stadion Boris Trajkovski\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20210922-nju-stars-borec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T130000Z
+DTEND:20210922T144500Z
+SUMMARY:Nju Stars 1-4 Borec
+DESCRIPTION:Coupe de Macédoine du Nord
+LOCATION:Stadion Boris Trajkovski\, Skopje
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Šmartno · Sloveense beker
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-smartno-kamnik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:ŠMARTNO | Sloveense beker | MNZ Ljubljana | 🏟️ | Kamnik 🇸
+ 🇮
+DESCRIPTION:Aftrap: 17:30 (Europe/Madrid) · Sloveense beker\nStadion: Šma
+ rtno Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-smartno-kamnik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Šmartno 1-3 Kamnik
+DESCRIPTION:Sloveense beker
+LOCATION:Šmartno Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-termit-moravce-smartno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:ŠMARTNO | Sloveense beker | Voorronde | ✈️ | Termit Moravče 
+ 🇸🇮
+DESCRIPTION:Sloveense beker
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-termit-moravce-smartno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Termit Moravče 1-3 Šmartno
+DESCRIPTION:Sloveense beker
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-smartno-dob-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:ŠMARTNO | Sloveense beker | Eerste ronde | 🏟️ | Dob 🇸🇮
+DESCRIPTION:Sloveense beker
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-smartno-dob@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:Šmartno 0-5 Dob
+DESCRIPTION:Sloveense beker
+END:VEVENT
+END:VCALENDAR

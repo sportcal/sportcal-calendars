@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PEF · Coupe de Finlande
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150209-pef-fc-spede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150209
+DTEND;VALUE=DATE:20150210
+SUMMARY:PEF | Coupe de Finlande | Deuxième tour | 🏟️ | FC Spede 🇫
+ 🇮
+DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Myyrmäki-halli\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150209-pef-fc-spede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150209T200000Z
+DTEND:20150209T214500Z
+SUMMARY:PEF 1-1 FC Spede
+DESCRIPTION:Coupe de Finlande\nPEF won 7–6 on penalties.
+LOCATION:Myyrmäki-halli\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150303-pef-sexypoxyt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:PEF | Coupe de Finlande | Troisième tour | 🏟️ | SexyPöxyt 
+ 🇫🇮
+DESCRIPTION:Coup d'envoi: 18:30 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150303-pef-sexypoxyt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150303T173000Z
+DTEND:20150303T191500Z
+SUMMARY:PEF 0-6 SexyPöxyt
+DESCRIPTION:Coupe de Finlande
+LOCATION:Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160129-ppj-taalerit-pef-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160129
+DTEND;VALUE=DATE:20160130
+SUMMARY:PEF | Coupe de Finlande | Deuxième tour | ✈️ | PPJ/Taalerit 
+ 🇫🇮
+DESCRIPTION:Coup d'envoi: 19:30 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160129-ppj-taalerit-pef@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160129T183000Z
+DTEND:20160129T201500Z
+SUMMARY:PPJ/Taalerit 0-2 PEF
+DESCRIPTION:Coupe de Finlande
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160218-pef-nups-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160218
+DTEND;VALUE=DATE:20160219
+SUMMARY:PEF | Coupe de Finlande | Troisième tour | 🏟️ | NuPS 🇫🇮
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Coupe de Finlande\nStade
+ : Ratapuisto TN\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160218-pef-nups@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160218T170000Z
+DTEND:20160218T184500Z
+SUMMARY:PEF 2-3 NuPS
+DESCRIPTION:Coupe de Finlande
+LOCATION:Ratapuisto TN\, Vihti
+END:VEVENT
+END:VCALENDAR

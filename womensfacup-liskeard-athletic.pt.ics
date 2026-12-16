@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liskeard Athletic · Taça de Inglaterra feminina
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-cheltenham-town-liskeard-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LISKEARD ATHLETIC | Taça de Inglaterra feminina | First round prop
+ er | ✈️ | Cheltenham Town 🇬🇧
+DESCRIPTION:Taça de Inglaterra feminina\nEstádio: Corinium Stadium\, Cire
+ ncester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-cheltenham-town-liskeard-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Cheltenham Town 4-0 Liskeard Athletic
+DESCRIPTION:Taça de Inglaterra feminina
+LOCATION:Corinium Stadium\, Cirencester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-bishops-lydeard-liskeard-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:LISKEARD ATHLETIC | Taça de Inglaterra feminina | First round prop
+ er | ✈️ | Bishops Lydeard 🇬🇧
+DESCRIPTION:Taça de Inglaterra feminina\nEstádio: Darby Way\, Bishops Lyd
+ eard
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-bishops-lydeard-liskeard-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Bishops Lydeard 0-1 Liskeard Athletic
+DESCRIPTION:Taça de Inglaterra feminina
+LOCATION:Darby Way\, Bishops Lydeard
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221204-liskeard-athletic-oxford-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:LISKEARD ATHLETIC | Taça de Inglaterra feminina | Second round pro
+ per | 🏟️ | Oxford United 🇬🇧
+DESCRIPTION:Taça de Inglaterra feminina\nEstádio: Lux Park\, Liskeard
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221204-liskeard-athletic-oxford-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:Liskeard Athletic 0-13 Oxford United
+DESCRIPTION:Taça de Inglaterra feminina
+LOCATION:Lux Park\, Liskeard
+END:VEVENT
+END:VCALENDAR
