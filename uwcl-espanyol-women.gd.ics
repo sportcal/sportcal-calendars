@@ -3,118 +3,116 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Espanyol Women · UWCL
+X-WR-CALNAME:Espanyol · UWCL
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women-dia@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:ESPANYOL WOMEN | UWCL | Ciad chuairt teisteanais | ✈️ | Hiberni
- an
+SUMMARY:ESPANYOL | UWCL | Ciad chuairt teisteanais | ✈️ | Hibernian
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA\nStaidiam: Almondvale Stadium\, 
  Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:Hibernian 1-4 Espanyol Women
+SUMMARY:Hibernian 1-4 Espanyol
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women-dia@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:ESPANYOL WOMEN | UWCL | Ciad chuairt teisteanais | ✈️ | Juvisy
+SUMMARY:ESPANYOL | UWCL | Ciad chuairt teisteanais | ✈️ | Juvisy
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA\nStaidiam: Almondvale Stadium\, 
  Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:Juvisy 0-1 Espanyol Women
+SUMMARY:Juvisy 0-1 Espanyol
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik-dia@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:ESPANYOL WOMEN | UWCL | Ciad chuairt teisteanais | 🏟️ | KÍ Kl
- aksvík
+SUMMARY:ESPANYOL | UWCL | Ciad chuairt teisteanais | 🏟️ | KÍ Klaksví
+ k
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA\nStaidiam: Prestonfield\, Linlit
  hgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:Espanyol Women 7-0 KÍ Klaksvík
+SUMMARY:Espanyol 7-0 KÍ Klaksvík
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA
 LOCATION:Prestonfield\, Linlithgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women-dia@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:ESPANYOL WOMEN | UWCL | Dàrna chuairt teisteanais | ✈️ | Kolbo
- tn
+SUMMARY:ESPANYOL | UWCL | Dàrna chuairt teisteanais | ✈️ | Kolbotn
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA\nStaidiam: Sofiemyr stadion\, Ko
  lbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:Kolbotn 4-2 Espanyol Women
+SUMMARY:Kolbotn 4-2 Espanyol
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women-dia@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:ESPANYOL WOMEN | UWCL | Dàrna chuairt teisteanais | ✈️ | Umeå
+SUMMARY:ESPANYOL | UWCL | Dàrna chuairt teisteanais | ✈️ | Umeå
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA\nStaidiam: Sofiemyr stadion\, Ko
  lbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:Umeå 3-0 Espanyol Women
+SUMMARY:Umeå 3-0 Espanyol
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil-dia@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:ESPANYOL WOMEN | UWCL | Dàrna chuairt teisteanais | 🏟️ | Lehe
- nda-Cheksil
+SUMMARY:ESPANYOL | UWCL | Dàrna chuairt teisteanais | 🏟️ | Lehenda-Ch
+ eksil
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA\nStaidiam: Askim kunstgress\, As
  kim
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil@sportcal
-DTSTAMP:20261217T060645Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:Espanyol Women 5-0 Lehenda-Cheksil
+SUMMARY:Espanyol 5-0 Lehenda-Cheksil
 DESCRIPTION:Lìog Churaidhean nam Ban UEFA
 LOCATION:Askim kunstgress\, Askim
 END:VEVENT

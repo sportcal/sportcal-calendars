@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neftochimic Burgas · Lìog na h-Eòrpa
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20000914-lokomotiv-moscow-neftochimic-burgas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:NEFTOCHIMIC BURGAS | Lìog na h-Eòrpa | Ciad chuairt | ✈️ | Lo
+ komotiv Moscow
+DESCRIPTION:Tòiseachadh: 17:00 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-lokomotiv-moscow-neftochimic-burgas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000914T150000Z
+DTEND:20000914T164500Z
+SUMMARY:Lokomotiv Moscow 4-2 Neftochimic Burgas
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-neftochimic-burgas-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:NEFTOCHIMIC BURGAS | Lìog na h-Eòrpa | Ciad chuairt | 🏟️ | L
+ okomotiv Moscow
+DESCRIPTION:Tòiseachadh: 18:00 (Europe/Madrid) · Lìog Europa UEFA\nStaid
+ iam: Lazur Stadium\, Burgas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-neftochimic-burgas-lokomotiv-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000928T160000Z
+DTEND:20000928T174500Z
+SUMMARY:Neftochimic Burgas 0-0 Lokomotiv Moscow
+DESCRIPTION:Lìog Europa UEFA
+LOCATION:Lazur Stadium\, Burgas
+END:VEVENT
+END:VCALENDAR
