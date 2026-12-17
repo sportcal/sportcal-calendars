@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20160820-hirwaun-penlan-social-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160820
 DTEND;VALUE=DATE:20160821
 SUMMARY:PENLAN SOCIAL | Coupe de Wales | Premier tour de qualification | 
@@ -17,7 +17,7 @@ DESCRIPTION:Coupe de Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20160820-hirwaun-penlan-social@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160820
 DTEND;VALUE=DATE:20160821
 SUMMARY:Hirwaun 0-2 Penlan Social
@@ -25,19 +25,20 @@ DESCRIPTION:Coupe de Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20160910-llantwit-major-penlan-social-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160910
 DTEND;VALUE=DATE:20160911
 SUMMARY:PENLAN SOCIAL | Coupe de Wales | Deuxième tour de qualification | 
  ✈️ | Llantwit Major 🇬🇧
-DESCRIPTION:Coupe de Wales
+DESCRIPTION:Coupe de Wales\nStade: Windmill Lane\, Llantwit Major
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20160910-llantwit-major-penlan-social@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160910
 DTEND;VALUE=DATE:20160911
 SUMMARY:Llantwit Major 2-1 Penlan Social
 DESCRIPTION:Coupe de Wales\nAprès prolongation.
+LOCATION:Windmill Lane\, Llantwit Major
 END:VEVENT
 END:VCALENDAR

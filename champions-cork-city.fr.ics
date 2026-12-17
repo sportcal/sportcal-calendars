@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cork City · Ligue des champions
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19930818-cwmbran-town-cork-city-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19930818
+DTEND;VALUE=DATE:19930819
+SUMMARY:CORK CITY | Ligue des champions | Tour préliminaire | ✈️ | Cwm
+ brân Town
+DESCRIPTION:Coup d'envoi: 20:00 (Europe/Madrid) · Ligue des champions de l
+ 'UEFA\nStade: Cwmbrân Stadium\, Cwmbrân
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930818-cwmbran-town-cork-city@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19930818T180000Z
+DTEND:19930818T194500Z
+SUMMARY:Cwmbrân Town 3-2 Cork City
+DESCRIPTION:Ligue des champions de l'UEFA
+LOCATION:Cwmbrân Stadium\, Cwmbrân
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-cork-city-cwmbran-town-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19930901
+DTEND;VALUE=DATE:19930902
+SUMMARY:CORK CITY | Ligue des champions | Tour préliminaire | 🏟️ | Cw
+ mbrân Town
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Ligue des champions de l
+ 'UEFA\nStade: Turners Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-cork-city-cwmbran-town@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19930901T160000Z
+DTEND:19930901T174500Z
+SUMMARY:Cork City 2-1 Cwmbrân Town
+DESCRIPTION:Ligue des champions de l'UEFA
+LOCATION:Turners Cross\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930915-galatasaray-cork-city-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:CORK CITY | Ligue des champions | Premier tour | ✈️ | Galatasar
+ ay 🇹🇷
+DESCRIPTION:Coup d'envoi: 20:30 (Europe/Madrid) · Ligue des champions de l
+ 'UEFA\nStade: Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930915-galatasaray-cork-city@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19930915T183000Z
+DTEND:19930915T201500Z
+SUMMARY:Galatasaray 2-1 Cork City
+DESCRIPTION:Ligue des champions de l'UEFA
+LOCATION:Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930929-cork-city-galatasaray-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:CORK CITY | Ligue des champions | Premier tour | 🏟️ | Galatasa
+ ray 🇹🇷
+DESCRIPTION:Coup d'envoi: 15:00 (Europe/Madrid) · Ligue des champions de l
+ 'UEFA\nStade: Bishopstown Stadium\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930929-cork-city-galatasaray@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19930929T140000Z
+DTEND:19930929T154500Z
+SUMMARY:Cork City 0-1 Galatasaray
+DESCRIPTION:Ligue des champions de l'UEFA
+LOCATION:Bishopstown Stadium\, Cork
+END:VEVENT
+END:VCALENDAR

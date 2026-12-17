@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-llangennech-llanrumney-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LLANGENNECH | Taça de Wales | Primeira ronda de qualificação | 
  🏟️ | Llanrumney United 🇬🇧
-DESCRIPTION:Taça de Wales
+DESCRIPTION:Taça de Wales\nEstádio: Llangennech Recreation Ground\, Llang
+ ennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-llangennech-llanrumney-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Llangennech 6-2 Llanrumney United
 DESCRIPTION:Taça de Wales
+LOCATION:Llangennech Recreation Ground\, Llangennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-cwmamman-united-llangennech-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LLANGENNECH | Taça de Wales | Segunda ronda de qualificação | 
@@ -34,7 +36,7 @@ DESCRIPTION:Taça de Wales\nEstádio: Grenig ParkGlanaman
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-cwmamman-united-llangennech@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Cwmamman United 1-3 Llangennech
@@ -43,70 +45,77 @@ LOCATION:Grenig ParkGlanaman
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-llangennech-cwmbran-town-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:LLANGENNECH | Taça de Wales | Primeira ronda | 🏟️ | Cwmbran T
  own 🇬🇧
-DESCRIPTION:Taça de Wales
+DESCRIPTION:Taça de Wales\nEstádio: Llangennech Recreation Ground\, Llang
+ ennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-llangennech-cwmbran-town@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Llangennech 1-0 Cwmbran Town
 DESCRIPTION:Taça de Wales
+LOCATION:Llangennech Recreation Ground\, Llangennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261017-llangennech-pontardawe-town-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LLANGENNECH | Taça de Wales | Segunda ronda | 🏟️ | Pontardawe
   Town 🇬🇧
-DESCRIPTION:Taça de Wales
+DESCRIPTION:Taça de Wales\nEstádio: Llangennech Recreation Ground\, Llang
+ ennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261017-llangennech-pontardawe-town@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Llangennech 1-1 Pontardawe Town
 DESCRIPTION:Taça de Wales\nLlangennech won 4–2 on penalties.
+LOCATION:Llangennech Recreation Ground\, Llangennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261114-llangennech-newport-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:LLANGENNECH | Taça de Wales | Terceira ronda | 🏟️ | Newport C
  ity 🇬🇧
-DESCRIPTION:Taça de Wales
+DESCRIPTION:Taça de Wales\nEstádio: Llangennech Recreation Ground\, Llang
+ ennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261114-llangennech-newport-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Llangennech 1-0 Newport City
 DESCRIPTION:Taça de Wales
+LOCATION:Llangennech Recreation Ground\, Llangennech
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261212-newtown-llangennech-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:LLANGENNECH | Taça de Wales | Quarta ronda | ✈️ | Newtown 🇬
  🇧
-DESCRIPTION:Taça de Wales
+DESCRIPTION:Taça de Wales\nEstádio: Latham Park\, Newtown
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261212-newtown-llangennech@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Newtown 5-1 Llangennech
 DESCRIPTION:Taça de Wales
+LOCATION:Latham Park\, Newtown
 END:VEVENT
 END:VCALENDAR

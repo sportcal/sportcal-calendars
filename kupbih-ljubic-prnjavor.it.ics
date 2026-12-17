@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ljubić Prnjavor · Coppa di Bosnia ed Erzegovina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20170920-ljubic-prnjavor-vitez-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:LJUBIĆ PRNJAVOR | Coppa di Bosnia ed Erzegovina | Sedicesimi di fi
+ nale | 🏟️ | Vitez 🇧🇦
+DESCRIPTION:Calcio d'inizio: 16:00 (Europe/Madrid) · Coppa di Bosnia ed Er
+ zegovina\nStadio: Borik\, Prnjavor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170920-ljubic-prnjavor-vitez@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170920T140000Z
+DTEND:20170920T154500Z
+SUMMARY:Ljubić Prnjavor 0-6 Vitez
+DESCRIPTION:Coppa di Bosnia ed Erzegovina
+LOCATION:Borik\, Prnjavor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190918-ljubic-prnjavor-travnik-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:LJUBIĆ PRNJAVOR | Coppa di Bosnia ed Erzegovina | Sedicesimi di fi
+ nale | 🏟️ | Travnik 🇧🇦
+DESCRIPTION:Coppa di Bosnia ed Erzegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190918-ljubic-prnjavor-travnik@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:Ljubić Prnjavor 1-1 Travnik
+DESCRIPTION:Coppa di Bosnia ed Erzegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20191002-ljubic-prnjavor-gosk-gabela-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:LJUBIĆ PRNJAVOR | Coppa di Bosnia ed Erzegovina | Ottavi di finale
+  | 🏟️ | GOŠK Gabela 🇧🇦
+DESCRIPTION:Coppa di Bosnia ed Erzegovina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20191002-ljubic-prnjavor-gosk-gabela@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:Ljubić Prnjavor 0-2 GOŠK Gabela
+DESCRIPTION:Coppa di Bosnia ed Erzegovina
+END:VEVENT
+END:VCALENDAR

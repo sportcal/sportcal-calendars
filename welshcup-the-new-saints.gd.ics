@@ -8,23 +8,24 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20161203-newtown-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161203
 DTEND;VALUE=DATE:20161204
 SUMMARY:TNS | Cupa Wales | Treas chuairt | ✈️ | Newtown 🇬🇧
-DESCRIPTION:Cupa Wales
+DESCRIPTION:Cupa Wales\nStaidiam: Latham Park\, Newtown
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20161203-newtown-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161203
 DTEND;VALUE=DATE:20161204
 SUMMARY:Newtown 0-3 The New Saints
 DESCRIPTION:Cupa Wales
+LOCATION:Latham Park\, Newtown
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170128-the-new-saints-llanelli-town-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170128
 DTEND;VALUE=DATE:20170129
 SUMMARY:TNS | Cupa Wales | Ceathramh chuairt | 🏟️ | Llanelli Town 🇬
@@ -33,7 +34,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170128-the-new-saints-llanelli-town@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170128
 DTEND;VALUE=DATE:20170129
 SUMMARY:The New Saints 7-0 Llanelli Town
@@ -42,7 +43,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170225-the-new-saints-bangor-city-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170225
 DTEND;VALUE=DATE:20170226
 SUMMARY:TNS | Cupa Wales | Còigeamh chuairt | 🏟️ | Bangor City 🇬
@@ -51,7 +52,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170225-the-new-saints-bangor-city@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170225
 DTEND;VALUE=DATE:20170226
 SUMMARY:The New Saints 2-1 Bangor City
@@ -60,7 +61,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170401-connah-s-quay-nomads-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170401
 DTEND;VALUE=DATE:20170402
 SUMMARY:TNS | Cupa Wales | Leth-chuairtean-deireannach | ✈️ | Connah's 
@@ -69,7 +70,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Deeside Stadium\, Connah's Quay
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170401-connah-s-quay-nomads-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170401
 DTEND;VALUE=DATE:20170402
 SUMMARY:Connah's Quay Nomads 0-3 The New Saints
@@ -78,7 +79,7 @@ LOCATION:Deeside Stadium\, Connah's Quay
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170430-bala-town-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170430
 DTEND;VALUE=DATE:20170501
 SUMMARY:TNS | Cupa Wales | Cuairt dheireannach | ✈️ | Bala Town 🇬
@@ -87,7 +88,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Maes Tegid\, Bala
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20170430-bala-town-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170430
 DTEND;VALUE=DATE:20170501
 SUMMARY:Bala Town 2-1 The New Saints
@@ -96,7 +97,7 @@ LOCATION:Maes Tegid\, Bala
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190126-airbus-uk-broughton-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:TNS | Cupa Wales | Ceathramh chuairt | ✈️ | Airbus UK Broughton
@@ -105,7 +106,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: The Airfield\, Broughton
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190126-airbus-uk-broughton-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:Airbus UK Broughton 2-5 The New Saints
@@ -114,7 +115,7 @@ LOCATION:The Airfield\, Broughton
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190126-cwmbran-celtic-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:TNS | Cupa Wales | Treas chuairt | ✈️ | Cwmbran Celtic 🇬🇧
@@ -122,7 +123,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Celtic Park\, Cwmbran|
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190126-cwmbran-celtic-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:Cwmbran Celtic 0-3 The New Saints
@@ -131,7 +132,7 @@ LOCATION:Celtic Park\, Cwmbran|
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190302-llandudno-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190302
 DTEND;VALUE=DATE:20190303
 SUMMARY:TNS | Cupa Wales | Cairteal-chuairtean-deireannach | ✈️ | Lland
@@ -141,7 +142,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Maesdu Park[[Llandudno\, Wales|Llandudno]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190302-llandudno-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190302
 DTEND;VALUE=DATE:20190303
 SUMMARY:Llandudno 1-8 The New Saints
@@ -150,7 +151,7 @@ LOCATION:Maesdu Park[[Llandudno\, Wales|Llandudno]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190330-the-new-saints-barry-town-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190330
 DTEND;VALUE=DATE:20190331
 SUMMARY:TNS | Cupa Wales | Leth-chuairtean-deireannach | 🏟️ | Barry To
@@ -159,7 +160,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190330-the-new-saints-barry-town-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190330
 DTEND;VALUE=DATE:20190331
 SUMMARY:The New Saints 2-0 Barry Town United
@@ -168,7 +169,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190505-connah-s-quay-nomads-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190505
 DTEND;VALUE=DATE:20190506
 SUMMARY:TNS | Cupa Wales | Cuairt dheireannach | ✈️ | Connah's Quay Nom
@@ -177,7 +178,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Deeside Stadium\, Connah's Quay
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190505-connah-s-quay-nomads-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190505
 DTEND;VALUE=DATE:20190506
 SUMMARY:Connah's Quay Nomads 0-3 The New Saints
@@ -186,7 +187,7 @@ LOCATION:Deeside Stadium\, Connah's Quay
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20210904-the-new-saints-llanrwst-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210904
 DTEND;VALUE=DATE:20210905
 SUMMARY:TNS | Cupa Wales | Northern | 🏟️ | Llanrwst United 🇬🇧
@@ -194,7 +195,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20210904-the-new-saints-llanrwst-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210904
 DTEND;VALUE=DATE:20210905
 SUMMARY:The New Saints 6-0 Llanrwst United
@@ -203,7 +204,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20210924-conwy-borough-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210924
 DTEND;VALUE=DATE:20210925
 SUMMARY:TNS | Cupa Wales | Treas chuairt | ✈️ | Conwy Borough 🇬🇧
@@ -211,7 +212,7 @@ DESCRIPTION:Cupa Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20210924-conwy-borough-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210924
 DTEND;VALUE=DATE:20210925
 SUMMARY:Conwy Borough 0-1 The New Saints
@@ -219,7 +220,7 @@ DESCRIPTION:Cupa Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20211016-carmarthen-town-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211016
 DTEND;VALUE=DATE:20211017
 SUMMARY:TNS | Cupa Wales | Ceathramh chuairt | ✈️ | Carmarthen Town 
@@ -228,7 +229,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Richmond Park\, Carmarthen
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20211016-carmarthen-town-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211016
 DTEND;VALUE=DATE:20211017
 SUMMARY:Carmarthen Town 0-0 The New Saints
@@ -237,7 +238,7 @@ LOCATION:Richmond Park\, Carmarthen
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20220219-the-new-saints-guilsfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220219
 DTEND;VALUE=DATE:20220220
 SUMMARY:TNS | Cupa Wales | Cairteal-chuairtean-deireannach | 🏟️ | Guil
@@ -247,7 +248,7 @@ DESCRIPTION:Tòiseachadh: 15:30 (Europe/Madrid) · Cupa Wales\nStaidiam: Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20220219-the-new-saints-guilsfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220219T143000Z
 DTEND:20220219T161500Z
 SUMMARY:The New Saints 2-0 Guilsfield
@@ -256,7 +257,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20220320-the-new-saints-colwyn-bay-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220320
 DTEND;VALUE=DATE:20220321
 SUMMARY:TNS | Cupa Wales | Leth-chuairtean-deireannach | 🏟️ | Colwyn B
@@ -266,7 +267,7 @@ DESCRIPTION:Tòiseachadh: 15:15 (Europe/Madrid) · Cupa Wales\nStaidiam: Be
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20220320-the-new-saints-colwyn-bay@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220320T141500Z
 DTEND:20220320T160000Z
 SUMMARY:The New Saints 1-0 Colwyn Bay
@@ -275,7 +276,7 @@ LOCATION:Belle Vue\, Rhyl
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20220501-penybont-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220501
 DTEND;VALUE=DATE:20220502
 SUMMARY:TNS | Cupa Wales | Cuairt dheireannach | ✈️ | Penybont 🇬🇧
@@ -284,7 +285,7 @@ DESCRIPTION:Tòiseachadh: 17:00 (Europe/Madrid) · Cupa Wales\nStaidiam: Ca
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20220501-penybont-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220501T150000Z
 DTEND:20220501T164500Z
 SUMMARY:Penybont 2-3 The New Saints
@@ -293,7 +294,7 @@ LOCATION:Cardiff City Stadium\, Cardiff
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20221008-chirk-aaa-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221008
 DTEND;VALUE=DATE:20221009
 SUMMARY:TNS | Cupa Wales | South | ✈️ | Chirk AAA 🇬🇧
@@ -302,7 +303,7 @@ DESCRIPTION:Tòiseachadh: 15:30 (Europe/Madrid) · Cupa Wales\nStaidiam: Ho
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20221008-chirk-aaa-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221008T133000Z
 DTEND:20221008T151500Z
 SUMMARY:Chirk AAA 1-1 The New Saints
@@ -311,7 +312,7 @@ LOCATION:Holyhead Road\, Chirk
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20221111-the-new-saints-caernarfon-town-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221111
 DTEND;VALUE=DATE:20221112
 SUMMARY:TNS | Cupa Wales | Treas chuairt | 🏟️ | Caernarfon Town 🇬
@@ -321,7 +322,7 @@ DESCRIPTION:Tòiseachadh: 15:30 (Europe/Madrid) · Cupa Wales\nStaidiam: Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20221111-the-new-saints-caernarfon-town@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221111T143000Z
 DTEND:20221111T161500Z
 SUMMARY:The New Saints 2-1 Caernarfon Town
@@ -330,7 +331,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230114-the-new-saints-newtown-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230114
 DTEND;VALUE=DATE:20230115
 SUMMARY:TNS | Cupa Wales | Ceathramh chuairt | 🏟️ | Newtown 🇬🇧
@@ -339,7 +340,7 @@ DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Cupa Wales\nStaidiam: Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230114-the-new-saints-newtown@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230114T140000Z
 DTEND:20230114T154500Z
 SUMMARY:The New Saints 7-0 Newtown
@@ -348,7 +349,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230204-cwmbran-celtic-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230204
 DTEND;VALUE=DATE:20230205
 SUMMARY:TNS | Cupa Wales | Còigeamh chuairt | ✈️ | Cwmbran Celtic 🇬
@@ -358,7 +359,7 @@ DESCRIPTION:Tòiseachadh: 15:00 (Europe/Madrid) · Cupa Wales\nStaidiam: Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230204-cwmbran-celtic-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230204T140000Z
 DTEND:20230204T154500Z
 SUMMARY:Cwmbran Celtic 1-3 The New Saints
@@ -367,7 +368,7 @@ LOCATION:Celtic Park\, Cwmbran
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230304-penybont-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230304
 DTEND;VALUE=DATE:20230305
 SUMMARY:TNS | Cupa Wales | Leth-chuairtean-deireannach | ✈️ | Penybont 
@@ -377,7 +378,7 @@ DESCRIPTION:Tòiseachadh: 13:45 (Europe/Madrid) · Cupa Wales\nStaidiam: Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230304-penybont-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230304T124500Z
 DTEND:20230304T143000Z
 SUMMARY:Penybont 0-2 The New Saints
@@ -386,7 +387,7 @@ LOCATION:Richmond Park\, Carmarthen
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230430-the-new-saints-bala-town-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230430
 DTEND;VALUE=DATE:20230501
 SUMMARY:TNS | Cupa Wales | Cuairt dheireannach | 🏟️ | Bala Town 🇬
@@ -396,7 +397,7 @@ DESCRIPTION:Tòiseachadh: 17:45 (Europe/Madrid) · Cupa Wales\nStaidiam: Na
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230430-the-new-saints-bala-town@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230430T154500Z
 DTEND:20230430T173000Z
 SUMMARY:The New Saints 6-0 Bala Town
@@ -405,7 +406,7 @@ LOCATION:Nantporth\, Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20231018-ruthin-town-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231018
 DTEND;VALUE=DATE:20231019
 SUMMARY:TNS | Cupa Wales | North | ✈️ | Ruthin Town 🇬🇧
@@ -413,7 +414,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Memorial Playing FieldsRuthin
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20231018-ruthin-town-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231018
 DTEND;VALUE=DATE:20231019
 SUMMARY:Ruthin Town 0-5 The New Saints
@@ -422,7 +423,7 @@ LOCATION:Memorial Playing FieldsRuthin
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20231111-the-new-saints-trethomas-bluebirds-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231111
 DTEND;VALUE=DATE:20231112
 SUMMARY:TNS | Cupa Wales | Treas chuairt | 🏟️ | Trethomas Bluebirds 
@@ -431,7 +432,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20231111-the-new-saints-trethomas-bluebirds@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231111
 DTEND;VALUE=DATE:20231112
 SUMMARY:The New Saints 7-0 Trethomas Bluebirds
@@ -440,7 +441,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20231209-carmarthen-town-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20231210
 SUMMARY:TNS | Cupa Wales | Ceathramh chuairt | ✈️ | Carmarthen Town 
@@ -449,7 +450,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Richmond Park\, Carmarthen
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20231209-carmarthen-town-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20231210
 SUMMARY:Carmarthen Town 0-3 The New Saints
@@ -458,7 +459,7 @@ LOCATION:Richmond Park\, Carmarthen
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20240216-briton-ferry-llansawel-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240216
 DTEND;VALUE=DATE:20240217
 SUMMARY:TNS | Cupa Wales | Cairteal-chuairtean-deireannach | ✈️ | Brito
@@ -467,7 +468,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Old Road\, Briton Ferry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20240216-briton-ferry-llansawel-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240216
 DTEND;VALUE=DATE:20240217
 SUMMARY:Briton Ferry Llansawel 1-5 The New Saints
@@ -477,7 +478,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20240330-cardiff-metropolitan-university-the-new-saints-dia@sp
  ortcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:TNS | Cupa Wales | Leth-chuairtean-deireannach | ✈️ | Cardiff M
@@ -487,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20240330-cardiff-metropolitan-university-the-new-saints@sportc
  al
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:Cardiff Metropolitan University 2-6 The New Saints
@@ -495,7 +496,7 @@ DESCRIPTION:Cupa Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20240428-connah-s-quay-nomads-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:TNS | Cupa Wales | Cuairt dheireannach | ✈️ | Connah's Quay Nom
@@ -505,7 +506,7 @@ DESCRIPTION:Tòiseachadh: 18:25 (Europe/Madrid) · Cupa Wales\nStaidiam: Ro
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20240428-connah-s-quay-nomads-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240428T162500Z
 DTEND:20240428T181000Z
 SUMMARY:Connah's Quay Nomads 2-1 The New Saints
@@ -514,7 +515,7 @@ LOCATION:Rodney Parade\, Newport
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-airbus-uk-broughton-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:TNS | Cupa Wales | Dàrna chuairt | ✈️ | Airbus UK Broughton 
@@ -523,7 +524,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: The Airfield\, Broughton
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-airbus-uk-broughton-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Airbus UK Broughton 1-2 The New Saints
@@ -532,7 +533,7 @@ LOCATION:The Airfield\, Broughton
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:TNS | Cupa Wales | Treas chuairt | 🏟️ | Briton Ferry Llansawel
@@ -541,7 +542,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:The New Saints 5-0 Briton Ferry Llansawel
@@ -550,7 +551,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261212-haverfordwest-county-the-new-saints-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:TNS | Cupa Wales | Ceathramh chuairt | ✈️ | Haverfordwest Count
@@ -559,7 +560,7 @@ DESCRIPTION:Cupa Wales\nStaidiam: Bridge Meadow Stadium\, Haverfordwest
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261212-haverfordwest-county-the-new-saints@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Haverfordwest County 0-2 The New Saints
@@ -568,7 +569,7 @@ LOCATION:Bridge Meadow Stadium\, Haverfordwest
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20270130-the-new-saints-cardiff-met-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:TNS | Cupa Wales | Cairteal-chuairtean-deireannach | 🏟️ | Card
@@ -577,7 +578,7 @@ DESCRIPTION:Uair ri dhearbhadh · Cupa Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20270130-the-new-saints-cardiff-met@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The New Saints - Cardiff Met · TBD

@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260626-samtskhe-didube-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:DIDUBE | Coupe de Géorgie | Deuxième tour | ✈️ | Samtskhe 
  🇬🇪
-DESCRIPTION:Coupe de Géorgie
+DESCRIPTION:Coupe de Géorgie\nStade: Mikheil Iadze Stadium\, Akhaltsikhe
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260626-samtskhe-didube@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Samtskhe 4-1 Didube
 DESCRIPTION:Coupe de Géorgie
+LOCATION:Mikheil Iadze Stadium\, Akhaltsikhe
 END:VEVENT
 END:VCALENDAR

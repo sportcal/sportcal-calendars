@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:estoniancup-20240613-tulevik-tallinna-zealot-sporting-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240613
 DTEND;VALUE=DATE:20240614
 SUMMARY:TALLINNA ZEALOT SPORTING | Estlands cup | Första omgången | ✈
@@ -17,7 +17,7 @@ DESCRIPTION:Estlands cup
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20240613-tulevik-tallinna-zealot-sporting@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240613
 DTEND;VALUE=DATE:20240614
 SUMMARY:Tulevik 2-1 Tallinna Zealot Sporting
@@ -25,24 +25,26 @@ DESCRIPTION:Estlands cup\nEfter förlängning.
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20250729-tallinn-tallinna-zealot-sporting-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250729
 DTEND;VALUE=DATE:20250730
 SUMMARY:TALLINNA ZEALOT SPORTING | Estlands cup | 32-delsfinal | ✈️ | T
  allinn 🇪🇪
-DESCRIPTION:Estlands cup
+DESCRIPTION:Estlands cup\nStadion: Lasnamäe Spordikompleksi kunstmurustaad
+ ion\, Tallinn
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20250729-tallinn-tallinna-zealot-sporting@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250729
 DTEND;VALUE=DATE:20250730
 SUMMARY:Tallinn 7-1 Tallinna Zealot Sporting
 DESCRIPTION:Estlands cup
+LOCATION:Lasnamäe Spordikompleksi kunstmurustaadion\, Tallinn
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260724-tammeka-tallinna-zealot-sporting-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:TALLINNA ZEALOT SPORTING | Estlands cup | 32-delsfinal | ✈️ | T
@@ -51,7 +53,7 @@ DESCRIPTION:Estlands cup\nStadion: Tartu Coop staadioni kunstmuruväljak
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260724-tammeka-tallinna-zealot-sporting@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:Tammeka 19-0 Tallinna Zealot Sporting

@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-richhill-st-matthews-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ST MATTHEWS | Copa de Irlanda (Irlanda del Norte) | Primera ronda |
   ✈️ | Richhill 🇬🇧
-DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nEstadio: Richhill Recreati
+ on Centre\, Richhill
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-richhill-st-matthews@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Richhill 0-5 St Matthews
 DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+LOCATION:Richhill Recreation Centre\, Richhill
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ST MATTHEWS | Copa de Irlanda (Irlanda del Norte) | Segunda ronda |
   🏟️ | Albert Foundry 🇬🇧
-DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+DESCRIPTION:Copa de Irlanda (Irlanda del Norte)\nEstadio: Ormeau Park\, Bel
+ fast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:St Matthews 2-3 Albert Foundry
 DESCRIPTION:Copa de Irlanda (Irlanda del Norte)
+LOCATION:Ormeau Park\, Belfast
 END:VEVENT
 END:VCALENDAR
