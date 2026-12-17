@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Djurgården · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
- nners' Cup\, Fairs Cup.
-X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,fairscup
+ nners' Cup\, Europa League\, Fairs Cup.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,fairscup
 BEGIN:VEVENT
 UID:champions-19550920-djurgarden-gwardia-warsaw-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19550920
 DTEND;VALUE=DATE:19550921
 SUMMARY:DJURGÅRDEN | Ligue des champions | Premier tour | 🏟️ | Gwardi
@@ -19,7 +19,7 @@ DESCRIPTION:Coup d'envoi: 20:00 (Europe/Madrid) · Ligue des champions de l
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19550920-djurgarden-gwardia-warsaw@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19550920T190000Z
 DTEND:19550920T204500Z
 SUMMARY:Djurgården 0-0 Gwardia Warsaw
@@ -28,7 +28,7 @@ LOCATION:Stockholm Olympic Stadium\, Stockholm
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551012-gwardia-warsaw-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19551012
 DTEND;VALUE=DATE:19551013
 SUMMARY:DJURGÅRDEN | Ligue des champions | Premier tour | ✈️ | Gwardia
@@ -38,7 +38,7 @@ DESCRIPTION:Coup d'envoi: 20:00 (Europe/Madrid) · Ligue des champions de l
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551012-gwardia-warsaw-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19551012T190000Z
 DTEND:19551012T204500Z
 SUMMARY:Gwardia Warsaw 1-4 Djurgården
@@ -47,7 +47,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551123-djurgarden-hibernian-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19551123
 DTEND;VALUE=DATE:19551124
 SUMMARY:DJURGÅRDEN | Ligue des champions | Quarts de finale | 🏟️ | Hi
@@ -57,7 +57,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue des champions de l
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551123-djurgarden-hibernian@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19551123T200000Z
 DTEND:19551123T214500Z
 SUMMARY:Djurgården 1-3 Hibernian
@@ -66,7 +66,7 @@ LOCATION:Firhill Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551128-hibernian-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19551128
 DTEND;VALUE=DATE:19551129
 SUMMARY:DJURGÅRDEN | Ligue des champions | Quarts de finale | ✈️ | Hib
@@ -76,7 +76,7 @@ DESCRIPTION:Coup d'envoi: 20:30 (Europe/Madrid) · Ligue des champions de l
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19551128-hibernian-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19551128T193000Z
 DTEND:19551128T211500Z
 SUMMARY:Hibernian 1-0 Djurgården
@@ -85,7 +85,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640923-djurgarden-manchester-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:DJURGÅRDEN | Fairs Cup | Premier tour | 🏟️ | Manchester Unite
@@ -94,7 +94,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStade: Olympic Stadium\, Stockholm
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640923-djurgarden-manchester-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:Djurgården 1-1 Manchester United
@@ -103,7 +103,7 @@ LOCATION:Olympic Stadium\, Stockholm
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641027-manchester-united-djurgarden-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641027
 DTEND;VALUE=DATE:19641028
 SUMMARY:DJURGÅRDEN | Fairs Cup | Premier tour | ✈️ | Manchester United
@@ -112,7 +112,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStade: Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641027-manchester-united-djurgarden@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19641027
 DTEND;VALUE=DATE:19641028
 SUMMARY:Manchester United 6-1 Djurgården
@@ -121,7 +121,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650912-djurgarden-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650912
 DTEND;VALUE=DATE:19650913
 SUMMARY:DJURGÅRDEN | Ligue des champions | Tour préliminaire | 🏟️ | 
@@ -131,7 +131,7 @@ DESCRIPTION:Ligue des champions de l'UEFA\nStade: Olympiastadion\, Stockhol
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650912-djurgarden-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650912
 DTEND;VALUE=DATE:19650913
 SUMMARY:Djurgården 2-1 PFC Levski Sofia
@@ -140,7 +140,7 @@ LOCATION:Olympiastadion\, Stockholm
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651003-pfc-levski-sofia-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651003
 DTEND;VALUE=DATE:19651004
 SUMMARY:DJURGÅRDEN | Ligue des champions | Tour préliminaire | ✈️ | P
@@ -149,7 +149,7 @@ DESCRIPTION:Ligue des champions de l'UEFA\nStade: Stadion Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651003-pfc-levski-sofia-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651003
 DTEND;VALUE=DATE:19651004
 SUMMARY:PFC Levski Sofia 6-0 Djurgården
@@ -158,7 +158,7 @@ LOCATION:Stadion Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660824-djurgarden-lokomotive-leipzig-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660824
 DTEND;VALUE=DATE:19660825
 SUMMARY:DJURGÅRDEN | Fairs Cup | Premier tour | 🏟️ | Lokomotive Leipz
@@ -168,7 +168,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStade: Stockholm Olympic Stadium\, Stoc
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660824-djurgarden-lokomotive-leipzig@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660824
 DTEND;VALUE=DATE:19660825
 SUMMARY:Djurgården 1-3 Lokomotive Leipzig
@@ -177,7 +177,7 @@ LOCATION:Stockholm Olympic Stadium\, Stockholm
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660927-lokomotive-leipzig-djurgarden-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660927
 DTEND;VALUE=DATE:19660928
 SUMMARY:DJURGÅRDEN | Fairs Cup | Premier tour | ✈️ | Lokomotive Leipzi
@@ -186,7 +186,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStade: Zentralstadion\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660927-lokomotive-leipzig-djurgarden@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660927
 DTEND;VALUE=DATE:19660928
 SUMMARY:Lokomotive Leipzig 2-1 Djurgården
@@ -195,7 +195,7 @@ LOCATION:Zentralstadion\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19670920-gornik-zabrze-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:DJURGÅRDEN | Ligue des champions | Premier tour | ✈️ | Górnik
@@ -205,7 +205,7 @@ DESCRIPTION:Ligue des champions de l'UEFA\nStade: Silesian Stadium\, Chorz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19670920-gornik-zabrze-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:Górnik Zabrze 3-0 Djurgården
@@ -214,7 +214,7 @@ LOCATION:Silesian Stadium\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19671004-djurgarden-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19671004
 DTEND;VALUE=DATE:19671005
 SUMMARY:DJURGÅRDEN | Ligue des champions | Premier tour | 🏟️ | Górni
@@ -224,7 +224,7 @@ DESCRIPTION:Ligue des champions de l'UEFA\nStade: Stockholms Olympiastadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19671004-djurgarden-gornik-zabrze@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19671004
 DTEND;VALUE=DATE:19671005
 SUMMARY:Djurgården 0-1 Górnik Zabrze
@@ -232,8 +232,151 @@ DESCRIPTION:Ligue des champions de l'UEFA
 LOCATION:Stockholms Olympiastadion\, Stockholm
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19710915-ofk-beograd-djurgarden-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | ✈️ | OFK Beograd
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-ofk-beograd-djurgarden@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:OFK Beograd 4-1 Djurgården
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-djurgarden-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | 🏟️ | OFK Beograd
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: Stockholm Olympic Stadium\, Stoc
+ kholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-djurgarden-ofk-beograd@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Djurgården 2-2 OFK Beograd
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Stockholm Olympic Stadium\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-start-djurgarden-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | ✈️ | Start
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: Kristiansand Stadion\, Kristians
+ and
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-start-djurgarden@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Start 1-2 Djurgården
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Kristiansand Stadion\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-djurgarden-start-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | 🏟️ | Start
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: Stockholm Olympic Stadium\, Stoc
+ kholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-djurgarden-start@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Djurgården 5-0 Start
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Stockholm Olympic Stadium\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-djurgarden-dukla-prague-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:DJURGÅRDEN | Ligue Europa | Deuxième tour | 🏟️ | Dukla Pragu
+ e
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: Stockholm Olympic Stadium\, Stoc
+ kholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-djurgarden-dukla-prague@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:Djurgården 0-2 Dukla Prague
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Stockholm Olympic Stadium\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-dukla-prague-djurgarden-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:DJURGÅRDEN | Ligue Europa | Deuxième tour | ✈️ | Dukla Prague
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-dukla-prague-djurgarden@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:Dukla Prague 3-1 Djurgården
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-feyenoord-djurgarden-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | ✈️ | Feyenoord 🇳
+ 🇱
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-feyenoord-djurgarden@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Feyenoord 3-0 Djurgården
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-djurgarden-feyenoord-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | 🏟️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:Ligue Europa de l'UEFA\nStade: Råsunda Stadium\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-djurgarden-feyenoord@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:Djurgården 2-1 Feyenoord
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Råsunda Stadium\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19890912-union-luxembourg-djurgarden-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:DJURGÅRDEN | Cup Winners' Cup | Premier tour | ✈️ | Union Luxe
@@ -243,7 +386,7 @@ DESCRIPTION:European Cup Winners' Cup\nStade: Stade Achille Hammerel\, Luxe
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890912-union-luxembourg-djurgarden@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:Union Luxembourg 0-0 Djurgården
@@ -252,7 +395,7 @@ LOCATION:Stade Achille Hammerel\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890927-djurgarden-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:DJURGÅRDEN | Cup Winners' Cup | Premier tour | 🏟️ | Union Lux
@@ -261,7 +404,7 @@ DESCRIPTION:European Cup Winners' Cup\nStade: Råsunda\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890927-djurgarden-union-luxembourg@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:Djurgården 5-0 Union Luxembourg
@@ -270,7 +413,7 @@ LOCATION:Råsunda\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891018-real-valladolid-djurgarden-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:DJURGÅRDEN | Cup Winners' Cup | Deuxième tour | ✈️ | Real Val
@@ -280,7 +423,7 @@ DESCRIPTION:European Cup Winners' Cup\nStade: Estadio José Zorrilla\, Vall
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891018-real-valladolid-djurgarden@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:Real Valladolid 2-0 Djurgården
@@ -289,7 +432,7 @@ LOCATION:Estadio José Zorrilla\, Valladolid
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891101-djurgarden-real-valladolid-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:DJURGÅRDEN | Cup Winners' Cup | Deuxième tour | 🏟️ | Real Va
@@ -298,7 +441,7 @@ DESCRIPTION:European Cup Winners' Cup\nStade: Råsunda\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19891101-djurgarden-real-valladolid@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:Djurgården 2-2 Real Valladolid
@@ -307,7 +450,7 @@ LOCATION:Råsunda\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-fram-reykjavik-djurgarden-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:DJURGÅRDEN | Cup Winners' Cup | Premier tour | ✈️ | Fram Reykj
@@ -317,7 +460,7 @@ DESCRIPTION:European Cup Winners' Cup\nStade: Laugardalsvöllur\, Reykjaví
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-fram-reykjavik-djurgarden@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Fram Reykjavík 3-0 Djurgården
@@ -326,7 +469,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-djurgarden-fram-reykjavik-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:DJURGÅRDEN | Cup Winners' Cup | Premier tour | 🏟️ | Fram Reyk
@@ -336,7 +479,7 @@ DESCRIPTION:European Cup Winners' Cup\nStade: Råsunda fotbollsstadion\, So
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-djurgarden-fram-reykjavik@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Djurgården 1-1 Fram Reykjavík
@@ -344,8 +487,118 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Råsunda fotbollsstadion\, Solna
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20020919-fc-kopenhagen-djurgarden-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | ✈️ | FC Kopenhagen 
+ 🇩🇰
+DESCRIPTION:Coup d'envoi: 20:10 (Europe/Madrid) · Ligue Europa de l'UEFA\n
+ Stade: Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-fc-kopenhagen-djurgarden@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20020919T181000Z
+DTEND:20020919T195500Z
+SUMMARY:FC Kopenhagen 0-0 Djurgården
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-djurgarden-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | 🏟️ | FC Kopenhagen
+  🇩🇰
+DESCRIPTION:Coup d'envoi: 20:45 (Europe/Madrid) · Ligue Europa de l'UEFA\n
+ Stade: Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-djurgarden-fc-kopenhagen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021003T184500Z
+DTEND:20021003T203000Z
+SUMMARY:Djurgården 3-1 FC Kopenhagen
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021029-djurgarden-bordeaux-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021029
+DTEND;VALUE=DATE:20021030
+SUMMARY:DJURGÅRDEN | Ligue Europa | Deuxième tour | 🏟️ | Bordeaux
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Ligue Europa de l'UEFA\n
+ Stade: Råsundastadion\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021029-djurgarden-bordeaux@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021029T170000Z
+DTEND:20021029T184500Z
+SUMMARY:Djurgården 0-1 Bordeaux
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Råsundastadion\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021112-bordeaux-djurgarden-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021112
+DTEND;VALUE=DATE:20021113
+SUMMARY:DJURGÅRDEN | Ligue Europa | Deuxième tour | ✈️ | Bordeaux
+DESCRIPTION:Coup d'envoi: 18:00 (Europe/Madrid) · Ligue Europa de l'UEFA\n
+ Stade: Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021112-bordeaux-djurgarden@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021112T170000Z
+DTEND:20021112T184500Z
+SUMMARY:Bordeaux 2-1 Djurgården
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-fc-utrecht-djurgarden-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | ✈️ | FC Utrecht
+DESCRIPTION:Coup d'envoi: 19:30 (Europe/Madrid) · Ligue Europa de l'UEFA\n
+ Stade: Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-fc-utrecht-djurgarden@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040916T173000Z
+DTEND:20040916T191500Z
+SUMMARY:FC Utrecht 4-0 Djurgården
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-djurgarden-fc-utrecht-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:DJURGÅRDEN | Ligue Europa | Premier tour | 🏟️ | FC Utrecht
+DESCRIPTION:Coup d'envoi: 20:15 (Europe/Madrid) · Ligue Europa de l'UEFA\n
+ Stade: Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-djurgarden-fc-utrecht@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20040930T181500Z
+DTEND:20040930T200000Z
+SUMMARY:Djurgården 3-0 FC Utrecht
+DESCRIPTION:Ligue Europa de l'UEFA
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20220908-shamrock-rovers-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J1 | ✈️ | Shamrock Rovers
@@ -354,7 +607,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-shamrock-rovers-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Shamrock Rovers 0-0 Djurgården
@@ -362,7 +615,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-djurgarden-molde-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J2 | 🏟️ | Molde
@@ -371,7 +624,7 @@ DESCRIPTION:Coup d'envoi: 18:45 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-djurgarden-molde@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:Djurgården 3-2 Molde
@@ -379,7 +632,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-kaa-gent-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J3 | ✈️ | KAA Gent 🇧🇪
@@ -388,7 +641,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-kaa-gent-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:KAA Gent 0-1 Djurgården
@@ -397,7 +650,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-djurgarden-kaa-gent-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J4 | 🏟️ | KAA Gent 🇧🇪
@@ -406,7 +659,7 @@ DESCRIPTION:Coup d'envoi: 18:45 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-djurgarden-kaa-gent@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:Djurgården 4-2 KAA Gent
@@ -414,7 +667,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-molde-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J5 | ✈️ | Molde
@@ -423,7 +676,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-molde-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Molde 2-3 Djurgården
@@ -431,7 +684,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-djurgarden-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J6 | 🏟️ | Shamrock Rovers
@@ -440,7 +693,7 @@ DESCRIPTION:Coup d'envoi: 18:45 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-djurgarden-shamrock-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:Djurgården 1-0 Shamrock Rovers
@@ -448,7 +701,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-lech-poznan-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Huitièmes de finale | ✈️ | L
@@ -458,7 +711,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-lech-poznan-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230309T200000Z
 DTEND:20230309T214500Z
 SUMMARY:Lech Poznań 2-0 Djurgården
@@ -466,7 +719,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230316-djurgarden-lech-poznan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Huitièmes de finale | 🏟️ | 
@@ -476,7 +729,7 @@ DESCRIPTION:Coup d'envoi: 18:45 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230316-djurgarden-lech-poznan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230316T174500Z
 DTEND:20230316T193000Z
 SUMMARY:Djurgården 0-3 Lech Poznań
@@ -484,7 +737,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-lask-linz-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J1 | ✈️ | LASK Linz 🇦🇹
@@ -493,7 +746,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-lask-linz-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:LASK Linz 2-2 Djurgården
@@ -501,7 +754,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-djurgarden-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J2 | 🏟️ | Vitória Guimarãe
@@ -511,7 +764,7 @@ DESCRIPTION:Coup d'envoi: 18:45 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-djurgarden-vitoria-guimaraes@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Djurgården 1-2 Vitória Guimarães
@@ -519,7 +772,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-djurgarden-panathinaikos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J3 | 🏟️ | Panathinaikos 🇬
@@ -529,7 +782,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-djurgarden-panathinaikos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:Djurgården 2-1 Panathinaikos
@@ -537,7 +790,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-the-new-saints-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J4 | ✈️ | The New Saints
@@ -546,7 +799,7 @@ DESCRIPTION:Coup d'envoi: 18:45 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-the-new-saints-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:The New Saints 0-1 Djurgården
@@ -554,7 +807,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-vikingur-reykjavik-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J5 | ✈️ | Víkingur Reykjaví
@@ -564,7 +817,7 @@ DESCRIPTION:Coup d'envoi: 14:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-vikingur-reykjavik-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241212T130000Z
 DTEND:20241212T144500Z
 SUMMARY:Víkingur Reykjavík 1-2 Djurgården
@@ -572,7 +825,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-djurgarden-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:DJURGÅRDEN | Ligue Conférence | J6 | 🏟️ | Legia Warszawa
@@ -581,7 +834,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-djurgarden-legia-warszawa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Djurgården 3-1 Legia Warszawa
@@ -589,7 +842,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-pafos-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Huitièmes de finale | ✈️ | P
@@ -599,7 +852,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-pafos-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250306T200000Z
 DTEND:20250306T214500Z
 SUMMARY:Pafos 1-0 Djurgården
@@ -608,7 +861,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-djurgarden-pafos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Huitièmes de finale | 🏟️ | 
@@ -618,7 +871,7 @@ DESCRIPTION:Coup d'envoi: 18:45 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-djurgarden-pafos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250313T174500Z
 DTEND:20250313T193000Z
 SUMMARY:Djurgården 3-0 Pafos
@@ -626,7 +879,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250410-djurgarden-rapid-wien-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Quarts de finale | 🏟️ | Rapi
@@ -636,7 +889,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250410-djurgarden-rapid-wien@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250410T190000Z
 DTEND:20250410T204500Z
 SUMMARY:Djurgården 0-1 Rapid Wien
@@ -644,7 +897,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250417-rapid-wien-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250417
 DTEND;VALUE=DATE:20250418
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Quarts de finale | ✈️ | Rapid
@@ -654,7 +907,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250417-rapid-wien-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250417T190000Z
 DTEND:20250417T204500Z
 SUMMARY:Rapid Wien 1-4 Djurgården
@@ -662,7 +915,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250501-djurgarden-chelsea-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250501
 DTEND;VALUE=DATE:20250502
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Demi-finales | 🏟️ | Chelsea
@@ -671,7 +924,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250501-djurgarden-chelsea@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250501T190000Z
 DTEND:20250501T204500Z
 SUMMARY:Djurgården 1-4 Chelsea
@@ -679,7 +932,7 @@ DESCRIPTION:Ligue Conférence de l'UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250508-chelsea-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250508
 DTEND;VALUE=DATE:20250509
 SUMMARY:DJURGÅRDEN | Ligue Conférence | Demi-finales | ✈️ | Chelsea
@@ -688,7 +941,7 @@ DESCRIPTION:Coup d'envoi: 21:00 (Europe/Madrid) · Ligue Conférence de l'U
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250508-chelsea-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250508T190000Z
 DTEND:20250508T204500Z
 SUMMARY:Chelsea 1-0 Djurgården
