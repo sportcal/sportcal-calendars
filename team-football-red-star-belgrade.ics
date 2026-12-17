@@ -4,9 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Red Star Belgrade · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Europa
-  League\, Serbian Cup\, SuperLiga.
-X-SPORTCAL-COMBINED:champions,conference,europa,serbiancup,superligars
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
+ nners' Cup\, Europa League\, Fairs Cup\, Serbian Cup\, SuperLiga.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,fairscup,serb
+ iancup,superligars
 BEGIN:VEVENT
 UID:champions-19561103-rapid-jc-red-star-belgrade-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -304,6 +305,267 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Megyeri úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19610904-basel-xi-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610904
+DTEND;VALUE=DATE:19610905
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | ✈️ | Basel XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: St. Jakob Stadium\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610904-basel-xi-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610904
+DTEND;VALUE=DATE:19610905
+SUMMARY:Basel XI 1-1 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:St. Jakob Stadium\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610927-red-star-belgrade-basel-xi-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | 🏟️ | Basel XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion JNA Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610927-red-star-belgrade-basel-xi@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:Red Star Belgrade 4-1 Basel XI
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion JNA Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611101-red-star-belgrade-hibernian-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611101
+DTEND;VALUE=DATE:19611102
+SUMMARY:RED STAR | Fairs Cup | Segona ronda | 🏟️ | Hibernian
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611101-red-star-belgrade-hibernian@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611101
+DTEND;VALUE=DATE:19611102
+SUMMARY:Red Star Belgrade 4-0 Hibernian
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611115-hibernian-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611115
+DTEND;VALUE=DATE:19611116
+SUMMARY:RED STAR | Fairs Cup | Segona ronda | ✈️ | Hibernian
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611115-hibernian-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611115
+DTEND;VALUE=DATE:19611116
+SUMMARY:Hibernian 0-1 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620201-rcd-espanyol-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19620201
+DTEND;VALUE=DATE:19620202
+SUMMARY:RED STAR | Fairs Cup | Quarts de final | ✈️ | RCD Espanyol
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Inter-Cities Fairs Cup\nEstadi:
+  Estadi de Sarriá\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620201-rcd-espanyol-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART:19620201T193000Z
+DTEND:19620201T211500Z
+SUMMARY:RCD Espanyol 2-1 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estadi de Sarriá\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620314-red-star-belgrade-rcd-espanyol-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19620314
+DTEND;VALUE=DATE:19620315
+SUMMARY:RED STAR | Fairs Cup | Quarts de final | 🏟️ | RCD Espanyol
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Inter-Cities Fairs Cup\nEstadi:
+  JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620314-red-star-belgrade-rcd-espanyol@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART:19620314T183000Z
+DTEND:19620314T201500Z
+SUMMARY:Red Star Belgrade 5-0 RCD Espanyol
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620417-red-star-belgrade-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19620417
+DTEND;VALUE=DATE:19620418
+SUMMARY:RED STAR | Fairs Cup | Semifinals | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620417-red-star-belgrade-fc-barcelona@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19620417
+DTEND;VALUE=DATE:19620418
+SUMMARY:Red Star Belgrade 0-2 FC Barcelona
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620424-fc-barcelona-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19620424
+DTEND;VALUE=DATE:19620425
+SUMMARY:RED STAR | Fairs Cup | Semifinals | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19620424-fc-barcelona-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19620424
+DTEND;VALUE=DATE:19620425
+SUMMARY:FC Barcelona 4-1 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621010-rapid-wien-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621010
+DTEND;VALUE=DATE:19621011
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | ✈️ | Rapid Wien
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621010-rapid-wien-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621010
+DTEND;VALUE=DATE:19621011
+SUMMARY:Rapid Wien 1-1 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621113-red-star-belgrade-rapid-wien-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621113
+DTEND;VALUE=DATE:19621114
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | 🏟️ | Rapid Wien
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621113-red-star-belgrade-rapid-wien@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621113
+DTEND;VALUE=DATE:19621114
+SUMMARY:Red Star Belgrade 1-0 Rapid Wien
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621202-red-star-belgrade-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621202
+DTEND;VALUE=DATE:19621203
+SUMMARY:RED STAR | Fairs Cup | Segona ronda | 🏟️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621202-red-star-belgrade-fc-barcelona@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621202
+DTEND;VALUE=DATE:19621203
+SUMMARY:Red Star Belgrade 3-2 FC Barcelona
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621219-fc-barcelona-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621219
+DTEND;VALUE=DATE:19621220
+SUMMARY:RED STAR | Fairs Cup | Segona ronda | ✈️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estadio del Club de Fútbol Bar
+ celona\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621219-fc-barcelona-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621219
+DTEND;VALUE=DATE:19621220
+SUMMARY:FC Barcelona 1-0 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estadio del Club de Fútbol Barcelona\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630102-red-star-belgrade-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630102
+DTEND;VALUE=DATE:19630103
+SUMMARY:RED STAR | Fairs Cup | Segona ronda | 🏟️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stade du Ray\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630102-red-star-belgrade-fc-barcelona@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630102
+DTEND;VALUE=DATE:19630103
+SUMMARY:Red Star Belgrade 1-0 FC Barcelona
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stade du Ray\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630306-as-roma-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630306
+DTEND;VALUE=DATE:19630307
+SUMMARY:RED STAR | Fairs Cup | Quarts de final | ✈️ | AS Roma 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630306-as-roma-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630306
+DTEND;VALUE=DATE:19630307
+SUMMARY:AS Roma 3-0 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630320-red-star-belgrade-as-roma-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630320
+DTEND;VALUE=DATE:19630321
+SUMMARY:RED STAR | Fairs Cup | Quarts de final | 🏟️ | AS Roma 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630320-red-star-belgrade-as-roma@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630320
+DTEND;VALUE=DATE:19630321
+SUMMARY:Red Star Belgrade 2-0 AS Roma
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:JNA Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19640902-rangers-red-star-belgrade-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640902
@@ -354,6 +616,109 @@ DTEND;VALUE=DATE:19641105
 SUMMARY:Rangers 3-1 Red Star Belgrade
 DESCRIPTION:UEFA Champions League
 LOCATION:Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650915-red-star-belgrade-fiorentina-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650915
+DTEND;VALUE=DATE:19650916
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | 🏟️ | Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion FK Crvena Zvezda\, Belg
+ rade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650915-red-star-belgrade-fiorentina@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650915
+DTEND;VALUE=DATE:19650916
+SUMMARY:Red Star Belgrade 0-4 Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion FK Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650922-fiorentina-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | ✈️ | Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650922-fiorentina-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:Fiorentina 3-1 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660921-red-star-belgrade-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660921
+DTEND;VALUE=DATE:19660922
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | 🏟️ | Athletic Club 🇪
+ 🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Marakana\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660921-red-star-belgrade-athletic-bilbao@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660921
+DTEND;VALUE=DATE:19660922
+SUMMARY:Red Star Belgrade 5-0 Athletic Club
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Marakana\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660928-athletic-bilbao-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:RED STAR | Fairs Cup | Primera ronda | ✈️ | Athletic Club 🇪
+ 🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660928-athletic-bilbao-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:Athletic Club 2-0 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661025-valencia-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661025
+DTEND;VALUE=DATE:19661026
+SUMMARY:RED STAR | Fairs Cup | Segona ronda | ✈️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661025-valencia-red-star-belgrade@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661025
+DTEND;VALUE=DATE:19661026
+SUMMARY:Valencia 1-0 Red Star Belgrade
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661103-red-star-belgrade-valencia-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661103
+DTEND;VALUE=DATE:19661104
+SUMMARY:RED STAR | Fairs Cup | Segona ronda | 🏟️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661103-red-star-belgrade-valencia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661103
+DTEND;VALUE=DATE:19661104
+SUMMARY:Red Star Belgrade 1-2 Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19681113-celtic-red-star-belgrade-dia@sportcal
@@ -982,6 +1347,81 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Marakana\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19820915-lillestrom-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:RED STAR | Cup Winners' Cup | Primera ronda | ✈️ | Lillestrom 
+ 🇳🇴
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Åråsen Stadion\, Lillestr
+ øm
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820915-lillestrom-red-star-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:Lillestrom 0-4 Red Star Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-red-star-belgrade-lillestrom-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:RED STAR | Cup Winners' Cup | Primera ronda | 🏟️ | Lillestrom 
+ 🇳🇴
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Crvena zvezda\, Belg
+ rade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-red-star-belgrade-lillestrom@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:Red Star Belgrade 3-0 Lillestrom
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Crvena zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821020-red-star-belgrade-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:RED STAR | Cup Winners' Cup | Segona ronda | 🏟️ | FC Barcelona
+  🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Crvena zvezda\, Belg
+ rade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821020-red-star-belgrade-fc-barcelona@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:Red Star Belgrade 2-4 FC Barcelona
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Crvena zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821103-fc-barcelona-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:RED STAR | Cup Winners' Cup | Segona ronda | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821103-fc-barcelona-red-star-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:FC Barcelona 2-1 Red Star Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19840919-red-star-belgrade-benfica-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19840919
@@ -1560,6 +2000,198 @@ DTEND:19920415T200000Z
 SUMMARY:RSC Anderlecht 3-2 Red Star Belgrade
 DESCRIPTION:UEFA Champions League
 LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960808-red-star-belgrade-heart-of-midlothian-dia@sportc
+ al
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960808
+DTEND;VALUE=DATE:19960809
+SUMMARY:RED STAR | Cup Winners' Cup | Ronda de classificació | 🏟️ | H
+ eart of Midlothian 🇬🇧
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Marakana\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960808-red-star-belgrade-heart-of-midlothian@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960808T163000Z
+DTEND:19960808T181500Z
+SUMMARY:Red Star Belgrade 0-0 Heart of Midlothian
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Marakana\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960822-heart-of-midlothian-red-star-belgrade-dia@sportc
+ al
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960822
+DTEND;VALUE=DATE:19960823
+SUMMARY:RED STAR | Cup Winners' Cup | Ronda de classificació | ✈️ | He
+ art of Midlothian 🇬🇧
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960822-heart-of-midlothian-red-star-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960822T173000Z
+DTEND:19960822T191500Z
+SUMMARY:Heart of Midlothian 1-1 Red Star Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960912-kaiserslautern-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960912
+DTEND;VALUE=DATE:19960913
+SUMMARY:RED STAR | Cup Winners' Cup | Primera ronda | ✈️ | Kaiserslaute
+ rn
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960912-kaiserslautern-red-star-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960912T183000Z
+DTEND:19960912T201500Z
+SUMMARY:Kaiserslautern 1-0 Red Star Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960926-red-star-belgrade-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960926
+DTEND;VALUE=DATE:19960927
+SUMMARY:RED STAR | Cup Winners' Cup | Primera ronda | 🏟️ | Kaiserslaut
+ ern
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960926-red-star-belgrade-kaiserslautern@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960926T183000Z
+DTEND:19960926T201500Z
+SUMMARY:Red Star Belgrade 4-0 Kaiserslautern
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19961017-fc-barcelona-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19961017
+DTEND;VALUE=DATE:19961018
+SUMMARY:RED STAR | Cup Winners' Cup | Segona ronda | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19961017-fc-barcelona-red-star-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19961017T190000Z
+DTEND:19961017T204500Z
+SUMMARY:FC Barcelona 3-1 Red Star Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19961031-red-star-belgrade-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19961031
+DTEND;VALUE=DATE:19961101
+SUMMARY:RED STAR | Cup Winners' Cup | Segona ronda | 🏟️ | FC Barcelona
+  🇪🇸
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19961031-red-star-belgrade-fc-barcelona@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19961031T193000Z
+DTEND:19961031T211500Z
+SUMMARY:Red Star Belgrade 1-1 FC Barcelona
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970814-hjk-helsinki-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970814
+DTEND;VALUE=DATE:19970815
+SUMMARY:RED STAR | Cup Winners' Cup | Ronda de classificació | ✈️ | HJ
+ K Helsinki
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Olympiastadion\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970814-hjk-helsinki-red-star-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970814T180000Z
+DTEND:19970814T194500Z
+SUMMARY:HJK Helsinki 1-0 Red Star Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Olympiastadion\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-red-star-belgrade-hjk-helsinki-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970828
+DTEND;VALUE=DATE:19970829
+SUMMARY:RED STAR | Cup Winners' Cup | Ronda de classificació | 🏟️ | H
+ JK Helsinki
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-red-star-belgrade-hjk-helsinki@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970828T180000Z
+DTEND:19970828T194500Z
+SUMMARY:Red Star Belgrade 3-0 HJK Helsinki
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970918-germinal-ekeren-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970918
+DTEND;VALUE=DATE:19970919
+SUMMARY:RED STAR | Cup Winners' Cup | Primera ronda | ✈️ | Germinal Eke
+ ren
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Veltwijckpark\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970918-germinal-ekeren-red-star-belgrade@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970918T180000Z
+DTEND:19970918T194500Z
+SUMMARY:Germinal Ekeren 3-2 Red Star Belgrade
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Veltwijckpark\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19971002-red-star-belgrade-germinal-ekeren-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19971002
+DTEND;VALUE=DATE:19971003
+SUMMARY:RED STAR | Cup Winners' Cup | Primera ronda | 🏟️ | Germinal Ek
+ eren
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19971002-red-star-belgrade-germinal-ekeren@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19971002T180000Z
+DTEND:19971002T194500Z
+SUMMARY:Red Star Belgrade 1-1 Germinal Ekeren
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Red Star Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20100814-smederevo-1924-red-star-belgrade-dia@sportcal

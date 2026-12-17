@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Young Boys · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Europa League\, Swiss Cup\
- , Swiss Super League.
-X-SPORTCAL-COMBINED:champions,europa,swisscup,swisssl
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Swiss Cup\, Swiss Super League.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,swisscup,swisssl
 BEGIN:VEVENT
 UID:champions-19571120-young-boys-vasas-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -317,6 +317,114 @@ DTEND;VALUE=DATE:19861002
 SUMMARY:Real Madrid 5-0 Young Boys
 DESCRIPTION:UEFA Champions League
 LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870916-dunajska-streda-young-boys-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:YOUNG BOYS | Cup Winners' Cup | Primera ronda | ✈️ | Dunajská 
+ Streda
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Mestský štadión\, Dunajsk
+ á Streda
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870916-dunajska-streda-young-boys@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Dunajská Streda 2-1 Young Boys
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Mestský štadión\, Dunajská Streda
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-young-boys-dunajska-streda-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:YOUNG BOYS | Cup Winners' Cup | Primera ronda | 🏟️ | Dunajská
+  Streda
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-young-boys-dunajska-streda@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Young Boys 3-1 Dunajská Streda
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19871021-den-haag-young-boys-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:YOUNG BOYS | Cup Winners' Cup | Segona ronda | ✈️ | Den Haag
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Zuiderparkstadion\, The Hagu
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19871021-den-haag-young-boys@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:Den Haag 2-1 Young Boys
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Zuiderparkstadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19871103-young-boys-den-haag-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19871103
+DTEND;VALUE=DATE:19871104
+SUMMARY:YOUNG BOYS | Cup Winners' Cup | Segona ronda | 🏟️ | Den Haag
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19871103-young-boys-den-haag@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19871103
+DTEND;VALUE=DATE:19871104
+SUMMARY:Young Boys 1-0 Den Haag
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880309-young-boys-ajax-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880309
+DTEND;VALUE=DATE:19880310
+SUMMARY:YOUNG BOYS | Cup Winners' Cup | Quarts de final | 🏟️ | Ajax 
+ 🇳🇱
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880309-young-boys-ajax@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880309
+DTEND;VALUE=DATE:19880310
+SUMMARY:Young Boys 0-1 Ajax
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880316-ajax-young-boys-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880316
+DTEND;VALUE=DATE:19880317
+SUMMARY:YOUNG BOYS | Cup Winners' Cup | Quarts de final | ✈️ | Ajax 
+ 🇳🇱
+DESCRIPTION:European Cup Winners' Cup\nEstadi: De Meer Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880316-ajax-young-boys@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880316
+DTEND;VALUE=DATE:19880317
+SUMMARY:Ajax 1-0 Young Boys
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:De Meer Stadion\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-vfb-stuttgart-young-boys-dia@sportcal

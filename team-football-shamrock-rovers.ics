@@ -4,10 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Shamrock Rovers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Europa
-  League\, FAI Cup\, LOI Premier\, President's Cup.
-X-SPORTCAL-COMBINED:champions,conference,europa,faicup,irelandprem,presiden
- tscup
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
+ nners' Cup\, Europa League\, FAI Cup\, Fairs Cup\, LOI Premier\, President
+ 's Cup.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,faicup,fairsc
+ up,irelandprem,presidentscup
 BEGIN:VEVENT
 UID:champions-19570925-shamrock-rovers-manchester-united-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -83,6 +84,77 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19621024-shamrock-rovers-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621024
+DTEND;VALUE=DATE:19621025
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | 🏟️ | Botev Plovd
+ iv
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621024-shamrock-rovers-botev-plovdiv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621024
+DTEND;VALUE=DATE:19621025
+SUMMARY:Shamrock Rovers 0-4 Botev Plovdiv
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621114-botev-plovdiv-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621114
+DTEND;VALUE=DATE:19621115
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | ✈️ | Botev Plovdi
+ v
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Hristo Botev\, Plovd
+ iv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621114-botev-plovdiv-shamrock-rovers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621114
+DTEND;VALUE=DATE:19621115
+SUMMARY:Botev Plovdiv 1-0 Shamrock Rovers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630918-shamrock-rovers-valencia-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630918
+DTEND;VALUE=DATE:19630919
+SUMMARY:SHAMROCK | Fairs Cup | Primera ronda | 🏟️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630918-shamrock-rovers-valencia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630918
+DTEND;VALUE=DATE:19630919
+SUMMARY:Shamrock Rovers 0-1 Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631010-valencia-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631010
+DTEND;VALUE=DATE:19631011
+SUMMARY:SHAMROCK | Fairs Cup | Primera ronda | ✈️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estadio de Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631010-valencia-shamrock-rovers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631010
+DTEND;VALUE=DATE:19631011
+SUMMARY:Valencia 2-2 Shamrock Rovers
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estadio de Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19640916-rapid-wien-shamrock-rovers-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640916
@@ -117,6 +189,182 @@ DTEND:19640930T214500Z
 SUMMARY:Shamrock Rovers 0-2 Rapid Wien
 DESCRIPTION:UEFA Champions League
 LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651117-shamrock-rovers-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651117
+DTEND;VALUE=DATE:19651118
+SUMMARY:SHAMROCK | Fairs Cup | Segona ronda | 🏟️ | Real Zaragoza
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651117-shamrock-rovers-real-zaragoza@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651117
+DTEND;VALUE=DATE:19651118
+SUMMARY:Shamrock Rovers 1-1 Real Zaragoza
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651124-real-zaragoza-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651124
+DTEND;VALUE=DATE:19651125
+SUMMARY:SHAMROCK | Fairs Cup | Segona ronda | ✈️ | Real Zaragoza
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651124-real-zaragoza-shamrock-rovers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651124
+DTEND;VALUE=DATE:19651125
+SUMMARY:Real Zaragoza 2-1 Shamrock Rovers
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19660928-shamrock-rovers-spora-luxembourg-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | 🏟️ | Spora Luxem
+ bourg
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19660928-shamrock-rovers-spora-luxembourg@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:Shamrock Rovers 4-1 Spora Luxembourg
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661005-spora-luxembourg-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | ✈️ | Spora Luxemb
+ ourg
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stade Municipal\, Luxembourg
+  City
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661005-spora-luxembourg-shamrock-rovers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:Spora Luxembourg 1-4 Shamrock Rovers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Municipal\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661109-shamrock-rovers-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661109
+DTEND;VALUE=DATE:19661110
+SUMMARY:SHAMROCK | Cup Winners' Cup | Segona ronda | 🏟️ | Bayern Münc
+ hen 🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661109-shamrock-rovers-bayern-munchen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661109
+DTEND;VALUE=DATE:19661110
+SUMMARY:Shamrock Rovers 1-1 Bayern München
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661123-bayern-munchen-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661123
+DTEND;VALUE=DATE:19661124
+SUMMARY:SHAMROCK | Cup Winners' Cup | Segona ronda | ✈️ | Bayern Münch
+ en 🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661123-bayern-munchen-shamrock-rovers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661123
+DTEND;VALUE=DATE:19661124
+SUMMARY:Bayern München 3-2 Shamrock Rovers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670920-shamrock-rovers-cardiff-city-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | 🏟️ | Cardiff Cit
+ y
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670920-shamrock-rovers-cardiff-city@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:Shamrock Rovers 1-1 Cardiff City
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671004-cardiff-city-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671004
+DTEND;VALUE=DATE:19671005
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | ✈️ | Cardiff City
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ninian Park\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671004-cardiff-city-shamrock-rovers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671004
+DTEND;VALUE=DATE:19671005
+SUMMARY:Cardiff City 2-0 Shamrock Rovers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ninian Park\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-randers-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | ✈️ | Randers
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Randers Stadium\, Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-randers-shamrock-rovers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:Randers 1-0 Shamrock Rovers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Randers Stadium\, Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681002-shamrock-rovers-randers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:SHAMROCK | Cup Winners' Cup | Primera ronda | 🏟️ | Randers
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Glenmalure Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681002-shamrock-rovers-randers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Shamrock Rovers 1-2 Randers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Glenmalure Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-linfield-shamrock-rovers-dia@sportcal

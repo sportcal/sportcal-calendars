@@ -4,10 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rangers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Europa League\, Finnish Cu
- p\, Championship\, League One\, League Cup\, Premiership\, Scottish Cup.
-X-SPORTCAL-COMBINED:champions,europa,finnishcup,scotchamp,scotleague1,scotl
- eaguecup,scotprem,scottishcup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Fairs Cup\, Finnish Cup\, Championship\, League One\, League Cup\
+ , Premiership\, Scottish Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup,finnishcup,scot
+ champ,scotleague1,scotleaguecup,scotprem,scottishcup
 BEGIN:VEVENT
 UID:champions-19561024-rangers-ogc-nice-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -303,6 +304,151 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Ibrox Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19600928-rangers-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:RANGERS | Cup Winners' Cup | Ronda prèvia | 🏟️ | Ferencvarosi
+  🇭🇺
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19600928-rangers-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:Rangers 4-2 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601012-ferencvarosi-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601012
+DTEND;VALUE=DATE:19601013
+SUMMARY:RANGERS | Cup Winners' Cup | Ronda prèvia | ✈️ | Ferencvarosi 
+ 🇭🇺
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Üllői úti stadion\, Budap
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601012-ferencvarosi-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601012
+DTEND;VALUE=DATE:19601013
+SUMMARY:Ferencvarosi 2-1 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601115-borussia-monchengladbach-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601115
+DTEND;VALUE=DATE:19601116
+SUMMARY:RANGERS | Cup Winners' Cup | Quarts de final | ✈️ | Borussia M
+ önchengladbach
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Rheinstadion\, Düsseldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601115-borussia-monchengladbach-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601115
+DTEND;VALUE=DATE:19601116
+SUMMARY:Borussia Mönchengladbach 0-3 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Rheinstadion\, Düsseldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601130-rangers-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601130
+DTEND;VALUE=DATE:19601201
+SUMMARY:RANGERS | Cup Winners' Cup | Quarts de final | 🏟️ | Borussia M
+ önchengladbach
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601130-rangers-borussia-monchengladbach@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601130
+DTEND;VALUE=DATE:19601201
+SUMMARY:Rangers 8-0 Borussia Mönchengladbach
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610329-rangers-wolverhampton-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610329
+DTEND;VALUE=DATE:19610330
+SUMMARY:RANGERS | Cup Winners' Cup | Semifinals | 🏟️ | Wolverhampton W
+ anderers
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610329-rangers-wolverhampton-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610329
+DTEND;VALUE=DATE:19610330
+SUMMARY:Rangers 2-0 Wolverhampton Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610419-wolverhampton-wanderers-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610419
+DTEND;VALUE=DATE:19610420
+SUMMARY:RANGERS | Cup Winners' Cup | Semifinals | ✈️ | Wolverhampton Wa
+ nderers
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Molineux Stadium\, Wolverham
+ pton
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610419-wolverhampton-wanderers-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610419
+DTEND;VALUE=DATE:19610420
+SUMMARY:Wolverhampton Wanderers 1-1 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Molineux Stadium\, Wolverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610517-rangers-acf-fiorentina-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610517
+DTEND;VALUE=DATE:19610518
+SUMMARY:RANGERS | Cup Winners' Cup | Final | 🏟️ | ACF Fiorentina
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610517-rangers-acf-fiorentina@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610517
+DTEND;VALUE=DATE:19610518
+SUMMARY:Rangers 0-2 ACF Fiorentina
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610527-acf-fiorentina-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610527
+DTEND;VALUE=DATE:19610528
+SUMMARY:RANGERS | Cup Winners' Cup | Final | ✈️ | ACF Fiorentina
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610527-acf-fiorentina-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19610527T143000Z
+DTEND:19610527T161500Z
+SUMMARY:ACF Fiorentina 2-1 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19610905-as-monaco-rangers-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19610905
@@ -406,6 +552,77 @@ DTEND;VALUE=DATE:19620215
 SUMMARY:Rangers 2-0 Standard Liège
 DESCRIPTION:UEFA Champions League
 LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620905-rangers-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620905
+DTEND;VALUE=DATE:19620906
+SUMMARY:RANGERS | Cup Winners' Cup | Ronda prèvia | 🏟️ | Sevilla FC
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620905-rangers-sevilla-fc@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620905
+DTEND;VALUE=DATE:19620906
+SUMMARY:Rangers 4-0 Sevilla FC
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620926-sevilla-fc-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620926
+DTEND;VALUE=DATE:19620927
+SUMMARY:RANGERS | Cup Winners' Cup | Ronda prèvia | ✈️ | Sevilla FC
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ramón Sánchez Pizjuán Sta
+ dium\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620926-sevilla-fc-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620926
+DTEND;VALUE=DATE:19620927
+SUMMARY:Sevilla FC 2-0 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ramón Sánchez Pizjuán Stadium\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621031-tottenham-hotspur-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621031
+DTEND;VALUE=DATE:19621101
+SUMMARY:RANGERS | Cup Winners' Cup | Primera ronda | ✈️ | Tottenham Hot
+ spur
+DESCRIPTION:European Cup Winners' Cup\nEstadi: White Hart Lane\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621031-tottenham-hotspur-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621031
+DTEND;VALUE=DATE:19621101
+SUMMARY:Tottenham Hotspur 5-2 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:White Hart Lane\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621211-rangers-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621211
+DTEND;VALUE=DATE:19621212
+SUMMARY:RANGERS | Cup Winners' Cup | Primera ronda | 🏟️ | Tottenham Ho
+ tspur
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621211-rangers-tottenham-hotspur@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621211
+DTEND;VALUE=DATE:19621212
+SUMMARY:Rangers 2-3 Tottenham Hotspur
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630925-rangers-real-madrid-dia@sportcal
@@ -570,6 +787,463 @@ DTEND:19650303T221500Z
 SUMMARY:Rangers 1-0 Inter
 DESCRIPTION:UEFA Champions League
 LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19660927-glentoran-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19660927
+DTEND;VALUE=DATE:19660928
+SUMMARY:RANGERS | Cup Winners' Cup | Primera ronda | ✈️ | Glentoran
+DESCRIPTION:European Cup Winners' Cup\nEstadi: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19660927-glentoran-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19660927
+DTEND;VALUE=DATE:19660928
+SUMMARY:Glentoran 1-1 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661005-rangers-glentoran-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:RANGERS | Cup Winners' Cup | Primera ronda | 🏟️ | Glentoran
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661005-rangers-glentoran@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:Rangers 4-0 Glentoran
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661123-rangers-borussia-dortmund-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661123
+DTEND;VALUE=DATE:19661124
+SUMMARY:RANGERS | Cup Winners' Cup | Segona ronda | 🏟️ | Borussia Dort
+ mund 🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661123-rangers-borussia-dortmund@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661123
+DTEND;VALUE=DATE:19661124
+SUMMARY:Rangers 2-1 Borussia Dortmund
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661206-borussia-dortmund-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661206
+DTEND;VALUE=DATE:19661207
+SUMMARY:RANGERS | Cup Winners' Cup | Segona ronda | ✈️ | Borussia Dortm
+ und 🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Rote Erde\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661206-borussia-dortmund-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661206
+DTEND;VALUE=DATE:19661207
+SUMMARY:Borussia Dortmund 0-0 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Rote Erde\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670301-rangers-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:RANGERS | Cup Winners' Cup | Quarts de final | 🏟️ | Real Zarag
+ oza
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670301-rangers-real-zaragoza@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:Rangers 2-0 Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670322-real-zaragoza-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670322
+DTEND;VALUE=DATE:19670323
+SUMMARY:RANGERS | Cup Winners' Cup | Quarts de final | ✈️ | Real Zarago
+ za
+DESCRIPTION:European Cup Winners' Cup\nEstadi: La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670322-real-zaragoza-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670322
+DTEND;VALUE=DATE:19670323
+SUMMARY:Real Zaragoza 2-0 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670419-slavia-sofia-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670419
+DTEND;VALUE=DATE:19670420
+SUMMARY:RANGERS | Cup Winners' Cup | Semifinals | ✈️ | Slavia Sofia
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Vasil Levski National Stadiu
+ m\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670419-slavia-sofia-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670419
+DTEND;VALUE=DATE:19670420
+SUMMARY:Slavia Sofia 0-1 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670503-rangers-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670503
+DTEND;VALUE=DATE:19670504
+SUMMARY:RANGERS | Cup Winners' Cup | Semifinals | 🏟️ | Slavia Sofia
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670503-rangers-slavia-sofia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670503
+DTEND;VALUE=DATE:19670504
+SUMMARY:Rangers 1-0 Slavia Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670531-bayern-munchen-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670531
+DTEND;VALUE=DATE:19670601
+SUMMARY:RANGERS | Cup Winners' Cup | Final | ✈️ | Bayern München 🇩
+ 🇪
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Städtisches Stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670531-bayern-munchen-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19670531T173000Z
+DTEND:19670531T191500Z
+SUMMARY:Bayern München 1-0 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Städtisches Stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670920-dynamo-dresden-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:RANGERS | Fairs Cup | Matches | ✈️ | Dynamo Dresden
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670920-dynamo-dresden-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:Dynamo Dresden 1-1 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671004-rangers-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671004
+DTEND;VALUE=DATE:19671005
+SUMMARY:RANGERS | Fairs Cup | Matches | 🏟️ | Dynamo Dresden
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671004-rangers-dynamo-dresden@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671004
+DTEND;VALUE=DATE:19671005
+SUMMARY:Rangers 2-1 Dynamo Dresden
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671108-rangers-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671108
+DTEND;VALUE=DATE:19671109
+SUMMARY:RANGERS | Fairs Cup | Matches | 🏟️ | 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671108-rangers-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671108
+DTEND;VALUE=DATE:19671109
+SUMMARY:Rangers 3-0 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671128-1-fc-koln-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671128
+DTEND;VALUE=DATE:19671129
+SUMMARY:RANGERS | Fairs Cup | Matches | ✈️ | 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671128-1-fc-koln-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671128
+DTEND;VALUE=DATE:19671129
+SUMMARY:1. FC Köln 3-1 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680326-rangers-leeds-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680326
+DTEND;VALUE=DATE:19680327
+SUMMARY:RANGERS | Fairs Cup | Quarts de final | 🏟️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680326-rangers-leeds-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680326
+DTEND;VALUE=DATE:19680327
+SUMMARY:Rangers 0-0 Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680409-leeds-united-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680409
+DTEND;VALUE=DATE:19680410
+SUMMARY:RANGERS | Fairs Cup | Quarts de final | ✈️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680409-leeds-united-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680409
+DTEND;VALUE=DATE:19680410
+SUMMARY:Leeds United 2-0 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680918-rangers-vojvodina-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:RANGERS | Fairs Cup | Primera ronda | 🏟️ | Vojvodina
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680918-rangers-vojvodina@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:Rangers 2-0 Vojvodina
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-vojvodina-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:RANGERS | Fairs Cup | Primera ronda | ✈️ | Vojvodina
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-vojvodina-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Vojvodina 1-0 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681030-rangers-dundalk-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681030
+DTEND;VALUE=DATE:19681031
+SUMMARY:RANGERS | Fairs Cup | Segona ronda | 🏟️ | Dundalk
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681030-rangers-dundalk@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681030
+DTEND;VALUE=DATE:19681031
+SUMMARY:Rangers 6-1 Dundalk
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681113-dundalk-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681113
+DTEND;VALUE=DATE:19681114
+SUMMARY:RANGERS | Fairs Cup | Segona ronda | ✈️ | Dundalk
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681113-dundalk-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681113
+DTEND;VALUE=DATE:19681114
+SUMMARY:Dundalk 0-3 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690115-dws-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690115
+DTEND;VALUE=DATE:19690116
+SUMMARY:RANGERS | Fairs Cup | Tercera ronda | ✈️ | DWS
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690115-dws-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690115
+DTEND;VALUE=DATE:19690116
+SUMMARY:DWS 0-2 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690122-rangers-dws-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690122
+DTEND;VALUE=DATE:19690123
+SUMMARY:RANGERS | Fairs Cup | Tercera ronda | 🏟️ | DWS
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690122-rangers-dws@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690122
+DTEND;VALUE=DATE:19690123
+SUMMARY:Rangers 2-1 DWS
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690319-rangers-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690319
+DTEND;VALUE=DATE:19690320
+SUMMARY:RANGERS | Fairs Cup | Quarts de final | 🏟️ | Athletic Club 
+ 🇪🇸
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690319-rangers-athletic-bilbao@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690319
+DTEND;VALUE=DATE:19690320
+SUMMARY:Rangers 4-1 Athletic Club
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690402-athletic-bilbao-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690402
+DTEND;VALUE=DATE:19690403
+SUMMARY:RANGERS | Fairs Cup | Quarts de final | ✈️ | Athletic Club 🇪
+ 🇸
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690402-athletic-bilbao-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690402
+DTEND;VALUE=DATE:19690403
+SUMMARY:Athletic Club 2-0 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690514-rangers-newcastle-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690514
+DTEND;VALUE=DATE:19690515
+SUMMARY:RANGERS | Fairs Cup | Semifinals | 🏟️ | Newcastle United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690514-rangers-newcastle-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690514
+DTEND;VALUE=DATE:19690515
+SUMMARY:Rangers 0-0 Newcastle United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690521-newcastle-united-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690521
+DTEND;VALUE=DATE:19690522
+SUMMARY:RANGERS | Fairs Cup | Semifinals | ✈️ | Newcastle United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690521-newcastle-united-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690521
+DTEND;VALUE=DATE:19690522
+SUMMARY:Newcastle United 2-0 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-bayern-munich-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:RANGERS | Fairs Cup | Primera ronda | ✈️ | Bayern Munich 🇩
+ 🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-bayern-munich-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:Bayern Munich 1-0 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-rangers-bayern-munich-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:RANGERS | Fairs Cup | Primera ronda | 🏟️ | Bayern Munich 🇩
+ 🇪
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-rangers-bayern-munich@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Rangers 1-1 Bayern Munich
+DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-rangers-bohemians-dia@sportcal
@@ -775,6 +1449,40 @@ DTSTART;VALUE=DATE:19790322
 DTEND;VALUE=DATE:19790323
 SUMMARY:Rangers 1-1 1. FC Köln
 DESCRIPTION:UEFA Champions League
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810916-dukla-prague-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:RANGERS | Cup Winners' Cup | Primera ronda | ✈️ | Dukla Prague
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810916-dukla-prague-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:Dukla Prague 3-0 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810930-rangers-dukla-prague-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:RANGERS | Cup Winners' Cup | Primera ronda | 🏟️ | Dukla Prague
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810930-rangers-dukla-prague@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:Rangers 2-1 Dukla Prague
+DESCRIPTION:European Cup Winners' Cup
 LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT

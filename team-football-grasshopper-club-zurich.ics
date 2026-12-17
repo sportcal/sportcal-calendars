@@ -4,8 +4,81 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Grasshopper Club Zürich · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Swiss Cup\, Swiss Super League.
-X-SPORTCAL-COMBINED:swisscup,swisssl
+X-WR-CALDESC:Totes les competicions: Fairs Cup\, Swiss Cup\, Swiss Super Le
+ ague.
+X-SPORTCAL-COMBINED:fairscup,swisscup,swisssl
+BEGIN:VEVENT
+UID:fairscup-19680911-napoli-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680911
+DTEND;VALUE=DATE:19680912
+SUMMARY:GRASSHOPPER CLUB ZÜRICH | Fairs Cup | Primera ronda | ✈️ | Nap
+ oli 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680911-napoli-grasshopper-club-zurich@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680911
+DTEND;VALUE=DATE:19680912
+SUMMARY:Napoli 3-1 Grasshopper Club Zürich
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681023-grasshopper-club-zurich-napoli-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681023
+DTEND;VALUE=DATE:19681024
+SUMMARY:GRASSHOPPER CLUB ZÜRICH | Fairs Cup | Primera ronda | 🏟️ | Na
+ poli 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681023-grasshopper-club-zurich-napoli@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681023
+DTEND;VALUE=DATE:19681024
+SUMMARY:Grasshopper Club Zürich 1-0 Napoli
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700915-dundee-united-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700915
+DTEND;VALUE=DATE:19700916
+SUMMARY:GRASSHOPPER CLUB ZÜRICH | Fairs Cup | Primera ronda | ✈️ | Dun
+ dee United
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700915-dundee-united-grasshopper-club-zurich@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700915
+DTEND;VALUE=DATE:19700916
+SUMMARY:Dundee United 3-2 Grasshopper Club Zürich
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-grasshopper-club-zurich-dundee-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:GRASSHOPPER CLUB ZÜRICH | Fairs Cup | Primera ronda | 🏟️ | Du
+ ndee United
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-grasshopper-club-zurich-dundee-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Grasshopper Club Zürich 0-0 Dundee United
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Hardturm\, Zürich
+END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20140720-zurich-grasshopper-club-zurich-dia@sportcal
 DTSTAMP:20261216T160113Z

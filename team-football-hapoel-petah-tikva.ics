@@ -4,8 +4,85 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hapoel Petah Tikva · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Premier League\, State Cup.
-X-SPORTCAL-COMBINED:israelpremier,israelstatecup
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Premier League\, St
+ ate Cup.
+X-SPORTCAL-COMBINED:cupwinnerscup,israelpremier,israelstatecup
+BEGIN:VEVENT
+UID:cupwinnerscup-19920819-str-msgodset-hapoel-petah-tikva-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19920819
+DTEND;VALUE=DATE:19920820
+SUMMARY:HAPOEL P. TIKVA | Cup Winners' Cup | Ronda de classificació | ✈
+ ️ | Strømsgodset
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920819-str-msgodset-hapoel-petah-tikva@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19920819T160000Z
+DTEND:19920819T174500Z
+SUMMARY:Strømsgodset 0-2 Hapoel Petah Tikva
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920902-hapoel-petah-tikva-str-msgodset-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19920902
+DTEND;VALUE=DATE:19920903
+SUMMARY:HAPOEL P. TIKVA | Cup Winners' Cup | Ronda de classificació | 🏟
+ ️ | Strømsgodset
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: HaUrva Stadium\, Petah Tikva
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920902-hapoel-petah-tikva-str-msgodset@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19920902T150000Z
+DTEND:19920902T164500Z
+SUMMARY:Hapoel Petah Tikva 2-0 Strømsgodset
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:HaUrva Stadium\, Petah Tikva
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920916-feyenoord-hapoel-petah-tikva-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:HAPOEL P. TIKVA | Cup Winners' Cup | Primera ronda | ✈️ | Feyen
+ oord 🇳🇱
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920916-feyenoord-hapoel-petah-tikva@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19920916T180000Z
+DTEND:19920916T194500Z
+SUMMARY:Feyenoord 1-0 Hapoel Petah Tikva
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920930-hapoel-petah-tikva-feyenoord-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:HAPOEL P. TIKVA | Cup Winners' Cup | Primera ronda | 🏟️ | Feye
+ noord 🇳🇱
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: The National Stadium\, Ramat Gan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920930-hapoel-petah-tikva-feyenoord@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19920930T150000Z
+DTEND:19920930T164500Z
+SUMMARY:Hapoel Petah Tikva 2-1 Feyenoord
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:The National Stadium\, Ramat Gan
+END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20140913-hapoel-ra-anana-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261216T160113Z

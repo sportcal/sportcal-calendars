@@ -4,10 +4,47 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Académica · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Europa League\, Liga Portugal 2\, Supe
- rtaça\, Taça da Liga\, Taça de Portugal.
-X-SPORTCAL-COMBINED:europa,ligaportugal2,supertaca,tacadaliga,tacadeportuga
- l
+X-WR-CALDESC:Totes les competicions: Europa League\, Fairs Cup\, Liga Portu
+ gal 2\, Supertaça\, Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:europa,fairscup,ligaportugal2,supertaca,tacadaliga,taca
+ deportugal
+BEGIN:VEVENT
+UID:fairscup-19681002-olympique-lyonnais-academica-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:ACADÉMICA | Fairs Cup | Primera ronda | ✈️ | Olympique Lyonnai
+ s 🇫🇷
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-olympique-lyonnais-academica@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Olympique Lyonnais 1-0 Académica
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681009-academica-olympique-lyonnais-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681009
+DTEND;VALUE=DATE:19681010
+SUMMARY:ACADÉMICA | Fairs Cup | Primera ronda | 🏟️ | Olympique Lyonna
+ is 🇫🇷
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estádio Municipal de Coimbra\,
+  Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681009-academica-olympique-lyonnais@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681009
+DTEND;VALUE=DATE:19681010
+SUMMARY:Académica 1-0 Olympique Lyonnais
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estádio Municipal de Coimbra\, Coimbra
+END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20111008-penafiel-academica-dia@sportcal
 DTSTAMP:20261216T160113Z

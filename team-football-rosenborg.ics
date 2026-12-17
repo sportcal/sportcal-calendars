@@ -4,9 +4,84 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rosenborg · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Eliteserien\, Europa Leagu
- e\, Norwegian Cup.
-X-SPORTCAL-COMBINED:champions,eliteserienno,europa,norwegiancup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Elitese
+ rien\, Europa League\, Fairs Cup\, Norwegian Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,eliteserienno,europa,fairscup,n
+ orwegiancup
+BEGIN:VEVENT
+UID:cupwinnerscup-19650824-kr-reykjavik-rosenborg-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650824
+DTEND;VALUE=DATE:19650825
+SUMMARY:ROSENBORG | Cup Winners' Cup | Primera ronda | ✈️ | KR Reykjav
+ ík
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Laugardalsvöllur\, Reykjav
+ ík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650824-kr-reykjavik-rosenborg@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650824
+DTEND;VALUE=DATE:19650825
+SUMMARY:KR Reykjavík 1-3 Rosenborg
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650912-rosenborg-kr-reykjavik-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650912
+DTEND;VALUE=DATE:19650913
+SUMMARY:ROSENBORG | Cup Winners' Cup | Primera ronda | 🏟️ | KR Reykjav
+ ík
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Lerkendal Stadion\, Trondhei
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650912-rosenborg-kr-reykjavik@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650912
+DTEND;VALUE=DATE:19650913
+SUMMARY:Rosenborg 3-1 KR Reykjavík
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19651024-rosenborg-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19651024
+DTEND;VALUE=DATE:19651025
+SUMMARY:ROSENBORG | Cup Winners' Cup | Segona ronda | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19651024-rosenborg-dynamo-kyiv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19651024T110000Z
+DTEND:19651024T124500Z
+SUMMARY:Rosenborg 1-4 Dynamo Kyiv
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19651028-dynamo-kyiv-rosenborg-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19651028
+DTEND;VALUE=DATE:19651029
+SUMMARY:ROSENBORG | Cup Winners' Cup | Segona ronda | ✈️ | Dynamo Kyiv
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Central Stadium\, Kiev
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19651028-dynamo-kyiv-rosenborg@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19651028T170000Z
+DTEND:19651028T184500Z
+SUMMARY:Dynamo Kyiv 2-0 Rosenborg
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Central Stadium\, Kiev
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19680918-rosenborg-rapid-wien-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -40,6 +115,38 @@ DTEND;VALUE=DATE:19681003
 SUMMARY:Rapid Wien 3-3 Rosenborg
 DESCRIPTION:UEFA Champions League
 LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690917-rosenborg-southampton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:ROSENBORG | Fairs Cup | Primera ronda | 🏟️ | Southampton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690917-rosenborg-southampton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:Rosenborg 1-0 Southampton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691001-southampton-rosenborg-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:ROSENBORG | Fairs Cup | Primera ronda | ✈️ | Southampton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691001-southampton-rosenborg@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Southampton 2-0 Rosenborg
+DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-rosenborg-standard-liege-dia@sportcal

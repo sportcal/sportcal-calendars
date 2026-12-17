@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Wacker Innsbruck · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Austrian Cup\, Austrian Bundesliga\, C
- hampions.
-X-SPORTCAL-COMBINED:austriancup,bundesligaat,champions
+ hampions\, Cup Winners' Cup\, Fairs Cup.
+X-SPORTCAL-COMBINED:austriancup,bundesligaat,champions,cupwinnerscup,fairsc
+ up
 BEGIN:VEVENT
 UID:champions-19670914-fc-basel-wacker-innsbruck-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -23,6 +24,112 @@ DTEND;VALUE=DATE:19670915
 SUMMARY:FC Basel 1-3 Wacker Innsbruck
 DESCRIPTION:UEFA Champions League
 LOCATION:St. Jakob Stadion\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680910-wacker-innsbruck-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680910
+DTEND;VALUE=DATE:19680911
+SUMMARY:WACKER INNSBRUCK | Fairs Cup | Primera ronda | 🏟️ | Eintracht 
+ Frankfurt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680910-wacker-innsbruck-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680910
+DTEND;VALUE=DATE:19680911
+SUMMARY:Wacker Innsbruck 2-2 Eintracht Frankfurt
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681001-eintracht-frankfurt-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681001
+DTEND;VALUE=DATE:19681002
+SUMMARY:WACKER INNSBRUCK | Fairs Cup | Primera ronda | ✈️ | Eintracht F
+ rankfurt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681001-eintracht-frankfurt-wacker-innsbruck@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681001
+DTEND;VALUE=DATE:19681002
+SUMMARY:Eintracht Frankfurt 3-0 Wacker Innsbruck
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700916-wacker-innsbruck-partizani-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Primera ronda | 🏟️ | Par
+ tizani
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700916-wacker-innsbruck-partizani@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:Wacker Innsbruck 3-2 Partizani
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700930-partizani-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Primera ronda | ✈️ | Part
+ izani
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700930-partizani-wacker-innsbruck@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Partizani 1-2 Wacker Innsbruck
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701021-real-madrid-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Segona ronda | ✈️ | Real 
+ Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701021-real-madrid-wacker-innsbruck@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:Real Madrid 0-1 Wacker Innsbruck
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701104-wacker-innsbruck-real-madrid-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Segona ronda | 🏟️ | Real
+  Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701104-wacker-innsbruck-real-madrid@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:Wacker Innsbruck 0-2 Real Madrid
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710915-wacker-innsbruck-benfica-dia@sportcal
@@ -263,6 +370,43 @@ DTEND;VALUE=DATE:19780316
 SUMMARY:Borussia Mönchengladbach 2-0 Wacker Innsbruck
 DESCRIPTION:UEFA Champions League
 LOCATION:Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870915-sporting-portugal-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870915
+DTEND;VALUE=DATE:19870916
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Primera ronda | ✈️ | Spor
+ ting Portugal 🇵🇹
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Estádio José Alvalade\, Li
+ sbon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870915-sporting-portugal-wacker-innsbruck@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870915
+DTEND;VALUE=DATE:19870916
+SUMMARY:Sporting Portugal 4-0 Wacker Innsbruck
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-wacker-innsbruck-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Primera ronda | 🏟️ | Spo
+ rting Portugal 🇵🇹
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-wacker-innsbruck-sporting-portugal@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Wacker Innsbruck 4-2 Sporting Portugal
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-wacker-innsbruck-omonia-nicosia-dia@sportcal

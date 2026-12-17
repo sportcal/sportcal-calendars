@@ -4,10 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:AC Milan · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Coppa Italia\, Emirates Cu
- p\, Europa League\, Gamper\, Serie A\, Supercoppa\, Trofeu Taronja.
-X-SPORTCAL-COMBINED:champions,coppa,emiratescup,europa,gamper,seriea,superc
- oppait,trofeunaranja
+X-WR-CALDESC:Totes les competicions: Champions\, Coppa Italia\, Cup Winners
+ ' Cup\, Emirates Cup\, Europa League\, Fairs Cup\, Gamper\, Serie A\, Supe
+ rcoppa\, Trofeu Taronja.
+X-SPORTCAL-COMBINED:champions,coppa,cupwinnerscup,emiratescup,europa,fairsc
+ up,gamper,seriea,supercoppait,trofeunaranja
 BEGIN:VEVENT
 UID:champions-19551101-ac-milan-saarbrucken-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -377,6 +378,40 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19610830-milan-novi-sad-xi-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610830
+DTEND;VALUE=DATE:19610831
+SUMMARY:MILAN | Fairs Cup | Primera ronda | 🏟️ | Novi Sad XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610830-milan-novi-sad-xi@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610830
+DTEND;VALUE=DATE:19610831
+SUMMARY:Milan 0-0 Novi Sad XI
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610920-novi-sad-xi-milan-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610920
+DTEND;VALUE=DATE:19610921
+SUMMARY:MILAN | Fairs Cup | Primera ronda | ✈️ | Novi Sad XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Vojvodine\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610920-novi-sad-xi-milan@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610920
+DTEND;VALUE=DATE:19610921
+SUMMARY:Novi Sad XI 2-0 Milan
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Vojvodine\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19620912-ac-milan-union-luxembourg-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19620912
@@ -607,6 +642,375 @@ DTEND:19640213T161500Z
 SUMMARY:AC Milan 2-0 Real Madrid
 DESCRIPTION:UEFA Champions League
 LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640909-strasbourg-milan-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640909
+DTEND;VALUE=DATE:19640910
+SUMMARY:MILAN | Fairs Cup | Primera ronda | ✈️ | Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640909-strasbourg-milan@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640909
+DTEND;VALUE=DATE:19640910
+SUMMARY:Strasbourg 2-0 Milan
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640930-milan-strasbourg-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640930
+DTEND;VALUE=DATE:19641001
+SUMMARY:MILAN | Fairs Cup | Primera ronda | 🏟️ | Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640930-milan-strasbourg@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640930
+DTEND;VALUE=DATE:19641001
+SUMMARY:Milan 1-0 Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650922-milan-strasbourg-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:MILAN | Fairs Cup | Primera ronda | 🏟️ | Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650922-milan-strasbourg@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:Milan 1-0 Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651027-strasbourg-milan-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651027
+DTEND;VALUE=DATE:19651028
+SUMMARY:MILAN | Fairs Cup | Primera ronda | ✈️ | Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651027-strasbourg-milan@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651027
+DTEND;VALUE=DATE:19651028
+SUMMARY:Strasbourg 2-1 Milan
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651107-milan-strasbourg-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651107
+DTEND;VALUE=DATE:19651108
+SUMMARY:MILAN | Fairs Cup | Primera ronda | 🏟️ | Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651107-milan-strasbourg@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651107
+DTEND;VALUE=DATE:19651108
+SUMMARY:Milan 1-1 Strasbourg
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651201-gd-cuf-milan-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651201
+DTEND;VALUE=DATE:19651202
+SUMMARY:MILAN | Fairs Cup | Segona ronda | ✈️ | GD CUF
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estádio Alfredo da Silva\, Bar
+ reiro
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651201-gd-cuf-milan@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651201
+DTEND;VALUE=DATE:19651202
+SUMMARY:GD CUF 2-0 Milan
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estádio Alfredo da Silva\, Barreiro
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651208-milan-gd-cuf-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651208
+DTEND;VALUE=DATE:19651209
+SUMMARY:MILAN | Fairs Cup | Segona ronda | 🏟️ | GD CUF
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651208-milan-gd-cuf@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651208
+DTEND;VALUE=DATE:19651209
+SUMMARY:Milan 2-0 GD CUF
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651229-milan-gd-cuf-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651229
+DTEND;VALUE=DATE:19651230
+SUMMARY:MILAN | Fairs Cup | Segona ronda | 🏟️ | GD CUF
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651229-milan-gd-cuf@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651229
+DTEND;VALUE=DATE:19651230
+SUMMARY:Milan 1-0 GD CUF
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660209-milan-chelsea-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660209
+DTEND;VALUE=DATE:19660210
+SUMMARY:MILAN | Fairs Cup | Tercera ronda | 🏟️ | Chelsea
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660209-milan-chelsea@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660209
+DTEND;VALUE=DATE:19660210
+SUMMARY:Milan 2-1 Chelsea
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660216-chelsea-milan-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660216
+DTEND;VALUE=DATE:19660217
+SUMMARY:MILAN | Fairs Cup | Tercera ronda | ✈️ | Chelsea
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660216-chelsea-milan@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660216
+DTEND;VALUE=DATE:19660217
+SUMMARY:Chelsea 2-1 Milan
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660302-milan-chelsea-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:MILAN | Fairs Cup | Tercera ronda | 🏟️ | Chelsea
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660302-milan-chelsea@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:Milan 1-1 Chelsea
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670920-ac-milan-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:AC MILAN | Cup Winners' Cup | Primera ronda | 🏟️ | PFC Levski 
+ Sofia 🇧🇬
+DESCRIPTION:European Cup Winners' Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19670920-ac-milan-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:AC Milan 5-1 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671011-pfc-levski-sofia-ac-milan-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671011
+DTEND;VALUE=DATE:19671012
+SUMMARY:AC MILAN | Cup Winners' Cup | Primera ronda | ✈️ | PFC Levski S
+ ofia 🇧🇬
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Vasil Levski National Stadiu
+ m\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671011-pfc-levski-sofia-ac-milan@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671011
+DTEND;VALUE=DATE:19671012
+SUMMARY:PFC Levski Sofia 1-1 AC Milan
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671122-gyori-eto-ac-milan-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671122
+DTEND;VALUE=DATE:19671123
+SUMMARY:AC MILAN | Cup Winners' Cup | Segona ronda | ✈️ | Győri ETO
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Vagongyári ETO pálya\, Gy
+ őr
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671122-gyori-eto-ac-milan@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671122
+DTEND;VALUE=DATE:19671123
+SUMMARY:Győri ETO 2-2 AC Milan
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vagongyári ETO pálya\, Győr
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671207-ac-milan-gyori-eto-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671207
+DTEND;VALUE=DATE:19671208
+SUMMARY:AC MILAN | Cup Winners' Cup | Segona ronda | 🏟️ | Győri ETO
+DESCRIPTION:European Cup Winners' Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19671207-ac-milan-gyori-eto@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19671207
+DTEND;VALUE=DATE:19671208
+SUMMARY:AC Milan 1-1 Győri ETO
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680228-standard-liege-ac-milan-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680228
+DTEND;VALUE=DATE:19680229
+SUMMARY:AC MILAN | Cup Winners' Cup | Quarts de final | ✈️ | Standard L
+ iège
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stade Maurice Dufrasne\, Li
+ ège
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680228-standard-liege-ac-milan@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680228
+DTEND;VALUE=DATE:19680229
+SUMMARY:Standard Liège 1-1 AC Milan
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680313-ac-milan-standard-liege-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680313
+DTEND;VALUE=DATE:19680314
+SUMMARY:AC MILAN | Cup Winners' Cup | Quarts de final | 🏟️ | Standard 
+ Liège
+DESCRIPTION:European Cup Winners' Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680313-ac-milan-standard-liege@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680313
+DTEND;VALUE=DATE:19680314
+SUMMARY:AC Milan 1-1 Standard Liège
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680320-ac-milan-standard-liege-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680320
+DTEND;VALUE=DATE:19680321
+SUMMARY:AC MILAN | Cup Winners' Cup | Quarts de final | 🏟️ | Standard 
+ Liège
+DESCRIPTION:European Cup Winners' Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680320-ac-milan-standard-liege@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680320
+DTEND;VALUE=DATE:19680321
+SUMMARY:AC Milan 2-0 Standard Liège
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680501-ac-milan-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680501
+DTEND;VALUE=DATE:19680502
+SUMMARY:AC MILAN | Cup Winners' Cup | Semifinals | 🏟️ | Bayern Münche
+ n 🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680501-ac-milan-bayern-munchen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680501
+DTEND;VALUE=DATE:19680502
+SUMMARY:AC Milan 2-0 Bayern München
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680508-bayern-munchen-ac-milan-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680508
+DTEND;VALUE=DATE:19680509
+SUMMARY:AC MILAN | Cup Winners' Cup | Semifinals | ✈️ | Bayern München
+  🇩🇪
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680508-bayern-munchen-ac-milan@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680508
+DTEND;VALUE=DATE:19680509
+SUMMARY:Bayern München 0-0 AC Milan
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680523-hamburger-sv-ac-milan-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680523
+DTEND;VALUE=DATE:19680524
+SUMMARY:AC MILAN | Cup Winners' Cup | Final | ✈️ | Hamburger SV
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680523-hamburger-sv-ac-milan@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19680523T170000Z
+DTEND:19680523T184500Z
+SUMMARY:Hamburger SV 0-2 AC Milan
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Feijenoord Stadion\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19680918-malmo-ff-ac-milan-dia@sportcal

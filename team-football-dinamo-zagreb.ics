@@ -4,9 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Dinamo Zagreb · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Europa
-  League\, HNL.
-X-SPORTCAL-COMBINED:champions,conference,europa,hnlhr
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
+ nners' Cup\, Europa League\, Fairs Cup\, HNL.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,fairscup,hnlh
+ r
 BEGIN:VEVENT
 UID:champions-19580910-dinamo-zagreb-dukla-prague-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -42,6 +43,933 @@ DTEND:19581001T204500Z
 SUMMARY:Dukla Prague 2-1 Dinamo Zagreb
 DESCRIPTION:UEFA Champions League
 LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19600928-ruda-hvezda-brno-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Quarts de final | ✈️ | Rudá
+  Hvězda Brno
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Za Lužánkami\, Brn
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19600928-ruda-hvezda-brno-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:Rudá Hvězda Brno 0-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Za Lužánkami\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601130-dinamo-zagreb-ruda-hvezda-brno-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601130
+DTEND;VALUE=DATE:19601201
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Quarts de final | 🏟️ | Rud
+ á Hvězda Brno
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Gradski Stadion Maksimir\, Z
+ agreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601130-dinamo-zagreb-ruda-hvezda-brno@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601130
+DTEND;VALUE=DATE:19601201
+SUMMARY:Dinamo Zagreb 2-0 Rudá Hvězda Brno
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Gradski Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610322-acf-fiorentina-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610322
+DTEND;VALUE=DATE:19610323
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Semifinals | ✈️ | ACF Fioren
+ tina
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610322-acf-fiorentina-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610322
+DTEND;VALUE=DATE:19610323
+SUMMARY:ACF Fiorentina 3-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610412-dinamo-zagreb-acf-fiorentina-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610412
+DTEND;VALUE=DATE:19610413
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Semifinals | 🏟️ | ACF Fiore
+ ntina
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Gradski Stadion Maksimir\, Z
+ agreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610412-dinamo-zagreb-acf-fiorentina@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610412
+DTEND;VALUE=DATE:19610413
+SUMMARY:Dinamo Zagreb 2-1 ACF Fiorentina
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Gradski Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610907-copenhagen-xi-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610907
+DTEND;VALUE=DATE:19610908
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | ✈️ | Copenhagen XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Idrætsparken\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610907-copenhagen-xi-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610907
+DTEND;VALUE=DATE:19610908
+SUMMARY:Copenhagen XI 2-7 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Idrætsparken\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611004-dinamo-zagreb-copenhagen-xi-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611004
+DTEND;VALUE=DATE:19611005
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | 🏟️ | Copenhagen XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611004-dinamo-zagreb-copenhagen-xi@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611004
+DTEND;VALUE=DATE:19611005
+SUMMARY:Dinamo Zagreb 2-2 Copenhagen XI
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611213-fc-barcelona-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611213
+DTEND;VALUE=DATE:19611214
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611213-fc-barcelona-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611213
+DTEND;VALUE=DATE:19611214
+SUMMARY:FC Barcelona 5-1 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611220-dinamo-zagreb-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611220
+DTEND;VALUE=DATE:19611221
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | 🏟️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611220-dinamo-zagreb-fc-barcelona@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611220
+DTEND;VALUE=DATE:19611221
+SUMMARY:Dinamo Zagreb 2-2 FC Barcelona
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621003-fc-porto-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | ✈️ | FC Porto 🇵
+ 🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621003-fc-porto-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:FC Porto 1-2 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621017-dinamo-zagreb-fc-porto-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621017
+DTEND;VALUE=DATE:19621018
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | 🏟️ | FC Porto 🇵
+ 🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621017-dinamo-zagreb-fc-porto@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621017
+DTEND;VALUE=DATE:19621018
+SUMMARY:Dinamo Zagreb 0-0 FC Porto
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621107-dinamo-zagreb-union-saint-gilloise-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621107
+DTEND;VALUE=DATE:19621108
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | 🏟️ | Union Saint-Gi
+ lloise 🇧🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621107-dinamo-zagreb-union-saint-gilloise@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621107
+DTEND;VALUE=DATE:19621108
+SUMMARY:Dinamo Zagreb 2-1 Union Saint-Gilloise
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621121-union-saint-gilloise-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621121
+DTEND;VALUE=DATE:19621122
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | ✈️ | Union Saint-Gil
+ loise 🇧🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621121-union-saint-gilloise-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621121
+DTEND;VALUE=DATE:19621122
+SUMMARY:Union Saint-Gilloise 1-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630213-dinamo-zagreb-union-saint-gilloise-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630213
+DTEND;VALUE=DATE:19630214
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | 🏟️ | Union Saint-Gi
+ lloise 🇧🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion auf der Gugl\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630213-dinamo-zagreb-union-saint-gilloise@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630213
+DTEND;VALUE=DATE:19630214
+SUMMARY:Dinamo Zagreb 3-2 Union Saint-Gilloise
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion auf der Gugl\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630313-bayern-munich-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630313
+DTEND;VALUE=DATE:19630314
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Quarts de final | ✈️ | Bayern Munic
+ h 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630313-bayern-munich-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630313
+DTEND;VALUE=DATE:19630314
+SUMMARY:Bayern Munich 1-4 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630403-dinamo-zagreb-bayern-munich-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630403
+DTEND;VALUE=DATE:19630404
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Quarts de final | 🏟️ | Bayern Muni
+ ch 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630403-dinamo-zagreb-bayern-munich@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630403
+DTEND;VALUE=DATE:19630404
+SUMMARY:Dinamo Zagreb 0-0 Bayern Munich
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630424-ferencvaros-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630424
+DTEND;VALUE=DATE:19630425
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Semifinals | ✈️ | Ferencváros
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Üllői úti\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630424-ferencvaros-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630424
+DTEND;VALUE=DATE:19630425
+SUMMARY:Ferencváros 0-1 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Üllői úti\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630605-dinamo-zagreb-ferencvaros-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630605
+DTEND;VALUE=DATE:19630606
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Semifinals | 🏟️ | Ferencváros
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630605-dinamo-zagreb-ferencvaros@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630605
+DTEND;VALUE=DATE:19630606
+SUMMARY:Dinamo Zagreb 2-1 Ferencváros
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630612-dinamo-zagreb-valencia-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630612
+DTEND;VALUE=DATE:19630613
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Final | 🏟️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630612-dinamo-zagreb-valencia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630612
+DTEND;VALUE=DATE:19630613
+SUMMARY:Dinamo Zagreb 1-2 Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630626-valencia-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630626
+DTEND;VALUE=DATE:19630627
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Final | ✈️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estadio Luís Casanova\, Valenc
+ ia
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630626-valencia-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630626
+DTEND;VALUE=DATE:19630627
+SUMMARY:Valencia 2-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estadio Luís Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631009-lask-linz-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631009
+DTEND;VALUE=DATE:19631010
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | ✈️ | LASK Li
+ nz 🇦🇹
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631009-lask-linz-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631009
+DTEND;VALUE=DATE:19631010
+SUMMARY:LASK Linz 1-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631016-dinamo-zagreb-lask-linz-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631016
+DTEND;VALUE=DATE:19631017
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | 🏟️ | LASK L
+ inz 🇦🇹
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631016-dinamo-zagreb-lask-linz@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631016
+DTEND;VALUE=DATE:19631017
+SUMMARY:Dinamo Zagreb 1-0 LASK Linz
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631023-lask-linz-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631023
+DTEND;VALUE=DATE:19631024
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | ✈️ | LASK Li
+ nz 🇦🇹
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631023-lask-linz-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631023
+DTEND;VALUE=DATE:19631024
+SUMMARY:LASK Linz 1-1 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631204-celtic-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631204
+DTEND;VALUE=DATE:19631205
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Segona ronda | ✈️ | Celtic 
+ 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631204-celtic-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631204
+DTEND;VALUE=DATE:19631205
+SUMMARY:Celtic 3-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631211-dinamo-zagreb-celtic-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631211
+DTEND;VALUE=DATE:19631212
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Segona ronda | 🏟️ | Celtic 
+ 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631211-dinamo-zagreb-celtic@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631211
+DTEND;VALUE=DATE:19631212
+SUMMARY:Dinamo Zagreb 2-1 Celtic
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640909-aek-athene-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19640909
+DTEND;VALUE=DATE:19640910
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | ✈️ | AEK Ath
+ ene 🇬🇷
+DESCRIPTION:Inici: 15:45 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: AEK Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640909-aek-athene-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19640909T144500Z
+DTEND:19640909T163000Z
+SUMMARY:AEK Athene 2-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:AEK Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640916-dinamo-zagreb-aek-athene-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19640916
+DTEND;VALUE=DATE:19640917
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | 🏟️ | AEK At
+ hene 🇬🇷
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640916-dinamo-zagreb-aek-athene@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19640916T150000Z
+DTEND:19640916T164500Z
+SUMMARY:Dinamo Zagreb 3-0 AEK Athene
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19641209-fcsb-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19641209
+DTEND;VALUE=DATE:19641210
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Segona ronda | ✈️ | FCSB
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadionul 23 August\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19641209-fcsb-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19641209T143000Z
+DTEND:19641209T161500Z
+SUMMARY:FCSB 1-3 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul 23 August\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19641216-dinamo-zagreb-fcsb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19641216
+DTEND;VALUE=DATE:19641217
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Segona ronda | 🏟️ | FCSB
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19641216-dinamo-zagreb-fcsb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19641216T143000Z
+DTEND:19641216T161500Z
+SUMMARY:Dinamo Zagreb 2-0 FCSB
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650303-torino-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650303
+DTEND;VALUE=DATE:19650304
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Quarts de final | ✈️ | Torin
+ o
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadio Olimpico di Torino\, 
+ Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650303-torino-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650303
+DTEND;VALUE=DATE:19650304
+SUMMARY:Torino 1-1 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Olimpico di Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650317-dinamo-zagreb-torino-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650317
+DTEND;VALUE=DATE:19650318
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Quarts de final | 🏟️ | Tori
+ no
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650317-dinamo-zagreb-torino@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650317
+DTEND;VALUE=DATE:19650318
+SUMMARY:Dinamo Zagreb 1-2 Torino
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650915-atletico-madrid-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650915
+DTEND;VALUE=DATE:19650916
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | ✈️ | Atléti
+ co de Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Estadio Metropolitano\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650915-atletico-madrid-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650915
+DTEND;VALUE=DATE:19650916
+SUMMARY:Atlético de Madrid 4-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio Metropolitano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650922-dinamo-zagreb-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | 🏟️ | Atlét
+ ico de Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19650922-dinamo-zagreb-atletico-madrid@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:Dinamo Zagreb 0-1 Atlético de Madrid
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660921-spartak-zjs-brno-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660921
+DTEND;VALUE=DATE:19660922
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | ✈️ | Spartak ZJŠ B
+ rno
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Za Lužánkami\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660921-spartak-zjs-brno-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660921
+DTEND;VALUE=DATE:19660922
+SUMMARY:Spartak ZJŠ Brno 2-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Za Lužánkami\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661005-dinamo-zagreb-spartak-zjs-brno-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | 🏟️ | Spartak ZJŠ 
+ Brno
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661005-dinamo-zagreb-spartak-zjs-brno@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:Dinamo Zagreb 2-0 Spartak ZJŠ Brno
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661016-dunfermline-athletic-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661016
+DTEND;VALUE=DATE:19661017
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | ✈️ | Dunfermline Ath
+ letic
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661016-dunfermline-athletic-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661016
+DTEND;VALUE=DATE:19661017
+SUMMARY:Dunfermline Athletic 4-2 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661102-dinamo-zagreb-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661102
+DTEND;VALUE=DATE:19661103
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | 🏟️ | Dunfermline At
+ hletic
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661102-dinamo-zagreb-dunfermline-athletic@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19661102
+DTEND;VALUE=DATE:19661103
+SUMMARY:Dinamo Zagreb 2-0 Dunfermline Athletic
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670219-dinamo-pitesti-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670219
+DTEND;VALUE=DATE:19670220
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Tercera ronda | ✈️ | Dinamo Piteșt
+ i
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670219-dinamo-pitesti-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670219
+DTEND;VALUE=DATE:19670220
+SUMMARY:Dinamo Pitești 0-1 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670301-dinamo-zagreb-dinamo-pitesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Tercera ronda | 🏟️ | Dinamo Piteș
+ ti
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670301-dinamo-zagreb-dinamo-pitesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:Dinamo Zagreb 0-0 Dinamo Pitești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670329-juventus-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670329
+DTEND;VALUE=DATE:19670330
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Quarts de final | ✈️ | Juventus 
+ 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670329-juventus-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670329
+DTEND;VALUE=DATE:19670330
+SUMMARY:Juventus 2-2 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670419-dinamo-zagreb-juventus-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670419
+DTEND;VALUE=DATE:19670420
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Quarts de final | 🏟️ | Juventus 
+ 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670419-dinamo-zagreb-juventus@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670419
+DTEND;VALUE=DATE:19670420
+SUMMARY:Dinamo Zagreb 3-0 Juventus
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670607-eintracht-frankfurt-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670607
+DTEND;VALUE=DATE:19670608
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Semifinals | ✈️ | Eintracht Frankfu
+ rt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670607-eintracht-frankfurt-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670607
+DTEND;VALUE=DATE:19670608
+SUMMARY:Eintracht Frankfurt 3-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670614-dinamo-zagreb-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670614
+DTEND;VALUE=DATE:19670615
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Semifinals | 🏟️ | Eintracht Frankf
+ urt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670614-dinamo-zagreb-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670614
+DTEND;VALUE=DATE:19670615
+SUMMARY:Dinamo Zagreb 4-0 Eintracht Frankfurt
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670830-dinamo-zagreb-leeds-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670830
+DTEND;VALUE=DATE:19670831
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Final | 🏟️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670830-dinamo-zagreb-leeds-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670830
+DTEND;VALUE=DATE:19670831
+SUMMARY:Dinamo Zagreb 2-0 Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670906-leeds-united-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670906
+DTEND;VALUE=DATE:19670907
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Final | ✈️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670906-leeds-united-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670906
+DTEND;VALUE=DATE:19670907
+SUMMARY:Leeds United 0-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670920-dinamo-zagreb-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | 🏟️ | Petrolul Ploi
+ ești
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670920-dinamo-zagreb-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:Dinamo Zagreb 5-0 Petrolul Ploiești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670927-petrolul-ploiesti-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670927
+DTEND;VALUE=DATE:19670928
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | ✈️ | Petrolul Ploie
+ ști
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670927-petrolul-ploiesti-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670927
+DTEND;VALUE=DATE:19670928
+SUMMARY:Petrolul Ploiești 2-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671115-bologna-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671115
+DTEND;VALUE=DATE:19671116
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | ✈️ | Bologna
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671115-bologna-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671115
+DTEND;VALUE=DATE:19671116
+SUMMARY:Bologna 0-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671122-dinamo-zagreb-bologna-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671122
+DTEND;VALUE=DATE:19671123
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Segona ronda | 🏟️ | Bologna
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671122-dinamo-zagreb-bologna@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671122
+DTEND;VALUE=DATE:19671123
+SUMMARY:Dinamo Zagreb 1-2 Bologna
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680918-dinamo-zagreb-fiorentina-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | 🏟️ | Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680918-dinamo-zagreb-fiorentina@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:Dinamo Zagreb 1-1 Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-fiorentina-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | ✈️ | Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-fiorentina-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Fiorentina 2-1 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-barreirense-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | ✈️ | Barreirense
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estádio Dr. Manuel de Mello\, 
+ Barreiro
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-barreirense-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:Barreirense 2-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estádio Dr. Manuel de Mello\, Barreiro
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-dinamo-zagreb-barreirense-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:DINAMO ZAGREB | Fairs Cup | Primera ronda | 🏟️ | Barreirense
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-dinamo-zagreb-barreirense@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Dinamo Zagreb 6-1 Barreirense
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19820915-dinamo-zagreb-sporting-portugal-dia@sportcal
@@ -150,6 +1078,43 @@ DTEND:19930928T200000Z
 SUMMARY:Dinamo Zagreb 2-3 FCSB
 DESCRIPTION:UEFA Champions League
 LOCATION:Bežigrad Stadium\, Ljubljana\, Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940915-dinamo-zagreb-auxerre-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940915
+DTEND;VALUE=DATE:19940916
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | 🏟️ | Auxerr
+ e
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940915-dinamo-zagreb-auxerre@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940915T160000Z
+DTEND:19940915T174500Z
+SUMMARY:Dinamo Zagreb 3-1 Auxerre
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940929-auxerre-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940929
+DTEND;VALUE=DATE:19940930
+SUMMARY:DINAMO ZAGREB | Cup Winners' Cup | Primera ronda | ✈️ | Auxerre
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940929-auxerre-dinamo-zagreb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940929T180000Z
+DTEND:19940929T194500Z
+SUMMARY:Auxerre 3-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19980916-dinamo-zagreb-ajax-dia@sportcal

@@ -4,8 +4,43 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Újpest · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, NB I.
-X-SPORTCAL-COMBINED:champions,nbihu
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
+ up\, NB I.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup,nbihu
+BEGIN:VEVENT
+UID:fairscup-19581126-zagreb-xi-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19581126
+DTEND;VALUE=DATE:19581127
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | ✈️ | Zagreb XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19581126-zagreb-xi-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19581126
+DTEND;VALUE=DATE:19581127
+SUMMARY:Zagreb XI 4-2 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19581203-ujpest-zagreb-xi-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19581203
+DTEND;VALUE=DATE:19581204
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | 🏟️ | Zagreb XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19581203-ujpest-zagreb-xi@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19581203
+DTEND;VALUE=DATE:19581204
+SUMMARY:Újpest 1-0 Zagreb XI
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Megyeri úti Stadium\, Budapest
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19600928-red-star-belgrade-ujpest-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -45,6 +80,40 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Megyeri úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19601016-birmingham-city-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19601016
+DTEND;VALUE=DATE:19601017
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | ✈️ | Birmingham City
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19601016-birmingham-city-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19601016
+DTEND;VALUE=DATE:19601017
+SUMMARY:Birmingham City 3-2 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19601026-ujpest-birmingham-city-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19601026
+DTEND;VALUE=DATE:19601027
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | 🏟️ | Birmingham City
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19601026-ujpest-birmingham-city@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19601026
+DTEND;VALUE=DATE:19601027
+SUMMARY:Újpest 1-2 Birmingham City
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19601106-benfica-ujpest-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19601106
@@ -79,6 +148,493 @@ DTEND:19601130T181500Z
 SUMMARY:Újpest 2-1 Benfica
 DESCRIPTION:UEFA Champions League
 LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620912-ujpest-zag-ebie-sosnowiec-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620912
+DTEND;VALUE=DATE:19620913
+SUMMARY:ÚJPEST | Cup Winners' Cup | Ronda prèvia | 🏟️ | Zagłębie S
+ osnowiec
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Megyeri úti Stadium\, Budap
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620912-ujpest-zag-ebie-sosnowiec@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620912
+DTEND;VALUE=DATE:19620913
+SUMMARY:Újpest 5-0 Zagłębie Sosnowiec
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620926-zag-ebie-sosnowiec-ujpest-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620926
+DTEND;VALUE=DATE:19620927
+SUMMARY:ÚJPEST | Cup Winners' Cup | Ronda prèvia | ✈️ | Zagłębie So
+ snowiec
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620926-zag-ebie-sosnowiec-ujpest@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620926
+DTEND;VALUE=DATE:19620927
+SUMMARY:Zagłębie Sosnowiec 0-0 Újpest
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630904-sc-leipzig-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630904
+DTEND;VALUE=DATE:19630905
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | ✈️ | SC Leipzig
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630904-sc-leipzig-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630904
+DTEND;VALUE=DATE:19630905
+SUMMARY:SC Leipzig 0-0 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630911-ujpest-sc-leipzig-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630911
+DTEND;VALUE=DATE:19630912
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | 🏟️ | SC Leipzig
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630911-ujpest-sc-leipzig@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630911
+DTEND;VALUE=DATE:19630912
+SUMMARY:Újpest 3-2 SC Leipzig
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631120-ujpest-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631120
+DTEND;VALUE=DATE:19631121
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | 🏟️ | Lokomotiv Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631120-ujpest-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631120
+DTEND;VALUE=DATE:19631121
+SUMMARY:Újpest 0-0 Lokomotiv Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631204-lokomotiv-plovdiv-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631204
+DTEND;VALUE=DATE:19631205
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | ✈️ | Lokomotiv Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631204-lokomotiv-plovdiv-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631204
+DTEND;VALUE=DATE:19631205
+SUMMARY:Lokomotiv Plovdiv 1-3 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640308-valencia-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640308
+DTEND;VALUE=DATE:19640309
+SUMMARY:ÚJPEST | Fairs Cup | Quarts de final | ✈️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640308-valencia-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640308
+DTEND;VALUE=DATE:19640309
+SUMMARY:Valencia 5-2 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640408-ujpest-valencia-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640408
+DTEND;VALUE=DATE:19640409
+SUMMARY:ÚJPEST | Fairs Cup | Quarts de final | 🏟️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640408-ujpest-valencia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640408
+DTEND;VALUE=DATE:19640409
+SUMMARY:Újpest 3-1 Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651103-ujpest-everton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651103
+DTEND;VALUE=DATE:19651104
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | 🏟️ | Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651103-ujpest-everton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651103
+DTEND;VALUE=DATE:19651104
+SUMMARY:Újpest 3-0 Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651116-everton-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651116
+DTEND;VALUE=DATE:19651117
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | ✈️ | Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651116-everton-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651116
+DTEND;VALUE=DATE:19651117
+SUMMARY:Everton 2-1 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660202-1-fc-koln-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660202
+DTEND;VALUE=DATE:19660203
+SUMMARY:ÚJPEST | Fairs Cup | Tercera ronda | ✈️ | 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660202-1-fc-koln-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660202
+DTEND;VALUE=DATE:19660203
+SUMMARY:1. FC Köln 3-2 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660216-ujpest-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660216
+DTEND;VALUE=DATE:19660217
+SUMMARY:ÚJPEST | Fairs Cup | Tercera ronda | 🏟️ | 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660216-ujpest-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660216
+DTEND;VALUE=DATE:19660217
+SUMMARY:Újpest 4-0 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660302-leeds-united-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:ÚJPEST | Fairs Cup | Quarts de final | ✈️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660302-leeds-united-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:Leeds United 4-1 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660309-ujpest-leeds-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660309
+DTEND;VALUE=DATE:19660310
+SUMMARY:ÚJPEST | Fairs Cup | Quarts de final | 🏟️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660309-ujpest-leeds-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660309
+DTEND;VALUE=DATE:19660310
+SUMMARY:Újpest 1-1 Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Megyeri úti Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681106-aris-thessaloniki-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681106
+DTEND;VALUE=DATE:19681107
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | ✈️ | Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681106-aris-thessaloniki-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681106
+DTEND;VALUE=DATE:19681107
+SUMMARY:Aris Thessaloniki 1-2 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681112-legia-warszawa-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681112
+DTEND;VALUE=DATE:19681113
+SUMMARY:ÚJPEST | Fairs Cup | Tercera ronda | ✈️ | Legia Warszawa
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681112-legia-warszawa-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681112
+DTEND;VALUE=DATE:19681113
+SUMMARY:Legia Warszawa 0-1 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681112-ujpest-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681112
+DTEND;VALUE=DATE:19681113
+SUMMARY:ÚJPEST | Fairs Cup | Tercera ronda | 🏟️ | Legia Warszawa
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681112-ujpest-legia-warszawa@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681112
+DTEND;VALUE=DATE:19681113
+SUMMARY:Újpest 2-2 Legia Warszawa
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681120-ujpest-aris-thessaloniki-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681120
+DTEND;VALUE=DATE:19681121
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | 🏟️ | Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681120-ujpest-aris-thessaloniki@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681120
+DTEND;VALUE=DATE:19681121
+SUMMARY:Újpest 9-1 Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690305-leeds-united-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690305
+DTEND;VALUE=DATE:19690306
+SUMMARY:ÚJPEST | Fairs Cup | Quarts de final | ✈️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690305-leeds-united-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690305
+DTEND;VALUE=DATE:19690306
+SUMMARY:Leeds United 0-1 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690319-ujpest-leeds-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690319
+DTEND;VALUE=DATE:19690320
+SUMMARY:ÚJPEST | Fairs Cup | Quarts de final | 🏟️ | Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690319-ujpest-leeds-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690319
+DTEND;VALUE=DATE:19690320
+SUMMARY:Újpest 2-0 Leeds United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690423-goztepe-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690423
+DTEND;VALUE=DATE:19690424
+SUMMARY:ÚJPEST | Fairs Cup | Semifinals | ✈️ | Göztepe
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690423-goztepe-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690423
+DTEND;VALUE=DATE:19690424
+SUMMARY:Göztepe 1-4 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690430-ujpest-goztepe-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690430
+DTEND;VALUE=DATE:19690501
+SUMMARY:ÚJPEST | Fairs Cup | Semifinals | 🏟️ | Göztepe
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690430-ujpest-goztepe@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690430
+DTEND;VALUE=DATE:19690501
+SUMMARY:Újpest 4-0 Göztepe
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690529-newcastle-united-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690529
+DTEND;VALUE=DATE:19690530
+SUMMARY:ÚJPEST | Fairs Cup | Final | ✈️ | Newcastle United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690529-newcastle-united-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690529
+DTEND;VALUE=DATE:19690530
+SUMMARY:Newcastle United 3-0 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690612-ujpest-newcastle-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690612
+DTEND;VALUE=DATE:19690613
+SUMMARY:ÚJPEST | Fairs Cup | Final | 🏟️ | Newcastle United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690612-ujpest-newcastle-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690612
+DTEND;VALUE=DATE:19690613
+SUMMARY:Újpest 2-3 Newcastle United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690918-partizan-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690918
+DTEND;VALUE=DATE:19690919
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | ✈️ | Partizan 🇷🇸
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690918-partizan-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690918
+DTEND;VALUE=DATE:19690919
+SUMMARY:Partizan 2-1 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691001-ujpest-partizan-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:ÚJPEST | Fairs Cup | Primera ronda | 🏟️ | Partizan 🇷🇸
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691001-ujpest-partizan@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Újpest 2-0 Partizan
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691029-club-brugge-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691029
+DTEND;VALUE=DATE:19691030
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | ✈️ | Club Brugge
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691029-club-brugge-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691029
+DTEND;VALUE=DATE:19691030
+SUMMARY:Club Brugge 5-2 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691126-ujpest-club-brugge-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:ÚJPEST | Fairs Cup | Segona ronda | 🏟️ | Club Brugge
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691126-ujpest-club-brugge@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:Újpest 3-0 Club Brugge
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700114-carl-zeiss-jena-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700114
+DTEND;VALUE=DATE:19700115
+SUMMARY:ÚJPEST | Fairs Cup | Tercera ronda | ✈️ | Carl Zeiss Jena
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700114-carl-zeiss-jena-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700114
+DTEND;VALUE=DATE:19700115
+SUMMARY:Carl Zeiss Jena 1-0 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700121-ujpest-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700121
+DTEND;VALUE=DATE:19700122
+SUMMARY:ÚJPEST | Fairs Cup | Tercera ronda | 🏟️ | Carl Zeiss Jena
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700121-ujpest-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700121
+DTEND;VALUE=DATE:19700122
+SUMMARY:Újpest 0-3 Carl Zeiss Jena
+DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-ujpest-red-star-belgrade-dia@sportcal
@@ -665,6 +1221,114 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19820915-ifk-goteborg-ujpest-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:ÚJPEST | Cup Winners' Cup | Primera ronda | ✈️ | IFK Göteborg
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Nya Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820915-ifk-goteborg-ujpest@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:IFK Göteborg 1-1 Újpest
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Nya Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-ujpest-ifk-goteborg-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:ÚJPEST | Cup Winners' Cup | Primera ronda | 🏟️ | IFK Götebor
+ g
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Megyeri út\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-ujpest-ifk-goteborg@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:Újpest 3-1 IFK Göteborg
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Megyeri út\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821020-real-madrid-ujpest-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:ÚJPEST | Cup Winners' Cup | Segona ronda | ✈️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Santiago Bernabéu Stadium\,
+  Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821020-real-madrid-ujpest@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:Real Madrid 3-1 Újpest
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821103-ujpest-real-madrid-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:ÚJPEST | Cup Winners' Cup | Segona ronda | 🏟️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Megyeri út\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19821103-ujpest-real-madrid@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:Újpest 0-1 Real Madrid
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Megyeri út\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870916-ujpest-den-haag-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:ÚJPEST | Cup Winners' Cup | Primera ronda | 🏟️ | Den Haag
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Megyeri úti stadion\, Budap
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870916-ujpest-den-haag@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Újpest 1-0 Den Haag
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Megyeri úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-den-haag-ujpest-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:ÚJPEST | Cup Winners' Cup | Primera ronda | ✈️ | Den Haag
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Zuiderparkstadion\, The Hagu
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-den-haag-ujpest@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Den Haag 3-1 Újpest
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Zuiderparkstadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19900919-napoli-ujpest-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19900919
@@ -699,6 +1363,42 @@ DTEND:19901003T181500Z
 SUMMARY:Újpest 0-2 Napoli
 DESCRIPTION:UEFA Champions League
 LOCATION:Megyeri út\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920916-parma-ujpest-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:ÚJPEST | Cup Winners' Cup | Primera ronda | ✈️ | Parma
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19920916-parma-ujpest@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19920916T183000Z
+DTEND:19920916T201500Z
+SUMMARY:Parma 1-0 Újpest
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19921001-ujpest-parma-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19921001
+DTEND;VALUE=DATE:19921002
+SUMMARY:ÚJPEST | Cup Winners' Cup | Primera ronda | 🏟️ | Parma
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Megyeri úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19921001-ujpest-parma@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19921001T160000Z
+DTEND:19921001T174500Z
+SUMMARY:Újpest 1-1 Parma
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Megyeri úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260724-nyiregyhaza-ujpest-dia@sportcal

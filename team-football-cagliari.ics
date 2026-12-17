@@ -4,9 +4,77 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cagliari · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Coppa Italia\, Serie A\, T
- rofeo de Vallecas.
-X-SPORTCAL-COMBINED:champions,coppa,seriea,trofeodevallecas
+X-WR-CALDESC:Totes les competicions: Champions\, Coppa Italia\, Fairs Cup\,
+  Serie A\, Trofeo de Vallecas.
+X-SPORTCAL-COMBINED:champions,coppa,fairscup,seriea,trofeodevallecas
+BEGIN:VEVENT
+UID:fairscup-19690917-aris-thessaloniki-cagliari-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:CAGLIARI | Fairs Cup | Primera ronda | ✈️ | Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690917-aris-thessaloniki-cagliari@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:Aris Thessaloniki 1-1 Cagliari
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691001-cagliari-aris-thessaloniki-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:CAGLIARI | Fairs Cup | Primera ronda | 🏟️ | Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691001-cagliari-aris-thessaloniki@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Cagliari 3-0 Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691112-carl-zeiss-jena-cagliari-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:CAGLIARI | Fairs Cup | Segona ronda | ✈️ | Carl Zeiss Jena
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691112-carl-zeiss-jena-cagliari@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:Carl Zeiss Jena 2-0 Cagliari
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691126-cagliari-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:CAGLIARI | Fairs Cup | Segona ronda | 🏟️ | Carl Zeiss Jena
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691126-cagliari-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:Cagliari 0-1 Carl Zeiss Jena
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Cagliari
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-cagliari-saint-etienne-dia@sportcal
 DTSTAMP:20261216T160113Z

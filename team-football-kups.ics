@@ -4,9 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:KuPS · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Finnis
- h Cup\, Veikkausliiga.
-X-SPORTCAL-COMBINED:champions,conference,finnishcup,veikkausliiga
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
+ nners' Cup\, Finnish Cup\, Veikkausliiga.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,finnishcup,veikkausl
+ iiga
 BEGIN:VEVENT
 UID:champions-19670920-saint-etienne-kups-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -111,6 +112,41 @@ DTEND;VALUE=DATE:19770929
 SUMMARY:Club Brugge KV 5-2 KuPS
 DESCRIPTION:UEFA Champions League
 LOCATION:Olympiastadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900919-kups-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:KUPS | Cup Winners' Cup | Primera ronda | 🏟️ | Dynamo Kyiv
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Väinölänniemen stadion\, 
+ Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900919-kups-dynamo-kyiv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:KuPS 2-2 Dynamo Kyiv
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Väinölänniemen stadion\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901003-dynamo-kyiv-kups-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:KUPS | Cup Winners' Cup | Primera ronda | ✈️ | Dynamo Kyiv
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901003-dynamo-kyiv-kups@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:Dynamo Kyiv 4-0 KuPS
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Republican Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20110410-eif-kups-dia@sportcal

@@ -5,9 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:RSC Anderlecht · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Super Cup\, Cham
- pions\, Conference League\, Europa League\, Belgian Pro League.
-X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions,conference,eur
- opa,proleaguebe
+ pions\, Conference League\, Cup Winners' Cup\, Europa League\, Fairs Cup\,
+  Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions,conference,cup
+ winnerscup,europa,fairscup,proleaguebe
 BEGIN:VEVENT
 UID:champions-19550907-mtk-budapest-rsc-anderlecht-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -619,6 +620,312 @@ DTEND;VALUE=DATE:19681128
 SUMMARY:RSC Anderlecht 3-1 Manchester United
 DESCRIPTION:UEFA Champions League
 LOCATION:Émile Versé Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690910-rsc-anderlecht-valur-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690910
+DTEND;VALUE=DATE:19690911
+SUMMARY:ANDERLECHT | Fairs Cup | Primera ronda | 🏟️ | Valur
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690910-rsc-anderlecht-valur@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690910
+DTEND;VALUE=DATE:19690911
+SUMMARY:RSC Anderlecht 6-0 Valur
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690919-valur-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690919
+DTEND;VALUE=DATE:19690920
+SUMMARY:ANDERLECHT | Fairs Cup | Primera ronda | ✈️ | Valur
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19690919-valur-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19690919
+DTEND;VALUE=DATE:19690920
+SUMMARY:Valur 0-2 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691111-rsc-anderlecht-coleraine-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691111
+DTEND;VALUE=DATE:19691112
+SUMMARY:ANDERLECHT | Fairs Cup | Segona ronda | 🏟️ | Coleraine
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691111-rsc-anderlecht-coleraine@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691111
+DTEND;VALUE=DATE:19691112
+SUMMARY:RSC Anderlecht 6-1 Coleraine
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691120-coleraine-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691120
+DTEND;VALUE=DATE:19691121
+SUMMARY:ANDERLECHT | Fairs Cup | Segona ronda | ✈️ | Coleraine
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691120-coleraine-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691120
+DTEND;VALUE=DATE:19691121
+SUMMARY:Coleraine 3-7 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691217-rsc-anderlecht-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691217
+DTEND;VALUE=DATE:19691218
+SUMMARY:ANDERLECHT | Fairs Cup | Tercera ronda | 🏟️ | Dunfermline Athl
+ etic
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19691217-rsc-anderlecht-dunfermline-athletic@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19691217
+DTEND;VALUE=DATE:19691218
+SUMMARY:RSC Anderlecht 1-0 Dunfermline Athletic
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700114-dunfermline-athletic-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700114
+DTEND;VALUE=DATE:19700115
+SUMMARY:ANDERLECHT | Fairs Cup | Tercera ronda | ✈️ | Dunfermline Athle
+ tic
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700114-dunfermline-athletic-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700114
+DTEND;VALUE=DATE:19700115
+SUMMARY:Dunfermline Athletic 3-2 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700311-rsc-anderlecht-newcastle-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700311
+DTEND;VALUE=DATE:19700312
+SUMMARY:ANDERLECHT | Fairs Cup | Quarts de final | 🏟️ | Newcastle Unit
+ ed
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700311-rsc-anderlecht-newcastle-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700311
+DTEND;VALUE=DATE:19700312
+SUMMARY:RSC Anderlecht 2-0 Newcastle United
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700318-newcastle-united-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:ANDERLECHT | Fairs Cup | Quarts de final | ✈️ | Newcastle Unite
+ d
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700318-newcastle-united-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:Newcastle United 3-1 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700401-rsc-anderlecht-inter-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700401
+DTEND;VALUE=DATE:19700402
+SUMMARY:ANDERLECHT | Fairs Cup | Semifinals | 🏟️ | Inter 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Émile Versé Stadium\, Brussel
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700401-rsc-anderlecht-inter@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700401
+DTEND;VALUE=DATE:19700402
+SUMMARY:RSC Anderlecht 0-1 Inter
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Émile Versé Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700415-inter-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700415
+DTEND;VALUE=DATE:19700416
+SUMMARY:ANDERLECHT | Fairs Cup | Semifinals | ✈️ | Inter 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700415-inter-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700415
+DTEND;VALUE=DATE:19700416
+SUMMARY:Inter 0-2 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700422-rsc-anderlecht-arsenal-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700422
+DTEND;VALUE=DATE:19700423
+SUMMARY:ANDERLECHT | Fairs Cup | Final | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Constant Vanden Stock Stadium\,
+  Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700422-rsc-anderlecht-arsenal@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700422
+DTEND;VALUE=DATE:19700423
+SUMMARY:RSC Anderlecht 3-1 Arsenal
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Constant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700428-arsenal-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700428
+DTEND;VALUE=DATE:19700429
+SUMMARY:ANDERLECHT | Fairs Cup | Final | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700428-arsenal-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700428
+DTEND;VALUE=DATE:19700429
+SUMMARY:Arsenal 3-0 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700902-zeljeznicar-sarajevo-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700902
+DTEND;VALUE=DATE:19700903
+SUMMARY:ANDERLECHT | Fairs Cup | Primera ronda | ✈️ | Željezničar Sar
+ ajevo
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Asim Ferhatović Hase Stadium\,
+  Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700902-zeljeznicar-sarajevo-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700902
+DTEND;VALUE=DATE:19700903
+SUMMARY:Željezničar Sarajevo 3-4 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Asim Ferhatović Hase Stadium\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-rsc-anderlecht-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:ANDERLECHT | Fairs Cup | Primera ronda | 🏟️ | Željezničar Sa
+ rajevo
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-rsc-anderlecht-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:RSC Anderlecht 5-4 Željezničar Sarajevo
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701021-ab-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:ANDERLECHT | Fairs Cup | Segona ronda | ✈️ | AB
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701021-ab-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:AB 1-3 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701028-rsc-anderlecht-ab-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701028
+DTEND;VALUE=DATE:19701029
+SUMMARY:ANDERLECHT | Fairs Cup | Segona ronda | 🏟️ | AB
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701028-rsc-anderlecht-ab@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701028
+DTEND;VALUE=DATE:19701029
+SUMMARY:RSC Anderlecht 4-0 AB
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701209-rsc-anderlecht-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701209
+DTEND;VALUE=DATE:19701210
+SUMMARY:ANDERLECHT | Fairs Cup | Tercera ronda | 🏟️ | Vitória de Set
+ úbal
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stade Émile Versé\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701209-rsc-anderlecht-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701209
+DTEND;VALUE=DATE:19701210
+SUMMARY:RSC Anderlecht 2-1 Vitória de Setúbal
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stade Émile Versé\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701223-vitoria-de-setubal-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701223
+DTEND;VALUE=DATE:19701224
+SUMMARY:ANDERLECHT | Fairs Cup | Tercera ronda | ✈️ | Vitória de Setú
+ bal
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701223-vitoria-de-setubal-rsc-anderlecht@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701223
+DTEND;VALUE=DATE:19701224
+SUMMARY:Vitória de Setúbal 3-1 RSC Anderlecht
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720913-rsc-anderlecht-vejle-dia@sportcal
@@ -1265,6 +1572,246 @@ DTEND:19880316T204500Z
 SUMMARY:RSC Anderlecht 1-0 Benfica
 DESCRIPTION:UEFA Champions League
 LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880907-metz-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Primera ronda | ✈️ | Metz
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stade Saint-Symphorien\, Met
+ z
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19880907-metz-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Metz 1-3 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Saint-Symphorien\, Metz
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881005-rsc-anderlecht-metz-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Primera ronda | 🏟️ | Metz
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stade Constant Vanden Stock\
+ , Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881005-rsc-anderlecht-metz@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:RSC Anderlecht 2-0 Metz
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Constant Vanden Stock\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881026-mechelen-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Segona ronda | ✈️ | Mechelen
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881026-mechelen-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:Mechelen 1-0 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881109-rsc-anderlecht-mechelen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Segona ronda | 🏟️ | Mechelen
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Constant Vanden Stock Stadiu
+ m\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19881109-rsc-anderlecht-mechelen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:RSC Anderlecht 0-2 Mechelen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890913-rsc-anderlecht-ballymena-united-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Primera ronda | 🏟️ | Ballymena
+  United
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Constant Vanden Stock Stadiu
+ m\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890913-rsc-anderlecht-ballymena-united@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:RSC Anderlecht 6-0 Ballymena United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890926-ballymena-united-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Primera ronda | ✈️ | Ballymena 
+ United
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ballymena Showgrounds\, Ball
+ ymena
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890926-ballymena-united-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:Ballymena United 0-4 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ballymena Showgrounds\, Ballymena
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891018-rsc-anderlecht-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Segona ronda | 🏟️ | FC Barcelo
+ na 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Constant Vanden Stock Stadiu
+ m\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891018-rsc-anderlecht-fc-barcelona@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:RSC Anderlecht 2-0 FC Barcelona
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891101-fc-barcelona-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Segona ronda | ✈️ | FC Barcelon
+ a 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891101-fc-barcelona-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:FC Barcelona 2-1 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900306-rsc-anderlecht-admira-wacker-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900306
+DTEND;VALUE=DATE:19900307
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Quarts de final | 🏟️ | Admira 
+ Wacker
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Constant Vanden Stock Stadiu
+ m\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900306-rsc-anderlecht-admira-wacker@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900306
+DTEND;VALUE=DATE:19900307
+SUMMARY:RSC Anderlecht 2-0 Admira Wacker
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900321-admira-wacker-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900321
+DTEND;VALUE=DATE:19900322
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Quarts de final | ✈️ | Admira W
+ acker
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Bundesstadion Südstadt\, Ma
+ ria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900321-admira-wacker-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900321
+DTEND;VALUE=DATE:19900322
+SUMMARY:Admira Wacker 1-1 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Bundesstadion Südstadt\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900404-rsc-anderlecht-dinamo-bucuresti-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900404
+DTEND;VALUE=DATE:19900405
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Semifinals | 🏟️ | Dinamo Bucur
+ ești
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Constant Vanden Stock Stadiu
+ m\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900404-rsc-anderlecht-dinamo-bucuresti@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900404
+DTEND;VALUE=DATE:19900405
+SUMMARY:RSC Anderlecht 1-0 Dinamo București
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900418-dinamo-bucuresti-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900418
+DTEND;VALUE=DATE:19900419
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Semifinals | ✈️ | Dinamo Bucure
+ ști
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadionul August 23\, Buchar
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900418-dinamo-bucuresti-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900418
+DTEND;VALUE=DATE:19900419
+SUMMARY:Dinamo București 0-1 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul August 23\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900509-sampdoria-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900509
+DTEND;VALUE=DATE:19900510
+SUMMARY:ANDERLECHT | Cup Winners' Cup | Final | ✈️ | Sampdoria
+DESCRIPTION:Inici: 20:15 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900509-sampdoria-rsc-anderlecht@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19900509T181500Z
+DTEND:19900509T200000Z
+SUMMARY:Sampdoria 2-0 RSC Anderlecht
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ullevi\, Gothenburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19910918-rsc-anderlecht-grasshopper-dia@sportcal

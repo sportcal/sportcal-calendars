@@ -4,9 +4,190 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Leixões · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Liga Portugal 2\, Taça da Liga\, Taç
- a de Portugal.
-X-SPORTCAL-COMBINED:ligaportugal2,tacadaliga,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Fairs Cup\, Liga Po
+ rtugal 2\, Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:cupwinnerscup,fairscup,ligaportugal2,tacadaliga,tacadep
+ ortugal
+BEGIN:VEVENT
+UID:cupwinnerscup-19610907-la-chaux-de-fonds-leixoes-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610907
+DTEND;VALUE=DATE:19610908
+SUMMARY:LEIXÕES | Cup Winners' Cup | Ronda prèvia | ✈️ | La Chaux-de-
+ Fonds
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stade de la Charrière\, La 
+ Chaux-de-Fonds
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610907-la-chaux-de-fonds-leixoes@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610907
+DTEND;VALUE=DATE:19610908
+SUMMARY:La Chaux-de-Fonds 6-2 Leixões
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de la Charrière\, La Chaux-de-Fonds
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19611005-leixoes-la-chaux-de-fonds-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19611005
+DTEND;VALUE=DATE:19611006
+SUMMARY:LEIXÕES | Cup Winners' Cup | Ronda prèvia | 🏟️ | La Chaux-de
+ -Fonds
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Campo de Santana\, Matosinho
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19611005-leixoes-la-chaux-de-fonds@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19611005
+DTEND;VALUE=DATE:19611006
+SUMMARY:Leixões 5-0 La Chaux-de-Fonds
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Campo de Santana\, Matosinhos
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19611123-leixoes-progresul-bucuresti-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19611123
+DTEND;VALUE=DATE:19611124
+SUMMARY:LEIXÕES | Cup Winners' Cup | Primera ronda | 🏟️ | Progresul B
+ ucurești
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Estádio José Alvalade\, Li
+ sbon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19611123-leixoes-progresul-bucuresti@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19611123
+DTEND;VALUE=DATE:19611124
+SUMMARY:Leixões 1-1 Progresul București
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19611130-progresul-bucuresti-leixoes-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19611130
+DTEND;VALUE=DATE:19611201
+SUMMARY:LEIXÕES | Cup Winners' Cup | Primera ronda | ✈️ | Progresul Bu
+ curești
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadionul 23 August\, Buchar
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19611130-progresul-bucuresti-leixoes@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19611130
+DTEND;VALUE=DATE:19611201
+SUMMARY:Progresul București 0-1 Leixões
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul 23 August\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620222-motor-jena-leixoes-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620222
+DTEND;VALUE=DATE:19620223
+SUMMARY:LEIXÕES | Cup Winners' Cup | Quarts de final | ✈️ | Motor Jena
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620222-motor-jena-leixoes@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620222
+DTEND;VALUE=DATE:19620223
+SUMMARY:Motor Jena 1-1 Leixões
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620225-leixoes-motor-jena-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620225
+DTEND;VALUE=DATE:19620226
+SUMMARY:LEIXÕES | Cup Winners' Cup | Quarts de final | 🏟️ | Motor Jen
+ a
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion der Freundschaft\, G
+ era
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620225-leixoes-motor-jena@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620225
+DTEND;VALUE=DATE:19620226
+SUMMARY:Leixões 1-3 Motor Jena
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion der Freundschaft\, Gera
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640923-leixoes-celtic-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640923
+DTEND;VALUE=DATE:19640924
+SUMMARY:LEIXÕES | Fairs Cup | Primera ronda | 🏟️ | Celtic 🇬🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estádio do Mar\, Matosinhos
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640923-leixoes-celtic@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640923
+DTEND;VALUE=DATE:19640924
+SUMMARY:Leixões 1-1 Celtic
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estádio do Mar\, Matosinhos
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641007-celtic-leixoes-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641007
+DTEND;VALUE=DATE:19641008
+SUMMARY:LEIXÕES | Fairs Cup | Primera ronda | ✈️ | Celtic 🇬🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641007-celtic-leixoes@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641007
+DTEND;VALUE=DATE:19641008
+SUMMARY:Celtic 3-0 Leixões
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680919-leixoes-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680919
+DTEND;VALUE=DATE:19680920
+SUMMARY:LEIXÕES | Fairs Cup | Primera ronda | 🏟️ | Argeș Pitești
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680919-leixoes-arges-pitesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680919
+DTEND;VALUE=DATE:19680920
+SUMMARY:Leixões 1-1 Argeș Pitești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-arges-pitesti-leixoes-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:LEIXÕES | Fairs Cup | Primera ronda | ✈️ | Argeș Pitești
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-arges-pitesti-leixoes@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Argeș Pitești 0-0 Leixões
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20140108-gil-vicente-leixoes-dia@sportcal
 DTSTAMP:20261216T160113Z

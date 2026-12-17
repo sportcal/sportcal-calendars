@@ -4,9 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Petrolul Ploiești · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cupa României\, Liga I\, 
- Supercupa României.
-X-SPORTCAL-COMBINED:champions,cuparomaniei,liga1ro,supercuparomaniei
+X-WR-CALDESC:Totes les competicions: Champions\, Cupa României\, Cup Winne
+ rs' Cup\, Fairs Cup\, Liga I\, Supercupa României.
+X-SPORTCAL-COMBINED:champions,cuparomaniei,cupwinnerscup,fairscup,liga1ro,s
+ upercuparomaniei
 BEGIN:VEVENT
 UID:champions-19580917-wismut-karl-marx-stadt-petrolul-ploiesti-dia@sportca
  l
@@ -104,6 +105,233 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Stadionul Petrolul\, Ploiești
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19621003-petrolul-ploiesti-spartak-zjs-brno-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:PETROLUL | Fairs Cup | Primera ronda | 🏟️ | Spartak ZJŠ Brno
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621003-petrolul-ploiesti-spartak-zjs-brno@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:Petrolul Ploiești 4-0 Spartak ZJŠ Brno
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621010-spartak-zjs-brno-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621010
+DTEND;VALUE=DATE:19621011
+SUMMARY:PETROLUL | Fairs Cup | Primera ronda | ✈️ | Spartak ZJŠ Brno
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Za Lužánkami\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621010-spartak-zjs-brno-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621010
+DTEND;VALUE=DATE:19621011
+SUMMARY:Spartak ZJŠ Brno 0-1 Petrolul Ploiești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Za Lužánkami\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621107-petrolul-ploiesti-leipzig-xi-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621107
+DTEND;VALUE=DATE:19621108
+SUMMARY:PETROLUL | Fairs Cup | Segona ronda | 🏟️ | Leipzig XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621107-petrolul-ploiesti-leipzig-xi@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621107
+DTEND;VALUE=DATE:19621108
+SUMMARY:Petrolul Ploiești 1-0 Leipzig XI
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621128-leipzig-xi-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621128
+DTEND;VALUE=DATE:19621129
+SUMMARY:PETROLUL | Fairs Cup | Segona ronda | ✈️ | Leipzig XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621128-leipzig-xi-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621128
+DTEND;VALUE=DATE:19621129
+SUMMARY:Leipzig XI 1-0 Petrolul Ploiești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621209-petrolul-ploiesti-leipzig-xi-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621209
+DTEND;VALUE=DATE:19621210
+SUMMARY:PETROLUL | Fairs Cup | Segona ronda | 🏟️ | Leipzig XI
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Szent Imre herceg útjai\, Buda
+ pest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621209-petrolul-ploiesti-leipzig-xi@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621209
+DTEND;VALUE=DATE:19621210
+SUMMARY:Petrolul Ploiești 1-0 Leipzig XI
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Szent Imre herceg útjai\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630327-ferencvaros-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630327
+DTEND;VALUE=DATE:19630328
+SUMMARY:PETROLUL | Fairs Cup | Quarts de final | ✈️ | Ferencváros
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Üllői úti\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630327-ferencvaros-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630327
+DTEND;VALUE=DATE:19630328
+SUMMARY:Ferencváros 2-0 Petrolul Ploiești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Üllői úti\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630403-petrolul-ploiesti-ferencvaros-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630403
+DTEND;VALUE=DATE:19630404
+SUMMARY:PETROLUL | Fairs Cup | Quarts de final | 🏟️ | Ferencváros
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630403-petrolul-ploiesti-ferencvaros@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630403
+DTEND;VALUE=DATE:19630404
+SUMMARY:Petrolul Ploiești 1-0 Ferencváros
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630912-fenerbahce-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630912
+DTEND;VALUE=DATE:19630913
+SUMMARY:PETROLUL | Cup Winners' Cup | Primera ronda | ✈️ | Fenerbahçe 
+ 🇹🇷
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Mithat Paşa Stadium\, Istan
+ bul
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630912-fenerbahce-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630912
+DTEND;VALUE=DATE:19630913
+SUMMARY:Fenerbahçe 4-1 Petrolul Ploiești
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Mithat Paşa Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631016-petrolul-ploiesti-fenerbahce-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631016
+DTEND;VALUE=DATE:19631017
+SUMMARY:PETROLUL | Cup Winners' Cup | Primera ronda | 🏟️ | Fenerbahçe
+  🇹🇷
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadionul Petrolul\, Ploieş
+ ti
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631016-petrolul-ploiesti-fenerbahce@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631016
+DTEND;VALUE=DATE:19631017
+SUMMARY:Petrolul Ploiești 1-0 Fenerbahçe
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul Petrolul\, Ploieşti
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640909-goztepe-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640909
+DTEND;VALUE=DATE:19640910
+SUMMARY:PETROLUL | Fairs Cup | Primera ronda | ✈️ | Göztepe
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: İzmir Alsancak\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640909-goztepe-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640909
+DTEND;VALUE=DATE:19640910
+SUMMARY:Göztepe 0-1 Petrolul Ploiești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:İzmir Alsancak\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640923-petrolul-ploiesti-goztepe-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640923
+DTEND;VALUE=DATE:19640924
+SUMMARY:PETROLUL | Fairs Cup | Primera ronda | 🏟️ | Göztepe
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640923-petrolul-ploiesti-goztepe@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640923
+DTEND;VALUE=DATE:19640924
+SUMMARY:Petrolul Ploiești 2-1 Göztepe
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641111-petrolul-ploiesti-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641111
+DTEND;VALUE=DATE:19641112
+SUMMARY:PETROLUL | Fairs Cup | Segona ronda | 🏟️ | Lokomotiv Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641111-petrolul-ploiesti-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641111
+DTEND;VALUE=DATE:19641112
+SUMMARY:Petrolul Ploiești 1-0 Lokomotiv Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641202-lokomotiv-plovdiv-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641202
+DTEND;VALUE=DATE:19641203
+SUMMARY:PETROLUL | Fairs Cup | Segona ronda | ✈️ | Lokomotiv Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Deveti septemvri\, Plov
+ div
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641202-lokomotiv-plovdiv-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641202
+DTEND;VALUE=DATE:19641203
+SUMMARY:Lokomotiv Plovdiv 2-0 Petrolul Ploiești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Deveti septemvri\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19660928-liverpool-petrolul-ploiesti-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660928
@@ -153,6 +381,116 @@ DTEND;VALUE=DATE:19661020
 SUMMARY:Liverpool 2-0 Petrolul Ploiești
 DESCRIPTION:UEFA Champions League
 LOCATION:Heysel Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670920-dinamo-zagreb-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:PETROLUL | Fairs Cup | Primera ronda | ✈️ | Dinamo Zagreb 🇭
+ 🇷
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670920-dinamo-zagreb-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670920
+DTEND;VALUE=DATE:19670921
+SUMMARY:Dinamo Zagreb 5-0 Petrolul Ploiești
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670927-petrolul-ploiesti-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670927
+DTEND;VALUE=DATE:19670928
+SUMMARY:PETROLUL | Fairs Cup | Primera ronda | 🏟️ | Dinamo Zagreb 🇭
+ 🇷
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670927-petrolul-ploiesti-dinamo-zagreb@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670927
+DTEND;VALUE=DATE:19670928
+SUMMARY:Petrolul Ploiești 2-0 Dinamo Zagreb
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950810-wrexham-afc-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950810
+DTEND;VALUE=DATE:19950811
+SUMMARY:PETROLUL | Cup Winners' Cup | Ronda de classificació | ✈️ | Wr
+ exham AFC
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950810-wrexham-afc-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950810T173000Z
+DTEND:19950810T191500Z
+SUMMARY:Wrexham AFC 0-0 Petrolul Ploiești
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950824-petrolul-ploiesti-wrexham-afc-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950824
+DTEND;VALUE=DATE:19950825
+SUMMARY:PETROLUL | Cup Winners' Cup | Ronda de classificació | 🏟️ | W
+ rexham AFC
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadionul Ilie Oană\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950824-petrolul-ploiesti-wrexham-afc@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950824T150000Z
+DTEND:19950824T164500Z
+SUMMARY:Petrolul Ploiești 1-0 Wrexham AFC
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul Ilie Oană\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950914-rapid-wien-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950914
+DTEND;VALUE=DATE:19950915
+SUMMARY:PETROLUL | Cup Winners' Cup | Primera ronda | ✈️ | Rapid Wien
+DESCRIPTION:Inici: 20:20 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950914-rapid-wien-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950914T182000Z
+DTEND:19950914T200500Z
+SUMMARY:Rapid Wien 3-1 Petrolul Ploiești
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950928-petrolul-ploiesti-rapid-wien-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950928
+DTEND;VALUE=DATE:19950929
+SUMMARY:PETROLUL | Cup Winners' Cup | Primera ronda | 🏟️ | Rapid Wien
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Stadionul Ilie Oană\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950928-petrolul-ploiesti-rapid-wien@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950928T133000Z
+DTEND:19950928T151500Z
+SUMMARY:Petrolul Ploiești 0-0 Rapid Wien
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul Ilie Oană\, Ploiești
 END:VEVENT
 BEGIN:VEVENT
 UID:supercuparomaniei-20130710-steaua-bucuresti-petrolul-ploiesti-dia@sport

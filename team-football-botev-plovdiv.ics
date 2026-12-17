@@ -5,8 +5,120 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Botev Plovdiv · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup\, 
- Champions\, First League.
-X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,champions,firstleaguebg
+ Champions\, Cup Winners' Cup\, Fairs Cup\, First League.
+X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,champions,cupwinnerscup,
+ fairscup,firstleaguebg
+BEGIN:VEVENT
+UID:cupwinnerscup-19620913-fcsb-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620913
+DTEND;VALUE=DATE:19620914
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Ronda prèvia | ✈️ | FCSB
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadionul 23 August\, Buchar
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620913-fcsb-botev-plovdiv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620913
+DTEND;VALUE=DATE:19620914
+SUMMARY:FCSB 3-2 Botev Plovdiv
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul 23 August\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620919-botev-plovdiv-fcsb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Ronda prèvia | 🏟️ | FCSB
+DESCRIPTION:European Cup Winners' Cup\nEstadi: 9th September Stadium\, Plov
+ div
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19620919-botev-plovdiv-fcsb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:Botev Plovdiv 5-1 FCSB
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:9th September Stadium\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621024-shamrock-rovers-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621024
+DTEND;VALUE=DATE:19621025
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Primera ronda | ✈️ | Shamroc
+ k Rovers
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621024-shamrock-rovers-botev-plovdiv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621024
+DTEND;VALUE=DATE:19621025
+SUMMARY:Shamrock Rovers 0-4 Botev Plovdiv
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621114-botev-plovdiv-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621114
+DTEND;VALUE=DATE:19621115
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Primera ronda | 🏟️ | Shamro
+ ck Rovers
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Hristo Botev\, Plovd
+ iv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621114-botev-plovdiv-shamrock-rovers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621114
+DTEND;VALUE=DATE:19621115
+SUMMARY:Botev Plovdiv 1-0 Shamrock Rovers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630227-botev-plovdiv-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630227
+DTEND;VALUE=DATE:19630228
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Quarts de final | 🏟️ | Atl
+ ético de Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Hristo Botev\, Plovd
+ iv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630227-botev-plovdiv-atletico-madrid@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630227
+DTEND;VALUE=DATE:19630228
+SUMMARY:Botev Plovdiv 1-1 Atlético de Madrid
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630313-atletico-madrid-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630313
+DTEND;VALUE=DATE:19630314
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Quarts de final | ✈️ | Atlé
+ tico de Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Estadio Metropolitano\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630313-atletico-madrid-botev-plovdiv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630313
+DTEND;VALUE=DATE:19630314
+SUMMARY:Atlético de Madrid 4-0 Botev Plovdiv
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio Metropolitano\, Madrid
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19670927-botev-plovdiv-rapid-bucuresti-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -42,6 +154,111 @@ DTEND;VALUE=DATE:19671019
 SUMMARY:Rapid București 3-0 Botev Plovdiv
 DESCRIPTION:UEFA Champions League
 LOCATION:Stadionul 23 August\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680918-botev-plovdiv-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:BOTEV PLOVDIV | Fairs Cup | Primera ronda | 🏟️ | Real Zaragoza
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680918-botev-plovdiv-real-zaragoza@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:Botev Plovdiv 3-1 Real Zaragoza
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-real-zaragoza-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:BOTEV PLOVDIV | Fairs Cup | Primera ronda | ✈️ | Real Zaragoza
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681002-real-zaragoza-botev-plovdiv@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Real Zaragoza 2-0 Botev Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-botev-plovdiv-coventry-city-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:BOTEV PLOVDIV | Fairs Cup | Primera ronda | 🏟️ | Coventry City
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: 9 September\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-botev-plovdiv-coventry-city@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:Botev Plovdiv 1-4 Coventry City
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:9 September\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-coventry-city-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:BOTEV PLOVDIV | Fairs Cup | Primera ronda | ✈️ | Coventry City
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-coventry-city-botev-plovdiv@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Coventry City 2-0 Botev Plovdiv
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810916-fc-barcelona-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Primera ronda | ✈️ | FC Barc
+ elona 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810916-fc-barcelona-botev-plovdiv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:FC Barcelona 4-1 Botev Plovdiv
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810930-botev-plovdiv-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:BOTEV PLOVDIV | Cup Winners' Cup | Primera ronda | 🏟️ | FC Bar
+ celona 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stadion Deveti septemvri\, P
+ lovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810930-botev-plovdiv-fc-barcelona@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:Botev Plovdiv 1-0 FC Barcelona
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Deveti septemvri\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19850918-ifk-goteborg-botev-plovdiv-dia@sportcal

@@ -5,9 +5,62 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:1. FC Köln · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bundesliga\, 2. Bundesliga\, Champions
- \, Conference League\, DFB-Pokal\, Europa League.
-X-SPORTCAL-COMBINED:bundesliga,bundesliga2,champions,conference,dfbpokal,eu
- ropa
+ \, Conference League\, Cup Winners' Cup\, DFB-Pokal\, Europa League\, Fair
+ s Cup.
+X-SPORTCAL-COMBINED:bundesliga,bundesliga2,champions,conference,cupwinnersc
+ up,dfbpokal,europa,fairscup
+BEGIN:VEVENT
+UID:fairscup-19610927-1-fc-koln-inter-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | 🏟️ | Inter 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Müngersdorfer Stadion\, Cologn
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19610927-1-fc-koln-inter@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:1. FC Köln 4-2 Inter
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611011-inter-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611011
+DTEND;VALUE=DATE:19611012
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | ✈️ | Inter 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611011-inter-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611011
+DTEND;VALUE=DATE:19611012
+SUMMARY:Inter 2-0 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611025-inter-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611025
+DTEND;VALUE=DATE:19611026
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | ✈️ | Inter 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19611025-inter-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19611025
+DTEND;VALUE=DATE:19611026
+SUMMARY:Inter 5-3 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19620905-dundee-1-fc-koln-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -41,6 +94,140 @@ DTEND;VALUE=DATE:19620927
 SUMMARY:1. FC Köln 4-0 Dundee
 DESCRIPTION:UEFA Champions League
 LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630904-1-fc-koln-aa-gent-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630904
+DTEND;VALUE=DATE:19630905
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | 🏟️ | AA Gent
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19630904-1-fc-koln-aa-gent@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19630904
+DTEND;VALUE=DATE:19630905
+SUMMARY:1. FC Köln 3-1 AA Gent
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631016-aa-gent-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631016
+DTEND;VALUE=DATE:19631017
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | ✈️ | AA Gent
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631016-aa-gent-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631016
+DTEND;VALUE=DATE:19631017
+SUMMARY:AA Gent 1-1 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631106-1-fc-koln-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631106
+DTEND;VALUE=DATE:19631107
+SUMMARY:1. FC KÖLN | Fairs Cup | Segona ronda | 🏟️ | Sheffield Wednes
+ day
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631106-1-fc-koln-sheffield-wednesday@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631106
+DTEND;VALUE=DATE:19631107
+SUMMARY:1. FC Köln 3-2 Sheffield Wednesday
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631127-sheffield-wednesday-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631127
+DTEND;VALUE=DATE:19631128
+SUMMARY:1. FC KÖLN | Fairs Cup | Segona ronda | ✈️ | Sheffield Wednesd
+ ay
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19631127-sheffield-wednesday-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19631127
+DTEND;VALUE=DATE:19631128
+SUMMARY:Sheffield Wednesday 1-2 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640129-as-roma-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640129
+DTEND;VALUE=DATE:19640130
+SUMMARY:1. FC KÖLN | Fairs Cup | Quarts de final | ✈️ | AS Roma 🇮
+ 🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640129-as-roma-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640129
+DTEND;VALUE=DATE:19640130
+SUMMARY:AS Roma 3-1 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640305-1-fc-koln-as-roma-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640305
+DTEND;VALUE=DATE:19640306
+SUMMARY:1. FC KÖLN | Fairs Cup | Quarts de final | 🏟️ | AS Roma 🇮
+ 🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640305-1-fc-koln-as-roma@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640305
+DTEND;VALUE=DATE:19640306
+SUMMARY:1. FC Köln 4-0 AS Roma
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640506-valencia-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640506
+DTEND;VALUE=DATE:19640507
+SUMMARY:1. FC KÖLN | Fairs Cup | Semifinals | ✈️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640506-valencia-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640506
+DTEND;VALUE=DATE:19640507
+SUMMARY:Valencia 4-1 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640514-1-fc-koln-valencia-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640514
+DTEND;VALUE=DATE:19640515
+SUMMARY:1. FC KÖLN | Fairs Cup | Semifinals | 🏟️ | Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640514-1-fc-koln-valencia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640514
+DTEND;VALUE=DATE:19640515
+SUMMARY:1. FC Köln 2-0 Valencia
+DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640909-partizani-1-fc-koln-dia@sportcal
@@ -168,6 +355,495 @@ DTEND;VALUE=DATE:19650325
 SUMMARY:Liverpool 2-2 1. FC Köln
 DESCRIPTION:UEFA Champions League
 LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650908-union-luxembourg-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650908
+DTEND;VALUE=DATE:19650909
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | ✈️ | Union Luxembourg
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stade Municipale\, Luxembourg C
+ ity
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650908-union-luxembourg-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650908
+DTEND;VALUE=DATE:19650909
+SUMMARY:Union Luxembourg 0-4 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stade Municipale\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651005-1-fc-koln-union-luxembourg-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651005
+DTEND;VALUE=DATE:19651006
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | 🏟️ | Union Luxembour
+ g
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Müngersdorfer Stadion\, Cologn
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651005-1-fc-koln-union-luxembourg@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651005
+DTEND;VALUE=DATE:19651006
+SUMMARY:1. FC Köln 13-0 Union Luxembourg
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651026-aris-thessaloniki-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651026
+DTEND;VALUE=DATE:19651027
+SUMMARY:1. FC KÖLN | Fairs Cup | Segona ronda | ✈️ | Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651026-aris-thessaloniki-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651026
+DTEND;VALUE=DATE:19651027
+SUMMARY:Aris Thessaloniki 2-1 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651116-1-fc-koln-aris-thessaloniki-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651116
+DTEND;VALUE=DATE:19651117
+SUMMARY:1. FC KÖLN | Fairs Cup | Segona ronda | 🏟️ | Aris Thessalonik
+ i
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651116-1-fc-koln-aris-thessaloniki@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651116
+DTEND;VALUE=DATE:19651117
+SUMMARY:1. FC Köln 2-0 Aris Thessaloniki
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660202-1-fc-koln-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660202
+DTEND;VALUE=DATE:19660203
+SUMMARY:1. FC KÖLN | Fairs Cup | Tercera ronda | 🏟️ | Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660202-1-fc-koln-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660202
+DTEND;VALUE=DATE:19660203
+SUMMARY:1. FC Köln 3-2 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660216-ujpest-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660216
+DTEND;VALUE=DATE:19660217
+SUMMARY:1. FC KÖLN | Fairs Cup | Tercera ronda | ✈️ | Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660216-ujpest-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19660216
+DTEND;VALUE=DATE:19660217
+SUMMARY:Újpest 4-0 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670830-1-fc-koln-slavia-praha-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670830
+DTEND;VALUE=DATE:19670831
+SUMMARY:1. FC KÖLN | Fairs Cup | Matches | 🏟️ | Slavia Praha
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670830-1-fc-koln-slavia-praha@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670830
+DTEND;VALUE=DATE:19670831
+SUMMARY:1. FC Köln 2-0 Slavia Praha
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671011-slavia-praha-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671011
+DTEND;VALUE=DATE:19671012
+SUMMARY:1. FC KÖLN | Fairs Cup | Matches | ✈️ | Slavia Praha
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671011-slavia-praha-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671011
+DTEND;VALUE=DATE:19671012
+SUMMARY:Slavia Praha 2-2 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671108-rangers-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671108
+DTEND;VALUE=DATE:19671109
+SUMMARY:1. FC KÖLN | Fairs Cup | Matches | ✈️ | Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671108-rangers-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671108
+DTEND;VALUE=DATE:19671109
+SUMMARY:Rangers 3-0 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671128-1-fc-koln-rangers-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671128
+DTEND;VALUE=DATE:19671129
+SUMMARY:1. FC KÖLN | Fairs Cup | Matches | 🏟️ | Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671128-1-fc-koln-rangers@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671128
+DTEND;VALUE=DATE:19671129
+SUMMARY:1. FC Köln 3-1 Rangers
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-girondins-bordeaux-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Primera ronda | ✈️ | Girondins
+  Bordeaux
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Stade Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-girondins-bordeaux-1-fc-koln@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:Girondins Bordeaux 2-1 1. FC Köln
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681002-1-fc-koln-girondins-bordeaux-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Primera ronda | 🏟️ | Girondin
+ s Bordeaux
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Müngersdorfer Stadion\, Col
+ ogne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681002-1-fc-koln-girondins-bordeaux@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:1. FC Köln 3-0 Girondins Bordeaux
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681112-ado-den-haag-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681112
+DTEND;VALUE=DATE:19681113
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Segona ronda | ✈️ | ADO Den Ha
+ ag
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Zuiderpark Stadium\, The Hag
+ ue
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681112-ado-den-haag-1-fc-koln@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681112
+DTEND;VALUE=DATE:19681113
+SUMMARY:ADO Den Haag 0-1 1. FC Köln
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Zuiderpark Stadium\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681127-1-fc-koln-ado-den-haag-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681127
+DTEND;VALUE=DATE:19681128
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Segona ronda | 🏟️ | ADO Den H
+ aag
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Müngersdorfer Stadion\, Col
+ ogne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681127-1-fc-koln-ado-den-haag@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681127
+DTEND;VALUE=DATE:19681128
+SUMMARY:1. FC Köln 3-0 ADO Den Haag
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690308-1-fc-koln-randers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690308
+DTEND;VALUE=DATE:19690309
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Quarts de final | 🏟️ | Rander
+ s
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Müngersdorfer Stadion\, Col
+ ogne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690308-1-fc-koln-randers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690308
+DTEND;VALUE=DATE:19690309
+SUMMARY:1. FC Köln 2-1 Randers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690312-randers-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690312
+DTEND;VALUE=DATE:19690313
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Quarts de final | ✈️ | Randers
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Randers Stadium\, Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690312-randers-1-fc-koln@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690312
+DTEND;VALUE=DATE:19690313
+SUMMARY:Randers 0-3 1. FC Köln
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Randers Stadium\, Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690402-1-fc-koln-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690402
+DTEND;VALUE=DATE:19690403
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Semifinals | 🏟️ | FC Barcelon
+ a 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Müngersdorfer Stadion\, Col
+ ogne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690402-1-fc-koln-fc-barcelona@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690402
+DTEND;VALUE=DATE:19690403
+SUMMARY:1. FC Köln 2-2 FC Barcelona
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690419-fc-barcelona-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690419
+DTEND;VALUE=DATE:19690420
+SUMMARY:1. FC KÖLN | Cup Winners' Cup | Semifinals | ✈️ | FC Barcelona
+  🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690419-fc-barcelona-1-fc-koln@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690419
+DTEND;VALUE=DATE:19690420
+SUMMARY:FC Barcelona 4-1 1. FC Köln
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700915-1-fc-koln-rc-paris-sedan-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700915
+DTEND;VALUE=DATE:19700916
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | 🏟️ | RC Paris-Sedan
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Müngersdorfer Stadion\, Cologn
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700915-1-fc-koln-rc-paris-sedan@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700915
+DTEND;VALUE=DATE:19700916
+SUMMARY:1. FC Köln 5-1 RC Paris-Sedan
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700929-rc-paris-sedan-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700929
+DTEND;VALUE=DATE:19700930
+SUMMARY:1. FC KÖLN | Fairs Cup | Primera ronda | ✈️ | RC Paris-Sedan
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700929-rc-paris-sedan-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700929
+DTEND;VALUE=DATE:19700930
+SUMMARY:RC Paris-Sedan 1-0 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701020-fiorentina-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701020
+DTEND;VALUE=DATE:19701021
+SUMMARY:1. FC KÖLN | Fairs Cup | Segona ronda | ✈️ | Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701020-fiorentina-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701020
+DTEND;VALUE=DATE:19701021
+SUMMARY:Fiorentina 1-2 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701103-1-fc-koln-fiorentina-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701103
+DTEND;VALUE=DATE:19701104
+SUMMARY:1. FC KÖLN | Fairs Cup | Segona ronda | 🏟️ | Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701103-1-fc-koln-fiorentina@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701103
+DTEND;VALUE=DATE:19701104
+SUMMARY:1. FC Köln 1-0 Fiorentina
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701125-spartak-trnava-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701125
+DTEND;VALUE=DATE:19701126
+SUMMARY:1. FC KÖLN | Fairs Cup | Tercera ronda | ✈️ | Spartak Trnava
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Anton Malatinský Stadium\, Trn
+ ava
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701125-spartak-trnava-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701125
+DTEND;VALUE=DATE:19701126
+SUMMARY:Spartak Trnava 0-1 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Anton Malatinský Stadium\, Trnava
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701209-1-fc-koln-fc-spartak-trnava-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701209
+DTEND;VALUE=DATE:19701210
+SUMMARY:1. FC KÖLN | Fairs Cup | Tercera ronda | 🏟️ | FC Spartak Trna
+ va
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701209-1-fc-koln-fc-spartak-trnava@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19701209
+DTEND;VALUE=DATE:19701210
+SUMMARY:1. FC Köln 3-0 FC Spartak Trnava
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710309-arsenal-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710309
+DTEND;VALUE=DATE:19710310
+SUMMARY:1. FC KÖLN | Fairs Cup | Quarts de final | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710309-arsenal-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710309
+DTEND;VALUE=DATE:19710310
+SUMMARY:Arsenal 2-1 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710323-1-fc-koln-arsenal-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710323
+DTEND;VALUE=DATE:19710324
+SUMMARY:1. FC KÖLN | Fairs Cup | Quarts de final | 🏟️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Müngersdorfer Stadion\, Cologn
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710323-1-fc-koln-arsenal@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710323
+DTEND;VALUE=DATE:19710324
+SUMMARY:1. FC Köln 1-0 Arsenal
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710414-1-fc-koln-juventus-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710414
+DTEND;VALUE=DATE:19710415
+SUMMARY:1. FC KÖLN | Fairs Cup | Semifinals | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Müngersdorfer Stadion\, Cologn
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710414-1-fc-koln-juventus@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710414
+DTEND;VALUE=DATE:19710415
+SUMMARY:1. FC Köln 1-1 Juventus
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710428-juventus-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710428
+DTEND;VALUE=DATE:19710429
+SUMMARY:1. FC KÖLN | Fairs Cup | Semifinals | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19710428-juventus-1-fc-koln@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19710428
+DTEND;VALUE=DATE:19710429
+SUMMARY:Juventus 2-0 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadio Comunale\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780913-1-fc-koln-ia-dia@sportcal

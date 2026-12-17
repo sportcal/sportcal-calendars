@@ -5,9 +5,45 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Everton · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Copa Argentina\, Costa del
-  Sol\, Europa League\, FA Cup\, FAI Cup\, League Cup\, Premier League.
-X-SPORTCAL-COMBINED:champions,copaargentina,costadelsol,europa,facup,faicup
- ,leaguecup,premier
+  Sol\, Cup Winners' Cup\, Europa League\, FA Cup\, FAI Cup\, Fairs Cup\, L
+ eague Cup\, Premier League.
+X-SPORTCAL-COMBINED:champions,copaargentina,costadelsol,cupwinnerscup,europ
+ a,facup,faicup,fairscup,leaguecup,premier
+BEGIN:VEVENT
+UID:fairscup-19621024-everton-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621024
+DTEND;VALUE=DATE:19621025
+SUMMARY:EVERTON | Fairs Cup | Primera ronda | 🏟️ | Dunfermline Athleti
+ c
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621024-everton-dunfermline-athletic@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621024
+DTEND;VALUE=DATE:19621025
+SUMMARY:Everton 1-0 Dunfermline Athletic
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621031-dunfermline-athletic-everton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621031
+DTEND;VALUE=DATE:19621101
+SUMMARY:EVERTON | Fairs Cup | Primera ronda | ✈️ | Dunfermline Athletic
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621031-dunfermline-athletic-everton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19621031
+DTEND;VALUE=DATE:19621101
+SUMMARY:Dunfermline Athletic 2-0 Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630918-everton-inter-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -43,6 +79,238 @@ DTEND:19630925T214500Z
 SUMMARY:Inter 1-0 Everton
 DESCRIPTION:UEFA Champions League
 LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640923-valerenga-everton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640923
+DTEND;VALUE=DATE:19640924
+SUMMARY:EVERTON | Fairs Cup | Primera ronda | ✈️ | Vålerenga
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19640923-valerenga-everton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19640923
+DTEND;VALUE=DATE:19640924
+SUMMARY:Vålerenga 2-5 Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641014-everton-valerenga-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641014
+DTEND;VALUE=DATE:19641015
+SUMMARY:EVERTON | Fairs Cup | Primera ronda | 🏟️ | Vålerenga
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641014-everton-valerenga@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641014
+DTEND;VALUE=DATE:19641015
+SUMMARY:Everton 4-2 Vålerenga
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641111-kilmarnock-everton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641111
+DTEND;VALUE=DATE:19641112
+SUMMARY:EVERTON | Fairs Cup | Segona ronda | ✈️ | Kilmarnock
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641111-kilmarnock-everton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641111
+DTEND;VALUE=DATE:19641112
+SUMMARY:Kilmarnock 0-2 Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641123-everton-kilmarnock-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641123
+DTEND;VALUE=DATE:19641124
+SUMMARY:EVERTON | Fairs Cup | Segona ronda | 🏟️ | Kilmarnock
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19641123-everton-kilmarnock@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19641123
+DTEND;VALUE=DATE:19641124
+SUMMARY:Everton 4-1 Kilmarnock
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650120-manchester-united-everton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650120
+DTEND;VALUE=DATE:19650121
+SUMMARY:EVERTON | Fairs Cup | Tercera ronda | ✈️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650120-manchester-united-everton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650120
+DTEND;VALUE=DATE:19650121
+SUMMARY:Manchester United 1-1 Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650209-everton-manchester-united-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650209
+DTEND;VALUE=DATE:19650210
+SUMMARY:EVERTON | Fairs Cup | Tercera ronda | 🏟️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650209-everton-manchester-united@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650209
+DTEND;VALUE=DATE:19650210
+SUMMARY:Everton 1-2 Manchester United
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650928-1-fc-nurnberg-everton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650928
+DTEND;VALUE=DATE:19650929
+SUMMARY:EVERTON | Fairs Cup | Primera ronda | ✈️ | 1. FC Nürnberg
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19650928-1-fc-nurnberg-everton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19650928
+DTEND;VALUE=DATE:19650929
+SUMMARY:1. FC Nürnberg 1-1 Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651012-everton-1-fc-nurnberg-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651012
+DTEND;VALUE=DATE:19651013
+SUMMARY:EVERTON | Fairs Cup | Primera ronda | 🏟️ | 1. FC Nürnberg
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651012-everton-1-fc-nurnberg@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651012
+DTEND;VALUE=DATE:19651013
+SUMMARY:Everton 1-0 1. FC Nürnberg
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651103-ujpest-everton-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651103
+DTEND;VALUE=DATE:19651104
+SUMMARY:EVERTON | Fairs Cup | Segona ronda | ✈️ | Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651103-ujpest-everton@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651103
+DTEND;VALUE=DATE:19651104
+SUMMARY:Újpest 3-0 Everton
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651116-everton-ujpest-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651116
+DTEND;VALUE=DATE:19651117
+SUMMARY:EVERTON | Fairs Cup | Segona ronda | 🏟️ | Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19651116-everton-ujpest@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19651116
+DTEND;VALUE=DATE:19651117
+SUMMARY:Everton 2-1 Újpest
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19660928-aab-everton-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:EVERTON | Cup Winners' Cup | Primera ronda | ✈️ | AaB
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Aalborg Stadium\, Aalborg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19660928-aab-everton@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:AaB 0-0 Everton
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Aalborg Stadium\, Aalborg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661011-everton-aab-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661011
+DTEND;VALUE=DATE:19661012
+SUMMARY:EVERTON | Cup Winners' Cup | Primera ronda | 🏟️ | AaB
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661011-everton-aab@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661011
+DTEND;VALUE=DATE:19661012
+SUMMARY:Everton 2-1 AaB
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661109-real-zaragoza-everton-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661109
+DTEND;VALUE=DATE:19661110
+SUMMARY:EVERTON | Cup Winners' Cup | Segona ronda | ✈️ | Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup\nEstadi: La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661109-real-zaragoza-everton@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661109
+DTEND;VALUE=DATE:19661110
+SUMMARY:Real Zaragoza 2-0 Everton
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661123-everton-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661123
+DTEND;VALUE=DATE:19661124
+SUMMARY:EVERTON | Cup Winners' Cup | Segona ronda | 🏟️ | Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup\nEstadi: Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19661123-everton-real-zaragoza@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19661123
+DTEND;VALUE=DATE:19661124
+SUMMARY:Everton 1-0 Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Goodison Park\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-everton-keflavik-dia@sportcal
@@ -151,6 +419,81 @@ DTEND;VALUE=DATE:19710325
 SUMMARY:Panathinaikos 0-0 Everton
 DESCRIPTION:UEFA Champions League
 LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950914-kr-reykjavik-everton-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950914
+DTEND;VALUE=DATE:19950915
+SUMMARY:EVERTON | Cup Winners' Cup | Primera ronda | ✈️ | KR Reykjavík
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: KR-völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950914-kr-reykjavik-everton@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950914T180000Z
+DTEND:19950914T194500Z
+SUMMARY:KR Reykjavík 2-3 Everton
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:KR-völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950928-everton-kr-reykjavik-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19950928
+DTEND;VALUE=DATE:19950929
+SUMMARY:EVERTON | Cup Winners' Cup | Primera ronda | 🏟️ | KR Reykjaví
+ k
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19950928-everton-kr-reykjavik@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19950928T174500Z
+DTEND:19950928T193000Z
+SUMMARY:Everton 3-1 KR Reykjavík
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951019-everton-feyenoord-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19951019
+DTEND;VALUE=DATE:19951020
+SUMMARY:EVERTON | Cup Winners' Cup | Segona ronda | 🏟️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951019-everton-feyenoord@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19951019T174500Z
+DTEND:19951019T193000Z
+SUMMARY:Everton 0-0 Feyenoord
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951102-feyenoord-everton-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19951102
+DTEND;VALUE=DATE:19951103
+SUMMARY:EVERTON | Cup Winners' Cup | Segona ronda | ✈️ | Feyenoord 🇳
+ 🇱
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · European Cup Winners' Cup\nEsta
+ di: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19951102-feyenoord-everton@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19951102T190000Z
+DTEND:19951102T204500Z
+SUMMARY:Feyenoord 1-0 Everton
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20100814-blackburn-rovers-everton-dia@sportcal
