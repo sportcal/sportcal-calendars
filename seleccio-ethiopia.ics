@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ethiopia · Totes les competicions
+X-WR-CALDESC:Totes les competicions: AFCON.
+X-SPORTCAL-COMBINED:afcon
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:africa
+BEGIN:VEVENT
+UID:afcon-20130121-zambia-ethiopia-dia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART;VALUE=DATE:20130121
+DTEND;VALUE=DATE:20130122
+SUMMARY:ETHIOPIA | AFCON | Grup C | ✈️ | Zambia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Africa Cup of Nations\nEstadi: 
+ Mbombela Stadium\, Nelspruit
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130121-zambia-ethiopia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART:20130121T150000Z
+DTEND:20130121T164500Z
+SUMMARY:Zambia 1-1 Ethiopia
+DESCRIPTION:Africa Cup of Nations
+LOCATION:Mbombela Stadium\, Nelspruit
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130125-burkina-faso-ethiopia-dia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART;VALUE=DATE:20130125
+DTEND;VALUE=DATE:20130126
+SUMMARY:ETHIOPIA | AFCON | Grup C | ✈️ | Burkina Faso
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Africa Cup of Nations\nEstadi: 
+ Mbombela Stadium\, Nelspruit
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130125-burkina-faso-ethiopia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART:20130125T180000Z
+DTEND:20130125T194500Z
+SUMMARY:Burkina Faso 4-0 Ethiopia
+DESCRIPTION:Africa Cup of Nations
+LOCATION:Mbombela Stadium\, Nelspruit
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130129-ethiopia-nigeria-dia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART;VALUE=DATE:20130129
+DTEND;VALUE=DATE:20130130
+SUMMARY:ETHIOPIA | AFCON | Grup C | 🏟️ | Nigeria
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Africa Cup of Nations\nEstadi: 
+ Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130129-ethiopia-nigeria@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART:20130129T170000Z
+DTEND:20130129T184500Z
+SUMMARY:Ethiopia 0-2 Nigeria
+DESCRIPTION:Africa Cup of Nations
+LOCATION:Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220109-ethiopia-cape-verde-dia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:ETHIOPIA | AFCON | Grup A | 🏟️ | Cape Verde
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Africa Cup of Nations\nEstadi: 
+ Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220109-ethiopia-cape-verde@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART:20220109T190000Z
+DTEND:20220109T204500Z
+SUMMARY:Ethiopia 0-1 Cape Verde
+DESCRIPTION:Africa Cup of Nations
+LOCATION:Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220113-cameroon-ethiopia-dia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART;VALUE=DATE:20220113
+DTEND;VALUE=DATE:20220114
+SUMMARY:ETHIOPIA | AFCON | Grup A | ✈️ | Cameroon
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Africa Cup of Nations\nEstadi: 
+ Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220113-cameroon-ethiopia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART:20220113T160000Z
+DTEND:20220113T174500Z
+SUMMARY:Cameroon 4-1 Ethiopia
+DESCRIPTION:Africa Cup of Nations
+LOCATION:Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220117-burkina-faso-ethiopia-dia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART;VALUE=DATE:20220117
+DTEND;VALUE=DATE:20220118
+SUMMARY:ETHIOPIA | AFCON | Grup A | ✈️ | Burkina Faso
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Africa Cup of Nations\nEstadi: 
+ Kouekong Stadium\, Bafoussam
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220117-burkina-faso-ethiopia@sportcal
+DTSTAMP:20261218T160237Z
+DTSTART:20220117T160000Z
+DTEND:20220117T174500Z
+SUMMARY:Burkina Faso 1-1 Ethiopia
+DESCRIPTION:Africa Cup of Nations
+LOCATION:Kouekong Stadium\, Bafoussam
+END:VEVENT
+END:VCALENDAR
