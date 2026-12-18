@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hercules · Totes les competicions
-X-WR-CALDESC:Totes les competicions: KNVB Beker\, Copa del Rey\, Finnish Cu
- p\, LaLiga 2.
-X-SPORTCAL-COMBINED:beker,copadelrey,finnishcup,laliga2
+X-WR-CALDESC:Totes les competicions: KNVB Beker\, Central American Cup\, Co
+ pa del Rey\, Finnish Cup\, LaLiga 2.
+X-SPORTCAL-COMBINED:beker,concacafcac,copadelrey,finnishcup,laliga2
 BEGIN:VEVENT
 UID:copadelrey-20101027-hercules-malaga-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -1783,6 +1783,79 @@ DTEND:20241114T184500Z
 SUMMARY:Ejea 1-0 Hércules
 DESCRIPTION:Copa del Rey
 LOCATION:Luchán\, Ejea de los Caballeros
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250731-hercules-xelaju-dia@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART;VALUE=DATE:20250731
+DTEND;VALUE=DATE:20250801
+SUMMARY:HÉRCULES | Central American Cup | Grup D | 🏟️ | Xelajú
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF Central American Cup\n
+ Estadi: Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250731-hercules-xelaju@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART:20250731T020000Z
+DTEND:20250731T034500Z
+SUMMARY:Hércules 0-2 Xelajú
+DESCRIPTION:CONCACAF Central American Cup
+LOCATION:Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250807-hercules-olimpia-dia@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART;VALUE=DATE:20250807
+DTEND;VALUE=DATE:20250808
+SUMMARY:HÉRCULES | Central American Cup | Grup D | 🏟️ | Olimpia 🇵
+ 🇾
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · CONCACAF Central American Cup\n
+ Estadi: Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250807-hercules-olimpia@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART:20250807T040000Z
+DTEND:20250807T054500Z
+SUMMARY:Hércules 1-3 Olimpia
+DESCRIPTION:CONCACAF Central American Cup
+LOCATION:Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250813-aguila-hercules-dia@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:HÉRCULES | Central American Cup | Grup D | ✈️ | Águila
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · CONCACAF Central American Cup\n
+ Estadi: Estadio Cuscatlán\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250813-aguila-hercules@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART:20250813T040000Z
+DTEND:20250813T054500Z
+SUMMARY:Águila 2-0 Hércules
+DESCRIPTION:CONCACAF Central American Cup
+LOCATION:Estadio Cuscatlán\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250822-real-esteli-hercules-dia@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:HÉRCULES | Central American Cup | Grup D | ✈️ | Real Estelí
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · CONCACAF Central American Cup\n
+ Estadi: Estadio Independencia\, Estelí
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcac-20250822-real-esteli-hercules@sportcal
+DTSTAMP:20261218T015757Z
+DTSTART:20250822T040000Z
+DTEND:20250822T054500Z
+SUMMARY:Real Estelí 3-0 Hércules
+DESCRIPTION:CONCACAF Central American Cup
+LOCATION:Estadio Independencia\, Estelí
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260412-heinapaan-hanhet-hercules-dia@sportcal
