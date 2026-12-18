@@ -1,0 +1,1230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Zealand · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Women's Asian Cup\, W Championship\, W
+ omen's Nations Cup\, Women's World Cup.
+X-SPORTCAL-COMBINED:afcwasiancup,concacafwchampionship,ofcwomensnationscup,
+ wwc
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:oceania
+BEGIN:VEVENT
+UID:afcwasiancup-19750825-hong-kong-new-zealand-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750825
+DTEND;VALUE=DATE:19750826
+SUMMARY:NEW ZEALAND | Women's Asian Cup | Fase de grups - Grup B | ✈️ |
+  Hong Kong
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19750825-hong-kong-new-zealand@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750825
+DTEND;VALUE=DATE:19750826
+SUMMARY:Hong Kong 0-2 New Zealand
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19750827-new-zealand-malaysia-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750827
+DTEND;VALUE=DATE:19750828
+SUMMARY:NEW ZEALAND | Women's Asian Cup | Fase de grups - Grup B | 🏟️ 
+ | Malaysia
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19750827-new-zealand-malaysia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750827
+DTEND;VALUE=DATE:19750828
+SUMMARY:New Zealand 3-0 Malaysia
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19750831-new-zealand-australia-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750831
+DTEND;VALUE=DATE:19750901
+SUMMARY:NEW ZEALAND | Women's Asian Cup | Semifinals | 🏟️ | Australia
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19750831-new-zealand-australia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750831
+DTEND;VALUE=DATE:19750901
+SUMMARY:New Zealand 3-2 Australia
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19750902-new-zealand-thailand-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750902
+DTEND;VALUE=DATE:19750903
+SUMMARY:NEW ZEALAND | Women's Asian Cup | Final | 🏟️ | Thailand
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19750902-new-zealand-thailand@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19750902
+DTEND;VALUE=DATE:19750903
+SUMMARY:New Zealand 3-1 Thailand
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Government Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831128-new-zealand-australia-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831128
+DTEND;VALUE=DATE:19831129
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda | 🏟️ | Austr
+ alia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831128-new-zealand-australia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831128
+DTEND;VALUE=DATE:19831129
+SUMMARY:New Zealand 0-0 Australia
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831130-new-zealand-fiji-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831130
+DTEND;VALUE=DATE:19831201
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda | 🏟️ | Fiji
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831130-new-zealand-fiji@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831130
+DTEND;VALUE=DATE:19831201
+SUMMARY:New Zealand 15-1 Fiji
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831202-new-caledonia-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831202
+DTEND;VALUE=DATE:19831203
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda | ✈️ | New Ca
+ ledonia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831202-new-caledonia-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831202
+DTEND;VALUE=DATE:19831203
+SUMMARY:New Caledonia 0-6 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831204-new-zealand-australia-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831204
+DTEND;VALUE=DATE:19831205
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Final | 🏟️ | Australia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19831204-new-zealand-australia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19831204
+DTEND;VALUE=DATE:19831205
+SUMMARY:New Zealand 3-2 Australia
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890326-australia-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890326
+DTEND;VALUE=DATE:19890327
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda | ✈️ | Austra
+ lia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890326-australia-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890326
+DTEND;VALUE=DATE:19890327
+SUMMARY:Australia 0-2 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890328-new-zealand-chinese-taipei-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890328
+DTEND;VALUE=DATE:19890329
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda | 🏟️ | Chine
+ se Taipei
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890328-new-zealand-chinese-taipei@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890328
+DTEND;VALUE=DATE:19890329
+SUMMARY:New Zealand 1-0 Chinese Taipei
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890330-new-zealand-papua-new-guinea-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890330
+DTEND;VALUE=DATE:19890331
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda | 🏟️ | Papua
+  New Guinea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890330-new-zealand-papua-new-guinea@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890330
+DTEND;VALUE=DATE:19890331
+SUMMARY:New Zealand 5-0 Papua New Guinea
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890331-australia-b-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890331
+DTEND;VALUE=DATE:19890401
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda | ✈️ | Austra
+ lia B
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890331-australia-b-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890331
+DTEND;VALUE=DATE:19890401
+SUMMARY:Australia B 0-2 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890401-chinese-taipei-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890401
+DTEND;VALUE=DATE:19890402
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Final | ✈️ | Chinese Taipei
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19890401-chinese-taipei-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19890401
+DTEND;VALUE=DATE:19890402
+SUMMARY:Chinese Taipei 1-0 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Perry Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910519-new-zealand-papua-new-guinea-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910519
+DTEND;VALUE=DATE:19910520
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Matches | 🏟️ | Papua New G
+ uinea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910519-new-zealand-papua-new-guinea@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910519
+DTEND;VALUE=DATE:19910520
+SUMMARY:New Zealand 16-0 Papua New Guinea
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910520-new-zealand-australia-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910520
+DTEND;VALUE=DATE:19910521
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Matches | 🏟️ | Australia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910520-new-zealand-australia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910520
+DTEND;VALUE=DATE:19910521
+SUMMARY:New Zealand 1-0 Australia
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910523-papua-new-guinea-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910523
+DTEND;VALUE=DATE:19910524
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Matches | ✈️ | Papua New Gu
+ inea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910523-papua-new-guinea-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910523
+DTEND;VALUE=DATE:19910524
+SUMMARY:Papua New Guinea 0-11 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910524-australia-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910524
+DTEND;VALUE=DATE:19910525
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Matches | ✈️ | Australia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19910524-australia-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19910524
+DTEND;VALUE=DATE:19910525
+SUMMARY:Australia 1-0 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Marconi Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911117-denmark-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911117
+DTEND;VALUE=DATE:19911118
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | ✈️ | Denmark
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911117-denmark-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911117
+DTEND;VALUE=DATE:19911118
+SUMMARY:Denmark 3-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911119-norway-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911119
+DTEND;VALUE=DATE:19911120
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | ✈️ | Norway
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Guangdong Provincial Stadium\, 
+ Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911119-norway-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911119
+DTEND;VALUE=DATE:19911120
+SUMMARY:Norway 4-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Guangdong Provincial Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911121-china-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911121
+DTEND;VALUE=DATE:19911122
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | ✈️ | China
+DESCRIPTION:FIFA Women's World Cup\nEstadi: New Plaza Stadium\, Foshan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911121-china-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911121
+DTEND;VALUE=DATE:19911122
+SUMMARY:China 4-1 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:New Plaza Stadium\, Foshan
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-19930804-united-states-new-zealand-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:19930804
+DTEND;VALUE=DATE:19930805
+SUMMARY:NEW ZEALAND | W Championship | Final round | ✈️ | United States
+DESCRIPTION:Concacaf W Championship\nEstadi: New Hyde Park\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-19930804-united-states-new-zealand@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:19930804
+DTEND;VALUE=DATE:19930805
+SUMMARY:United States 3-0 New Zealand
+DESCRIPTION:Concacaf W Championship
+LOCATION:New Hyde Park\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-19930806-canada-new-zealand-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:19930806
+DTEND;VALUE=DATE:19930807
+SUMMARY:NEW ZEALAND | W Championship | Final round | ✈️ | Canada
+DESCRIPTION:Concacaf W Championship\nEstadi: New Hyde Park\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-19930806-canada-new-zealand@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:19930806
+DTEND;VALUE=DATE:19930807
+SUMMARY:Canada 0-0 New Zealand
+DESCRIPTION:Concacaf W Championship
+LOCATION:New Hyde Park\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-19930808-new-zealand-trinidad-and-tobago-dia@spor
+ tcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:19930808
+DTEND;VALUE=DATE:19930809
+SUMMARY:NEW ZEALAND | W Championship | Final round | 🏟️ | Trinidad and
+  Tobago
+DESCRIPTION:Concacaf W Championship\nEstadi: New Hyde Park\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-19930808-new-zealand-trinidad-and-tobago@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:19930808
+DTEND;VALUE=DATE:19930809
+SUMMARY:New Zealand 7-0 Trinidad and Tobago
+DESCRIPTION:Concacaf W Championship
+LOCATION:New Hyde Park\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941014-new-zealand-australia-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941014
+DTEND;VALUE=DATE:19941015
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | 🏟️ | Australia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941014-new-zealand-australia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941014
+DTEND;VALUE=DATE:19941015
+SUMMARY:New Zealand 2-1 Australia
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941015-new-zealand-papua-new-guinea-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941015
+DTEND;VALUE=DATE:19941016
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | 🏟️ | Papua New G
+ uinea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941015-new-zealand-papua-new-guinea@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941015
+DTEND;VALUE=DATE:19941016
+SUMMARY:New Zealand 2-0 Papua New Guinea
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941018-australia-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941018
+DTEND;VALUE=DATE:19941019
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | ✈️ | Australia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941018-australia-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941018
+DTEND;VALUE=DATE:19941019
+SUMMARY:Australia 1-0 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941020-papua-new-guinea-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941020
+DTEND;VALUE=DATE:19941021
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | ✈️ | Papua New Gu
+ inea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19941020-papua-new-guinea-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19941020
+DTEND;VALUE=DATE:19941021
+SUMMARY:Papua New Guinea 0-6 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981009-new-zealand-samoa-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981009
+DTEND;VALUE=DATE:19981010
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda - Grup A | 🏟
+ ️ | Samoa
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981009-new-zealand-samoa@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981009
+DTEND;VALUE=DATE:19981010
+SUMMARY:New Zealand 21-0 Samoa
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981011-new-zealand-fiji-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981011
+DTEND;VALUE=DATE:19981012
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Primera ronda - Grup A | 🏟
+ ️ | Fiji
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981011-new-zealand-fiji@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981011
+DTEND;VALUE=DATE:19981012
+SUMMARY:New Zealand 14-0 Fiji
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981015-new-zealand-papua-new-guinea-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981015
+DTEND;VALUE=DATE:19981016
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Semifinals | 🏟️ | Papua Ne
+ w Guinea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981015-new-zealand-papua-new-guinea@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981015
+DTEND;VALUE=DATE:19981016
+SUMMARY:New Zealand 5-0 Papua New Guinea
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981017-new-zealand-australia-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981017
+DTEND;VALUE=DATE:19981018
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Final | 🏟️ | Australia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-19981017-new-zealand-australia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:19981017
+DTEND;VALUE=DATE:19981018
+SUMMARY:New Zealand 1-3 Australia
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Mt Smart Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030407-samoa-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030407
+DTEND;VALUE=DATE:20030408
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | ✈️ | Samoa
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030407-samoa-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030407
+DTEND;VALUE=DATE:20030408
+SUMMARY:Samoa 0-15 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030409-cook-islands-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | ✈️ | Cook Islands
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030409-cook-islands-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:Cook Islands 0-9 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030411-papua-new-guinea-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030411
+DTEND;VALUE=DATE:20030412
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | ✈️ | Papua New Gu
+ inea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030411-papua-new-guinea-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030411
+DTEND;VALUE=DATE:20030412
+SUMMARY:Papua New Guinea 0-5 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030413-australia-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030413
+DTEND;VALUE=DATE:20030414
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | ✈️ | Australia
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20030413-australia-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20030413
+DTEND;VALUE=DATE:20030414
+SUMMARY:Australia 2-0 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Belconnen Soccer Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20070409-new-zealand-tonga-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20070409
+DTEND;VALUE=DATE:20070410
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | 🏟️ | Tonga
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Sir Ignatius Kilage Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20070409-new-zealand-tonga@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20070409
+DTEND;VALUE=DATE:20070410
+SUMMARY:New Zealand 6-1 Tonga
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Sir Ignatius Kilage Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20070411-new-zealand-solomon-islands-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20070411
+DTEND;VALUE=DATE:20070412
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | 🏟️ | Solomon Isl
+ ands
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Sir Ignatius Kilage Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20070411-new-zealand-solomon-islands@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20070411
+DTEND;VALUE=DATE:20070412
+SUMMARY:New Zealand 8-0 Solomon Islands
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Sir Ignatius Kilage Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20070413-papua-new-guinea-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20070413
+DTEND;VALUE=DATE:20070414
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Results | ✈️ | Papua New Gu
+ inea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: Sir Ignatius Kilage Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20070413-papua-new-guinea-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20070413
+DTEND;VALUE=DATE:20070414
+SUMMARY:Papua New Guinea 0-7 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Sir Ignatius Kilage Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070912-new-zealand-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070912
+DTEND;VALUE=DATE:20070913
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup D | 🏟️ | Brazil
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070912-new-zealand-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070912T090000Z
+DTEND:20070912T104500Z
+SUMMARY:New Zealand 0-5 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070915-denmark-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070915
+DTEND;VALUE=DATE:20070916
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup D | ✈️ | Denmark
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070915-denmark-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070915T090000Z
+DTEND:20070915T104500Z
+SUMMARY:Denmark 2-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070920-china-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup D | ✈️ | China
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070920-china-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070920T120000Z
+DTEND:20070920T134500Z
+SUMMARY:China 2-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20100929-new-zealand-vanuatu-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20100929
+DTEND;VALUE=DATE:20100930
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase de grups | 🏟️ | Vanua
+ tu
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: North Harbour Stadium\, Auckla
+ nd
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20100929-new-zealand-vanuatu@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20100929
+DTEND;VALUE=DATE:20100930
+SUMMARY:New Zealand 14-0 Vanuatu
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:North Harbour Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101001-cook-islands-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101001
+DTEND;VALUE=DATE:20101002
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase de grups | ✈️ | Cook I
+ slands
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: North Harbour Stadium\, Auckla
+ nd
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101001-cook-islands-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101001
+DTEND;VALUE=DATE:20101002
+SUMMARY:Cook Islands 0-10 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:North Harbour Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101003-tahiti-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101003
+DTEND;VALUE=DATE:20101004
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase de grups | ✈️ | Tahiti
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: North Harbour Stadium\, Auckla
+ nd
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101003-tahiti-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101003
+DTEND;VALUE=DATE:20101004
+SUMMARY:Tahiti 0-7 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:North Harbour Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101006-new-zealand-solomon-islands-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101006
+DTEND;VALUE=DATE:20101007
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase eliminatòria | 🏟️ | 
+ Solomon Islands
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: North Harbour Stadium\, Auckla
+ nd
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101006-new-zealand-solomon-islands@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101006
+DTEND;VALUE=DATE:20101007
+SUMMARY:New Zealand 8-0 Solomon Islands
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:North Harbour Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101008-new-zealand-papua-new-guinea-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101008
+DTEND;VALUE=DATE:20101009
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase eliminatòria | 🏟️ | 
+ Papua New Guinea
+DESCRIPTION:OFC Women's Nations Cup\nEstadi: North Harbour Stadium\, Auckla
+ nd
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20101008-new-zealand-papua-new-guinea@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20101008
+DTEND;VALUE=DATE:20101009
+SUMMARY:New Zealand 11-0 Papua New Guinea
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:North Harbour Stadium\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110627-japan-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110627
+DTEND;VALUE=DATE:20110628
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup B | ✈️ | Japan
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110627-japan-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110627T130000Z
+DTEND:20110627T144500Z
+SUMMARY:Japan 2-1 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110701-new-zealand-england-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110701
+DTEND;VALUE=DATE:20110702
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup B | 🏟️ | England
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110701-new-zealand-england@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110701T161500Z
+DTEND:20110701T180000Z
+SUMMARY:New Zealand 1-2 England
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110705-new-zealand-mexico-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110705
+DTEND;VALUE=DATE:20110706
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup B | 🏟️ | Mexico
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110705-new-zealand-mexico@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110705T161500Z
+DTEND:20110705T180000Z
+SUMMARY:New Zealand 2-2 Mexico
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20141025-new-zealand-tonga-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20141025
+DTEND;VALUE=DATE:20141026
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Matches | 🏟️ | Tonga
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Kalabond Oval\, Kokopo
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20141025-new-zealand-tonga@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20141025T010000Z
+DTEND:20141025T024500Z
+SUMMARY:New Zealand 16-0 Tonga
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Kalabond Oval\, Kokopo
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20141027-papua-new-guinea-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20141027
+DTEND;VALUE=DATE:20141028
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Matches | ✈️ | Papua New Gu
+ inea
+DESCRIPTION:Inici: 05:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Kalabond Oval\, Kokopo
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20141027-papua-new-guinea-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20141027T040000Z
+DTEND:20141027T054500Z
+SUMMARY:Papua New Guinea 0-3 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Kalabond Oval\, Kokopo
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20141029-cook-islands-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Matches | ✈️ | Cook Islands
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Kalabond Oval\, Kokopo
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20141029-cook-islands-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20141029T010000Z
+DTEND:20141029T024500Z
+SUMMARY:Cook Islands 0-11 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Kalabond Oval\, Kokopo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150607-new-zealand-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150607
+DTEND;VALUE=DATE:20150608
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | 🏟️ | Netherlands
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150607-new-zealand-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150607T010000Z
+DTEND:20150607T024500Z
+SUMMARY:New Zealand 0-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150612-canada-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150612
+DTEND;VALUE=DATE:20150613
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | ✈️ | Canada
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150612-canada-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150612T010000Z
+DTEND:20150612T024500Z
+SUMMARY:Canada 0-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-china-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150615T233000Z
+DTEND:20150616T011500Z
+SUMMARY:China 2-2 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Investors Group Field\, Winnipeg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-china-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150616
+DTEND;VALUE=DATE:20150617
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | ✈️ | China
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Investors Group Field\, Winnipeg
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181119-new-zealand-tonga-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20181119
+DTEND;VALUE=DATE:20181120
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase de grups - Grup B | 🏟
+ ️ | Tonga
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181119-new-zealand-tonga@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20181119T030000Z
+DTEND:20181119T044500Z
+SUMMARY:New Zealand 11-0 Tonga
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181122-new-zealand-cook-islands-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20181122
+DTEND;VALUE=DATE:20181123
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase de grups - Grup B | 🏟
+ ️ | Cook Islands
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181122-new-zealand-cook-islands@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20181122T060000Z
+DTEND:20181122T074500Z
+SUMMARY:New Zealand 6-0 Cook Islands
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181125-fiji-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20181125
+DTEND;VALUE=DATE:20181126
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Fase de grups - Grup B | ✈️
+  | Fiji
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181125-fiji-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20181125T060000Z
+DTEND:20181125T074500Z
+SUMMARY:Fiji 0-10 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181128-new-zealand-new-caledonia-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20181128
+DTEND;VALUE=DATE:20181129
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Semifinals | 🏟️ | New Cale
+ donia
+DESCRIPTION:Inici: 05:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Stade de Hnassé\, Lifou
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181128-new-zealand-new-caledonia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20181128T040000Z
+DTEND:20181128T054500Z
+SUMMARY:New Zealand 8-0 New Caledonia
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Stade de Hnassé\, Lifou
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181201-fiji-new-zealand-dia@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART;VALUE=DATE:20181201
+DTEND;VALUE=DATE:20181202
+SUMMARY:NEW ZEALAND | Women's Nations Cup | Final | ✈️ | Fiji
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · OFC Women's Nations Cup\nEstadi
+ : Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwomensnationscup-20181201-fiji-new-zealand@sportcal
+DTSTAMP:20261218T203814Z
+DTSTART:20181201T060000Z
+DTEND:20181201T074500Z
+SUMMARY:Fiji 0-8 New Zealand
+DESCRIPTION:OFC Women's Nations Cup
+LOCATION:Stade Numa-Daly Magenta\, Nouméa
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190611-new-zealand-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190611
+DTEND;VALUE=DATE:20190612
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup E | 🏟️ | Netherlands
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190611-new-zealand-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190611T130000Z
+DTEND:20190611T144500Z
+SUMMARY:New Zealand 0-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190615-canada-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190615
+DTEND;VALUE=DATE:20190616
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup E | ✈️ | Canada
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade des Alpes\, Grenoble
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190615-canada-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190615T190000Z
+DTEND:20190615T204500Z
+SUMMARY:Canada 2-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade des Alpes\, Grenoble
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190620-cameroon-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190620
+DTEND;VALUE=DATE:20190621
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup E | ✈️ | Cameroon
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190620-cameroon-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190620T160000Z
+DTEND:20190620T174500Z
+SUMMARY:Cameroon 2-1 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230720-new-zealand-norway-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230720
+DTEND;VALUE=DATE:20230721
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | 🏟️ | Norway
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230720-new-zealand-norway@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230720T070000Z
+DTEND:20230720T084500Z
+SUMMARY:New Zealand 1-0 Norway
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-new-zealand-philippines-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | 🏟️ | Philippines
+DESCRIPTION:Inici: 07:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-new-zealand-philippines@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230725T053000Z
+DTEND:20230725T071500Z
+SUMMARY:New Zealand 0-1 Philippines
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-switzerland-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | ✈️ | Switzerland
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-switzerland-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230730T070000Z
+DTEND:20230730T084500Z
+SUMMARY:Switzerland 0-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270624-brazil-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | ✈️ | Brazil
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270624-brazil-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270624T190000Z
+DTEND:20270624T204500Z
+SUMMARY:Brazil - New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-new-zealand-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270704T220000Z
+DTEND:20270704T234500Z
+SUMMARY:New Zealand - North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-new-zealand-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:NEW ZEALAND | Women's World Cup | Grup A | 🏟️ | North Korea
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guyana · Totes les competicions
+X-WR-CALDESC:Totes les competicions: W Championship.
+X-SPORTCAL-COMBINED:concacafwchampionship
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:south-america
+BEGIN:VEVENT
+UID:concacafwchampionship-20101030-mexico-guyana-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20101030
+DTEND;VALUE=DATE:20101031
+SUMMARY:GUYANA | W Championship | Fase de grups - Grup A | ✈️ | Mexico
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Concacaf W Championship\nEstadi
+ : Estadio de Béisbol Beto Ávila\, Cancún
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20101030-mexico-guyana@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART:20101030T003000Z
+DTEND:20101030T021500Z
+SUMMARY:Mexico 7-2 Guyana
+DESCRIPTION:Concacaf W Championship
+LOCATION:Estadio de Béisbol Beto Ávila\, Cancún
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20101101-canada-guyana@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART:20101031T230000Z
+DTEND:20101101T004500Z
+SUMMARY:Canada 8-0 Guyana
+DESCRIPTION:Concacaf W Championship
+LOCATION:Estadio de Béisbol Beto Ávila\, Cancún
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20101101-canada-guyana-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20101101
+DTEND;VALUE=DATE:20101102
+SUMMARY:GUYANA | W Championship | Fase de grups - Grup A | ✈️ | Canada
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Concacaf W Championship\nEstadi
+ : Estadio de Béisbol Beto Ávila\, Cancún
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20101103-guyana-trinidad-and-tobago@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART:20101102T230000Z
+DTEND:20101103T004500Z
+SUMMARY:Guyana 1-4 Trinidad and Tobago
+DESCRIPTION:Concacaf W Championship
+LOCATION:Estadio de Béisbol Beto Ávila\, Cancún
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20101103-guyana-trinidad-and-tobago-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20101103
+DTEND;VALUE=DATE:20101104
+SUMMARY:GUYANA | W Championship | Fase de grups - Grup A | 🏟️ | Trinid
+ ad and Tobago
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Concacaf W Championship\nEstadi
+ : Estadio de Béisbol Beto Ávila\, Cancún
+END:VEVENT
+END:VCALENDAR

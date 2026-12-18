@@ -4,11 +4,427 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ireland · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Nations League.
-X-SPORTCAL-COMBINED:nationsleague
+X-WR-CALDESC:Totes les competicions: Nations League\, Euro\, World Cup.
+X-SPORTCAL-COMBINED:nationsleague,uefaeuro,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:uefaeuro-19880612-england-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880612
+DTEND;VALUE=DATE:19880613
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | ✈️ | England
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · UEFA Euro\nEstadi: Neckarstadio
+ n\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880612-england-republic-of-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880612T133000Z
+DTEND:19880612T151500Z
+SUMMARY:England 0-1 Republic of Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880615-republic-of-ireland-soviet-union-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880615
+DTEND;VALUE=DATE:19880616
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | 🏟️ | Soviet Union
+DESCRIPTION:Inici: 20:15 (Europe/Madrid) · UEFA Euro\nEstadi: Niedersachse
+ nstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880615-republic-of-ireland-soviet-union@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880615T181500Z
+DTEND:19880615T200000Z
+SUMMARY:Republic of Ireland 1-1 Soviet Union
+DESCRIPTION:UEFA Euro
+LOCATION:Niedersachsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880618-republic-of-ireland-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880618
+DTEND;VALUE=DATE:19880619
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | 🏟️ | Netherlands
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · UEFA Euro\nEstadi: Parkstadion\
+ , Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880618-republic-of-ireland-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880618T133000Z
+DTEND:19880618T151500Z
+SUMMARY:Republic of Ireland 0-1 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900611-england-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900611
+DTEND;VALUE=DATE:19900612
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900611-england-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900611T190000Z
+DTEND:19900611T204500Z
+SUMMARY:England 1-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900617-republic-of-ireland-egypt-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900617
+DTEND;VALUE=DATE:19900618
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Egypt
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900617-republic-of-ireland-egypt@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900617T150000Z
+DTEND:19900617T164500Z
+SUMMARY:Republic of Ireland 0-0 Egypt
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-republic-of-ireland-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900621
+DTEND;VALUE=DATE:19900622
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Netherlands
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-republic-of-ireland-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900621T190000Z
+DTEND:19900621T204500Z
+SUMMARY:Republic of Ireland 1-1 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900625-republic-of-ireland-romania-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900625
+DTEND;VALUE=DATE:19900626
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Vuitens de final | 🏟️ | Roma
+ nia
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900625-republic-of-ireland-romania@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900625T150000Z
+DTEND:19900625T164500Z
+SUMMARY:Republic of Ireland 0-0 Romania
+DESCRIPTION:FIFA World Cup\nRepublic of Ireland won 5–4 on penalties.
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900630-republic-of-ireland-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900630
+DTEND;VALUE=DATE:19900701
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Quarts de final | 🏟️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900630-republic-of-ireland-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900630T190000Z
+DTEND:19900630T204500Z
+SUMMARY:Republic of Ireland 0-1 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-italy-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940618
+DTEND;VALUE=DATE:19940619
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Giants 
+ Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-italy-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940618T080000Z
+DTEND:19940618T094500Z
+SUMMARY:Italy 0-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940624-mexico-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940624
+DTEND;VALUE=DATE:19940625
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Mexico
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Citrus 
+ Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940624-mexico-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940624T163000Z
+DTEND:19940624T181500Z
+SUMMARY:Mexico 2-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Citrus Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940628-republic-of-ireland-norway-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940628
+DTEND;VALUE=DATE:19940629
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Norway
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Giants 
+ Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940628-republic-of-ireland-norway@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940628T163000Z
+DTEND:19940628T181500Z
+SUMMARY:Republic of Ireland 0-0 Norway
+DESCRIPTION:FIFA World Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-netherlands-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940704
+DTEND;VALUE=DATE:19940705
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Vuitens de final | ✈️ | Nethe
+ rlands
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Citrus 
+ Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-netherlands-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940704T160000Z
+DTEND:19940704T174500Z
+SUMMARY:Netherlands 2-0 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Citrus Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020601-republic-of-ireland-cameroon-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020601
+DTEND;VALUE=DATE:20020602
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Cameroon
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Niigata
+  Stadium\, Niigata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020601-republic-of-ireland-cameroon@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020601T063000Z
+DTEND:20020601T081500Z
+SUMMARY:Republic of Ireland 1-1 Cameroon
+DESCRIPTION:FIFA World Cup
+LOCATION:Niigata Stadium\, Niigata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-germany-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020605
+DTEND;VALUE=DATE:20020606
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Kashima
+  Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-germany-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020605T113000Z
+DTEND:20020605T131500Z
+SUMMARY:Germany 1-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Kashima Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020611-saudi-arabia-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020611
+DTEND;VALUE=DATE:20020612
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Saudi Arabia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Interna
+ tional Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020611-saudi-arabia-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020611T113000Z
+DTEND:20020611T131500Z
+SUMMARY:Saudi Arabia 0-3 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020616-spain-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020616
+DTEND;VALUE=DATE:20020617
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Vuitens de final | ✈️ | Spain
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Suwon W
+ orld Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020616-spain-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020616T113000Z
+DTEND:20020616T131500Z
+SUMMARY:Spain 1-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup\nSpain won 3–2 on penalties.
+LOCATION:Suwon World Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120610-republic-of-ireland-croatia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120610
+DTEND;VALUE=DATE:20120611
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | 🏟️ | Croatia
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stadion Miej
+ ski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120610-republic-of-ireland-croatia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120610T184500Z
+DTEND:20120610T203000Z
+SUMMARY:Republic of Ireland 1-3 Croatia
+DESCRIPTION:UEFA Euro
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120614-spain-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120614
+DTEND;VALUE=DATE:20120615
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: PGE Arena\, 
+ Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120614-spain-republic-of-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120614T184500Z
+DTEND:20120614T203000Z
+SUMMARY:Spain 4-0 Republic of Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:PGE Arena\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120618-italy-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120618
+DTEND;VALUE=DATE:20120619
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stadion Miej
+ ski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120618-italy-republic-of-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120618T184500Z
+DTEND:20120618T203000Z
+SUMMARY:Italy 2-0 Republic of Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160613-republic-of-ireland-sweden-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160613
+DTEND;VALUE=DATE:20160614
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | 🏟️ | Sweden
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Fra
+ nce\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160613-republic-of-ireland-sweden@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160613T160000Z
+DTEND:20160613T174500Z
+SUMMARY:Republic of Ireland 1-1 Sweden
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160618-belgium-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160618
+DTEND;VALUE=DATE:20160619
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | ✈️ | Belgium
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Bor
+ deaux\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160618-belgium-republic-of-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160618T130000Z
+DTEND:20160618T144500Z
+SUMMARY:Belgium 3-0 Republic of Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Bordeaux\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160622-italy-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160622
+DTEND;VALUE=DATE:20160623
+SUMMARY:REPUBLIC OF IRELAND | Euro | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade Pierre
+ -Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160622-italy-republic-of-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160622T190000Z
+DTEND:20160622T204500Z
+SUMMARY:Italy 0-1 Republic of Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160626-france-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160626
+DTEND;VALUE=DATE:20160627
+SUMMARY:REPUBLIC OF IRELAND | Euro | Vuitens de final | ✈️ | France
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Parc Olympiq
+ ue Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160626-france-republic-of-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160626T130000Z
+DTEND:20160626T144500Z
+SUMMARY:France 2-1 Republic of Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
+END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20180906-wales-ireland-dia@sportcal
 DTSTAMP:20261218T081318Z

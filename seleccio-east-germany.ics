@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:East Germany · Totes les competicions
+X-WR-CALDESC:Totes les competicions: World Cup.
+X-SPORTCAL-COMBINED:worldcup
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:worldcup-19740614-east-germany-australia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740614
+DTEND;VALUE=DATE:19740615
+SUMMARY:EAST GERMANY | World Cup | Matches | 🏟️ | Australia
+DESCRIPTION:FIFA World Cup\nEstadi: Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740614-east-germany-australia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740614
+DTEND;VALUE=DATE:19740615
+SUMMARY:East Germany 2-0 Australia
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740618-chile-east-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740618
+DTEND;VALUE=DATE:19740619
+SUMMARY:EAST GERMANY | World Cup | Matches | ✈️ | Chile
+DESCRIPTION:FIFA World Cup\nEstadi: Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740618-chile-east-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740618
+DTEND;VALUE=DATE:19740619
+SUMMARY:Chile 1-1 East Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740622-east-germany-west-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740622
+DTEND;VALUE=DATE:19740623
+SUMMARY:EAST GERMANY | World Cup | Details | 🏟️ | West Germany
+DESCRIPTION:FIFA World Cup\nEstadi: Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740622-east-germany-west-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740622
+DTEND;VALUE=DATE:19740623
+SUMMARY:East Germany 1-0 West Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-brazil-east-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740626
+DTEND;VALUE=DATE:19740627
+SUMMARY:EAST GERMANY | World Cup | Matches | ✈️ | Brazil
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Nieders
+ achsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-brazil-east-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740626T183000Z
+DTEND:19740626T201500Z
+SUMMARY:Brazil 1-0 East Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Niedersachsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-east-germany-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740630
+DTEND;VALUE=DATE:19740701
+SUMMARY:EAST GERMANY | World Cup | Matches | 🏟️ | Netherlands
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parksta
+ dion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-east-germany-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740630T150000Z
+DTEND:19740630T164500Z
+SUMMARY:East Germany 0-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-argentina-east-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740703
+DTEND;VALUE=DATE:19740704
+SUMMARY:EAST GERMANY | World Cup | Matches | ✈️ | Argentina
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Parksta
+ dion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-argentina-east-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740703T183000Z
+DTEND:19740703T201500Z
+SUMMARY:Argentina 1-1 East Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+END:VCALENDAR

@@ -4,14 +4,2076 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ecuador · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América.
-X-SPORTCAL-COMBINED:copaamerica
+X-WR-CALDESC:Totes les competicions: Copa América\, Gold Cup\, World Cup.
+X-SPORTCAL-COMBINED:copaamerica,goldcup,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamerica-19390115-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390115
+DTEND;VALUE=DATE:19390116
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19390115-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390115
+DTEND;VALUE=DATE:19390116
+SUMMARY:Peru 5-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19390122-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390122
+DTEND;VALUE=DATE:19390123
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19390122-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390122
+DTEND;VALUE=DATE:19390123
+SUMMARY:Uruguay 6-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19390205-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390205
+DTEND;VALUE=DATE:19390206
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19390205-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390205
+DTEND;VALUE=DATE:19390206
+SUMMARY:Chile 4-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19390212-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390212
+DTEND;VALUE=DATE:19390213
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19390212-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19390212
+DTEND;VALUE=DATE:19390213
+SUMMARY:Paraguay 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410202-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410202
+DTEND;VALUE=DATE:19410203
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410202-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410202
+DTEND;VALUE=DATE:19410203
+SUMMARY:Chile 5-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410209-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410209
+DTEND;VALUE=DATE:19410210
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410209-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410209
+DTEND;VALUE=DATE:19410210
+SUMMARY:Uruguay 6-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410216-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410216
+DTEND;VALUE=DATE:19410217
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410216-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410216
+DTEND;VALUE=DATE:19410217
+SUMMARY:Argentina 6-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410223-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410223
+DTEND;VALUE=DATE:19410224
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410223-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410223
+DTEND;VALUE=DATE:19410224
+SUMMARY:Peru 4-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420118-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420118
+DTEND;VALUE=DATE:19420119
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420118-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420118
+DTEND;VALUE=DATE:19420119
+SUMMARY:Uruguay 7-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420122-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420122
+DTEND;VALUE=DATE:19420123
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420122-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420122
+DTEND;VALUE=DATE:19420123
+SUMMARY:Argentina 12-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420125-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420125
+DTEND;VALUE=DATE:19420126
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420125-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420125
+DTEND;VALUE=DATE:19420126
+SUMMARY:Paraguay 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420128-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420128
+DTEND;VALUE=DATE:19420129
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420128-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420128
+DTEND;VALUE=DATE:19420129
+SUMMARY:Peru 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420131-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420131
+DTEND;VALUE=DATE:19420201
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420131-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420131
+DTEND;VALUE=DATE:19420201
+SUMMARY:Brazil 5-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420205-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420205
+DTEND;VALUE=DATE:19420206
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420205-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420205
+DTEND;VALUE=DATE:19420206
+SUMMARY:Chile 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450114-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450114
+DTEND;VALUE=DATE:19450115
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450114-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450114
+DTEND;VALUE=DATE:19450115
+SUMMARY:Chile 6-3 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450124-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450124
+DTEND;VALUE=DATE:19450125
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450124-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450124
+DTEND;VALUE=DATE:19450125
+SUMMARY:Uruguay 5-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450131-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450131
+DTEND;VALUE=DATE:19450201
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450131-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450131
+DTEND;VALUE=DATE:19450201
+SUMMARY:Argentina 4-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450211-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450211
+DTEND;VALUE=DATE:19450212
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450211-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450211
+DTEND;VALUE=DATE:19450212
+SUMMARY:Bolivia 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450218-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450218
+DTEND;VALUE=DATE:19450219
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450218-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450218
+DTEND;VALUE=DATE:19450219
+SUMMARY:Colombia 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450221-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450221
+DTEND;VALUE=DATE:19450222
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450221-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450221
+DTEND;VALUE=DATE:19450222
+SUMMARY:Brazil 9-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471130-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471130
+DTEND;VALUE=DATE:19471201
+SUMMARY:ECUADOR | Copa América | Final round | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471130-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471130
+DTEND;VALUE=DATE:19471201
+SUMMARY:Ecuador 2-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471204-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471204
+DTEND;VALUE=DATE:19471205
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471204-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471204
+DTEND;VALUE=DATE:19471205
+SUMMARY:Colombia 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471211-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471211
+DTEND;VALUE=DATE:19471212
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471211-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471211
+DTEND;VALUE=DATE:19471212
+SUMMARY:Chile 3-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471216-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471216
+DTEND;VALUE=DATE:19471217
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471216-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471216
+DTEND;VALUE=DATE:19471217
+SUMMARY:Uruguay 6-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471220-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471220
+DTEND;VALUE=DATE:19471221
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471220-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471220
+DTEND;VALUE=DATE:19471221
+SUMMARY:Peru 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471225-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471225
+DTEND;VALUE=DATE:19471226
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471225-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471225
+DTEND;VALUE=DATE:19471226
+SUMMARY:Argentina 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471229-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471229
+DTEND;VALUE=DATE:19471230
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471229-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471229
+DTEND;VALUE=DATE:19471230
+SUMMARY:Paraguay 4-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490403-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490403
+DTEND;VALUE=DATE:19490404
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490403-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490403
+DTEND;VALUE=DATE:19490404
+SUMMARY:Brazil 9-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490410-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490410
+DTEND;VALUE=DATE:19490411
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490410-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490410
+DTEND;VALUE=DATE:19490411
+SUMMARY:Paraguay 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490413-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490413
+DTEND;VALUE=DATE:19490414
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490413-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490413
+DTEND;VALUE=DATE:19490414
+SUMMARY:Uruguay 3-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490417-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490417
+DTEND;VALUE=DATE:19490418
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490417-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490417
+DTEND;VALUE=DATE:19490418
+SUMMARY:Chile 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490420-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490420
+DTEND;VALUE=DATE:19490421
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490420-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490420
+DTEND;VALUE=DATE:19490421
+SUMMARY:Peru 4-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490425-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490425
+DTEND;VALUE=DATE:19490426
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490425-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490425
+DTEND;VALUE=DATE:19490426
+SUMMARY:Bolivia 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490503-ecuador-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490503
+DTEND;VALUE=DATE:19490504
+SUMMARY:ECUADOR | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490503-ecuador-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490503
+DTEND;VALUE=DATE:19490504
+SUMMARY:Ecuador 4-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530228-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530228
+DTEND;VALUE=DATE:19530301
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530228-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530228
+DTEND;VALUE=DATE:19530301
+SUMMARY:Peru 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530304-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530304
+DTEND;VALUE=DATE:19530305
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530304-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530304
+DTEND;VALUE=DATE:19530305
+SUMMARY:Paraguay 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530308-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530308
+DTEND;VALUE=DATE:19530309
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530308-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530308
+DTEND;VALUE=DATE:19530309
+SUMMARY:Bolivia 1-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530312-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530312
+DTEND;VALUE=DATE:19530313
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530312-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530312
+DTEND;VALUE=DATE:19530313
+SUMMARY:Brazil 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530319-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530319
+DTEND;VALUE=DATE:19530320
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530319-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530319
+DTEND;VALUE=DATE:19530320
+SUMMARY:Chile 3-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530323-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530323
+DTEND;VALUE=DATE:19530324
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530323-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530323
+DTEND;VALUE=DATE:19530324
+SUMMARY:Uruguay 6-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550227-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550227
+DTEND;VALUE=DATE:19550228
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550227-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550227
+DTEND;VALUE=DATE:19550228
+SUMMARY:Chile 7-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550309-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550309
+DTEND;VALUE=DATE:19550310
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550309-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550309
+DTEND;VALUE=DATE:19550310
+SUMMARY:Argentina 4-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550313-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550313
+DTEND;VALUE=DATE:19550314
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550313-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550313
+DTEND;VALUE=DATE:19550314
+SUMMARY:Peru 4-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550316-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550316
+DTEND;VALUE=DATE:19550317
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550316-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550316
+DTEND;VALUE=DATE:19550317
+SUMMARY:Paraguay 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550323-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550323
+DTEND;VALUE=DATE:19550324
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550323-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550323
+DTEND;VALUE=DATE:19550324
+SUMMARY:Uruguay 5-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570307-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570307
+DTEND;VALUE=DATE:19570308
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570307-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570307
+DTEND;VALUE=DATE:19570308
+SUMMARY:Uruguay 5-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570310-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570310
+DTEND;VALUE=DATE:19570311
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570310-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570310
+DTEND;VALUE=DATE:19570311
+SUMMARY:Peru 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570317-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570317
+DTEND;VALUE=DATE:19570318
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570317-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570317
+DTEND;VALUE=DATE:19570318
+SUMMARY:Argentina 3-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570321-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570321
+DTEND;VALUE=DATE:19570322
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570321-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570321
+DTEND;VALUE=DATE:19570322
+SUMMARY:Brazil 7-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570324-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570324
+DTEND;VALUE=DATE:19570325
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570324-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570324
+DTEND;VALUE=DATE:19570325
+SUMMARY:Chile 2-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570401-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570401
+DTEND;VALUE=DATE:19570402
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570401-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570401
+DTEND;VALUE=DATE:19570402
+SUMMARY:Colombia 4-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591206-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591206
+DTEND;VALUE=DATE:19591207
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591206-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591206
+DTEND;VALUE=DATE:19591207
+SUMMARY:Uruguay 4-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591212-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591212
+DTEND;VALUE=DATE:19591213
+SUMMARY:ECUADOR | Copa América | Matches | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591212-ecuador-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591212
+DTEND;VALUE=DATE:19591213
+SUMMARY:Ecuador 1-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591219-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591219
+DTEND;VALUE=DATE:19591220
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591219-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591219
+DTEND;VALUE=DATE:19591220
+SUMMARY:Brazil 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591225-ecuador-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591225
+DTEND;VALUE=DATE:19591226
+SUMMARY:ECUADOR | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591225-ecuador-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591225
+DTEND;VALUE=DATE:19591226
+SUMMARY:Ecuador 3-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:Bolivia 4-4 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630314-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630314
+DTEND;VALUE=DATE:19630315
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630314-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630314
+DTEND;VALUE=DATE:19630315
+SUMMARY:Paraguay 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630317-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630317
+DTEND;VALUE=DATE:19630318
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630317-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630317
+DTEND;VALUE=DATE:19630318
+SUMMARY:Peru 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630320-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630320
+DTEND;VALUE=DATE:19630321
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630320-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630320
+DTEND;VALUE=DATE:19630321
+SUMMARY:Argentina 4-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630327-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630327
+DTEND;VALUE=DATE:19630328
+SUMMARY:ECUADOR | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630327-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630327
+DTEND;VALUE=DATE:19630328
+SUMMARY:Brazil 2-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-ecuador-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:ECUADOR | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-ecuador-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:Ecuador 4-3 Colombia
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19661221-ecuador-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19661221
+DTEND;VALUE=DATE:19661222
+SUMMARY:ECUADOR | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19661221-ecuador-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19661221
+DTEND;VALUE=DATE:19661222
+SUMMARY:Ecuador 2-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19661228-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19661228
+DTEND;VALUE=DATE:19661229
+SUMMARY:ECUADOR | Copa América | Matches | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Manuel Ferreira\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19661228-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19661228
+DTEND;VALUE=DATE:19661229
+SUMMARY:Paraguay 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Manuel Ferreira\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750724-ecuador-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750724
+DTEND;VALUE=DATE:19750725
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | 🏟️ | Paragu
+ ay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750724-ecuador-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750724
+DTEND;VALUE=DATE:19750725
+SUMMARY:Ecuador 2-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750727-ecuador-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750727
+DTEND;VALUE=DATE:19750728
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | 🏟️ | Colomb
+ ia
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750727-ecuador-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750727
+DTEND;VALUE=DATE:19750728
+SUMMARY:Ecuador 1-3 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750807-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750807
+DTEND;VALUE=DATE:19750808
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750807-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750807
+DTEND;VALUE=DATE:19750808
+SUMMARY:Colombia 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750810-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750810
+DTEND;VALUE=DATE:19750811
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | ✈️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750810-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750810
+DTEND;VALUE=DATE:19750811
+SUMMARY:Paraguay 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790829-ecuador-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790829
+DTEND;VALUE=DATE:19790830
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | 🏟️ | Paragu
+ ay
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790829-ecuador-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790829
+DTEND;VALUE=DATE:19790830
+SUMMARY:Ecuador 1-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790905-ecuador-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790905
+DTEND;VALUE=DATE:19790906
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | 🏟️ | Urugua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790905-ecuador-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790905
+DTEND;VALUE=DATE:19790906
+SUMMARY:Ecuador 2-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790913-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790913
+DTEND;VALUE=DATE:19790914
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | ✈️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790913-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790913
+DTEND;VALUE=DATE:19790914
+SUMMARY:Paraguay 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790916-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790916
+DTEND;VALUE=DATE:19790917
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790916-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790916
+DTEND;VALUE=DATE:19790917
+SUMMARY:Uruguay 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830810-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830810
+DTEND;VALUE=DATE:19830811
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | 🏟️ | Argent
+ ina
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830810-ecuador-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830810
+DTEND;VALUE=DATE:19830811
+SUMMARY:Ecuador 2-2 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830817-ecuador-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830817
+DTEND;VALUE=DATE:19830818
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830817-ecuador-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830817
+DTEND;VALUE=DATE:19830818
+SUMMARY:Ecuador 0-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830901-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830901
+DTEND;VALUE=DATE:19830902
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830901-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830901
+DTEND;VALUE=DATE:19830902
+SUMMARY:Brazil 5-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830907-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830907
+DTEND;VALUE=DATE:19830908
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830907-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830907
+DTEND;VALUE=DATE:19830908
+SUMMARY:Argentina 2-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870702-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870702
+DTEND;VALUE=DATE:19870703
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870702-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870702
+DTEND;VALUE=DATE:19870703
+SUMMARY:Argentina 3-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870704-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870704
+DTEND;VALUE=DATE:19870705
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870704-peru-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870704
+DTEND;VALUE=DATE:19870705
+SUMMARY:Peru 1-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890702-ecuador-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890702
+DTEND;VALUE=DATE:19890703
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | 🏟️ | Urugua
+ y
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890702-ecuador-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890702
+DTEND;VALUE=DATE:19890703
+SUMMARY:Ecuador 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890704-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890704
+DTEND;VALUE=DATE:19890705
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890704-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890704
+DTEND;VALUE=DATE:19890705
+SUMMARY:Argentina 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890706-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890706
+DTEND;VALUE=DATE:19890707
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | 🏟️ | Bolivi
+ a
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890706-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890706
+DTEND;VALUE=DATE:19890707
+SUMMARY:Ecuador 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890710-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890710
+DTEND;VALUE=DATE:19890711
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890710-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890710
+DTEND;VALUE=DATE:19890711
+SUMMARY:Chile 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910707-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910707
+DTEND;VALUE=DATE:19910708
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Playa Ancha\, Valparaíso
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910707-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910707
+DTEND;VALUE=DATE:19910708
+SUMMARY:Colombia 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Playa Ancha\, Valparaíso
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910709-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910709
+DTEND;VALUE=DATE:19910710
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910709-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910709
+DTEND;VALUE=DATE:19910710
+SUMMARY:Uruguay 1-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910713-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910713
+DTEND;VALUE=DATE:19910714
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | 🏟️ | Bolivi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910713-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910713
+DTEND;VALUE=DATE:19910714
+SUMMARY:Ecuador 4-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910715-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910715
+DTEND;VALUE=DATE:19910716
+SUMMARY:ECUADOR | Copa América | Primera ronda - Grup B | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910715-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910715
+DTEND;VALUE=DATE:19910716
+SUMMARY:Brazil 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930615-ecuador-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930615
+DTEND;VALUE=DATE:19930616
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | 🏟️ | Venezu
+ ela
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930615-ecuador-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930615
+DTEND;VALUE=DATE:19930616
+SUMMARY:Ecuador 6-1 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930619-ecuador-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930619
+DTEND;VALUE=DATE:19930620
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | 🏟️ | United
+  States
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930619-ecuador-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930619
+DTEND;VALUE=DATE:19930620
+SUMMARY:Ecuador 2-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930622-ecuador-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930622
+DTEND;VALUE=DATE:19930623
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | 🏟️ | Urugua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930622-ecuador-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930622
+DTEND;VALUE=DATE:19930623
+SUMMARY:Ecuador 2-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930626-ecuador-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930626
+DTEND;VALUE=DATE:19930627
+SUMMARY:ECUADOR | Copa América | Quarts de final | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930626-ecuador-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930626
+DTEND;VALUE=DATE:19930627
+SUMMARY:Ecuador 3-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930630-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930630
+DTEND;VALUE=DATE:19930701
+SUMMARY:ECUADOR | Copa América | Semifinals | ✈️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930630-mexico-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930630
+DTEND;VALUE=DATE:19930701
+SUMMARY:Mexico 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930703-ecuador-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930703
+DTEND;VALUE=DATE:19930704
+SUMMARY:ECUADOR | Copa América | Partit pel tercer lloc | 🏟️ | Colomb
+ ia
+DESCRIPTION:Copa América\nEstadi: Estadio Reales Tamarindos\, Portoviejo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930703-ecuador-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930703
+DTEND;VALUE=DATE:19930704
+SUMMARY:Ecuador 0-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Reales Tamarindos\, Portoviejo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950707-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950707
+DTEND;VALUE=DATE:19950708
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950707-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950707
+DTEND;VALUE=DATE:19950708
+SUMMARY:Brazil 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950710-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950710
+DTEND;VALUE=DATE:19950711
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950710-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950710
+DTEND;VALUE=DATE:19950711
+SUMMARY:Colombia 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950713-ecuador-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950713
+DTEND;VALUE=DATE:19950714
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950713-ecuador-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950713
+DTEND;VALUE=DATE:19950714
+SUMMARY:Ecuador 2-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970611-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970611
+DTEND;VALUE=DATE:19970612
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | 🏟️ | Argent
+ ina
+DESCRIPTION:Copa América\nEstadi: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970611-ecuador-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970611
+DTEND;VALUE=DATE:19970612
+SUMMARY:Ecuador 0-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970614-paraguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970614
+DTEND;VALUE=DATE:19970615
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | ✈️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970614-paraguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970614
+DTEND;VALUE=DATE:19970615
+SUMMARY:Paraguay 0-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970617-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970617
+DTEND;VALUE=DATE:19970618
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970617-chile-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970617
+DTEND;VALUE=DATE:19970618
+SUMMARY:Chile 1-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970622-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970622
+DTEND;VALUE=DATE:19970623
+SUMMARY:ECUADOR | Copa América | Quarts de final | ✈️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970622-mexico-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970622
+DTEND;VALUE=DATE:19970623
+SUMMARY:Mexico 1-1 Ecuador
+DESCRIPTION:Copa América\nMexico won 4–3 on penalties.
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990701-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990701
+DTEND;VALUE=DATE:19990702
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990701-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990701
+DTEND;VALUE=DATE:19990702
+SUMMARY:Argentina 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990704-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990704
+DTEND;VALUE=DATE:19990705
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990704-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990704
+DTEND;VALUE=DATE:19990705
+SUMMARY:Uruguay 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990707-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990707
+DTEND;VALUE=DATE:19990708
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup C | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990707-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990707
+DTEND;VALUE=DATE:19990708
+SUMMARY:Colombia 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010711-ecuador-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010711
+DTEND;VALUE=DATE:20010712
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Metropolitano\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010711-ecuador-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010711
+DTEND;VALUE=DATE:20010712
+SUMMARY:Ecuador 1-4 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Metropolitano\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010714-colombia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010714
+DTEND;VALUE=DATE:20010715
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Metropolitano\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010714-colombia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010714
+DTEND;VALUE=DATE:20010715
+SUMMARY:Colombia 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Metropolitano\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010717-ecuador-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010717
+DTEND;VALUE=DATE:20010718
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup A | 🏟️ | Venezu
+ ela
+DESCRIPTION:Copa América\nEstadi: Estadio Metropolitano\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010717-ecuador-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010717
+DTEND;VALUE=DATE:20010718
+SUMMARY:Ecuador 4-0 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Estadio Metropolitano\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020120-ecuador-haiti-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20020120
+DTEND;VALUE=DATE:20020121
+SUMMARY:ECUADOR | Gold Cup | Fase de grups - Grup D | 🏟️ | Haiti
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Oran
+ ge Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020120-ecuador-haiti@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20020120T220000Z
+DTEND:20020120T234500Z
+SUMMARY:Ecuador 0-2 Haiti
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020123-canada-ecuador-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20020123
+DTEND;VALUE=DATE:20020124
+SUMMARY:ECUADOR | Gold Cup | Fase de grups - Grup D | ✈️ | Canada
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Oran
+ ge Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020123-canada-ecuador@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20020123T020000Z
+DTEND:20020123T034500Z
+SUMMARY:Canada 0-2 Ecuador
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020603-italy-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020603
+DTEND;VALUE=DATE:20020604
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Sapporo
+  Dome\, Sapporo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020603-italy-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020603T113000Z
+DTEND:20020603T131500Z
+SUMMARY:Italy 2-0 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Sapporo Dome\, Sapporo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020609-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020609
+DTEND;VALUE=DATE:20020610
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Mexico
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Miyagi 
+ Stadium\, Miyagi
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020609-mexico-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020609T063000Z
+DTEND:20020609T081500Z
+SUMMARY:Mexico 2-1 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Miyagi Stadium\, Miyagi
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020613-ecuador-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020613
+DTEND;VALUE=DATE:20020614
+SUMMARY:ECUADOR | World Cup | Matches | 🏟️ | Croatia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Interna
+ tional Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020613-ecuador-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020613T113000Z
+DTEND:20020613T131500Z
+SUMMARY:Ecuador 1-0 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040707-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040707
+DTEND;VALUE=DATE:20040708
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040707-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040707
+DTEND;VALUE=DATE:20040708
+SUMMARY:Argentina 6-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040710-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040710
+DTEND;VALUE=DATE:20040711
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040710-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040710
+DTEND;VALUE=DATE:20040711
+SUMMARY:Uruguay 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040713-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040713
+DTEND;VALUE=DATE:20040714
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Miguel Grau\, Piura
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040713-mexico-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040713
+DTEND;VALUE=DATE:20040714
+SUMMARY:Mexico 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Miguel Grau\, Piura
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060609-poland-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060609
+DTEND;VALUE=DATE:20060610
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena A
+ ufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060609-poland-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060609T190000Z
+DTEND:20060609T204500Z
+SUMMARY:Poland 0-2 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060615-ecuador-costa-rica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060615
+DTEND;VALUE=DATE:20060616
+SUMMARY:ECUADOR | World Cup | Matches | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Volkspa
+ rkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060615-ecuador-costa-rica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060615T130000Z
+DTEND:20060615T144500Z
+SUMMARY:Ecuador 3-0 Costa Rica
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060620-ecuador-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060620
+DTEND;VALUE=DATE:20060621
+SUMMARY:ECUADOR | World Cup | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060620-ecuador-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060620T140000Z
+DTEND:20060620T154500Z
+SUMMARY:Ecuador 0-3 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060625-england-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060625
+DTEND;VALUE=DATE:20060626
+SUMMARY:ECUADOR | World Cup | Vuitens de final | ✈️ | England
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Gottlie
+ b-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060625-england-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060625T150000Z
+DTEND:20060625T164500Z
+SUMMARY:England 1-0 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070628-ecuador-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070627T223500Z
+DTEND:20070628T002000Z
+SUMMARY:Ecuador 2-3 Chile
+DESCRIPTION:Copa América
+LOCATION:Polideportivo Cachamay\, Ciudad Guayana
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070628-ecuador-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070628
+DTEND;VALUE=DATE:20070629
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | 🏟️ | Chile
+DESCRIPTION:Inici: 00:35 (Europe/Madrid) · Copa América\nEstadi: Polidepo
+ rtivo Cachamay\, Ciudad Guayana
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070702-mexico-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070701T222000Z
+DTEND:20070702T000500Z
+SUMMARY:Mexico 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental de Maturín\, Maturín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070702-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070702
+DTEND;VALUE=DATE:20070703
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Mexico
+DESCRIPTION:Inici: 00:20 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Monumental de Maturín\, Maturín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070705-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070705
+DTEND;VALUE=DATE:20070706
+SUMMARY:ECUADOR | Copa América | Fase de grups - Grup B | ✈️ | Brazil
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Olímpico Luis Ramos\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070705-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070705T005000Z
+DTEND:20070705T023500Z
+SUMMARY:Brazil 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Luis Ramos\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20110703-paraguay-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110703
 DTEND;VALUE=DATE:20110704
 SUMMARY:ECUADOR | Copa América | Grup B | ✈️ | Paraguay
@@ -20,7 +2082,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110703-paraguay-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110703T213000Z
 DTEND:20110703T231500Z
 SUMMARY:Paraguay 0-0 Ecuador
@@ -29,7 +2091,7 @@ LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110709-venezuela-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110709
 DTEND;VALUE=DATE:20110710
 SUMMARY:ECUADOR | Copa América | Grup B | ✈️ | Venezuela
@@ -38,7 +2100,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110709-venezuela-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110709T213000Z
 DTEND:20110709T231500Z
 SUMMARY:Venezuela 1-0 Ecuador
@@ -47,7 +2109,7 @@ LOCATION:Estadio Padre Ernesto Martearena\, Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110714-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110714
 DTEND;VALUE=DATE:20110715
 SUMMARY:ECUADOR | Copa América | Grup B | ✈️ | Brazil
@@ -56,7 +2118,7 @@ DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110714-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110714T004500Z
 DTEND:20110714T023000Z
 SUMMARY:Brazil 4-2 Ecuador
@@ -64,8 +2126,62 @@ DESCRIPTION:Copa América
 LOCATION:Estadio Mario Alberto Kempes\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20140615-switzerland-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140615
+DTEND;VALUE=DATE:20140616
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Switzerland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140615-switzerland-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140615T160000Z
+DTEND:20140615T174500Z
+SUMMARY:Switzerland 2-1 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140621-honduras-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140620T220000Z
+DTEND:20140620T234500Z
+SUMMARY:Honduras 1-2 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140621-honduras-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140621
+DTEND;VALUE=DATE:20140622
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Honduras
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ a Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140625-ecuador-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140625
+DTEND;VALUE=DATE:20140626
+SUMMARY:ECUADOR | World Cup | Matches | 🏟️ | France
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140625-ecuador-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140625T200000Z
+DTEND:20140625T214500Z
+SUMMARY:Ecuador 0-0 France
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20150612-chile-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150611T233000Z
 DTEND:20150612T011500Z
 SUMMARY:Chile 2-0 Ecuador
@@ -74,7 +2190,7 @@ LOCATION:Estadio Nacional\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150612-chile-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150612
 DTEND;VALUE=DATE:20150613
 SUMMARY:ECUADOR | Copa América | Grup A | ✈️ | Chile
@@ -83,7 +2199,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150615-ecuador-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150615
 DTEND;VALUE=DATE:20150616
 SUMMARY:ECUADOR | Copa América | Grup A | 🏟️ | Bolivia
@@ -92,7 +2208,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150615-ecuador-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150615T210000Z
 DTEND:20150615T224500Z
 SUMMARY:Ecuador 2-3 Bolivia
@@ -101,7 +2217,7 @@ LOCATION:Estadio Elías Figueroa\, Valparaíso
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150619-mexico-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150619
 DTEND;VALUE=DATE:20150620
 SUMMARY:ECUADOR | Copa América | Grup A | ✈️ | Mexico
@@ -110,7 +2226,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150619-mexico-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150619T210000Z
 DTEND:20150619T224500Z
 SUMMARY:Mexico 1-2 Ecuador
@@ -119,7 +2235,7 @@ LOCATION:Estadio El Teniente\, Rancagua
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160605-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160605
 DTEND;VALUE=DATE:20160606
 SUMMARY:ECUADOR | Copa América | Grup B | ✈️ | Brazil
@@ -128,7 +2244,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · Copa América\nEstadi: Rose Bow
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160605-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160605T020000Z
 DTEND:20160605T034500Z
 SUMMARY:Brazil 0-0 Ecuador
@@ -137,7 +2253,7 @@ LOCATION:Rose Bowl\, Pasadena\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160609-ecuador-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160609
 DTEND;VALUE=DATE:20160610
 SUMMARY:ECUADOR | Copa América | Grup B | 🏟️ | Peru
@@ -146,7 +2262,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · Copa América\nEstadi: Universi
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160609-ecuador-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160609T020000Z
 DTEND:20160609T034500Z
 SUMMARY:Ecuador 2-2 Peru
@@ -155,7 +2271,7 @@ LOCATION:University of Phoenix Stadium\, Glendale\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160613-ecuador-haiti@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160612T223000Z
 DTEND:20160613T001500Z
 SUMMARY:Ecuador 4-0 Haiti
@@ -164,7 +2280,7 @@ LOCATION:MetLife Stadium\, East Rutherford\, New Jersey
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160613-ecuador-haiti-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160613
 DTEND;VALUE=DATE:20160614
 SUMMARY:ECUADOR | Copa América | Grup B | 🏟️ | Haiti
@@ -173,7 +2289,7 @@ DESCRIPTION:Inici: 00:30 (Europe/Madrid) · Copa América\nEstadi: MetLife
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160617-united-states-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160617
 DTEND;VALUE=DATE:20160618
 SUMMARY:ECUADOR | Copa América | Quarts de final | ✈️ | United States
@@ -182,7 +2298,7 @@ DESCRIPTION:Inici: 03:30 (Europe/Madrid) · Copa América\nEstadi: CenturyL
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160617-united-states-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160617T013000Z
 DTEND:20160617T031500Z
 SUMMARY:United States 2-1 Ecuador
@@ -191,7 +2307,7 @@ LOCATION:CenturyLink Field\, Seattle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190617-uruguay-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190616T220000Z
 DTEND:20190616T234500Z
 SUMMARY:Uruguay 4-0 Ecuador
@@ -200,7 +2316,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190617-uruguay-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190617
 DTEND;VALUE=DATE:20190618
 SUMMARY:ECUADOR | Copa América | Grup C | ✈️ | Uruguay
@@ -209,7 +2325,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190622-ecuador-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190621T230000Z
 DTEND:20190622T004500Z
 SUMMARY:Ecuador 1-2 Chile
@@ -218,7 +2334,7 @@ LOCATION:Itaipava Arena Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190622-ecuador-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190622
 DTEND;VALUE=DATE:20190623
 SUMMARY:ECUADOR | Copa América | Grup C | 🏟️ | Chile
@@ -227,7 +2343,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América\nEstadi: Itaipava
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190625-ecuador-japan@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190624T230000Z
 DTEND:20190625T004500Z
 SUMMARY:Ecuador 1-1 Japan
@@ -236,7 +2352,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190625-ecuador-japan-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190625
 DTEND;VALUE=DATE:20190626
 SUMMARY:ECUADOR | Copa América | Grup C | 🏟️ | Japan
@@ -245,7 +2361,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210614-colombia-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210614
 DTEND;VALUE=DATE:20210615
 SUMMARY:ECUADOR | Copa América | J1 | ✈️ | Colombia
@@ -254,7 +2370,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Arena Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210614-colombia-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210614T000000Z
 DTEND:20210614T014500Z
 SUMMARY:Colombia 1-0 Ecuador
@@ -263,7 +2379,7 @@ LOCATION:Arena Pantanal\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210620-venezuela-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210620
 DTEND;VALUE=DATE:20210621
 SUMMARY:ECUADOR | Copa América | J3 | ✈️ | Venezuela
@@ -272,7 +2388,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210620-venezuela-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210620T210000Z
 DTEND:20210620T224500Z
 SUMMARY:Venezuela 2-2 Ecuador
@@ -281,7 +2397,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210623-ecuador-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210623
 DTEND;VALUE=DATE:20210624
 SUMMARY:ECUADOR | Copa América | J4 | 🏟️ | Peru
@@ -290,7 +2406,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210623-ecuador-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210623T210000Z
 DTEND:20210623T224500Z
 SUMMARY:Ecuador 2-2 Peru
@@ -299,7 +2415,7 @@ LOCATION:Estádio Olímpico Pedro Ludovico\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210627-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210627
 DTEND;VALUE=DATE:20210628
 SUMMARY:ECUADOR | Copa América | J5 | ✈️ | Brazil
@@ -308,7 +2424,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210627-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210627T210000Z
 DTEND:20210627T224500Z
 SUMMARY:Brazil 1-1 Ecuador
@@ -317,7 +2433,7 @@ LOCATION:Estádio Olímpico Pedro Ludovico\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210704-argentina-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210704
 DTEND;VALUE=DATE:20210705
 SUMMARY:ECUADOR | Copa América | Quarts de final | ✈️ | Argentina
@@ -326,7 +2442,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210704-argentina-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210704T010000Z
 DTEND:20210704T024500Z
 SUMMARY:Argentina 3-0 Ecuador
@@ -334,8 +2450,62 @@ DESCRIPTION:Copa América
 LOCATION:Estádio Olímpico Pedro Ludovico\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20221120-qatar-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Qatar
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Bayt
+  Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221120-qatar-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221120T160000Z
+DTEND:20221120T174500Z
+SUMMARY:Qatar 0-2 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Bayt Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-netherlands-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221125
+DTEND;VALUE=DATE:20221126
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Khalifa
+  International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-netherlands-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221125T160000Z
+DTEND:20221125T174500Z
+SUMMARY:Netherlands 1-1 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-ecuador-senegal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221129
+DTEND;VALUE=DATE:20221130
+SUMMARY:ECUADOR | World Cup | Matches | 🏟️ | Senegal
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Khalifa
+  International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-ecuador-senegal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221129T150000Z
+DTEND:20221129T164500Z
+SUMMARY:Ecuador 1-2 Senegal
+DESCRIPTION:FIFA World Cup
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20240623-ecuador-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240622T220000Z
 DTEND:20240622T234500Z
 SUMMARY:Ecuador 1-2 Venezuela
@@ -344,7 +2514,7 @@ LOCATION:Levi's Stadium\, Santa Clara\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240623-ecuador-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240623
 DTEND;VALUE=DATE:20240624
 SUMMARY:ECUADOR | Copa América | Grup B | 🏟️ | Venezuela
@@ -353,7 +2523,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América\nEstadi: Levi's S
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240627-ecuador-jamaica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240626T220000Z
 DTEND:20240626T234500Z
 SUMMARY:Ecuador 3-1 Jamaica
@@ -362,7 +2532,7 @@ LOCATION:Allegiant Stadium\, Paradise\, Nevada
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240627-ecuador-jamaica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240627
 DTEND;VALUE=DATE:20240628
 SUMMARY:ECUADOR | Copa América | Grup B | 🏟️ | Jamaica
@@ -371,7 +2541,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América\nEstadi: Allegian
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240701-mexico-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240701
 DTEND;VALUE=DATE:20240702
 SUMMARY:ECUADOR | Copa América | Grup B | ✈️ | Mexico
@@ -380,7 +2550,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: State Fa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240701-mexico-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240701T000000Z
 DTEND:20240701T014500Z
 SUMMARY:Mexico 0-0 Ecuador
@@ -389,7 +2559,7 @@ LOCATION:State Farm Stadium\, Glendale\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240705-argentina-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240705
 DTEND;VALUE=DATE:20240706
 SUMMARY:ECUADOR | Copa América | Quarts de final | ✈️ | Argentina
@@ -398,11 +2568,83 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: NRG Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240705-argentina-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240705T010000Z
 DTEND:20240705T024500Z
 SUMMARY:Argentina 1-1 Ecuador
 DESCRIPTION:Copa América\nArgentina won 4–2 on penalties.
 LOCATION:NRG Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260614-ivory-coast-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Ivory Coast
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lincoln
+  Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260614-ivory-coast-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260614T110000Z
+DTEND:20260614T124500Z
+SUMMARY:Ivory Coast 1-0 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260620-ecuador-curacao-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:ECUADOR | World Cup | Matches | 🏟️ | Curaçao
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arrowhe
+ ad Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260620-ecuador-curacao@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260620T120000Z
+DTEND:20260620T134500Z
+SUMMARY:Ecuador 0-0 Curaçao
+DESCRIPTION:FIFA World Cup
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-ecuador-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:ECUADOR | World Cup | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: MetLife
+  Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-ecuador-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260625T080000Z
+DTEND:20260625T094500Z
+SUMMARY:Ecuador 2-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260630-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:ECUADOR | World Cup | Matches | ✈️ | Mexico
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260630-mexico-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260630T140000Z
+DTEND:20260630T154500Z
+SUMMARY:Mexico 2-0 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
 END:VEVENT
 END:VCALENDAR

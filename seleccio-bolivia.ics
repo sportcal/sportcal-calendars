@@ -4,14 +4,1884 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Bolivia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América.
-X-SPORTCAL-COMBINED:copaamerica
+X-WR-CALDESC:Totes les competicions: Copa América\, World Cup.
+X-SPORTCAL-COMBINED:copaamerica,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamerica-19261012-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261012
+DTEND;VALUE=DATE:19261013
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261012-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261012
+DTEND;VALUE=DATE:19261013
+SUMMARY:Chile 7-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261016-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261016
+DTEND;VALUE=DATE:19261017
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261016-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261016
+DTEND;VALUE=DATE:19261017
+SUMMARY:Argentina 5-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261023-bolivia-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261023
+DTEND;VALUE=DATE:19261024
+SUMMARY:BOLIVIA | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261023-bolivia-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261023
+DTEND;VALUE=DATE:19261024
+SUMMARY:Bolivia 1-6 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261028-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261028
+DTEND;VALUE=DATE:19261029
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261028-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261028
+DTEND;VALUE=DATE:19261029
+SUMMARY:Uruguay 6-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271030-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271030
+DTEND;VALUE=DATE:19271031
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271030-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271030
+DTEND;VALUE=DATE:19271031
+SUMMARY:Argentina 7-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271106-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271106
+DTEND;VALUE=DATE:19271107
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271106-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271106
+DTEND;VALUE=DATE:19271107
+SUMMARY:Uruguay 9-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271113-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271113
+DTEND;VALUE=DATE:19271114
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271113-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271113
+DTEND;VALUE=DATE:19271114
+SUMMARY:Peru 3-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300717-yugoslavia-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300717
+DTEND;VALUE=DATE:19300718
+SUMMARY:BOLIVIA | World Cup | Matches | ✈️ | Yugoslavia
+DESCRIPTION:Inici: 16:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300717-yugoslavia-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300717T161500Z
+DTEND:19300717T180000Z
+SUMMARY:Yugoslavia 4-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300720-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300720
+DTEND;VALUE=DATE:19300721
+SUMMARY:BOLIVIA | World Cup | Matches | ✈️ | Brazil
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300720-brazil-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300720T163000Z
+DTEND:19300720T181500Z
+SUMMARY:Brazil 4-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450118-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450118
+DTEND;VALUE=DATE:19450119
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450118-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450118
+DTEND;VALUE=DATE:19450119
+SUMMARY:Argentina 4-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450124-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450124
+DTEND;VALUE=DATE:19450125
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450124-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450124
+DTEND;VALUE=DATE:19450125
+SUMMARY:Chile 5-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450128-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450128
+DTEND;VALUE=DATE:19450129
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450128-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450128
+DTEND;VALUE=DATE:19450129
+SUMMARY:Brazil 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450211-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450211
+DTEND;VALUE=DATE:19450212
+SUMMARY:BOLIVIA | Copa América | Matches | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450211-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450211
+DTEND;VALUE=DATE:19450212
+SUMMARY:Bolivia 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450215-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450215
+DTEND;VALUE=DATE:19450216
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450215-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450215
+DTEND;VALUE=DATE:19450216
+SUMMARY:Uruguay 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450221-bolivia-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450221
+DTEND;VALUE=DATE:19450222
+SUMMARY:BOLIVIA | Copa América | Matches | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450221-bolivia-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450221
+DTEND;VALUE=DATE:19450222
+SUMMARY:Bolivia 3-3 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460116-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460116
+DTEND;VALUE=DATE:19460117
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460116-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460116
+DTEND;VALUE=DATE:19460117
+SUMMARY:Brazil 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460119-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460119
+DTEND;VALUE=DATE:19460120
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460119-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460119
+DTEND;VALUE=DATE:19460120
+SUMMARY:Argentina 7-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460126-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460126
+DTEND;VALUE=DATE:19460127
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460126-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460126
+DTEND;VALUE=DATE:19460127
+SUMMARY:Paraguay 4-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460129-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460129
+DTEND;VALUE=DATE:19460130
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Independiente\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460129-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460129
+DTEND;VALUE=DATE:19460130
+SUMMARY:Uruguay 5-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Independiente\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460208-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460208
+DTEND;VALUE=DATE:19460209
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460208-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460208
+DTEND;VALUE=DATE:19460209
+SUMMARY:Chile 4-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471130-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471130
+DTEND;VALUE=DATE:19471201
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471130-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471130
+DTEND;VALUE=DATE:19471201
+SUMMARY:Ecuador 2-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471204-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471204
+DTEND;VALUE=DATE:19471205
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471204-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471204
+DTEND;VALUE=DATE:19471205
+SUMMARY:Argentina 7-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471209-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471209
+DTEND;VALUE=DATE:19471210
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471209-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471209
+DTEND;VALUE=DATE:19471210
+SUMMARY:Uruguay 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471213-colombia-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471213
+DTEND;VALUE=DATE:19471214
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471213-colombia-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471213
+DTEND;VALUE=DATE:19471214
+SUMMARY:Colombia 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471218-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471218
+DTEND;VALUE=DATE:19471219
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471218-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471218
+DTEND;VALUE=DATE:19471219
+SUMMARY:Paraguay 3-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471227-bolivia-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471227
+DTEND;VALUE=DATE:19471228
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471227-bolivia-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471227
+DTEND;VALUE=DATE:19471228
+SUMMARY:Bolivia 0-2 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471231-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471231
+DTEND;VALUE=DATE:19480101
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471231-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471231
+DTEND;VALUE=DATE:19480101
+SUMMARY:Chile 4-3 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490406-bolivia-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490406
+DTEND;VALUE=DATE:19490407
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490406-bolivia-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490406
+DTEND;VALUE=DATE:19490407
+SUMMARY:Bolivia 3-2 Chile
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490410-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490410
+DTEND;VALUE=DATE:19490411
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490410-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490410
+DTEND;VALUE=DATE:19490411
+SUMMARY:Brazil 10-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490417-bolivia-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490417
+DTEND;VALUE=DATE:19490418
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490417-bolivia-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490417
+DTEND;VALUE=DATE:19490418
+SUMMARY:Bolivia 3-2 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490425-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490425
+DTEND;VALUE=DATE:19490426
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490425-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490425
+DTEND;VALUE=DATE:19490426
+SUMMARY:Bolivia 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490427-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490427
+DTEND;VALUE=DATE:19490428
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estádio Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490427-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490427
+DTEND;VALUE=DATE:19490428
+SUMMARY:Peru 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490430-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490430
+DTEND;VALUE=DATE:19490501
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490430-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490430
+DTEND;VALUE=DATE:19490501
+SUMMARY:Paraguay 7-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490506-bolivia-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490506
+DTEND;VALUE=DATE:19490507
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estádio General Severiano\, Rio de Jane
+ iro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490506-bolivia-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490506
+DTEND;VALUE=DATE:19490507
+SUMMARY:Bolivia 4-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estádio General Severiano\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500702-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500702
+DTEND;VALUE=DATE:19500703
+SUMMARY:BOLIVIA | World Cup | Matches | ✈️ | Uruguay
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio Independência\, Belo Horizont
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500702-uruguay-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500702
+DTEND;VALUE=DATE:19500703
+SUMMARY:Uruguay 8-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530222-bolivia-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530222
+DTEND;VALUE=DATE:19530223
+SUMMARY:BOLIVIA | Copa América | Matches | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530222-bolivia-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530222
+DTEND;VALUE=DATE:19530223
+SUMMARY:Bolivia 1-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530225-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530225
+DTEND;VALUE=DATE:19530226
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530225-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530225
+DTEND;VALUE=DATE:19530226
+SUMMARY:Uruguay 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530301-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530301
+DTEND;VALUE=DATE:19530302
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530301-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530301
+DTEND;VALUE=DATE:19530302
+SUMMARY:Brazil 8-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530308-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530308
+DTEND;VALUE=DATE:19530309
+SUMMARY:BOLIVIA | Copa América | Matches | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530308-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530308
+DTEND;VALUE=DATE:19530309
+SUMMARY:Bolivia 1-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530316-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530316
+DTEND;VALUE=DATE:19530317
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530316-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530316
+DTEND;VALUE=DATE:19530317
+SUMMARY:Paraguay 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530328-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530328
+DTEND;VALUE=DATE:19530329
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530328-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530328
+DTEND;VALUE=DATE:19530329
+SUMMARY:Chile 2-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590308-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590308
+DTEND;VALUE=DATE:19590309
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590308-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590308
+DTEND;VALUE=DATE:19590309
+SUMMARY:Uruguay 7-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590311-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590311
+DTEND;VALUE=DATE:19590312
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590311-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590311
+DTEND;VALUE=DATE:19590312
+SUMMARY:Argentina 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590315-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590315
+DTEND;VALUE=DATE:19590316
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590315-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590315
+DTEND;VALUE=DATE:19590316
+SUMMARY:Paraguay 5-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590321-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590321
+DTEND;VALUE=DATE:19590322
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590321-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590321
+DTEND;VALUE=DATE:19590322
+SUMMARY:Brazil 4-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590326-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590326
+DTEND;VALUE=DATE:19590327
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590326-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590326
+DTEND;VALUE=DATE:19590327
+SUMMARY:Chile 5-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590329-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590329
+DTEND;VALUE=DATE:19590330
+SUMMARY:BOLIVIA | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590329-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590329
+DTEND;VALUE=DATE:19590330
+SUMMARY:Peru 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-bolivia-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-bolivia-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:Bolivia 4-4 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630317-bolivia-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630317
+DTEND;VALUE=DATE:19630318
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630317-bolivia-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630317
+DTEND;VALUE=DATE:19630318
+SUMMARY:Bolivia 2-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630321-bolivia-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630321
+DTEND;VALUE=DATE:19630322
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630321-bolivia-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630321
+DTEND;VALUE=DATE:19630322
+SUMMARY:Bolivia 3-2 Peru
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630324-bolivia-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630324
+DTEND;VALUE=DATE:19630325
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630324-bolivia-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630324
+DTEND;VALUE=DATE:19630325
+SUMMARY:Bolivia 2-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630328-bolivia-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630328
+DTEND;VALUE=DATE:19630329
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630328-bolivia-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630328
+DTEND;VALUE=DATE:19630329
+SUMMARY:Bolivia 3-2 Argentina
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-bolivia-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:BOLIVIA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-bolivia-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:Bolivia 5-4 Brazil
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670117-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670117
+DTEND;VALUE=DATE:19670118
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670117-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670117
+DTEND;VALUE=DATE:19670118
+SUMMARY:Uruguay 4-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670122-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670122
+DTEND;VALUE=DATE:19670123
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670122-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670122
+DTEND;VALUE=DATE:19670123
+SUMMARY:Argentina 1-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670125-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670125
+DTEND;VALUE=DATE:19670126
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670125-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670125
+DTEND;VALUE=DATE:19670126
+SUMMARY:Paraguay 1-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670128-venezuela-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670128
+DTEND;VALUE=DATE:19670129
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Venezuela
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670128-venezuela-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670128
+DTEND;VALUE=DATE:19670129
+SUMMARY:Venezuela 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670201-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670201
+DTEND;VALUE=DATE:19670202
+SUMMARY:BOLIVIA | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670201-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670201
+DTEND;VALUE=DATE:19670202
+SUMMARY:Chile 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750720-bolivia-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750720
+DTEND;VALUE=DATE:19750721
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750720-bolivia-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750720
+DTEND;VALUE=DATE:19750721
+SUMMARY:Bolivia 2-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750727-bolivia-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750727
+DTEND;VALUE=DATE:19750728
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750727-bolivia-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750727
+DTEND;VALUE=DATE:19750728
+SUMMARY:Bolivia 0-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750807-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750807
+DTEND;VALUE=DATE:19750808
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750807-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750807
+DTEND;VALUE=DATE:19750808
+SUMMARY:Peru 3-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750813-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750813
+DTEND;VALUE=DATE:19750814
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750813-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750813
+DTEND;VALUE=DATE:19750814
+SUMMARY:Chile 4-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790718-bolivia-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790718
+DTEND;VALUE=DATE:19790719
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | 🏟️ | Argent
+ ina
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790718-bolivia-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790718
+DTEND;VALUE=DATE:19790719
+SUMMARY:Bolivia 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790726-bolivia-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790726
+DTEND;VALUE=DATE:19790727
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790726-bolivia-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790726
+DTEND;VALUE=DATE:19790727
+SUMMARY:Bolivia 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790808-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790808
+DTEND;VALUE=DATE:19790809
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: José Amalfitani Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790808-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790808
+DTEND;VALUE=DATE:19790809
+SUMMARY:Argentina 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:José Amalfitani Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790816-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790816
+DTEND;VALUE=DATE:19790817
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790816-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790816
+DTEND;VALUE=DATE:19790817
+SUMMARY:Brazil 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830814-bolivia-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830814
+DTEND;VALUE=DATE:19830815
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | 🏟️ | Colomb
+ ia
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830814-bolivia-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830814
+DTEND;VALUE=DATE:19830815
+SUMMARY:Bolivia 0-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830821-bolivia-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830821
+DTEND;VALUE=DATE:19830822
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830821-bolivia-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830821
+DTEND;VALUE=DATE:19830822
+SUMMARY:Bolivia 1-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830831-colombia-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830831
+DTEND;VALUE=DATE:19830901
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830831-colombia-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830831
+DTEND;VALUE=DATE:19830901
+SUMMARY:Colombia 2-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830904-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830904
+DTEND;VALUE=DATE:19830905
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830904-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830904
+DTEND;VALUE=DATE:19830905
+SUMMARY:Peru 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870628-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870628
+DTEND;VALUE=DATE:19870629
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870628-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870628
+DTEND;VALUE=DATE:19870629
+SUMMARY:Paraguay 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870701-colombia-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870701
+DTEND;VALUE=DATE:19870702
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870701-colombia-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870701
+DTEND;VALUE=DATE:19870702
+SUMMARY:Colombia 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890704-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890704
+DTEND;VALUE=DATE:19890705
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890704-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890704
+DTEND;VALUE=DATE:19890705
+SUMMARY:Uruguay 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890706-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890706
+DTEND;VALUE=DATE:19890707
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890706-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890706
+DTEND;VALUE=DATE:19890707
+SUMMARY:Ecuador 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890708-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890708
+DTEND;VALUE=DATE:19890709
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890708-chile-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890708
+DTEND;VALUE=DATE:19890709
+SUMMARY:Chile 5-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890710-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890710
+DTEND;VALUE=DATE:19890711
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890710-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890710
+DTEND;VALUE=DATE:19890711
+SUMMARY:Argentina 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910707-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910707
+DTEND;VALUE=DATE:19910708
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Playa Ancha\, Valparaíso
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910707-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910707
+DTEND;VALUE=DATE:19910708
+SUMMARY:Uruguay 1-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Playa Ancha\, Valparaíso
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910709-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910709
+DTEND;VALUE=DATE:19910710
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910709-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910709
+DTEND;VALUE=DATE:19910710
+SUMMARY:Brazil 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910711-colombia-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910711
+DTEND;VALUE=DATE:19910712
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910711-colombia-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910711
+DTEND;VALUE=DATE:19910712
+SUMMARY:Colombia 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910713-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910713
+DTEND;VALUE=DATE:19910714
+SUMMARY:BOLIVIA | Copa América | Primera ronda - Grup B | ✈️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910713-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910713
+DTEND;VALUE=DATE:19910714
+SUMMARY:Ecuador 4-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930617-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930617
+DTEND;VALUE=DATE:19930618
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930617-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930617
+DTEND;VALUE=DATE:19930618
+SUMMARY:Argentina 1-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930620-colombia-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930620
+DTEND;VALUE=DATE:19930621
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio 9 de Mayo\, Machala
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930620-colombia-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930620
+DTEND;VALUE=DATE:19930621
+SUMMARY:Colombia 1-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio 9 de Mayo\, Machala
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930623-mexico-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930623
+DTEND;VALUE=DATE:19930624
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Reales Tamarindos\, Portoviejo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930623-mexico-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930623
+DTEND;VALUE=DATE:19930624
+SUMMARY:Mexico 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Reales Tamarindos\, Portoviejo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940617-germany-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940617
+DTEND;VALUE=DATE:19940618
+SUMMARY:BOLIVIA | World Cup | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Soldier
+  Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940617-germany-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940617T070000Z
+DTEND:19940617T084500Z
+SUMMARY:Germany 1-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940623-south-korea-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940623
+DTEND;VALUE=DATE:19940624
+SUMMARY:BOLIVIA | World Cup | Matches | ✈️ | South Korea
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Foxboro
+  Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940623-south-korea-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940623T113000Z
+DTEND:19940623T131500Z
+SUMMARY:South Korea 0-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Foxboro Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940627-bolivia-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940627
+DTEND;VALUE=DATE:19940628
+SUMMARY:BOLIVIA | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Soldier
+  Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940627-bolivia-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940627T080000Z
+DTEND:19940627T094500Z
+SUMMARY:Bolivia 1-3 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950708-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950708
+DTEND;VALUE=DATE:19950709
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950708-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950708
+DTEND;VALUE=DATE:19950709
+SUMMARY:Argentina 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950711-bolivia-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950711
+DTEND;VALUE=DATE:19950712
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | 🏟️ | United
+  States
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950711-bolivia-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950711
+DTEND;VALUE=DATE:19950712
+SUMMARY:Bolivia 1-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950714-bolivia-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950714
+DTEND;VALUE=DATE:19950715
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950714-bolivia-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950714
+DTEND;VALUE=DATE:19950715
+SUMMARY:Bolivia 2-2 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950716-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950716
+DTEND;VALUE=DATE:19950717
+SUMMARY:BOLIVIA | Copa América | Quarts de final | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950716-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950716
+DTEND;VALUE=DATE:19950717
+SUMMARY:Uruguay 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970612-bolivia-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970612
+DTEND;VALUE=DATE:19970613
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | 🏟️ | Venezu
+ ela
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970612-bolivia-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970612
+DTEND;VALUE=DATE:19970613
+SUMMARY:Bolivia 1-0 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970615-bolivia-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970615
+DTEND;VALUE=DATE:19970616
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970615-bolivia-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970615
+DTEND;VALUE=DATE:19970616
+SUMMARY:Bolivia 2-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970618-bolivia-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970618
+DTEND;VALUE=DATE:19970619
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup B | 🏟️ | Urugua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970618-bolivia-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970618
+DTEND;VALUE=DATE:19970619
+SUMMARY:Bolivia 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970621-bolivia-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970621
+DTEND;VALUE=DATE:19970622
+SUMMARY:BOLIVIA | Copa América | Quarts de final | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970621-bolivia-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970621
+DTEND;VALUE=DATE:19970622
+SUMMARY:Bolivia 2-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970625-bolivia-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970625
+DTEND;VALUE=DATE:19970626
+SUMMARY:BOLIVIA | Copa América | Semifinals | 🏟️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970625-bolivia-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970625
+DTEND;VALUE=DATE:19970626
+SUMMARY:Bolivia 3-1 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970629-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970629
+DTEND;VALUE=DATE:19970630
+SUMMARY:BOLIVIA | Copa América | Final | ✈️ | Brazil
+DESCRIPTION:Inici: 23:10 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970629-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:19970629T211000Z
+DTEND:19970629T225500Z
+SUMMARY:Brazil 3-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990629-paraguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990629
+DTEND;VALUE=DATE:19990630
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990629-paraguay-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990629
+DTEND;VALUE=DATE:19990630
+SUMMARY:Paraguay 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990702-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990702
+DTEND;VALUE=DATE:19990703
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990702-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990702
+DTEND;VALUE=DATE:19990703
+SUMMARY:Peru 1-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990705-japan-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990705
+DTEND;VALUE=DATE:19990706
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Japan
+DESCRIPTION:Copa América\nEstadi: Monumental Río Parapití\, Pedro Juan C
+ aballero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990705-japan-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990705
+DTEND;VALUE=DATE:19990706
+SUMMARY:Japan 1-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Monumental Río Parapití\, Pedro Juan Caballero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010713-bolivia-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010713
+DTEND;VALUE=DATE:20010714
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | 🏟️ | Urugua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010713-bolivia-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010713
+DTEND;VALUE=DATE:20010714
+SUMMARY:Bolivia 0-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010716-honduras-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010716
+DTEND;VALUE=DATE:20010717
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | ✈️ | Hondura
+ s
+DESCRIPTION:Copa América\nEstadi: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010716-honduras-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010716
+DTEND;VALUE=DATE:20010717
+SUMMARY:Honduras 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010719-bolivia-costa-rica-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010719
+DTEND;VALUE=DATE:20010720
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup C | 🏟️ | Costa 
+ Rica
+DESCRIPTION:Copa América\nEstadi: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010719-bolivia-costa-rica@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010719
+DTEND;VALUE=DATE:20010720
+SUMMARY:Bolivia 0-4 Costa Rica
+DESCRIPTION:Copa América
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040706-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040706
+DTEND;VALUE=DATE:20040707
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040706-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040706
+DTEND;VALUE=DATE:20040707
+SUMMARY:Peru 2-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040709-colombia-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040709
+DTEND;VALUE=DATE:20040710
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040709-colombia-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040709
+DTEND;VALUE=DATE:20040710
+SUMMARY:Colombia 1-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040712-venezuela-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040712
+DTEND;VALUE=DATE:20040713
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Venezue
+ la
+DESCRIPTION:Copa América\nEstadi: Estadio Mansiche\, Trujillo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040712-venezuela-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040712
+DTEND;VALUE=DATE:20040713
+SUMMARY:Venezuela 1-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Mansiche\, Trujillo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070627-venezuela-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070627
+DTEND;VALUE=DATE:20070628
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Venezue
+ la
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070627-venezuela-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070627T005000Z
+DTEND:20070627T023500Z
+SUMMARY:Venezuela 2-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070630-bolivia-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070630
+DTEND;VALUE=DATE:20070701
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | 🏟️ | Urugua
+ y
+DESCRIPTION:Inici: 22:05 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070630-bolivia-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070630T200500Z
+DTEND:20070630T215000Z
+SUMMARY:Bolivia 0-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070704-peru-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070703T223500Z
+DTEND:20070704T002000Z
+SUMMARY:Peru 2-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Metropolitano de Mérida\, Mérida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070704-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070704
+DTEND;VALUE=DATE:20070705
+SUMMARY:BOLIVIA | Copa América | Fase de grups - Grup A | ✈️ | Peru
+DESCRIPTION:Inici: 00:35 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Metropolitano de Mérida\, Mérida
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20110702-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110702
 DTEND;VALUE=DATE:20110703
 SUMMARY:BOLIVIA | Copa América | Grup A | ✈️ | Argentina
@@ -20,7 +1890,7 @@ DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110702-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110702T004500Z
 DTEND:20110702T023000Z
 SUMMARY:Argentina 1-1 Bolivia
@@ -29,7 +1899,7 @@ LOCATION:Estadio Ciudad de La Plata\, La Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110708-bolivia-costa-rica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110707T221500Z
 DTEND:20110708T000000Z
 SUMMARY:Bolivia 0-2 Costa Rica
@@ -38,7 +1908,7 @@ LOCATION:Estadio 23 de Agosto\, Jujuy
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110708-bolivia-costa-rica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110708
 DTEND;VALUE=DATE:20110709
 SUMMARY:BOLIVIA | Copa América | Grup A | 🏟️ | Costa Rica
@@ -47,7 +1917,7 @@ DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110710-colombia-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110710
 DTEND;VALUE=DATE:20110711
 SUMMARY:BOLIVIA | Copa América | Grup A | ✈️ | Colombia
@@ -56,7 +1926,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110710-colombia-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110710T190000Z
 DTEND:20110710T204500Z
 SUMMARY:Colombia 2-0 Bolivia
@@ -65,7 +1935,7 @@ LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150613-mexico-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150612T233000Z
 DTEND:20150613T011500Z
 SUMMARY:Mexico 0-0 Bolivia
@@ -74,7 +1944,7 @@ LOCATION:Estadio Sausalito\, Viña del Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150613-mexico-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150613
 DTEND;VALUE=DATE:20150614
 SUMMARY:BOLIVIA | Copa América | Grup A | ✈️ | Mexico
@@ -83,7 +1953,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150615-ecuador-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150615
 DTEND;VALUE=DATE:20150616
 SUMMARY:BOLIVIA | Copa América | Grup A | ✈️ | Ecuador
@@ -92,7 +1962,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150615-ecuador-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150615T210000Z
 DTEND:20150615T224500Z
 SUMMARY:Ecuador 2-3 Bolivia
@@ -101,7 +1971,7 @@ LOCATION:Estadio Elías Figueroa\, Valparaíso
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150620-chile-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150619T233000Z
 DTEND:20150620T011500Z
 SUMMARY:Chile 5-0 Bolivia
@@ -110,7 +1980,7 @@ LOCATION:Estadio Nacional\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150620-chile-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150620
 DTEND;VALUE=DATE:20150621
 SUMMARY:BOLIVIA | Copa América | Grup A | ✈️ | Chile
@@ -119,7 +1989,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150626-bolivia-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150625T233000Z
 DTEND:20150626T011500Z
 SUMMARY:Bolivia 1-3 Peru
@@ -128,7 +1998,7 @@ LOCATION:Estadio Municipal Germán Becker\, Temuco
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150626-bolivia-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150626
 DTEND;VALUE=DATE:20150627
 SUMMARY:BOLIVIA | Copa América | Quarts de final | 🏟️ | Peru
@@ -137,7 +2007,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160607-panama-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160606T230000Z
 DTEND:20160607T004500Z
 SUMMARY:Panama 2-1 Bolivia
@@ -146,7 +2016,7 @@ LOCATION:Camping World Stadium\, Orlando\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160607-panama-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160607
 DTEND;VALUE=DATE:20160608
 SUMMARY:BOLIVIA | Copa América | Grup D | ✈️ | Panama
@@ -155,7 +2025,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América\nEstadi: Camping
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160611-chile-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160610T230000Z
 DTEND:20160611T004500Z
 SUMMARY:Chile 2-1 Bolivia
@@ -164,7 +2034,7 @@ LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160611-chile-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160611
 DTEND;VALUE=DATE:20160612
 SUMMARY:BOLIVIA | Copa América | Grup D | ✈️ | Chile
@@ -173,7 +2043,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América\nEstadi: Gillette
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160615-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160615
 DTEND;VALUE=DATE:20160616
 SUMMARY:BOLIVIA | Copa América | Grup D | ✈️ | Argentina
@@ -182,7 +2052,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · Copa América\nEstadi: CenturyL
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160615-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160615T020000Z
 DTEND:20160615T034500Z
 SUMMARY:Argentina 3-0 Bolivia
@@ -191,7 +2061,7 @@ LOCATION:CenturyLink Field\, Seattle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190615-brazil-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190615
 DTEND;VALUE=DATE:20190616
 SUMMARY:BOLIVIA | Copa América | Grup A | ✈️ | Brazil
@@ -200,7 +2070,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190615-brazil-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190615T003000Z
 DTEND:20190615T021500Z
 SUMMARY:Brazil 3-0 Bolivia
@@ -209,7 +2079,7 @@ LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190618-bolivia-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190618
 DTEND;VALUE=DATE:20190619
 SUMMARY:BOLIVIA | Copa América | Grup A | 🏟️ | Peru
@@ -218,7 +2088,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190618-bolivia-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190618T213000Z
 DTEND:20190618T231500Z
 SUMMARY:Bolivia 1-3 Peru
@@ -227,7 +2097,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190622-bolivia-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190622
 DTEND;VALUE=DATE:20190623
 SUMMARY:BOLIVIA | Copa América | Grup A | 🏟️ | Venezuela
@@ -236,7 +2106,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190622-bolivia-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190622T190000Z
 DTEND:20190622T204500Z
 SUMMARY:Bolivia 1-3 Venezuela
@@ -245,7 +2115,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210615-paraguay-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210615
 DTEND;VALUE=DATE:20210616
 SUMMARY:BOLIVIA | Copa América | J1 | ✈️ | Paraguay
@@ -254,7 +2124,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210615-paraguay-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210615T000000Z
 DTEND:20210615T014500Z
 SUMMARY:Paraguay 3-1 Bolivia
@@ -263,7 +2133,7 @@ LOCATION:Estádio Olímpico Pedro Ludovico\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210618-chile-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210618
 DTEND;VALUE=DATE:20210619
 SUMMARY:BOLIVIA | Copa América | J2 | ✈️ | Chile
@@ -272,7 +2142,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Arena Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210618-chile-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210618T210000Z
 DTEND:20210618T224500Z
 SUMMARY:Chile 1-0 Bolivia
@@ -281,7 +2151,7 @@ LOCATION:Arena Pantanal\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210624-bolivia-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210624
 DTEND;VALUE=DATE:20210625
 SUMMARY:BOLIVIA | Copa América | J4 | 🏟️ | Uruguay
@@ -290,7 +2160,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Arena Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210624-bolivia-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210624T210000Z
 DTEND:20210624T224500Z
 SUMMARY:Bolivia 0-2 Uruguay
@@ -299,7 +2169,7 @@ LOCATION:Arena Pantanal\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210629-bolivia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210629
 DTEND;VALUE=DATE:20210630
 SUMMARY:BOLIVIA | Copa América | J5 | 🏟️ | Argentina
@@ -308,7 +2178,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Arena Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210629-bolivia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210629T000000Z
 DTEND:20210629T014500Z
 SUMMARY:Bolivia 1-4 Argentina
@@ -317,7 +2187,7 @@ LOCATION:Arena Pantanal\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240624-united-states-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240623T220000Z
 DTEND:20240623T234500Z
 SUMMARY:United States 2-0 Bolivia
@@ -326,7 +2196,7 @@ LOCATION:AT&T Stadium\, Arlington\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240624-united-states-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240624
 DTEND;VALUE=DATE:20240625
 SUMMARY:BOLIVIA | Copa América | Grup C | ✈️ | United States
@@ -335,7 +2205,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América\nEstadi: AT&T Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240628-uruguay-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240628
 DTEND;VALUE=DATE:20240629
 SUMMARY:BOLIVIA | Copa América | Grup C | ✈️ | Uruguay
@@ -344,7 +2214,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: MetLife
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240628-uruguay-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240628T010000Z
 DTEND:20240628T024500Z
 SUMMARY:Uruguay 5-0 Bolivia
@@ -353,7 +2223,7 @@ LOCATION:MetLife Stadium\, East Rutherford\, New Jersey
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240702-bolivia-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240702
 DTEND;VALUE=DATE:20240703
 SUMMARY:BOLIVIA | Copa América | Grup C | 🏟️ | Panama
@@ -362,7 +2232,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Inter&Co
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240702-bolivia-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240702T010000Z
 DTEND:20240702T024500Z
 SUMMARY:Bolivia 1-3 Panama

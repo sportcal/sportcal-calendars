@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malawi · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Women's World Cup.
+X-SPORTCAL-COMBINED:wwc
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:africa
+BEGIN:VEVENT
+UID:wwc-20270626-malawi-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:MALAWI | Women's World Cup | Grup C | 🏟️ | Argentina
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270626-malawi-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270626T210000Z
+DTEND:20270626T224500Z
+SUMMARY:Malawi - Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270701-spain-malawi-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:MALAWI | Women's World Cup | Grup C | ✈️ | Spain
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270701-spain-malawi@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270701T170000Z
+DTEND:20270701T184500Z
+SUMMARY:Spain - Malawi
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270706-australia-malawi@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270705T220000Z
+DTEND:20270705T234500Z
+SUMMARY:Australia - Malawi
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270706-australia-malawi-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:MALAWI | Women's World Cup | Grup C | ✈️ | Australia
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+END:VCALENDAR

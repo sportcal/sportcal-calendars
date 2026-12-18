@@ -5,14 +5,1845 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:United States · Totes les competicions
 X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Copa América\, Gold Cup
- .
-X-SPORTCAL-COMBINED:concacafnl,copaamerica,goldcup
+ \, World Cup.
+X-SPORTCAL-COMBINED:concacafnl,copaamerica,goldcup,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:north-america
 BEGIN:VEVENT
+UID:worldcup-19300713-united-states-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300713
+DTEND;VALUE=DATE:19300714
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Belgium
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300713-united-states-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300713T183000Z
+DTEND:19300713T201500Z
+SUMMARY:United States 3-0 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300717-united-states-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300717
+DTEND;VALUE=DATE:19300718
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300717-united-states-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300717T181500Z
+DTEND:19300717T200000Z
+SUMMARY:United States 3-0 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300726-argentina-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300726
+DTEND;VALUE=DATE:19300727
+SUMMARY:UNITED STATES | World Cup | Semifinals | ✈️ | Argentina
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300726-argentina-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300726
+DTEND;VALUE=DATE:19300727
+SUMMARY:Argentina 6-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-italy-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340527
+DTEND;VALUE=DATE:19340528
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Italy
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-italy-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340527T150000Z
+DTEND:19340527T164500Z
+SUMMARY:Italy 7-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500625-spain-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500625
+DTEND;VALUE=DATE:19500626
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio Vila Capanema\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500625-spain-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500625
+DTEND;VALUE=DATE:19500626
+SUMMARY:Spain 3-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Vila Capanema\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500629-united-states-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500629
+DTEND;VALUE=DATE:19500630
+SUMMARY:UNITED STATES | World Cup | Details | 🏟️ | England
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio Independência\, Belo Horizont
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500629-united-states-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500629
+DTEND;VALUE=DATE:19500630
+SUMMARY:United States 1-0 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500702-chile-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500702
+DTEND;VALUE=DATE:19500703
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Chile
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio Ilha do Retiro\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500702-chile-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500702
+DTEND;VALUE=DATE:19500703
+SUMMARY:Chile 5-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Ilha do Retiro\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850515-united-states-trinidad-and-tobago-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850515
+DTEND;VALUE=DATE:19850516
+SUMMARY:UNITED STATES | Gold Cup | Primera ronda | 🏟️ | Trinidad and T
+ obago
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Busch Stadium\, St. Louis
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850515-united-states-trinidad-and-tobago@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850515
+DTEND;VALUE=DATE:19850516
+SUMMARY:United States 2-1 Trinidad and Tobago
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Busch Stadium\, St. Louis
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850519-trinidad-and-tobago-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850519
+DTEND;VALUE=DATE:19850520
+SUMMARY:UNITED STATES | Gold Cup | Primera ronda | ✈️ | Trinidad and To
+ bago
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Murdock Stadium\, Torrance\, United 
+ States
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850519-trinidad-and-tobago-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850519
+DTEND;VALUE=DATE:19850520
+SUMMARY:Trinidad and Tobago 0-1 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Murdock Stadium\, Torrance\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850526-costa-rica-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850526
+DTEND;VALUE=DATE:19850527
+SUMMARY:UNITED STATES | Gold Cup | Primera ronda | ✈️ | Costa Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Estadio Alejandro Morera Soto\, Alaj
+ uela
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850526-costa-rica-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850526
+DTEND;VALUE=DATE:19850527
+SUMMARY:Costa Rica 1-1 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Alejandro Morera Soto\, Alajuela
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850531-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850531
+DTEND;VALUE=DATE:19850601
+SUMMARY:UNITED STATES | Gold Cup | Primera ronda | 🏟️ | Costa Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Murdock Stadium\, Torrance
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19850531-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19850531
+DTEND;VALUE=DATE:19850601
+SUMMARY:United States 0-1 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Murdock Stadium\, Torrance
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890416-costa-rica-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890416
+DTEND;VALUE=DATE:19890417
+SUMMARY:UNITED STATES | Gold Cup | Final round | ✈️ | Costa Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Estadio Nacional de Costa Rica\, San
+  José
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890416-costa-rica-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890416
+DTEND;VALUE=DATE:19890417
+SUMMARY:Costa Rica 1-0 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Nacional de Costa Rica\, San José
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890430-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890430
+DTEND;VALUE=DATE:19890501
+SUMMARY:UNITED STATES | Gold Cup | Final round | 🏟️ | Costa Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Saint Louis Soccer Park\, Fenton
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890430-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890430
+DTEND;VALUE=DATE:19890501
+SUMMARY:United States 1-0 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Saint Louis Soccer Park\, Fenton
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890513-united-states-trinidad-and-tobago-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890513
+DTEND;VALUE=DATE:19890514
+SUMMARY:UNITED STATES | Gold Cup | Final round | 🏟️ | Trinidad and Tob
+ ago
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Murdock Stadium\, Torrance
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890513-united-states-trinidad-and-tobago@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890513
+DTEND;VALUE=DATE:19890514
+SUMMARY:United States 1-1 Trinidad and Tobago
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Murdock Stadium\, Torrance
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890617-united-states-guatemala-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890617
+DTEND;VALUE=DATE:19890618
+SUMMARY:UNITED STATES | Gold Cup | Final round | 🏟️ | Guatemala
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Veterans Stadium\, New Britain
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890617-united-states-guatemala@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890617
+DTEND;VALUE=DATE:19890618
+SUMMARY:United States 2-1 Guatemala
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Veterans Stadium\, New Britain
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890917-el-salvador-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890917
+DTEND;VALUE=DATE:19890918
+SUMMARY:UNITED STATES | Gold Cup | Final round | ✈️ | El Salvador
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Estadio Nacional\, Tegucigalpa
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19890917-el-salvador-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19890917
+DTEND;VALUE=DATE:19890918
+SUMMARY:El Salvador 0-1 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Nacional\, Tegucigalpa
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19891008-guatemala-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19891008
+DTEND;VALUE=DATE:19891009
+SUMMARY:UNITED STATES | Gold Cup | Final round | ✈️ | Guatemala
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Estadio Mateo Flores\, Guatemala Cit
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19891008-guatemala-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19891008
+DTEND;VALUE=DATE:19891009
+SUMMARY:Guatemala 0-0 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Mateo Flores\, Guatemala City
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19891105-united-states-el-salvador-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19891105
+DTEND;VALUE=DATE:19891106
+SUMMARY:UNITED STATES | Gold Cup | Final round | 🏟️ | El Salvador
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Saint Louis Soccer Park\, Fenton
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19891105-united-states-el-salvador@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19891105
+DTEND;VALUE=DATE:19891106
+SUMMARY:United States 0-0 El Salvador
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Saint Louis Soccer Park\, Fenton
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19891119-trinidad-and-tobago-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19891119
+DTEND;VALUE=DATE:19891120
+SUMMARY:UNITED STATES | Gold Cup | Final round | ✈️ | Trinidad and Toba
+ go
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: National Stadium\, Port of Spain
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19891119-trinidad-and-tobago-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19891119
+DTEND;VALUE=DATE:19891120
+SUMMARY:Trinidad and Tobago 0-1 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:National Stadium\, Port of Spain
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-united-states-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900610
+DTEND;VALUE=DATE:19900611
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Czechoslovakia
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-united-states-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900610T150000Z
+DTEND:19900610T164500Z
+SUMMARY:United States 1-5 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900614-italy-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900614
+DTEND;VALUE=DATE:19900615
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900614-italy-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900614T190000Z
+DTEND:19900614T204500Z
+SUMMARY:Italy 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900619-austria-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900619
+DTEND;VALUE=DATE:19900620
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Austria
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900619-austria-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900619T190000Z
+DTEND:19900619T204500Z
+SUMMARY:Austria 2-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910629-united-states-trinidad-and-tobago-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910629
+DTEND;VALUE=DATE:19910630
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Trini
+ dad and Tobago
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910629-united-states-trinidad-and-tobago@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910629
+DTEND;VALUE=DATE:19910630
+SUMMARY:United States 2-1 Trinidad and Tobago
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910701-guatemala-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910701
+DTEND;VALUE=DATE:19910702
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | ✈️ | Guatem
+ ala
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910701-guatemala-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910701
+DTEND;VALUE=DATE:19910702
+SUMMARY:Guatemala 0-3 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910703-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910703
+DTEND;VALUE=DATE:19910704
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Costa
+  Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910703-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910703
+DTEND;VALUE=DATE:19910704
+SUMMARY:United States 3-2 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910705-united-states-mexico-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910705
+DTEND;VALUE=DATE:19910706
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Mexico
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910705-united-states-mexico@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910705
+DTEND;VALUE=DATE:19910706
+SUMMARY:United States 2-0 Mexico
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910707-honduras-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910707
+DTEND;VALUE=DATE:19910708
+SUMMARY:UNITED STATES | Gold Cup | Final | ✈️ | Honduras
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19910707-honduras-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19910707
+DTEND;VALUE=DATE:19910708
+SUMMARY:Honduras 0-0 United States
+DESCRIPTION:CONCACAF Gold Cup\nUnited States won 4–3 on penalties.
+LOCATION:Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930616-uruguay-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930616
+DTEND;VALUE=DATE:19930617
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup A | ✈️ | U
+ ruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Bellavista\, Ambato
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930616-uruguay-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930616
+DTEND;VALUE=DATE:19930617
+SUMMARY:Uruguay 1-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Bellavista\, Ambato
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930619-ecuador-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930619
+DTEND;VALUE=DATE:19930620
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup A | ✈️ | E
+ cuador
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930619-ecuador-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930619
+DTEND;VALUE=DATE:19930620
+SUMMARY:Ecuador 2-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930622-venezuela-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930622
+DTEND;VALUE=DATE:19930623
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup A | ✈️ | V
+ enezuela
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930622-venezuela-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930622
+DTEND;VALUE=DATE:19930623
+SUMMARY:Venezuela 3-3 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930710-united-states-jamaica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930710
+DTEND;VALUE=DATE:19930711
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup A | 🏟️ | Jamai
+ ca
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930710-united-states-jamaica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930710
+DTEND;VALUE=DATE:19930711
+SUMMARY:United States 1-0 Jamaica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930714-united-states-panama-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930714
+DTEND;VALUE=DATE:19930715
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup A | 🏟️ | Panam
+ a
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930714-united-states-panama@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930714
+DTEND;VALUE=DATE:19930715
+SUMMARY:United States 2-1 Panama
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930717-united-states-honduras-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930717
+DTEND;VALUE=DATE:19930718
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup A | 🏟️ | Hondu
+ ras
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930717-united-states-honduras@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930717
+DTEND;VALUE=DATE:19930718
+SUMMARY:United States 1-0 Honduras
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930721-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930721
+DTEND;VALUE=DATE:19930722
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Costa Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930721-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930721
+DTEND;VALUE=DATE:19930722
+SUMMARY:United States 1-0 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930725-mexico-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930725
+DTEND;VALUE=DATE:19930726
+SUMMARY:UNITED STATES | Gold Cup | Final | ✈️ | Mexico
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19930725-mexico-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19930725
+DTEND;VALUE=DATE:19930726
+SUMMARY:Mexico 4-0 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-united-states-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940618
+DTEND;VALUE=DATE:19940619
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Switzerland
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Pontiac
+  Silverdome\, Pontiac
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-united-states-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940618T153000Z
+DTEND:19940618T171500Z
+SUMMARY:United States 1-1 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Pontiac Silverdome\, Pontiac
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940622-united-states-colombia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940622
+DTEND;VALUE=DATE:19940623
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Colombia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Rose Bo
+ wl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940622-united-states-colombia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940622T113000Z
+DTEND:19940622T131500Z
+SUMMARY:United States 2-1 Colombia
+DESCRIPTION:FIFA World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940626-united-states-romania-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940626
+DTEND;VALUE=DATE:19940627
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Romania
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Rose Bo
+ wl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940626-united-states-romania@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940626T080000Z
+DTEND:19940626T094500Z
+SUMMARY:United States 0-1 Romania
+DESCRIPTION:FIFA World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940704
+DTEND;VALUE=DATE:19940705
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Brazil
+DESCRIPTION:Inici: 21:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stanfor
+ d Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-brazil-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940704T193000Z
+DTEND:19940704T211500Z
+SUMMARY:Brazil 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stanford Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950708-united-states-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950708
+DTEND;VALUE=DATE:19950709
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup C | 🏟️ | 
+ Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950708-united-states-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950708
+DTEND;VALUE=DATE:19950709
+SUMMARY:United States 2-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950711-bolivia-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950711
+DTEND;VALUE=DATE:19950712
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup C | ✈️ | B
+ olivia
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950711-bolivia-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950711
+DTEND;VALUE=DATE:19950712
+SUMMARY:Bolivia 1-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950714-united-states-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950714
+DTEND;VALUE=DATE:19950715
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup C | 🏟️ | 
+ Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950714-united-states-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950714
+DTEND;VALUE=DATE:19950715
+SUMMARY:United States 3-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950717-united-states-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:UNITED STATES | Copa América | Quarts de final | 🏟️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950717-united-states-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:United States 0-0 Mexico
+DESCRIPTION:Copa América\nUnited States won 4–1 on penalties.
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950720-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950720
+DTEND;VALUE=DATE:19950721
+SUMMARY:UNITED STATES | Copa América | Semifinals | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Campus Municipal\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950720-brazil-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950720
+DTEND;VALUE=DATE:19950721
+SUMMARY:Brazil 1-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Campus Municipal\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950723-colombia-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950723
+DTEND;VALUE=DATE:19950724
+SUMMARY:UNITED STATES | Copa América | Partit pel tercer lloc | ✈️ | C
+ olombia
+DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Campus Municipal\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950723-colombia-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:19950723T001000Z
+DTEND:19950723T015500Z
+SUMMARY:Colombia 4-1 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Campus Municipal\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960113-united-states-trinidad-and-tobago-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960113
+DTEND;VALUE=DATE:19960114
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup C | 🏟️ | Trini
+ dad and Tobago
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Anaheim Stadium\, Anaheim
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960113-united-states-trinidad-and-tobago@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960113
+DTEND;VALUE=DATE:19960114
+SUMMARY:United States 3-2 Trinidad and Tobago
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Anaheim Stadium\, Anaheim
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960116-united-states-el-salvador-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960116
+DTEND;VALUE=DATE:19960117
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup C | 🏟️ | El Sa
+ lvador
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Anaheim Stadium\, Anaheim
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960116-united-states-el-salvador@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960116
+DTEND;VALUE=DATE:19960117
+SUMMARY:United States 2-0 El Salvador
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Anaheim Stadium\, Anaheim
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960118-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960118
+DTEND;VALUE=DATE:19960119
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Brazil
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960118-united-states-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960118
+DTEND;VALUE=DATE:19960119
+SUMMARY:United States 0-1 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960121-united-states-guatemala-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960121
+DTEND;VALUE=DATE:19960122
+SUMMARY:UNITED STATES | Gold Cup | Partit pel tercer lloc | 🏟️ | Guate
+ mala
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960121-united-states-guatemala@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960121
+DTEND;VALUE=DATE:19960122
+SUMMARY:United States 3-0 Guatemala
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980201-united-states-cuba-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980201
+DTEND;VALUE=DATE:19980202
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup C | 🏟️ | Cuba
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Oakland Coliseum\, Oakland
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980201-united-states-cuba@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980201
+DTEND;VALUE=DATE:19980202
+SUMMARY:United States 3-0 Cuba
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Oakland Coliseum\, Oakland
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980207-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980207
+DTEND;VALUE=DATE:19980208
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup C | 🏟️ | Costa
+  Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Oakland Coliseum\, Oakland
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980207-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980207
+DTEND;VALUE=DATE:19980208
+SUMMARY:United States 2-1 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Oakland Coliseum\, Oakland
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980210-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980210
+DTEND;VALUE=DATE:19980211
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Brazil
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980210-united-states-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980210
+DTEND;VALUE=DATE:19980211
+SUMMARY:United States 1-0 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980216-united-states-mexico-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980216
+DTEND;VALUE=DATE:19980217
+SUMMARY:UNITED STATES | Gold Cup | Final | 🏟️ | Mexico
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Los 
+ Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980216-united-states-mexico@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:19980216T020000Z
+DTEND:19980216T034500Z
+SUMMARY:United States 0-1 Mexico
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980615-germany-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980615
+DTEND;VALUE=DATE:19980616
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980615-germany-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980615T190000Z
+DTEND:19980615T204500Z
+SUMMARY:Germany 2-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-united-states-iran-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980621
+DTEND;VALUE=DATE:19980622
+SUMMARY:UNITED STATES | World Cup | Details | 🏟️ | Iran
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-united-states-iran@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980621T190000Z
+DTEND:19980621T204500Z
+SUMMARY:United States 1-2 Iran
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-united-states-fr-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980625
+DTEND;VALUE=DATE:19980626
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | FR Yugoslavia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-united-states-fr-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980625T190000Z
+DTEND:19980625T204500Z
+SUMMARY:United States 0-1 FR Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20000213-united-states-haiti-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20000213
+DTEND;VALUE=DATE:20000214
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Haiti
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Oran
+ ge Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20000213-united-states-haiti@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20000213T000000Z
+DTEND:20000213T014500Z
+SUMMARY:United States 3-0 Haiti
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20000217-peru-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20000217
+DTEND;VALUE=DATE:20000218
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | ✈️ | Peru
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Oran
+ ge Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20000217-peru-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20000217T020000Z
+DTEND:20000217T034500Z
+SUMMARY:Peru 0-1 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20000219-united-states-colombia-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20000219
+DTEND;VALUE=DATE:20000220
+SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Colombia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Oran
+ ge Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20000219-united-states-colombia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20000219T200000Z
+DTEND:20000219T214500Z
+SUMMARY:United States 2-2 Colombia
+DESCRIPTION:CONCACAF Gold Cup\nColombia won 2–1 on penalties.
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020120-united-states-south-korea@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20020119T230000Z
+DTEND:20020120T004500Z
+SUMMARY:United States 2-1 South Korea
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020120-united-states-south-korea-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20020120
+DTEND;VALUE=DATE:20020121
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | South
+  Korea
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rose
+  Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020122-cuba-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20020121T230000Z
+DTEND:20020122T004500Z
+SUMMARY:Cuba 0-1 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020122-cuba-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20020122
+DTEND;VALUE=DATE:20020123
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | ✈️ | Cuba
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rose
+  Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020127-united-states-el-salvador-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20020127
+DTEND;VALUE=DATE:20020128
+SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | El Salvador
+DESCRIPTION:Inici: 23:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rose
+  Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020127-united-states-el-salvador@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20020127T223000Z
+DTEND:20020128T001500Z
+SUMMARY:United States 4-0 El Salvador
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020131-canada-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20020131
+DTEND;VALUE=DATE:20020201
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | ✈️ | Canada
+DESCRIPTION:Inici: 05:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rose
+  Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020131-canada-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20020131T043000Z
+DTEND:20020131T061500Z
+SUMMARY:Canada 0-0 United States
+DESCRIPTION:CONCACAF Gold Cup\nUnited States won 4–2 on penalties.
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020202-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20020202
+DTEND;VALUE=DATE:20020203
+SUMMARY:UNITED STATES | Gold Cup | Final | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rose
+  Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20020202-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20020202T200000Z
+DTEND:20020202T214500Z
+SUMMARY:United States 2-0 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-united-states-portugal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020605
+DTEND;VALUE=DATE:20020606
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Suwon W
+ orld Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-united-states-portugal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020605T090000Z
+DTEND:20020605T104500Z
+SUMMARY:United States 3-2 Portugal
+DESCRIPTION:FIFA World Cup
+LOCATION:Suwon World Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020610-south-korea-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020610
+DTEND;VALUE=DATE:20020611
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | South Korea
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daegu W
+ orld Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020610-south-korea-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020610T063000Z
+DTEND:20020610T081500Z
+SUMMARY:South Korea 1-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Daegu World Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020614-poland-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020614
+DTEND;VALUE=DATE:20020615
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daejeon
+  World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020614-poland-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020614T113000Z
+DTEND:20020614T131500Z
+SUMMARY:Poland 3-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Daejeon World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020617-mexico-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020617
+DTEND;VALUE=DATE:20020618
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Mexico
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Jeonju 
+ World Cup Stadium\, Jeonju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020617-mexico-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020617T063000Z
+DTEND:20020617T081500Z
+SUMMARY:Mexico 0-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Jeonju World Cup Stadium\, Jeonju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-germany-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020621
+DTEND;VALUE=DATE:20020622
+SUMMARY:UNITED STATES | World Cup | Quarts de final | ✈️ | Germany
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Munsu C
+ up Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-germany-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020621T113000Z
+DTEND:20020621T131500Z
+SUMMARY:Germany 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Munsu Cup Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030712-united-states-el-salvador-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030712
+DTEND;VALUE=DATE:20030713
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup C | 🏟️ | El Sa
+ lvador
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030712-united-states-el-salvador@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030712
+DTEND;VALUE=DATE:20030713
+SUMMARY:United States 2-0 El Salvador
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030714-martinique-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030714
+DTEND;VALUE=DATE:20030715
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup C | ✈️ | Martin
+ ique
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030714-martinique-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030714
+DTEND;VALUE=DATE:20030715
+SUMMARY:Martinique 0-2 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030719-united-states-cuba-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Cuba
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030719-united-states-cuba@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:United States 5-0 Cuba
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030723-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030723
+DTEND;VALUE=DATE:20030724
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Brazil
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030723-united-states-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030723
+DTEND;VALUE=DATE:20030724
+SUMMARY:United States 1-2 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030726-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030726
+DTEND;VALUE=DATE:20030727
+SUMMARY:UNITED STATES | Gold Cup | Partit pel tercer lloc | 🏟️ | Costa
+  Rica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030726-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030726
+DTEND;VALUE=DATE:20030727
+SUMMARY:United States 3-2 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050708-cuba-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050708
+DTEND;VALUE=DATE:20050709
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | ✈️ | Cuba
+DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Qwes
+ t Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050708-cuba-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20050708T023000Z
+DTEND:20050708T041500Z
+SUMMARY:Cuba 1-4 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Qwest Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050709-united-states-canada-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050709
+DTEND;VALUE=DATE:20050710
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Canad
+ a
+DESCRIPTION:Inici: 22:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Qwes
+ t Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050709-united-states-canada@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20050709T203000Z
+DTEND:20050709T221500Z
+SUMMARY:United States 2-0 Canada
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Qwest Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050713-united-states-costa-rica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20050712T230000Z
+DTEND:20050713T004500Z
+SUMMARY:United States 0-0 Costa Rica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050713-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050713
+DTEND;VALUE=DATE:20050714
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Costa
+  Rica
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Gill
+ ette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050716-united-states-jamaica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050716
+DTEND;VALUE=DATE:20050717
+SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Jamaica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050716-united-states-jamaica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050716
+DTEND;VALUE=DATE:20050717
+SUMMARY:United States 3-1 Jamaica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxboro
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050721-honduras-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050721
+DTEND;VALUE=DATE:20050722
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | ✈️ | Honduras
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050721-honduras-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050721
+DTEND;VALUE=DATE:20050722
+SUMMARY:Honduras 1-2 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050724-united-states-panama-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20050724
+DTEND;VALUE=DATE:20050725
+SUMMARY:UNITED STATES | Gold Cup | Final | 🏟️ | Panama
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Gian
+ ts Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20050724-united-states-panama@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20050724T190000Z
+DTEND:20050724T204500Z
+SUMMARY:United States 0-0 Panama
+DESCRIPTION:CONCACAF Gold Cup\nUnited States won 3–1 on penalties.
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060612
+DTEND;VALUE=DATE:20060613
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Czech Republic
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena A
+ ufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060612T160000Z
+DTEND:20060612T174500Z
+SUMMARY:United States 0-3 Czech Republic
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-italy-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060617
+DTEND;VALUE=DATE:20060618
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Fritz-W
+ alter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-italy-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060617T190000Z
+DTEND:20060617T204500Z
+SUMMARY:Italy 1-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-ghana-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060622
+DTEND;VALUE=DATE:20060623
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Ghana
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Franken
+ stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-ghana-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060622T140000Z
+DTEND:20060622T154500Z
+SUMMARY:Ghana 2-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070608-united-states-guatemala-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20070608
+DTEND;VALUE=DATE:20070609
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Guate
+ mala
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: The 
+ Home Depot Center\, Carson
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070608-united-states-guatemala@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20070608T010000Z
+DTEND:20070608T024500Z
+SUMMARY:United States 1-0 Guatemala
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:The Home Depot Center\, Carson
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070609-trinidad-and-tobago-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20070609
+DTEND;VALUE=DATE:20070610
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | ✈️ | Trinid
+ ad and Tobago
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: The 
+ Home Depot Center\, Carson
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070609-trinidad-and-tobago-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20070609T210000Z
+DTEND:20070609T224500Z
+SUMMARY:Trinidad and Tobago 0-2 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:The Home Depot Center\, Carson
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070613-united-states-el-salvador@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20070612T230000Z
+DTEND:20070613T004500Z
+SUMMARY:United States 4-0 El Salvador
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070613-united-states-el-salvador-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20070613
+DTEND;VALUE=DATE:20070614
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | El Sa
+ lvador
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Gill
+ ette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070616-united-states-panama-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20070616
+DTEND;VALUE=DATE:20070617
+SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Panama
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Gill
+ ette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070616-united-states-panama@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20070616T200000Z
+DTEND:20070616T214500Z
+SUMMARY:United States 2-1 Panama
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070622-canada-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20070621T230000Z
+DTEND:20070622T004500Z
+SUMMARY:Canada 1-2 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070622-canada-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20070622
+DTEND;VALUE=DATE:20070623
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | ✈️ | Canada
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Sold
+ ier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070624-united-states-mexico-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20070624
+DTEND;VALUE=DATE:20070625
+SUMMARY:UNITED STATES | Gold Cup | Final | 🏟️ | Mexico
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Sold
+ ier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20070624-united-states-mexico@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20070624T190000Z
+DTEND:20070624T204500Z
+SUMMARY:United States 2-1 Mexico
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070629-argentina-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070629
+DTEND;VALUE=DATE:20070630
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup C | ✈️ | A
+ rgentina
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070629-argentina-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070629T005000Z
+DTEND:20070629T023500Z
+SUMMARY:Argentina 4-1 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070703-united-states-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070702T223500Z
+DTEND:20070703T002000Z
+SUMMARY:United States 1-3 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070703-united-states-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070703
+DTEND;VALUE=DATE:20070704
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup C | 🏟️ | 
+ Paraguay
+DESCRIPTION:Inici: 00:35 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070706-colombia-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070705T223500Z
+DTEND:20070706T002000Z
+SUMMARY:Colombia 1-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070706-colombia-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070706
+DTEND;VALUE=DATE:20070707
+SUMMARY:UNITED STATES | Copa América | Fase de grups - Grup C | ✈️ | C
+ olombia
+DESCRIPTION:Inici: 00:35 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090705-grenada-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20090705
+DTEND;VALUE=DATE:20090706
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | ✈️ | Grenad
+ a
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Qwes
+ t Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090705-grenada-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20090705T010000Z
+DTEND:20090705T024500Z
+SUMMARY:Grenada 0-4 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Qwest Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090709-united-states-honduras-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20090709
+DTEND;VALUE=DATE:20090710
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Hondu
+ ras
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: RFK 
+ Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090709-united-states-honduras@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20090709T010000Z
+DTEND:20090709T024500Z
+SUMMARY:United States 2-0 Honduras
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:RFK Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090712-united-states-haiti@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20090711T230000Z
+DTEND:20090712T004500Z
+SUMMARY:United States 2-2 Haiti
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090712-united-states-haiti-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20090712
+DTEND;VALUE=DATE:20090713
+SUMMARY:UNITED STATES | Gold Cup | Fase de grups - Grup B | 🏟️ | Haiti
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Gill
+ ette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090719-united-states-panama-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20090719
+DTEND;VALUE=DATE:20090720
+SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Panama
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Linc
+ oln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090719-united-states-panama@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20090719T000000Z
+DTEND:20090719T014500Z
+SUMMARY:United States 2-1 Panama
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090724-honduras-united-states@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20090723T230000Z
+DTEND:20090724T004500Z
+SUMMARY:Honduras 0-2 United States
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090724-honduras-united-states-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20090724
+DTEND;VALUE=DATE:20090725
+SUMMARY:UNITED STATES | Gold Cup | Semifinals | ✈️ | Honduras
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Sold
+ ier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090726-united-states-mexico-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20090726
+DTEND;VALUE=DATE:20090727
+SUMMARY:UNITED STATES | Gold Cup | Final | 🏟️ | Mexico
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Gian
+ ts Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20090726-united-states-mexico@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20090726T190000Z
+DTEND:20090726T204500Z
+SUMMARY:United States 0-5 Mexico
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-england-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100612
+DTEND;VALUE=DATE:20100613
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Royal B
+ afokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-england-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100612T183000Z
+DTEND:20100612T201500Z
+SUMMARY:England 1-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-slovenia-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100618
+DTEND;VALUE=DATE:20100619
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Slovenia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-slovenia-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100618T140000Z
+DTEND:20100618T154500Z
+SUMMARY:Slovenia 2-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-united-states-algeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Algeria
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Loftus 
+ Versfeld Stadium\, Pretoria
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-united-states-algeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100623T140000Z
+DTEND:20100623T154500Z
+SUMMARY:United States 1-0 Algeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Loftus Versfeld Stadium\, Pretoria
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100626-united-states-ghana-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100626
+DTEND;VALUE=DATE:20100627
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | 🏟️ | Ghana
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Royal B
+ afokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100626-united-states-ghana@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100626T183000Z
+DTEND:20100626T201500Z
+SUMMARY:United States 1-2 Ghana
+DESCRIPTION:FIFA World Cup
+LOCATION:Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
 UID:goldcup-20110608-united-states-canada-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20110608
 DTEND;VALUE=DATE:20110609
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Canada
@@ -21,7 +1852,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Ford
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110608-united-states-canada@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20110608T000000Z
 DTEND:20110608T014500Z
 SUMMARY:United States 2-0 Canada
@@ -30,7 +1861,7 @@ LOCATION:Ford Field\, Detroit
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110612-united-states-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20110612
 DTEND;VALUE=DATE:20110613
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Panama
@@ -39,7 +1870,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Raym
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110612-united-states-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20110612T000000Z
 DTEND:20110612T014500Z
 SUMMARY:United States 1-2 Panama
@@ -48,7 +1879,7 @@ LOCATION:Raymond James Stadium\, Tampa
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110615-guadeloupe-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20110615
 DTEND;VALUE=DATE:20110616
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Guadeloupe
@@ -57,7 +1888,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Live
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110615-guadeloupe-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20110615T020000Z
 DTEND:20110615T034500Z
 SUMMARY:Guadeloupe 0-1 United States
@@ -66,7 +1897,7 @@ LOCATION:Livestrong Sporting Park\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110619-jamaica-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20110619
 DTEND;VALUE=DATE:20110620
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | ✈️ | Jamaica
@@ -75,7 +1906,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: RFK
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110619-jamaica-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20110619T190000Z
 DTEND:20110619T204500Z
 SUMMARY:Jamaica 0-2 United States
@@ -84,7 +1915,7 @@ LOCATION:RFK Stadium\, Washington\, D.C.
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110623-united-states-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20110623
 DTEND;VALUE=DATE:20110624
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Panama
@@ -93,7 +1924,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Reli
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110623-united-states-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20110623T000000Z
 DTEND:20110623T014500Z
 SUMMARY:United States 1-0 Panama
@@ -102,7 +1933,7 @@ LOCATION:Reliant Stadium\, Houston
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110626-united-states-mexico-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20110626
 DTEND;VALUE=DATE:20110627
 SUMMARY:UNITED STATES | Gold Cup | Match details | 🏟️ | Mexico
@@ -111,7 +1942,7 @@ DESCRIPTION:Inici: 06:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rose
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20110626-united-states-mexico@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20110626T040000Z
 DTEND:20110626T054500Z
 SUMMARY:United States 2-4 Mexico
@@ -120,7 +1951,7 @@ LOCATION:Rose Bowl\, Pasadena
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130710-belize-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20130710
 DTEND;VALUE=DATE:20130711
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Belize
@@ -129,7 +1960,7 @@ DESCRIPTION:Inici: 08:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Jeld
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130710-belize-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20130710T060000Z
 DTEND:20130710T074500Z
 SUMMARY:Belize 1-6 United States
@@ -138,7 +1969,7 @@ LOCATION:Jeld-Wen Field\, Portland
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130713-united-states-cuba-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20130713
 DTEND;VALUE=DATE:20130714
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Cuba
@@ -147,7 +1978,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rio
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130713-united-states-cuba@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20130713T213000Z
 DTEND:20130713T231500Z
 SUMMARY:United States 4-1 Cuba
@@ -156,7 +1987,7 @@ LOCATION:Rio Tinto Stadium\, Sandy
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130717-united-states-costa-rica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20130717
 DTEND;VALUE=DATE:20130718
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Costa Rica
@@ -165,7 +1996,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Rent
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130717-united-states-costa-rica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20130717T000000Z
 DTEND:20130717T014500Z
 SUMMARY:United States 1-0 Costa Rica
@@ -174,7 +2005,7 @@ LOCATION:Rentschler Field\, East Hartford
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130721-united-states-el-salvador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20130721
 DTEND;VALUE=DATE:20130722
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | El Salvador
@@ -183,7 +2014,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: M&T
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130721-united-states-el-salvador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20130721T200000Z
 DTEND:20130721T214500Z
 SUMMARY:United States 5-1 El Salvador
@@ -192,7 +2023,7 @@ LOCATION:M&T Bank Stadium\, Baltimore
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130725-united-states-honduras-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20130725
 DTEND;VALUE=DATE:20130726
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Honduras
@@ -201,7 +2032,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Cowb
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130725-united-states-honduras@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20130725T000000Z
 DTEND:20130725T014500Z
 SUMMARY:United States 3-1 Honduras
@@ -210,7 +2041,7 @@ LOCATION:Cowboys Stadium\, Arlington
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130728-united-states-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20130728
 DTEND;VALUE=DATE:20130729
 SUMMARY:UNITED STATES | Gold Cup | Match | 🏟️ | Panama
@@ -219,7 +2050,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Sold
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20130728-united-states-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20130728T210000Z
 DTEND:20130728T224500Z
 SUMMARY:United States 1-0 Panama
@@ -227,8 +2058,80 @@ DESCRIPTION:CONCACAF Gold Cup
 LOCATION:Soldier Field\, Chicago
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20140617-ghana-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140616T220000Z
+DTEND:20140616T234500Z
+SUMMARY:Ghana 1-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena das Dunas\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140617-ghana-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140617
+DTEND;VALUE=DATE:20140618
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Ghana
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ as Dunas\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-united-states-portugal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140622T220000Z
+DTEND:20140622T234500Z
+SUMMARY:United States 2-2 Portugal
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-united-states-portugal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140623
+DTEND;VALUE=DATE:20140624
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ a Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-united-states-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140626
+DTEND;VALUE=DATE:20140627
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-united-states-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140626T160000Z
+DTEND:20140626T174500Z
+SUMMARY:United States 0-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Itaipava Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140701-belgium-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140701
+DTEND;VALUE=DATE:20140702
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Belgium
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140701-belgium-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140701T200000Z
+DTEND:20140701T214500Z
+SUMMARY:Belgium 2-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Itaipava Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
 UID:goldcup-20150708-united-states-honduras-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20150708
 DTEND;VALUE=DATE:20150709
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Honduras
@@ -237,7 +2140,7 @@ DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Toyo
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150708-united-states-honduras@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20150708T023000Z
 DTEND:20150708T041500Z
 SUMMARY:United States 2-1 Honduras
@@ -246,7 +2149,7 @@ LOCATION:Toyota Stadium\, Frisco
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150711-united-states-haiti-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20150711
 DTEND;VALUE=DATE:20150712
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Haiti
@@ -255,7 +2158,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Gill
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150711-united-states-haiti@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20150711T003000Z
 DTEND:20150711T021500Z
 SUMMARY:United States 1-0 Haiti
@@ -264,7 +2167,7 @@ LOCATION:Gillette Stadium\, Foxborough
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150714-panama-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20150714
 DTEND;VALUE=DATE:20150715
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Panama
@@ -273,7 +2176,7 @@ DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Spor
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150714-panama-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20150714T023000Z
 DTEND:20150714T041500Z
 SUMMARY:Panama 1-1 United States
@@ -282,7 +2185,7 @@ LOCATION:Sporting Park\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150718-united-states-cuba-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20150718
 DTEND;VALUE=DATE:20150719
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Cuba
@@ -291,7 +2194,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: M&T
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150718-united-states-cuba@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20150718T210000Z
 DTEND:20150718T224500Z
 SUMMARY:United States 6-0 Cuba
@@ -300,7 +2203,7 @@ LOCATION:M&T Bank Stadium\, Baltimore
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150723-united-states-jamaica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20150722T220000Z
 DTEND:20150722T234500Z
 SUMMARY:United States 1-2 Jamaica
@@ -309,7 +2212,7 @@ LOCATION:Georgia Dome\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150723-united-states-jamaica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20150723
 DTEND;VALUE=DATE:20150724
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Jamaica
@@ -318,7 +2221,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Geor
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150725-united-states-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20150725
 DTEND;VALUE=DATE:20150726
 SUMMARY:UNITED STATES | Gold Cup | Partit pel tercer lloc | 🏟️ | Panam
@@ -328,7 +2231,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: PPL
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150725-united-states-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20150725T200000Z
 DTEND:20150725T214500Z
 SUMMARY:United States 1-1 Panama
@@ -337,7 +2240,7 @@ LOCATION:PPL Park\, Chester
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160604-united-states-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160604
 DTEND;VALUE=DATE:20160605
 SUMMARY:UNITED STATES | Copa América | Grup A | 🏟️ | Colombia
@@ -346,7 +2249,7 @@ DESCRIPTION:Inici: 03:30 (Europe/Madrid) · Copa América\nEstadi: Levi's S
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160604-united-states-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160604T013000Z
 DTEND:20160604T031500Z
 SUMMARY:United States 0-2 Colombia
@@ -355,7 +2258,7 @@ LOCATION:Levi's Stadium\, Santa Clara\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160608-united-states-costa-rica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160608
 DTEND;VALUE=DATE:20160609
 SUMMARY:UNITED STATES | Copa América | Grup A | 🏟️ | Costa Rica
@@ -364,7 +2267,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Soldier
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160608-united-states-costa-rica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160608T000000Z
 DTEND:20160608T014500Z
 SUMMARY:United States 4-0 Costa Rica
@@ -373,7 +2276,7 @@ LOCATION:Soldier Field\, Chicago\, Illinois
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160612-united-states-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160611T230000Z
 DTEND:20160612T004500Z
 SUMMARY:United States 1-0 Paraguay
@@ -382,7 +2285,7 @@ LOCATION:Lincoln Financial Field\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160612-united-states-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160612
 DTEND;VALUE=DATE:20160613
 SUMMARY:UNITED STATES | Copa América | Grup A | 🏟️ | Paraguay
@@ -391,7 +2294,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América\nEstadi: Lincoln
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160617-united-states-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160617
 DTEND;VALUE=DATE:20160618
 SUMMARY:UNITED STATES | Copa América | Quarts de final | 🏟️ | Ecuador
@@ -400,7 +2303,7 @@ DESCRIPTION:Inici: 03:30 (Europe/Madrid) · Copa América\nEstadi: CenturyL
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160617-united-states-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160617T013000Z
 DTEND:20160617T031500Z
 SUMMARY:United States 2-1 Ecuador
@@ -409,7 +2312,7 @@ LOCATION:CenturyLink Field\, Seattle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160622-united-states-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160622
 DTEND;VALUE=DATE:20160623
 SUMMARY:UNITED STATES | Copa América | Semifinals | 🏟️ | Argentina
@@ -418,7 +2321,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: NRG Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160622-united-states-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160622T010000Z
 DTEND:20160622T024500Z
 SUMMARY:United States 0-4 Argentina
@@ -427,7 +2330,7 @@ LOCATION:NRG Stadium\, Houston\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160626-united-states-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160626
 DTEND;VALUE=DATE:20160627
 SUMMARY:UNITED STATES | Copa América | Partit pel tercer lloc | 🏟️ | 
@@ -437,7 +2340,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Universi
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160626-united-states-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160626T000000Z
 DTEND:20160626T014500Z
 SUMMARY:United States 0-1 Colombia
@@ -446,7 +2349,7 @@ LOCATION:University of Phoenix Stadium\, Glendale\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170708-united-states-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20170708
 DTEND;VALUE=DATE:20170709
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Panama
@@ -455,7 +2358,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Niss
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170708-united-states-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20170708T213000Z
 DTEND:20170708T231500Z
 SUMMARY:United States 1-1 Panama
@@ -464,7 +2367,7 @@ LOCATION:Nissan Stadium\, Nashville
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170713-united-states-martinique-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20170713
 DTEND;VALUE=DATE:20170714
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Martinique
@@ -473,7 +2376,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Raym
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170713-united-states-martinique@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20170713T003000Z
 DTEND:20170713T021500Z
 SUMMARY:United States 3-2 Martinique
@@ -482,7 +2385,7 @@ LOCATION:Raymond James Stadium\, Tampa
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170716-nicaragua-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20170715T230000Z
 DTEND:20170716T004500Z
 SUMMARY:Nicaragua 0-3 United States
@@ -491,7 +2394,7 @@ LOCATION:FirstEnergy Stadium\, Cleveland
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170716-nicaragua-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20170716
 DTEND;VALUE=DATE:20170717
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Nicaragua
@@ -500,7 +2403,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Firs
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170720-united-states-el-salvador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20170720
 DTEND;VALUE=DATE:20170721
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | El Salvador
@@ -509,7 +2412,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Linc
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170720-united-states-el-salvador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20170720T010000Z
 DTEND:20170720T024500Z
 SUMMARY:United States 2-0 El Salvador
@@ -518,7 +2421,7 @@ LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170723-costa-rica-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20170723
 DTEND;VALUE=DATE:20170724
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | ✈️ | Costa Rica
@@ -527,7 +2430,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: AT&T
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170723-costa-rica-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20170723T030000Z
 DTEND:20170723T044500Z
 SUMMARY:Costa Rica 0-2 United States
@@ -536,7 +2439,7 @@ LOCATION:AT&T Stadium\, Arlington
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170727-united-states-jamaica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20170727
 DTEND;VALUE=DATE:20170728
 SUMMARY:UNITED STATES | Gold Cup | Match | 🏟️ | Jamaica
@@ -545,7 +2448,7 @@ DESCRIPTION:Inici: 06:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Levi
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170727-united-states-jamaica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20170727T043000Z
 DTEND:20170727T061500Z
 SUMMARY:United States 2-1 Jamaica
@@ -554,7 +2457,7 @@ LOCATION:Levi's Stadium\, Santa Clara
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190619-united-states-guyana-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20190619
 DTEND;VALUE=DATE:20190620
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Guyana
@@ -563,7 +2466,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Alli
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190619-united-states-guyana@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20190619T030000Z
 DTEND:20190619T044500Z
 SUMMARY:United States 4-0 Guyana
@@ -572,7 +2475,7 @@ LOCATION:Allianz Field\, Saint Paul
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190623-united-states-trinidad-and-tobago-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20190623
 DTEND;VALUE=DATE:20190624
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Trinidad and T
@@ -582,7 +2485,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Firs
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190623-united-states-trinidad-and-tobago@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20190623T000000Z
 DTEND:20190623T014500Z
 SUMMARY:United States 6-0 Trinidad and Tobago
@@ -591,7 +2494,7 @@ LOCATION:FirstEnergy Stadium\, Cleveland
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190627-panama-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20190627
 DTEND;VALUE=DATE:20190628
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Panama
@@ -600,7 +2503,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Chil
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190627-panama-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20190627T020000Z
 DTEND:20190627T034500Z
 SUMMARY:Panama 0-1 United States
@@ -609,7 +2512,7 @@ LOCATION:Children's Mercy Park\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190701-united-states-curacao-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20190701
 DTEND;VALUE=DATE:20190702
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Curaçao
@@ -618,7 +2521,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Linc
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190701-united-states-curacao@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20190701T000000Z
 DTEND:20190701T014500Z
 SUMMARY:United States 1-0 Curaçao
@@ -627,7 +2530,7 @@ LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190704-jamaica-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20190704
 DTEND;VALUE=DATE:20190705
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | ✈️ | Jamaica
@@ -636,7 +2539,7 @@ DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Niss
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190704-jamaica-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20190704T023000Z
 DTEND:20190704T041500Z
 SUMMARY:Jamaica 1-3 United States
@@ -645,7 +2548,7 @@ LOCATION:Nissan Stadium\, Nashville
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190708-mexico-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20190708
 DTEND;VALUE=DATE:20190709
 SUMMARY:UNITED STATES | Gold Cup | Match | ✈️ | Mexico
@@ -654,7 +2557,7 @@ DESCRIPTION:Inici: 04:15 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Sold
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20190708-mexico-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20190708T021500Z
 DTEND:20190708T040000Z
 SUMMARY:Mexico 1-0 United States
@@ -773,7 +2676,7 @@ LOCATION:Empower Field at Mile High\, Denver
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210712-united-states-haiti-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20210712
 DTEND;VALUE=DATE:20210713
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Haiti
@@ -782,7 +2685,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Chil
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210712-united-states-haiti@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20210712T020000Z
 DTEND:20210712T034500Z
 SUMMARY:United States 1-0 Haiti
@@ -791,7 +2694,7 @@ LOCATION:Children's Mercy Park\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210716-martinique-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20210716
 DTEND;VALUE=DATE:20210717
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Martinique
@@ -800,7 +2703,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Chil
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210716-martinique-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20210716T030000Z
 DTEND:20210716T044500Z
 SUMMARY:Martinique 1-6 United States
@@ -809,7 +2712,7 @@ LOCATION:Children's Mercy Park\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210719-united-states-canada@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20210718T220000Z
 DTEND:20210718T234500Z
 SUMMARY:United States 1-0 Canada
@@ -818,7 +2721,7 @@ LOCATION:Children's Mercy Park\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210719-united-states-canada-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20210719
 DTEND;VALUE=DATE:20210720
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Canada
@@ -827,7 +2730,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Chil
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210726-united-states-jamaica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20210726
 DTEND;VALUE=DATE:20210727
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Jamaica
@@ -836,7 +2739,7 @@ DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: AT&T
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210726-united-states-jamaica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20210726T023000Z
 DTEND:20210726T041500Z
 SUMMARY:United States 1-0 Jamaica
@@ -845,7 +2748,7 @@ LOCATION:AT&T Stadium\, Arlington
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210730-qatar-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20210730
 DTEND;VALUE=DATE:20210731
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | ✈️ | Qatar
@@ -854,7 +2757,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Q2 S
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210730-qatar-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20210730T003000Z
 DTEND:20210730T021500Z
 SUMMARY:Qatar 0-1 United States
@@ -863,7 +2766,7 @@ LOCATION:Q2 Stadium\, Austin
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210802-united-states-mexico-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20210802
 DTEND;VALUE=DATE:20210803
 SUMMARY:UNITED STATES | Gold Cup | Match | 🏟️ | Mexico
@@ -872,7 +2775,7 @@ DESCRIPTION:Inici: 06:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Alle
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20210802-united-states-mexico@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20210802T040000Z
 DTEND:20210802T054500Z
 SUMMARY:United States 1-0 Mexico
@@ -916,6 +2819,78 @@ DTEND:20220615T054500Z
 SUMMARY:El Salvador 1-1 United States
 DESCRIPTION:CONCACAF Nations League
 LOCATION:Estadio Cuscatlán\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221121-united-states-wales-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221121
+DTEND;VALUE=DATE:20221122
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Wales
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ahmad b
+ in Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221121-united-states-wales@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221121T190000Z
+DTEND:20221121T204500Z
+SUMMARY:United States 1-1 Wales
+DESCRIPTION:FIFA World Cup
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-england-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221125
+DTEND;VALUE=DATE:20221126
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Bayt
+  Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-england-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221125T190000Z
+DTEND:20221125T204500Z
+SUMMARY:England 0-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Bayt Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-iran-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221129
+DTEND;VALUE=DATE:20221130
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Iran
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Thum
+ ama Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-iran-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221129T190000Z
+DTEND:20221129T204500Z
+SUMMARY:Iran 0-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Thumama Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-netherlands-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Netherlands
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Khalifa
+  International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-netherlands-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221203T150000Z
+DTEND:20221203T164500Z
+SUMMARY:Netherlands 3-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Khalifa International Stadium\, Al Rayyan
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafnl-20230325-grenada-united-states-dia@sportcal
@@ -994,7 +2969,7 @@ LOCATION:Allegiant Stadium\, Paradise
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230625-united-states-jamaica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20230625
 DTEND;VALUE=DATE:20230626
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Jamaica
@@ -1003,7 +2978,7 @@ DESCRIPTION:Inici: 05:06 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Sold
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230625-united-states-jamaica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20230625T030600Z
 DTEND:20230625T045100Z
 SUMMARY:United States 1-1 Jamaica
@@ -1012,7 +2987,7 @@ LOCATION:Soldier Field\, Chicago
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230629-saint-kitts-and-nevis-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20230629
 DTEND;VALUE=DATE:20230630
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Saint Kitts and
@@ -1022,7 +2997,7 @@ DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: City
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230629-saint-kitts-and-nevis-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20230629T023000Z
 DTEND:20230629T041500Z
 SUMMARY:Saint Kitts and Nevis 0-6 United States
@@ -1031,7 +3006,7 @@ LOCATION:CityPark\, St. Louis
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230703-united-states-trinidad-and-tobago@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20230702T230000Z
 DTEND:20230703T004500Z
 SUMMARY:United States 6-0 Trinidad and Tobago
@@ -1040,7 +3015,7 @@ LOCATION:Bank of America Stadium\, Charlotte
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230703-united-states-trinidad-and-tobago-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20230703
 DTEND;VALUE=DATE:20230704
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Trinidad and T
@@ -1050,7 +3025,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Bank
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230710-united-states-canada@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20230709T233000Z
 DTEND:20230710T011500Z
 SUMMARY:United States 2-2 Canada
@@ -1059,7 +3034,7 @@ LOCATION:TQL Stadium\, Cincinnati
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230710-united-states-canada-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20230710
 DTEND;VALUE=DATE:20230711
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Canada
@@ -1068,7 +3043,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: TQL
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230713-united-states-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20230713
 DTEND;VALUE=DATE:20230714
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Panama
@@ -1077,7 +3052,7 @@ DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Snap
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20230713-united-states-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20230713T023000Z
 DTEND:20230713T041500Z
 SUMMARY:United States 1-1 Panama
@@ -1162,7 +3137,7 @@ LOCATION:AT&T Stadium\, Arlington
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240624-united-states-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240623T220000Z
 DTEND:20240623T234500Z
 SUMMARY:United States 2-0 Bolivia
@@ -1171,7 +3146,7 @@ LOCATION:AT&T Stadium\, Arlington\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240624-united-states-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240624
 DTEND;VALUE=DATE:20240625
 SUMMARY:UNITED STATES | Copa América | Grup C | 🏟️ | Bolivia
@@ -1180,7 +3155,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América\nEstadi: AT&T Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240628-panama-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240627T220000Z
 DTEND:20240627T234500Z
 SUMMARY:Panama 2-1 United States
@@ -1189,7 +3164,7 @@ LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240628-panama-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240628
 DTEND;VALUE=DATE:20240629
 SUMMARY:UNITED STATES | Copa América | Grup C | ✈️ | Panama
@@ -1198,7 +3173,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América\nEstadi: Mercedes
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240702-united-states-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240702
 DTEND;VALUE=DATE:20240703
 SUMMARY:UNITED STATES | Copa América | Grup C | 🏟️ | Uruguay
@@ -1207,7 +3182,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Arrowhea
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240702-united-states-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240702T010000Z
 DTEND:20240702T024500Z
 SUMMARY:United States 0-1 Uruguay
@@ -1292,7 +3267,7 @@ LOCATION:SoFi Stadium\, Inglewood
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250616-united-states-trinidad-and-tobago-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20250616
 DTEND;VALUE=DATE:20250617
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Trinidad and T
@@ -1302,7 +3277,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: PayP
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250616-united-states-trinidad-and-tobago@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20250616T010000Z
 DTEND:20250616T024500Z
 SUMMARY:United States 5-0 Trinidad and Tobago
@@ -1311,7 +3286,7 @@ LOCATION:PayPal Park\, San Jose
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250620-saudi-arabia-united-states-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20250620
 DTEND;VALUE=DATE:20250621
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | ✈️ | Saudi Arabia
@@ -1320,7 +3295,7 @@ DESCRIPTION:Inici: 04:15 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Q2 S
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250620-saudi-arabia-united-states@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20250620T021500Z
 DTEND:20250620T040000Z
 SUMMARY:Saudi Arabia 0-1 United States
@@ -1329,7 +3304,7 @@ LOCATION:Q2 Stadium\, Austin
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250623-united-states-haiti-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20250623
 DTEND;VALUE=DATE:20250624
 SUMMARY:UNITED STATES | Gold Cup | Fase de grups | 🏟️ | Haiti
@@ -1338,7 +3313,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: AT&T
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250623-united-states-haiti@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20250623T000000Z
 DTEND:20250623T014500Z
 SUMMARY:United States 2-1 Haiti
@@ -1347,7 +3322,7 @@ LOCATION:AT&T Stadium\, Arlington
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250630-united-states-costa-rica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20250630
 DTEND;VALUE=DATE:20250701
 SUMMARY:UNITED STATES | Gold Cup | Quarts de final | 🏟️ | Costa Rica
@@ -1356,7 +3331,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: U.S.
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250630-united-states-costa-rica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20250630T030000Z
 DTEND:20250630T044500Z
 SUMMARY:United States 2-2 Costa Rica
@@ -1365,7 +3340,7 @@ LOCATION:U.S. Bank Stadium\, Minneapolis
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250703-united-states-guatemala-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20250703
 DTEND;VALUE=DATE:20250704
 SUMMARY:UNITED STATES | Gold Cup | Semifinals | 🏟️ | Guatemala
@@ -1374,7 +3349,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Ener
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250703-united-states-guatemala@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20250703T000000Z
 DTEND:20250703T014500Z
 SUMMARY:United States 2-1 Guatemala
@@ -1383,7 +3358,7 @@ LOCATION:Energizer Park\, St. Louis
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250707-united-states-mexico-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART;VALUE=DATE:20250707
 DTEND;VALUE=DATE:20250708
 SUMMARY:UNITED STATES | Gold Cup | Match | 🏟️ | Mexico
@@ -1392,12 +3367,103 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: NRG
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20250707-united-states-mexico@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T204904Z
 DTSTART:20250707T000000Z
 DTEND:20250707T014500Z
 SUMMARY:United States 1-2 Mexico
 DESCRIPTION:CONCACAF Gold Cup
 LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260612-united-states-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: SoFi St
+ adium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260612-united-states-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260612T130000Z
+DTEND:20260612T144500Z
+SUMMARY:United States 4-1 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260619-united-states-australia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Australia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lumen F
+ ield\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260619-united-states-australia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260619T190000Z
+DTEND:20260619T204500Z
+SUMMARY:United States 2-0 Australia
+DESCRIPTION:FIFA World Cup
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-turkiye-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Türkiye
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: SoFi St
+ adium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-turkiye-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260625T140000Z
+DTEND:20260625T154500Z
+SUMMARY:Türkiye 3-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260701-united-states-bosnia-and-herzegovina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Bosnia and Herzegov
+ ina
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Levi's 
+ Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260701-united-states-bosnia-and-herzegovina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260701T120000Z
+DTEND:20260701T134500Z
+SUMMARY:United States 2-0 Bosnia and Herzegovina
+DESCRIPTION:FIFA World Cup
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260706-united-states-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | 🏟️ | Belgium
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lumen F
+ ield\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260706-united-states-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260706T120000Z
+DTEND:20260706T134500Z
+SUMMARY:United States 1-4 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafnl-20261114-haiti-united-states-dia@sportcal

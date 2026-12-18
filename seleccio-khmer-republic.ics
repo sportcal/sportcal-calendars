@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Khmer Republic · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Asian Cup.
+X-SPORTCAL-COMBINED:afcasiancup
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:asia
+BEGIN:VEVENT
+UID:afcasiancup-19720507-iran-khmer-republic-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720507
+DTEND;VALUE=DATE:19720508
+SUMMARY:KHMER REPUBLIC | Asian Cup | Group allocation matches | ✈️ | Ir
+ an
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720507-iran-khmer-republic@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720507
+DTEND;VALUE=DATE:19720508
+SUMMARY:Iran 2-0 Khmer Republic
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720510-south-korea-khmer-republic-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720510
+DTEND;VALUE=DATE:19720511
+SUMMARY:KHMER REPUBLIC | Asian Cup | Fase de grups - Grup B | ✈️ | Sout
+ h Korea
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720510-south-korea-khmer-republic@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720510
+DTEND;VALUE=DATE:19720511
+SUMMARY:South Korea 4-1 Khmer Republic
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720514-khmer-republic-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720514
+DTEND;VALUE=DATE:19720515
+SUMMARY:KHMER REPUBLIC | Asian Cup | Fase de grups - Grup B | 🏟️ | Kuw
+ ait
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720514-khmer-republic-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720514
+DTEND;VALUE=DATE:19720515
+SUMMARY:Khmer Republic 4-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720516-iran-khmer-republic-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720516
+DTEND;VALUE=DATE:19720517
+SUMMARY:KHMER REPUBLIC | Asian Cup | Semifinals | ✈️ | Iran
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720516-iran-khmer-republic@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720516
+DTEND;VALUE=DATE:19720517
+SUMMARY:Iran 2-1 Khmer Republic
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720519-thailand-khmer-republic-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720519
+DTEND;VALUE=DATE:19720520
+SUMMARY:KHMER REPUBLIC | Asian Cup | Third-place play-off | ✈️ | Thaila
+ nd
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720519-thailand-khmer-republic@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720519
+DTEND;VALUE=DATE:19720520
+SUMMARY:Thailand 2-2 Khmer Republic
+DESCRIPTION:AFC Asian Cup\nThailand won 5–3 on penalties.
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:India South · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Women's Asian Cup.
+X-SPORTCAL-COMBINED:afcwasiancup
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:asia
+BEGIN:VEVENT
+UID:afcwasiancup-19800111-india-south-western-australia-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800111
+DTEND;VALUE=DATE:19800112
+SUMMARY:INDIA SOUTH | Women's Asian Cup | Fase de grups | 🏟️ | Western
+  Australia
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800111-india-south-western-australia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800111
+DTEND;VALUE=DATE:19800112
+SUMMARY:India South 2-0 Western Australia
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800112-india-south-hong-kong-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800112
+DTEND;VALUE=DATE:19800113
+SUMMARY:INDIA SOUTH | Women's Asian Cup | Fase de grups | 🏟️ | Hong Ko
+ ng
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800112-india-south-hong-kong@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800112
+DTEND;VALUE=DATE:19800113
+SUMMARY:India South 2-0 Hong Kong
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800115-chinese-taipei-india-south-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800115
+DTEND;VALUE=DATE:19800116
+SUMMARY:INDIA SOUTH | Women's Asian Cup | Fase de grups | ✈️ | Chinese 
+ Taipei
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800115-chinese-taipei-india-south@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800115
+DTEND;VALUE=DATE:19800116
+SUMMARY:Chinese Taipei 0-0 India South
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800116-india-north-india-south-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800116
+DTEND;VALUE=DATE:19800117
+SUMMARY:INDIA SOUTH | Women's Asian Cup | Fase de grups | ✈️ | India No
+ rth
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800116-india-north-india-south@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800116
+DTEND;VALUE=DATE:19800117
+SUMMARY:India North 0-1 India South
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800118-malaysia-india-south-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800118
+DTEND;VALUE=DATE:19800119
+SUMMARY:INDIA SOUTH | Women's Asian Cup | Fase de grups | ✈️ | Malaysia
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800118-malaysia-india-south@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800118
+DTEND;VALUE=DATE:19800119
+SUMMARY:Malaysia 0-0 India South
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800119-india-south-hong-kong-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800119
+DTEND;VALUE=DATE:19800120
+SUMMARY:INDIA SOUTH | Women's Asian Cup | Semi-final | 🏟️ | Hong Kong
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800119-india-south-hong-kong@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800119
+DTEND;VALUE=DATE:19800120
+SUMMARY:India South 3-1 Hong Kong
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800120-chinese-taipei-india-south-dia@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800120
+DTEND;VALUE=DATE:19800121
+SUMMARY:INDIA SOUTH | Women's Asian Cup | Final | ✈️ | Chinese Taipei
+DESCRIPTION:AFC Women's Asian Cup\nEstadi: Calicut EMS Stadium\, Calicut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcwasiancup-19800120-chinese-taipei-india-south@sportcal
+DTSTAMP:20261218T203717Z
+DTSTART;VALUE=DATE:19800120
+DTEND;VALUE=DATE:19800121
+SUMMARY:Chinese Taipei 2-0 India South
+DESCRIPTION:AFC Women's Asian Cup
+LOCATION:Calicut EMS Stadium\, Calicut
+END:VEVENT
+END:VCALENDAR

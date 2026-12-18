@@ -4,14 +4,4258 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Argentina · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América.
-X-SPORTCAL-COMBINED:copaamerica
+X-WR-CALDESC:Totes les competicions: Copa América\, World Cup.
+X-SPORTCAL-COMBINED:copaamerica,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamerica-19160706-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160706
+DTEND;VALUE=DATE:19160707
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160706-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160706
+DTEND;VALUE=DATE:19160707
+SUMMARY:Argentina 6-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160710-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160710
+DTEND;VALUE=DATE:19160711
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160710-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160710
+DTEND;VALUE=DATE:19160711
+SUMMARY:Argentina 1-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160717-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160717
+DTEND;VALUE=DATE:19160718
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Racing Club\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160717-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160717
+DTEND;VALUE=DATE:19160718
+SUMMARY:Argentina 0-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Racing Club\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171003-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171003
+DTEND;VALUE=DATE:19171004
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171003-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171003
+DTEND;VALUE=DATE:19171004
+SUMMARY:Argentina 4-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171006-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171006
+DTEND;VALUE=DATE:19171007
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171006-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171006
+DTEND;VALUE=DATE:19171007
+SUMMARY:Argentina 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171014-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171014
+DTEND;VALUE=DATE:19171015
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171014-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171014
+DTEND;VALUE=DATE:19171015
+SUMMARY:Uruguay 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190513-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190513
+DTEND;VALUE=DATE:19190514
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio das Laranjeiras\, Rio de Janeir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190513-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190513
+DTEND;VALUE=DATE:19190514
+SUMMARY:Argentina 2-3 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio das Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190518-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190518
+DTEND;VALUE=DATE:19190519
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estádio das Laranjeiras\, Rio de Janeir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190518-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190518
+DTEND;VALUE=DATE:19190519
+SUMMARY:Brazil 3-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio das Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190522-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190522
+DTEND;VALUE=DATE:19190523
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio das Laranjeiras\, Rio de Janeir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190522-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190522
+DTEND;VALUE=DATE:19190523
+SUMMARY:Argentina 4-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estádio das Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200912-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200912
+DTEND;VALUE=DATE:19200913
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Valparaíso Sporting Club\, Viñ
+ a del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200912-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200912
+DTEND;VALUE=DATE:19200913
+SUMMARY:Argentina 1-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Valparaíso Sporting Club\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200920-chile-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200920
+DTEND;VALUE=DATE:19200921
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Valparaíso Sporting Club\, Viñ
+ a del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200920-chile-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200920
+DTEND;VALUE=DATE:19200921
+SUMMARY:Chile 1-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Valparaíso Sporting Club\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200925-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200925
+DTEND;VALUE=DATE:19200926
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Valparaíso Sporting Club\, Viñ
+ a del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200925-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200925
+DTEND;VALUE=DATE:19200926
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Valparaíso Sporting Club\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211002-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211002
+DTEND;VALUE=DATE:19211003
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211002-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211002
+DTEND;VALUE=DATE:19211003
+SUMMARY:Argentina 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211016-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211016
+DTEND;VALUE=DATE:19211017
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211016-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211016
+DTEND;VALUE=DATE:19211017
+SUMMARY:Argentina 3-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211030-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211030
+DTEND;VALUE=DATE:19211031
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211030-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211030
+DTEND;VALUE=DATE:19211031
+SUMMARY:Argentina 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19220928-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19220928
+DTEND;VALUE=DATE:19220929
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19220928-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19220928
+DTEND;VALUE=DATE:19220929
+SUMMARY:Argentina 4-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221008-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221008
+DTEND;VALUE=DATE:19221009
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221008-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221008
+DTEND;VALUE=DATE:19221009
+SUMMARY:Uruguay 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221015-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221015
+DTEND;VALUE=DATE:19221016
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221015-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221015
+DTEND;VALUE=DATE:19221016
+SUMMARY:Brazil 2-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221018-paraguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221018
+DTEND;VALUE=DATE:19221019
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221018-paraguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221018
+DTEND;VALUE=DATE:19221019
+SUMMARY:Paraguay 0-2 Argentina
+DESCRIPTION:Copa América\nMatch abandoned\; result declared final as shown
+ .
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231029-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231029
+DTEND;VALUE=DATE:19231030
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231029-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231029
+DTEND;VALUE=DATE:19231030
+SUMMARY:Argentina 4-3 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231118-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231118
+DTEND;VALUE=DATE:19231119
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231118-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231118
+DTEND;VALUE=DATE:19231119
+SUMMARY:Argentina 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231202-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231202
+DTEND;VALUE=DATE:19231203
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231202-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231202
+DTEND;VALUE=DATE:19231203
+SUMMARY:Uruguay 2-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19241012-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19241012
+DTEND;VALUE=DATE:19241013
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19241012-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19241012
+DTEND;VALUE=DATE:19241013
+SUMMARY:Argentina 0-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19241025-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19241025
+DTEND;VALUE=DATE:19241026
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19241025-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19241025
+DTEND;VALUE=DATE:19241026
+SUMMARY:Argentina 2-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19241102-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19241102
+DTEND;VALUE=DATE:19241103
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19241102-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19241102
+DTEND;VALUE=DATE:19241103
+SUMMARY:Uruguay 0-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251129-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251129
+DTEND;VALUE=DATE:19251130
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251129-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251129
+DTEND;VALUE=DATE:19251130
+SUMMARY:Argentina 2-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251213-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251213
+DTEND;VALUE=DATE:19251214
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251213-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251213
+DTEND;VALUE=DATE:19251214
+SUMMARY:Argentina 4-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251220-paraguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251220
+DTEND;VALUE=DATE:19251221
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251220-paraguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251220
+DTEND;VALUE=DATE:19251221
+SUMMARY:Paraguay 1-3 Argentina
+DESCRIPTION:Copa América
+LOCATION:Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251225-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251225
+DTEND;VALUE=DATE:19251226
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251225-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251225
+DTEND;VALUE=DATE:19251226
+SUMMARY:Brazil 2-2 Argentina
+DESCRIPTION:Copa América
+LOCATION:Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261016-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261016
+DTEND;VALUE=DATE:19261017
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261016-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261016
+DTEND;VALUE=DATE:19261017
+SUMMARY:Argentina 5-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261020-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261020
+DTEND;VALUE=DATE:19261021
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261020-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261020
+DTEND;VALUE=DATE:19261021
+SUMMARY:Argentina 8-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261024-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261024
+DTEND;VALUE=DATE:19261025
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261024-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261024
+DTEND;VALUE=DATE:19261025
+SUMMARY:Argentina 0-2 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261031-chile-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261031
+DTEND;VALUE=DATE:19261101
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19261031-chile-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19261031
+DTEND;VALUE=DATE:19261101
+SUMMARY:Chile 1-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Sport de Ñuñoa\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271030-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271030
+DTEND;VALUE=DATE:19271031
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271030-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271030
+DTEND;VALUE=DATE:19271031
+SUMMARY:Argentina 7-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271120-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271120
+DTEND;VALUE=DATE:19271121
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271120-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271120
+DTEND;VALUE=DATE:19271121
+SUMMARY:Argentina 3-2 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271127-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271127
+DTEND;VALUE=DATE:19271128
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19271127-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19271127
+DTEND;VALUE=DATE:19271128
+SUMMARY:Argentina 5-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19291103-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19291103
+DTEND;VALUE=DATE:19291104
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19291103-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19291103
+DTEND;VALUE=DATE:19291104
+SUMMARY:Argentina 3-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19291110-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19291110
+DTEND;VALUE=DATE:19291111
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19291110-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19291110
+DTEND;VALUE=DATE:19291111
+SUMMARY:Argentina 4-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19291117-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19291117
+DTEND;VALUE=DATE:19291118
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19291117-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19291117
+DTEND;VALUE=DATE:19291118
+SUMMARY:Argentina 2-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300715-argentina-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300715
+DTEND;VALUE=DATE:19300716
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | France
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300715-argentina-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300715T193000Z
+DTEND:19300715T211500Z
+SUMMARY:Argentina 1-0 France
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300719-argentina-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300719
+DTEND;VALUE=DATE:19300720
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300719-argentina-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300719T183000Z
+DTEND:19300719T201500Z
+SUMMARY:Argentina 6-3 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300722-argentina-chile-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300722
+DTEND;VALUE=DATE:19300723
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Chile
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300722-argentina-chile@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300722T181500Z
+DTEND:19300722T200000Z
+SUMMARY:Argentina 3-1 Chile
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300726-argentina-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300726
+DTEND;VALUE=DATE:19300727
+SUMMARY:ARGENTINA | World Cup | Semifinals | 🏟️ | United States
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300726-argentina-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300726
+DTEND;VALUE=DATE:19300727
+SUMMARY:Argentina 6-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300730-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300730
+DTEND;VALUE=DATE:19300731
+SUMMARY:ARGENTINA | World Cup | Final | ✈️ | Uruguay
+DESCRIPTION:Inici: 16:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300730-uruguay-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300730T161500Z
+DTEND:19300730T180000Z
+SUMMARY:Uruguay 4-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-sweden-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340527
+DTEND;VALUE=DATE:19340528
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | ✈️ | Sweden
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Littoriale\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-sweden-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340527T150000Z
+DTEND:19340527T164500Z
+SUMMARY:Sweden 3-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Littoriale\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19350106-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19350106
+DTEND;VALUE=DATE:19350107
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19350106-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19350106
+DTEND;VALUE=DATE:19350107
+SUMMARY:Argentina 4-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19350120-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19350120
+DTEND;VALUE=DATE:19350121
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19350120-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19350120
+DTEND;VALUE=DATE:19350121
+SUMMARY:Argentina 4-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19350127-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19350127
+DTEND;VALUE=DATE:19350128
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19350127-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19350127
+DTEND;VALUE=DATE:19350128
+SUMMARY:Argentina 0-3 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19361230-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19361230
+DTEND;VALUE=DATE:19361231
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19361230-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19361230
+DTEND;VALUE=DATE:19361231
+SUMMARY:Argentina 2-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370109-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370109
+DTEND;VALUE=DATE:19370110
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370109-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370109
+DTEND;VALUE=DATE:19370110
+SUMMARY:Argentina 6-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370116-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370116
+DTEND;VALUE=DATE:19370117
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370116-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370116
+DTEND;VALUE=DATE:19370117
+SUMMARY:Argentina 1-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370123-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370123
+DTEND;VALUE=DATE:19370124
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370123-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370123
+DTEND;VALUE=DATE:19370124
+SUMMARY:Argentina 2-3 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370130-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370130
+DTEND;VALUE=DATE:19370131
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370130-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370130
+DTEND;VALUE=DATE:19370131
+SUMMARY:Argentina 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370201-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370201
+DTEND;VALUE=DATE:19370202
+SUMMARY:ARGENTINA | Copa América | Play-off | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370201-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370201
+DTEND;VALUE=DATE:19370202
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410212-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410212
+DTEND;VALUE=DATE:19410213
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410212-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410212
+DTEND;VALUE=DATE:19410213
+SUMMARY:Argentina 2-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410216-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410216
+DTEND;VALUE=DATE:19410217
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410216-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410216
+DTEND;VALUE=DATE:19410217
+SUMMARY:Argentina 6-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410223-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410223
+DTEND;VALUE=DATE:19410224
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410223-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410223
+DTEND;VALUE=DATE:19410224
+SUMMARY:Argentina 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410304-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410304
+DTEND;VALUE=DATE:19410305
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19410304-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19410304
+DTEND;VALUE=DATE:19410305
+SUMMARY:Argentina 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420111-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420111
+DTEND;VALUE=DATE:19420112
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420111-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420111
+DTEND;VALUE=DATE:19420112
+SUMMARY:Argentina 4-3 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420117-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420117
+DTEND;VALUE=DATE:19420118
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420117-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420117
+DTEND;VALUE=DATE:19420118
+SUMMARY:Argentina 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420122-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420122
+DTEND;VALUE=DATE:19420123
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420122-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420122
+DTEND;VALUE=DATE:19420123
+SUMMARY:Argentina 12-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420125-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420125
+DTEND;VALUE=DATE:19420126
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420125-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420125
+DTEND;VALUE=DATE:19420126
+SUMMARY:Argentina 3-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420131-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420131
+DTEND;VALUE=DATE:19420201
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420131-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420131
+DTEND;VALUE=DATE:19420201
+SUMMARY:Argentina 0-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420207-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420207
+DTEND;VALUE=DATE:19420208
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420207-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420207
+DTEND;VALUE=DATE:19420208
+SUMMARY:Uruguay 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450118-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450118
+DTEND;VALUE=DATE:19450119
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450118-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450118
+DTEND;VALUE=DATE:19450119
+SUMMARY:Argentina 4-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450131-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450131
+DTEND;VALUE=DATE:19450201
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450131-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450131
+DTEND;VALUE=DATE:19450201
+SUMMARY:Argentina 4-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450207-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450207
+DTEND;VALUE=DATE:19450208
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450207-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450207
+DTEND;VALUE=DATE:19450208
+SUMMARY:Argentina 9-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450211-chile-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450211
+DTEND;VALUE=DATE:19450212
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450211-chile-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450211
+DTEND;VALUE=DATE:19450212
+SUMMARY:Chile 1-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450215-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450215
+DTEND;VALUE=DATE:19450216
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450215-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450215
+DTEND;VALUE=DATE:19450216
+SUMMARY:Argentina 3-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450225-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450225
+DTEND;VALUE=DATE:19450226
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450225-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450225
+DTEND;VALUE=DATE:19450226
+SUMMARY:Argentina 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460112-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460112
+DTEND;VALUE=DATE:19460113
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460112-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460112
+DTEND;VALUE=DATE:19460113
+SUMMARY:Argentina 2-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460119-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460119
+DTEND;VALUE=DATE:19460120
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460119-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460119
+DTEND;VALUE=DATE:19460120
+SUMMARY:Argentina 7-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460126-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460126
+DTEND;VALUE=DATE:19460127
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460126-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460126
+DTEND;VALUE=DATE:19460127
+SUMMARY:Argentina 3-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460202-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460202
+DTEND;VALUE=DATE:19460203
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460202-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460202
+DTEND;VALUE=DATE:19460203
+SUMMARY:Argentina 3-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460210-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460210
+DTEND;VALUE=DATE:19460211
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460210-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460210
+DTEND;VALUE=DATE:19460211
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471202-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471202
+DTEND;VALUE=DATE:19471203
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471202-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471202
+DTEND;VALUE=DATE:19471203
+SUMMARY:Argentina 6-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471204-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471204
+DTEND;VALUE=DATE:19471205
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471204-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471204
+DTEND;VALUE=DATE:19471205
+SUMMARY:Argentina 7-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471211-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471211
+DTEND;VALUE=DATE:19471212
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471211-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471211
+DTEND;VALUE=DATE:19471212
+SUMMARY:Argentina 3-2 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471216-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471216
+DTEND;VALUE=DATE:19471217
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471216-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471216
+DTEND;VALUE=DATE:19471217
+SUMMARY:Argentina 1-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471218-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471218
+DTEND;VALUE=DATE:19471219
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471218-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471218
+DTEND;VALUE=DATE:19471219
+SUMMARY:Argentina 6-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471225-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471225
+DTEND;VALUE=DATE:19471226
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471225-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471225
+DTEND;VALUE=DATE:19471226
+SUMMARY:Argentina 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471228-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471228
+DTEND;VALUE=DATE:19471229
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19471228-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19471228
+DTEND;VALUE=DATE:19471229
+SUMMARY:Argentina 3-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550302-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550302
+DTEND;VALUE=DATE:19550303
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550302-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550302
+DTEND;VALUE=DATE:19550303
+SUMMARY:Argentina 5-3 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550309-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550309
+DTEND;VALUE=DATE:19550310
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550309-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550309
+DTEND;VALUE=DATE:19550310
+SUMMARY:Argentina 4-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550316-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550316
+DTEND;VALUE=DATE:19550317
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550316-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550316
+DTEND;VALUE=DATE:19550317
+SUMMARY:Argentina 2-2 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550327-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550327
+DTEND;VALUE=DATE:19550328
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550327-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550327
+DTEND;VALUE=DATE:19550328
+SUMMARY:Argentina 6-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550330-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550330
+DTEND;VALUE=DATE:19550331
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19550330-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19550330
+DTEND;VALUE=DATE:19550331
+SUMMARY:Argentina 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560122-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560122
+DTEND;VALUE=DATE:19560123
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560122-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560122
+DTEND;VALUE=DATE:19560123
+SUMMARY:Argentina 2-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560129-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560129
+DTEND;VALUE=DATE:19560130
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560129-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560129
+DTEND;VALUE=DATE:19560130
+SUMMARY:Argentina 2-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560201-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560201
+DTEND;VALUE=DATE:19560202
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560201-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560201
+DTEND;VALUE=DATE:19560202
+SUMMARY:Argentina 1-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560205-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560205
+DTEND;VALUE=DATE:19560206
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560205-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560205
+DTEND;VALUE=DATE:19560206
+SUMMARY:Brazil 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560215-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560215
+DTEND;VALUE=DATE:19560216
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560215-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560215
+DTEND;VALUE=DATE:19560216
+SUMMARY:Uruguay 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570313-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570313
+DTEND;VALUE=DATE:19570314
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570313-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570313
+DTEND;VALUE=DATE:19570314
+SUMMARY:Argentina 8-2 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570317-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570317
+DTEND;VALUE=DATE:19570318
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570317-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570317
+DTEND;VALUE=DATE:19570318
+SUMMARY:Argentina 3-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570320-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570320
+DTEND;VALUE=DATE:19570321
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570320-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570320
+DTEND;VALUE=DATE:19570321
+SUMMARY:Argentina 4-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570328-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570328
+DTEND;VALUE=DATE:19570329
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570328-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570328
+DTEND;VALUE=DATE:19570329
+SUMMARY:Argentina 6-2 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570403-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570403
+DTEND;VALUE=DATE:19570404
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570403-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570403
+DTEND;VALUE=DATE:19570404
+SUMMARY:Argentina 3-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570406-peru-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570406
+DTEND;VALUE=DATE:19570407
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570406-peru-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570406
+DTEND;VALUE=DATE:19570407
+SUMMARY:Peru 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580608-argentina-west-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580608
+DTEND;VALUE=DATE:19580609
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | West Germany
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Malmö 
+ Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580608-argentina-west-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580608T180000Z
+DTEND:19580608T194500Z
+SUMMARY:Argentina 1-3 West Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-argentina-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580611
+DTEND;VALUE=DATE:19580612
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Northern Ireland
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Örjans
+  Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-argentina-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580611T180000Z
+DTEND:19580611T194500Z
+SUMMARY:Argentina 3-1 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Örjans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-czechoslovakia-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580615
+DTEND;VALUE=DATE:19580616
+SUMMARY:ARGENTINA | World Cup | Details | ✈️ | Czechoslovakia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-czechoslovakia-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580615T180000Z
+DTEND:19580615T194500Z
+SUMMARY:Czechoslovakia 6-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590307-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590307
+DTEND;VALUE=DATE:19590308
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590307-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590307
+DTEND;VALUE=DATE:19590308
+SUMMARY:Argentina 6-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590311-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590311
+DTEND;VALUE=DATE:19590312
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590311-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590311
+DTEND;VALUE=DATE:19590312
+SUMMARY:Argentina 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590318-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590318
+DTEND;VALUE=DATE:19590319
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590318-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590318
+DTEND;VALUE=DATE:19590319
+SUMMARY:Argentina 3-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590322-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590322
+DTEND;VALUE=DATE:19590323
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590322-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590322
+DTEND;VALUE=DATE:19590323
+SUMMARY:Argentina 3-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590330-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590330
+DTEND;VALUE=DATE:19590331
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590330-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590330
+DTEND;VALUE=DATE:19590331
+SUMMARY:Argentina 4-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590404-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590404
+DTEND;VALUE=DATE:19590405
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590404-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590404
+DTEND;VALUE=DATE:19590405
+SUMMARY:Argentina 1-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591209-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591209
+DTEND;VALUE=DATE:19591210
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591209-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591209
+DTEND;VALUE=DATE:19591210
+SUMMARY:Argentina 4-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591212-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591212
+DTEND;VALUE=DATE:19591213
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591212-ecuador-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591212
+DTEND;VALUE=DATE:19591213
+SUMMARY:Ecuador 1-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591216-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591216
+DTEND;VALUE=DATE:19591217
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591216-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591216
+DTEND;VALUE=DATE:19591217
+SUMMARY:Uruguay 5-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591222-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591222
+DTEND;VALUE=DATE:19591223
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591222-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591222
+DTEND;VALUE=DATE:19591223
+SUMMARY:Argentina 4-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620530-argentina-bulgaria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620530
+DTEND;VALUE=DATE:19620531
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Bulgaria
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620530-argentina-bulgaria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620530
+DTEND;VALUE=DATE:19620531
+SUMMARY:Argentina 1-0 Bulgaria
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620602-england-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620602
+DTEND;VALUE=DATE:19620603
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | England
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620602-england-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620602
+DTEND;VALUE=DATE:19620603
+SUMMARY:England 3-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620606-hungary-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620606
+DTEND;VALUE=DATE:19620607
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Hungary
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620606-hungary-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620606
+DTEND;VALUE=DATE:19620607
+SUMMARY:Hungary 0-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:Argentina 4-2 Colombia
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630313-peru-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630313
+DTEND;VALUE=DATE:19630314
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630313-peru-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630313
+DTEND;VALUE=DATE:19630314
+SUMMARY:Peru 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630320-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630320
+DTEND;VALUE=DATE:19630321
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630320-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630320
+DTEND;VALUE=DATE:19630321
+SUMMARY:Argentina 4-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630324-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630324
+DTEND;VALUE=DATE:19630325
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630324-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630324
+DTEND;VALUE=DATE:19630325
+SUMMARY:Argentina 3-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630328-bolivia-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630328
+DTEND;VALUE=DATE:19630329
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630328-bolivia-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630328
+DTEND;VALUE=DATE:19630329
+SUMMARY:Bolivia 3-2 Argentina
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:Argentina 1-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660713-argentina-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19660713
+DTEND;VALUE=DATE:19660714
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Villa P
+ ark\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660713-argentina-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19660713T133000Z
+DTEND:19660713T151500Z
+SUMMARY:Argentina 2-1 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660716-argentina-west-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19660716
+DTEND;VALUE=DATE:19660717
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | West Germany
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Villa P
+ ark\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660716-argentina-west-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19660716T090000Z
+DTEND:19660716T104500Z
+SUMMARY:Argentina 0-0 West Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660719-argentina-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19660719
+DTEND;VALUE=DATE:19660720
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Switzerland
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Hillsbo
+ rough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660719-argentina-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19660719T133000Z
+DTEND:19660719T151500Z
+SUMMARY:Argentina 2-0 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660723-england-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19660723
+DTEND;VALUE=DATE:19660724
+SUMMARY:ARGENTINA | World Cup | Quarts de final | ✈️ | England
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Wembley
+  Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660723-england-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19660723T090000Z
+DTEND:19660723T104500Z
+SUMMARY:England 1-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670118-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670118
+DTEND;VALUE=DATE:19670119
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670118-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670118
+DTEND;VALUE=DATE:19670119
+SUMMARY:Argentina 4-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670122-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670122
+DTEND;VALUE=DATE:19670123
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670122-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670122
+DTEND;VALUE=DATE:19670123
+SUMMARY:Argentina 1-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670125-argentina-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670125
+DTEND;VALUE=DATE:19670126
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Venezuela
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670125-argentina-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670125
+DTEND;VALUE=DATE:19670126
+SUMMARY:Argentina 5-1 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670128-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670128
+DTEND;VALUE=DATE:19670129
+SUMMARY:ARGENTINA | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670128-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670128
+DTEND;VALUE=DATE:19670129
+SUMMARY:Argentina 2-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670202-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670202
+DTEND;VALUE=DATE:19670203
+SUMMARY:ARGENTINA | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19670202-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19670202
+DTEND;VALUE=DATE:19670203
+SUMMARY:Uruguay 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740615-poland-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740615
+DTEND;VALUE=DATE:19740616
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Neckars
+ tadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740615-poland-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740615T170000Z
+DTEND:19740615T184500Z
+SUMMARY:Poland 3-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740619-argentina-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740619
+DTEND;VALUE=DATE:19740620
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Neckars
+ tadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740619-argentina-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740619T183000Z
+DTEND:19740619T201500Z
+SUMMARY:Argentina 1-1 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740623-argentina-haiti-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740623
+DTEND;VALUE=DATE:19740624
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Haiti
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740623-argentina-haiti@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740623T150000Z
+DTEND:19740623T164500Z
+SUMMARY:Argentina 4-1 Haiti
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740626
+DTEND;VALUE=DATE:19740627
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Parksta
+ dion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740626T183000Z
+DTEND:19740626T201500Z
+SUMMARY:Netherlands 4-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740630
+DTEND;VALUE=DATE:19740701
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Brazil
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nieders
+ achsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-argentina-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740630T150000Z
+DTEND:19740630T164500Z
+SUMMARY:Argentina 1-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Niedersachsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-argentina-east-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740703
+DTEND;VALUE=DATE:19740704
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | East Germany
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Parksta
+ dion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-argentina-east-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740703T183000Z
+DTEND:19740703T201500Z
+SUMMARY:Argentina 1-1 East Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750803-venezuela-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750803
+DTEND;VALUE=DATE:19750804
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | ✈️ | Venez
+ uela
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750803-venezuela-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750803
+DTEND;VALUE=DATE:19750804
+SUMMARY:Venezuela 1-5 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750806-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750806
+DTEND;VALUE=DATE:19750807
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | ✈️ | Brazi
+ l
+DESCRIPTION:Copa América\nEstadi: Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750806-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750806
+DTEND;VALUE=DATE:19750807
+SUMMARY:Brazil 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750810-argentina-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750810
+DTEND;VALUE=DATE:19750811
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | 🏟️ | Vene
+ zuela
+DESCRIPTION:Copa América\nEstadi: Cor de León\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750810-argentina-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750810
+DTEND;VALUE=DATE:19750811
+SUMMARY:Argentina 11-0 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Cor de León\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750816-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750816
+DTEND;VALUE=DATE:19750817
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | 🏟️ | Braz
+ il
+DESCRIPTION:Copa América\nEstadi: Cor de León\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750816-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750816
+DTEND;VALUE=DATE:19750817
+SUMMARY:Argentina 0-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Cor de León\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780602-argentina-hungary-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780602
+DTEND;VALUE=DATE:19780603
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Hungary
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780602-argentina-hungary@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780602
+DTEND;VALUE=DATE:19780603
+SUMMARY:Argentina 2-1 Hungary
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780606-argentina-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780606
+DTEND;VALUE=DATE:19780607
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | France
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780606-argentina-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780606
+DTEND;VALUE=DATE:19780607
+SUMMARY:Argentina 2-1 France
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780610-argentina-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780610
+DTEND;VALUE=DATE:19780611
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Italy
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780610-argentina-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780610
+DTEND;VALUE=DATE:19780611
+SUMMARY:Argentina 0-1 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780614-argentina-poland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780614
+DTEND;VALUE=DATE:19780615
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Poland
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780614-argentina-poland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780614
+DTEND;VALUE=DATE:19780615
+SUMMARY:Argentina 2-0 Poland
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780618-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780618
+DTEND;VALUE=DATE:19780619
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Brazil
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780618-argentina-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780618
+DTEND;VALUE=DATE:19780619
+SUMMARY:Argentina 0-0 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780621-argentina-peru-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780621
+DTEND;VALUE=DATE:19780622
+SUMMARY:ARGENTINA | World Cup | Details | 🏟️ | Peru
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780621-argentina-peru@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780621
+DTEND;VALUE=DATE:19780622
+SUMMARY:Argentina 6-0 Peru
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780625-argentina-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780625
+DTEND;VALUE=DATE:19780626
+SUMMARY:ARGENTINA | World Cup | Final | 🏟️ | Netherlands
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: River P
+ late Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780625-argentina-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19780625T180000Z
+DTEND:19780625T194500Z
+SUMMARY:Argentina 3-1 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:River Plate Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790718-bolivia-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790718
+DTEND;VALUE=DATE:19790719
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | ✈️ | Boliv
+ ia
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790718-bolivia-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790718
+DTEND;VALUE=DATE:19790719
+SUMMARY:Bolivia 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790802-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790802
+DTEND;VALUE=DATE:19790803
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | ✈️ | Brazi
+ l
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790802-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790802
+DTEND;VALUE=DATE:19790803
+SUMMARY:Brazil 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790808-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790808
+DTEND;VALUE=DATE:19790809
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | 🏟️ | Boli
+ via
+DESCRIPTION:Copa América\nEstadi: José Amalfitani Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790808-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790808
+DTEND;VALUE=DATE:19790809
+SUMMARY:Argentina 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:José Amalfitani Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790823-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790823
+DTEND;VALUE=DATE:19790824
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | 🏟️ | Braz
+ il
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790823-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790823
+DTEND;VALUE=DATE:19790824
+SUMMARY:Argentina 2-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820613-argentina-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820613
+DTEND;VALUE=DATE:19820614
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Belgium
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Camp No
+ u\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820613-argentina-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820613T180000Z
+DTEND:19820613T194500Z
+SUMMARY:Argentina 0-1 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820618-argentina-hungary-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820618
+DTEND;VALUE=DATE:19820619
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Hungary
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Rico Pérez\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820618-argentina-hungary@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820618T190000Z
+DTEND:19820618T204500Z
+SUMMARY:Argentina 4-1 Hungary
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Rico Pérez\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820623-argentina-el-salvador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820623
+DTEND;VALUE=DATE:19820624
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | El Salvador
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Rico Pérez\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820623-argentina-el-salvador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820623T190000Z
+DTEND:19820623T204500Z
+SUMMARY:Argentina 2-0 El Salvador
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Rico Pérez\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820629-italy-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820629
+DTEND;VALUE=DATE:19820630
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Sarrià
+  Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820629-italy-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820629T151500Z
+DTEND:19820629T170000Z
+SUMMARY:Italy 2-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Sarrià Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820702-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820702
+DTEND;VALUE=DATE:19820703
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Brazil
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Sarrià
+  Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820702-argentina-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820702T151500Z
+DTEND:19820702T170000Z
+SUMMARY:Argentina 1-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Sarrià Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830810-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830810
+DTEND;VALUE=DATE:19830811
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | ✈️ | Ecuad
+ or
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830810-ecuador-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830810
+DTEND;VALUE=DATE:19830811
+SUMMARY:Ecuador 2-2 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830824-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830824
+DTEND;VALUE=DATE:19830825
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | 🏟️ | Braz
+ il
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830824-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830824
+DTEND;VALUE=DATE:19830825
+SUMMARY:Argentina 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830907-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830907
+DTEND;VALUE=DATE:19830908
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | 🏟️ | Ecua
+ dor
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830907-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830907
+DTEND;VALUE=DATE:19830908
+SUMMARY:Argentina 2-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830914-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | ✈️ | Brazi
+ l
+DESCRIPTION:Copa América\nEstadi: Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830914-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:Brazil 0-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860602-argentina-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860602
+DTEND;VALUE=DATE:19860603
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | South Korea
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860602-argentina-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860602T040000Z
+DTEND:19860602T054500Z
+SUMMARY:Argentina 3-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860605-italy-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860605
+DTEND;VALUE=DATE:19860606
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860605-italy-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860605T040000Z
+DTEND:19860605T054500Z
+SUMMARY:Italy 1-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860610-argentina-bulgaria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860610
+DTEND;VALUE=DATE:19860611
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Bulgaria
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860610-argentina-bulgaria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860610T040000Z
+DTEND:19860610T054500Z
+SUMMARY:Argentina 2-0 Bulgaria
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860616-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860616
+DTEND;VALUE=DATE:19860617
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | 🏟️ | Uruguay
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860616-argentina-uruguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860616T080000Z
+DTEND:19860616T094500Z
+SUMMARY:Argentina 1-0 Uruguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860622-argentina-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860622
+DTEND;VALUE=DATE:19860623
+SUMMARY:ARGENTINA | World Cup | Details | 🏟️ | England
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860622-argentina-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860622T040000Z
+DTEND:19860622T054500Z
+SUMMARY:Argentina 2-1 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860625-argentina-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860625
+DTEND;VALUE=DATE:19860626
+SUMMARY:ARGENTINA | World Cup | Semifinals | 🏟️ | Belgium
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860625-argentina-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860625T080000Z
+DTEND:19860625T094500Z
+SUMMARY:Argentina 2-0 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860629-argentina-west-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860629
+DTEND;VALUE=DATE:19860630
+SUMMARY:ARGENTINA | World Cup | Final | 🏟️ | West Germany
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860629-argentina-west-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860629T040000Z
+DTEND:19860629T054500Z
+SUMMARY:Argentina 3-2 West Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870627-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870627
+DTEND;VALUE=DATE:19870628
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870627-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870627
+DTEND;VALUE=DATE:19870628
+SUMMARY:Argentina 1-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870702-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870702
+DTEND;VALUE=DATE:19870703
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | 🏟️ | Ecua
+ dor
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870702-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870702
+DTEND;VALUE=DATE:19870703
+SUMMARY:Argentina 3-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870709-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870709
+DTEND;VALUE=DATE:19870710
+SUMMARY:ARGENTINA | Copa América | Semifinals | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870709-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870709
+DTEND;VALUE=DATE:19870710
+SUMMARY:Uruguay 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870711-colombia-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870711
+DTEND;VALUE=DATE:19870712
+SUMMARY:ARGENTINA | Copa América | Partit pel tercer lloc | ✈️ | Colom
+ bia
+DESCRIPTION:Copa América\nEstadi: Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870711-colombia-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870711
+DTEND;VALUE=DATE:19870712
+SUMMARY:Colombia 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890702-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890702
+DTEND;VALUE=DATE:19890703
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup B | 🏟️ | Chil
+ e
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890702-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890702
+DTEND;VALUE=DATE:19890703
+SUMMARY:Argentina 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890704-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890704
+DTEND;VALUE=DATE:19890705
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup B | 🏟️ | Ecua
+ dor
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890704-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890704
+DTEND;VALUE=DATE:19890705
+SUMMARY:Argentina 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890708-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890708
+DTEND;VALUE=DATE:19890709
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup B | 🏟️ | Urug
+ uay
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890708-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890708
+DTEND;VALUE=DATE:19890709
+SUMMARY:Argentina 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890710-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890710
+DTEND;VALUE=DATE:19890711
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup B | 🏟️ | Boli
+ via
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890710-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890710
+DTEND;VALUE=DATE:19890711
+SUMMARY:Argentina 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890712-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890712
+DTEND;VALUE=DATE:19890713
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890712-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890712
+DTEND;VALUE=DATE:19890713
+SUMMARY:Brazil 2-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890714-uruguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890714
+DTEND;VALUE=DATE:19890715
+SUMMARY:ARGENTINA | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890714-uruguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890714
+DTEND;VALUE=DATE:19890715
+SUMMARY:Uruguay 2-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890716-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890716
+DTEND;VALUE=DATE:19890717
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890716-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890716
+DTEND;VALUE=DATE:19890717
+SUMMARY:Argentina 0-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900608-argentina-cameroon-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900608
+DTEND;VALUE=DATE:19900609
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Cameroon
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: San Sir
+ o\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900608-argentina-cameroon@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900608T160000Z
+DTEND:19900608T174500Z
+SUMMARY:Argentina 0-1 Cameroon
+DESCRIPTION:FIFA World Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900613-argentina-soviet-union-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900613
+DTEND;VALUE=DATE:19900614
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Soviet Union
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900613-argentina-soviet-union@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900613T190000Z
+DTEND:19900613T204500Z
+SUMMARY:Argentina 2-0 Soviet Union
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900618-argentina-romania-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900618
+DTEND;VALUE=DATE:19900619
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Romania
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900618-argentina-romania@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900618T190000Z
+DTEND:19900618T204500Z
+SUMMARY:Argentina 1-1 Romania
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900624-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900624
+DTEND;VALUE=DATE:19900625
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | ✈️ | Brazil
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900624-brazil-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900624T150000Z
+DTEND:19900624T164500Z
+SUMMARY:Brazil 0-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900630-argentina-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900630
+DTEND;VALUE=DATE:19900701
+SUMMARY:ARGENTINA | World Cup | Quarts de final | 🏟️ | Yugoslavia
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900630-argentina-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900630T150000Z
+DTEND:19900630T164500Z
+SUMMARY:Argentina 0-0 Yugoslavia
+DESCRIPTION:FIFA World Cup\nArgentina won 3–2 on penalties.
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900703-argentina-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900703
+DTEND;VALUE=DATE:19900704
+SUMMARY:ARGENTINA | World Cup | Semifinals | 🏟️ | Italy
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900703-argentina-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900703T180000Z
+DTEND:19900703T194500Z
+SUMMARY:Argentina 1-1 Italy
+DESCRIPTION:FIFA World Cup\nArgentina won 4–3 on penalties.
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900708-west-germany-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900708
+DTEND;VALUE=DATE:19900709
+SUMMARY:ARGENTINA | World Cup | Final | ✈️ | West Germany
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900708-west-germany-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900708T180000Z
+DTEND:19900708T194500Z
+SUMMARY:West Germany 1-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910708-argentina-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910708
+DTEND;VALUE=DATE:19910709
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup A | 🏟️ | Vene
+ zuela
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910708-argentina-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910708
+DTEND;VALUE=DATE:19910709
+SUMMARY:Argentina 3-0 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910710-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910710
+DTEND;VALUE=DATE:19910711
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup A | 🏟️ | Chil
+ e
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910710-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910710
+DTEND;VALUE=DATE:19910711
+SUMMARY:Argentina 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910712-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910712
+DTEND;VALUE=DATE:19910713
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup A | 🏟️ | Para
+ guay
+DESCRIPTION:Copa América\nEstadi: Estadio Municipal\, Concepción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910712-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910712
+DTEND;VALUE=DATE:19910713
+SUMMARY:Argentina 4-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Municipal\, Concepción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910714-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910714
+DTEND;VALUE=DATE:19910715
+SUMMARY:ARGENTINA | Copa América | Primera ronda - Grup A | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910714-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910714
+DTEND;VALUE=DATE:19910715
+SUMMARY:Argentina 3-2 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910717-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910717
+DTEND;VALUE=DATE:19910718
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910717-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910717
+DTEND;VALUE=DATE:19910718
+SUMMARY:Argentina 3-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910719-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910719
+DTEND;VALUE=DATE:19910720
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910719-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910719
+DTEND;VALUE=DATE:19910720
+SUMMARY:Argentina 0-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910721-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910721
+DTEND;VALUE=DATE:19910722
+SUMMARY:ARGENTINA | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910721-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910721
+DTEND;VALUE=DATE:19910722
+SUMMARY:Argentina 2-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930617-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930617
+DTEND;VALUE=DATE:19930618
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Boli
+ via
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930617-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930617
+DTEND;VALUE=DATE:19930618
+SUMMARY:Argentina 1-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930620-argentina-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930620
+DTEND;VALUE=DATE:19930621
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Mexi
+ co
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930620-argentina-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930620
+DTEND;VALUE=DATE:19930621
+SUMMARY:Argentina 1-1 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930623-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930623
+DTEND;VALUE=DATE:19930624
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Colo
+ mbia
+DESCRIPTION:Copa América\nEstadi: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930623-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930623
+DTEND;VALUE=DATE:19930624
+SUMMARY:Argentina 1-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930627-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930627
+DTEND;VALUE=DATE:19930628
+SUMMARY:ARGENTINA | Copa América | Quarts de final | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930627-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930627
+DTEND;VALUE=DATE:19930628
+SUMMARY:Argentina 1-1 Brazil
+DESCRIPTION:Copa América\nArgentina won 6–5 on penalties.
+LOCATION:Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930701-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930701
+DTEND;VALUE=DATE:19930702
+SUMMARY:ARGENTINA | Copa América | Semifinals | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930701-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930701
+DTEND;VALUE=DATE:19930702
+SUMMARY:Argentina 0-0 Colombia
+DESCRIPTION:Copa América\nArgentina won 6–5 on penalties.
+LOCATION:Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930704-argentina-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930704
+DTEND;VALUE=DATE:19930705
+SUMMARY:ARGENTINA | Copa América | Final | 🏟️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930704-argentina-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930704
+DTEND;VALUE=DATE:19930705
+SUMMARY:Argentina 2-1 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940621-argentina-greece-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940621
+DTEND;VALUE=DATE:19940622
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Greece
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Foxboro
+  Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940621-argentina-greece@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940621T163000Z
+DTEND:19940621T181500Z
+SUMMARY:Argentina 4-0 Greece
+DESCRIPTION:FIFA World Cup
+LOCATION:Foxboro Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940625-argentina-nigeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940625
+DTEND;VALUE=DATE:19940626
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Nigeria
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Foxboro
+  Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940625-argentina-nigeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940625T080000Z
+DTEND:19940625T094500Z
+SUMMARY:Argentina 2-1 Nigeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Foxboro Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940630-argentina-bulgaria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940630
+DTEND;VALUE=DATE:19940701
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Bulgaria
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Cotton 
+ Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940630-argentina-bulgaria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940630T113000Z
+DTEND:19940630T131500Z
+SUMMARY:Argentina 0-2 Bulgaria
+DESCRIPTION:FIFA World Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940703-romania-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940703
+DTEND;VALUE=DATE:19940704
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | ✈️ | Romania
+DESCRIPTION:Inici: 10:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Rose Bo
+ wl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940703-romania-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940703T083000Z
+DTEND:19940703T101500Z
+SUMMARY:Romania 3-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950708-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950708
+DTEND;VALUE=DATE:19950709
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Boli
+ via
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950708-argentina-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950708
+DTEND;VALUE=DATE:19950709
+SUMMARY:Argentina 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950711-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950711
+DTEND;VALUE=DATE:19950712
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Chil
+ e
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950711-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950711
+DTEND;VALUE=DATE:19950712
+SUMMARY:Argentina 4-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950714-united-states-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950714
+DTEND;VALUE=DATE:19950715
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | ✈️ | Unite
+ d States
+DESCRIPTION:Copa América\nEstadi: Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950714-united-states-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950714
+DTEND;VALUE=DATE:19950715
+SUMMARY:United States 3-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Parque Artigas\, Paysandú
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950717-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:ARGENTINA | Copa América | Quarts de final | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950717-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:Brazil 2-2 Argentina
+DESCRIPTION:Copa América\nBrazil won 4–2 on penalties.
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970611-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970611
+DTEND;VALUE=DATE:19970612
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | ✈️ | Ecuad
+ or
+DESCRIPTION:Copa América\nEstadi: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970611-ecuador-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970611
+DTEND;VALUE=DATE:19970612
+SUMMARY:Ecuador 0-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970614-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970614
+DTEND;VALUE=DATE:19970615
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | 🏟️ | Chil
+ e
+DESCRIPTION:Copa América\nEstadi: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970614-argentina-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970614
+DTEND;VALUE=DATE:19970615
+SUMMARY:Argentina 2-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970617-paraguay-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970617
+DTEND;VALUE=DATE:19970618
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup A | ✈️ | Parag
+ uay
+DESCRIPTION:Copa América\nEstadi: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970617-paraguay-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970617
+DTEND;VALUE=DATE:19970618
+SUMMARY:Paraguay 1-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970621-peru-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970621
+DTEND;VALUE=DATE:19970622
+SUMMARY:ARGENTINA | Copa América | Quarts de final | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Patria\, Sucre
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970621-peru-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970621
+DTEND;VALUE=DATE:19970622
+SUMMARY:Peru 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Patria\, Sucre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980614-argentina-japan-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980614
+DTEND;VALUE=DATE:19980615
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Japan
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e Toulouse\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980614-argentina-japan@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980614T123000Z
+DTEND:19980614T141500Z
+SUMMARY:Argentina 1-0 Japan
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de Toulouse\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-argentina-jamaica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980621
+DTEND;VALUE=DATE:19980622
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Jamaica
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-argentina-jamaica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980621T153000Z
+DTEND:19980621T171500Z
+SUMMARY:Argentina 5-0 Jamaica
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980626-argentina-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980626
+DTEND;VALUE=DATE:19980627
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Croatia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc Le
+ scure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980626-argentina-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980626T140000Z
+DTEND:19980626T154500Z
+SUMMARY:Argentina 1-0 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980630-argentina-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980630
+DTEND;VALUE=DATE:19980701
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | 🏟️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade G
+ eoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980630-argentina-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980630T190000Z
+DTEND:19980630T204500Z
+SUMMARY:Argentina 2-2 England
+DESCRIPTION:FIFA World Cup\nArgentina won 4–3 on penalties.
+LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980704-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980704
+DTEND;VALUE=DATE:19980705
+SUMMARY:ARGENTINA | World Cup | Quarts de final | ✈️ | Netherlands
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980704-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980704T143000Z
+DTEND:19980704T161500Z
+SUMMARY:Netherlands 2-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990701-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990701
+DTEND;VALUE=DATE:19990702
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Ecua
+ dor
+DESCRIPTION:Copa América\nEstadi: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990701-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990701
+DTEND;VALUE=DATE:19990702
+SUMMARY:Argentina 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990704-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990704
+DTEND;VALUE=DATE:19990705
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Colo
+ mbia
+DESCRIPTION:Copa América\nEstadi: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990704-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990704
+DTEND;VALUE=DATE:19990705
+SUMMARY:Argentina 0-3 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990707-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990707
+DTEND;VALUE=DATE:19990708
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Urug
+ uay
+DESCRIPTION:Copa América\nEstadi: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990707-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990707
+DTEND;VALUE=DATE:19990708
+SUMMARY:Argentina 2-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990711-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990711
+DTEND;VALUE=DATE:19990712
+SUMMARY:ARGENTINA | Copa América | Quarts de final | ✈️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Antonio Oddone Sarubbi\, Ciudad 
+ del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990711-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990711
+DTEND;VALUE=DATE:19990712
+SUMMARY:Brazil 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020602-argentina-nigeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020602
+DTEND;VALUE=DATE:20020603
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Nigeria
+DESCRIPTION:Inici: 07:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Kashima
+  Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020602-argentina-nigeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020602T053000Z
+DTEND:20020602T071500Z
+SUMMARY:Argentina 1-0 Nigeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Kashima Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020607-argentina-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020607
+DTEND;VALUE=DATE:20020608
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | England
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Sapporo
+  Dome\, Sapporo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020607-argentina-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020607T113000Z
+DTEND:20020607T131500Z
+SUMMARY:Argentina 0-1 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Sapporo Dome\, Sapporo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020612-sweden-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020612
+DTEND;VALUE=DATE:20020613
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Sweden
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Miyagi 
+ Stadium\, Miyagi
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020612-sweden-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020612T063000Z
+DTEND:20020612T081500Z
+SUMMARY:Sweden 1-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Miyagi Stadium\, Miyagi
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040707-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040707
+DTEND;VALUE=DATE:20040708
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | 🏟️ | Ecua
+ dor
+DESCRIPTION:Copa América\nEstadi: Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040707-argentina-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040707
+DTEND;VALUE=DATE:20040708
+SUMMARY:Argentina 6-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040710-argentina-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040710
+DTEND;VALUE=DATE:20040711
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | 🏟️ | Mexi
+ co
+DESCRIPTION:Copa América\nEstadi: Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040710-argentina-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040710
+DTEND;VALUE=DATE:20040711
+SUMMARY:Argentina 0-1 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040713-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040713
+DTEND;VALUE=DATE:20040714
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup B | 🏟️ | Urug
+ uay
+DESCRIPTION:Copa América\nEstadi: Estadio Miguel Grau\, Piura
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040713-argentina-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040713
+DTEND;VALUE=DATE:20040714
+SUMMARY:Argentina 4-2 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Miguel Grau\, Piura
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040717-peru-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040717
+DTEND;VALUE=DATE:20040718
+SUMMARY:ARGENTINA | Copa América | Quarts de final | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040717-peru-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040717
+DTEND;VALUE=DATE:20040718
+SUMMARY:Peru 0-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040720-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:ARGENTINA | Copa América | Semifinals | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040720-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:Argentina 3-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040725-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040725
+DTEND;VALUE=DATE:20040726
+SUMMARY:ARGENTINA | Copa América | Final | 🏟️ | Brazil
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040725-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040725
+DTEND;VALUE=DATE:20040726
+SUMMARY:Argentina 2-2 Brazil
+DESCRIPTION:Copa América\nBrazil won 4–2 on penalties.
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060610-argentina-ivory-coast-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060610
+DTEND;VALUE=DATE:20060611
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Ivory Coast
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Volkspa
+ rkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060610-argentina-ivory-coast@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060610T190000Z
+DTEND:20060610T204500Z
+SUMMARY:Argentina 2-1 Ivory Coast
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060616-argentina-serbia-and-montenegro-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060616
+DTEND;VALUE=DATE:20060617
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Serbia and Montenegro
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena A
+ ufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060616-argentina-serbia-and-montenegro@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060616T130000Z
+DTEND:20060616T144500Z
+SUMMARY:Argentina 6-0 Serbia and Montenegro
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060621-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060621
+DTEND;VALUE=DATE:20060622
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Waldsta
+ dion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060621-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060621T190000Z
+DTEND:20060621T204500Z
+SUMMARY:Netherlands 0-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060624-argentina-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060624
+DTEND;VALUE=DATE:20060625
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | 🏟️ | Mexico
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Zentral
+ stadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060624-argentina-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060624T190000Z
+DTEND:20060624T204500Z
+SUMMARY:Argentina 2-1 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060630-germany-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060630
+DTEND;VALUE=DATE:20060701
+SUMMARY:ARGENTINA | World Cup | Quarts de final | ✈️ | Germany
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060630-germany-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060630T150000Z
+DTEND:20060630T164500Z
+SUMMARY:Germany 1-1 Argentina
+DESCRIPTION:FIFA World Cup\nGermany won 4–2 on penalties.
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070629-argentina-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070629
+DTEND;VALUE=DATE:20070630
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Unit
+ ed States
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070629-argentina-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070629T005000Z
+DTEND:20070629T023500Z
+SUMMARY:Argentina 4-1 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070703-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070703
+DTEND;VALUE=DATE:20070704
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Colo
+ mbia
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070703-argentina-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070703T005000Z
+DTEND:20070703T023500Z
+SUMMARY:Argentina 4-2 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070706-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070706
+DTEND;VALUE=DATE:20070707
+SUMMARY:ARGENTINA | Copa América | Fase de grups - Grup C | 🏟️ | Para
+ guay
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070706-argentina-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070706T005000Z
+DTEND:20070706T023500Z
+SUMMARY:Argentina 1-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070709-argentina-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070708T225000Z
+DTEND:20070709T003500Z
+SUMMARY:Argentina 4-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070709-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070709
+DTEND;VALUE=DATE:20070710
+SUMMARY:ARGENTINA | Copa América | Quarts de final | 🏟️ | Peru
+DESCRIPTION:Inici: 00:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070712-mexico-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070712
+DTEND;VALUE=DATE:20070713
+SUMMARY:ARGENTINA | Copa América | Semifinals | ✈️ | Mexico
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Polidepo
+ rtivo Cachamay\, Ciudad Guayana
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070712-mexico-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070712T005000Z
+DTEND:20070712T023500Z
+SUMMARY:Mexico 0-3 Argentina
+DESCRIPTION:Copa América
+LOCATION:Polideportivo Cachamay\, Ciudad Guayana
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070715-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070715
+DTEND;VALUE=DATE:20070716
+SUMMARY:ARGENTINA | Copa América | Final | ✈️ | Brazil
+DESCRIPTION:Inici: 23:05 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070715-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070715T210500Z
+DTEND:20070715T225000Z
+SUMMARY:Brazil 3-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-argentina-nigeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100612
+DTEND;VALUE=DATE:20100613
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Nigeria
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-argentina-nigeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100612T140000Z
+DTEND:20100612T154500Z
+SUMMARY:Argentina 1-0 Nigeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100617-argentina-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100617
+DTEND;VALUE=DATE:20100618
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | South Korea
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100617-argentina-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100617T113000Z
+DTEND:20100617T131500Z
+SUMMARY:Argentina 4-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100622-greece-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100622
+DTEND;VALUE=DATE:20100623
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Greece
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Peter M
+ okaba Stadium\, Polokwane
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100622-greece-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100622T183000Z
+DTEND:20100622T201500Z
+SUMMARY:Greece 0-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Peter Mokaba Stadium\, Polokwane
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100627-argentina-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100627
+DTEND;VALUE=DATE:20100628
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | 🏟️ | Mexico
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100627-argentina-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100627T183000Z
+DTEND:20100627T201500Z
+SUMMARY:Argentina 3-1 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100703-argentina-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100703
+DTEND;VALUE=DATE:20100704
+SUMMARY:ARGENTINA | World Cup | Quarts de final | 🏟️ | Germany
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Cape To
+ wn Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100703-argentina-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100703T140000Z
+DTEND:20100703T154500Z
+SUMMARY:Argentina 0-4 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Cape Town Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20110702-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110702
 DTEND;VALUE=DATE:20110703
 SUMMARY:ARGENTINA | Copa América | Grup A | 🏟️ | Bolivia
@@ -20,7 +4264,7 @@ DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110702-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110702T004500Z
 DTEND:20110702T023000Z
 SUMMARY:Argentina 1-1 Bolivia
@@ -29,7 +4273,7 @@ LOCATION:Estadio Ciudad de La Plata\, La Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110707-argentina-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110707
 DTEND;VALUE=DATE:20110708
 SUMMARY:ARGENTINA | Copa América | Grup A | 🏟️ | Colombia
@@ -38,7 +4282,7 @@ DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110707-argentina-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110707T004500Z
 DTEND:20110707T023000Z
 SUMMARY:Argentina 0-0 Colombia
@@ -47,7 +4291,7 @@ LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110712-argentina-costa-rica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110712
 DTEND;VALUE=DATE:20110713
 SUMMARY:ARGENTINA | Copa América | Grup A | 🏟️ | Costa Rica
@@ -56,7 +4300,7 @@ DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110712-argentina-costa-rica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110712T004500Z
 DTEND:20110712T023000Z
 SUMMARY:Argentina 3-0 Costa Rica
@@ -65,7 +4309,7 @@ LOCATION:Estadio Mario Alberto Kempes\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110717-argentina-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110716T221500Z
 DTEND:20110717T000000Z
 SUMMARY:Argentina 1-1 Uruguay
@@ -74,7 +4318,7 @@ LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110717-argentina-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110717
 DTEND;VALUE=DATE:20110718
 SUMMARY:ARGENTINA | Copa América | Quarts de final | 🏟️ | Uruguay
@@ -82,8 +4326,134 @@ DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa América\nEstadi: Estadio
  Brigadier General Estanislao López\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20140616-argentina-bosnia-and-herzegovina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140615T220000Z
+DTEND:20140615T234500Z
+SUMMARY:Argentina 2-1 Bosnia and Herzegovina
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140616-argentina-bosnia-and-herzegovina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140616
+DTEND;VALUE=DATE:20140617
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Bosnia and Herzegovina
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140621-argentina-iran-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140621
+DTEND;VALUE=DATE:20140622
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Iran
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140621-argentina-iran@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140621T160000Z
+DTEND:20140621T174500Z
+SUMMARY:Argentina 1-0 Iran
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140625-nigeria-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140625
+DTEND;VALUE=DATE:20140626
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Nigeria
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140625-nigeria-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140625T160000Z
+DTEND:20140625T174500Z
+SUMMARY:Nigeria 2-3 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140701-argentina-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140701
+DTEND;VALUE=DATE:20140702
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | 🏟️ | Switzerland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena C
+ orinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140701-argentina-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140701T160000Z
+DTEND:20140701T174500Z
+SUMMARY:Argentina 1-0 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140705-argentina-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140705
+DTEND;VALUE=DATE:20140706
+SUMMARY:ARGENTINA | World Cup | Quarts de final | 🏟️ | Belgium
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140705-argentina-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140705T160000Z
+DTEND:20140705T174500Z
+SUMMARY:Argentina 1-0 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140709-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140709
+DTEND;VALUE=DATE:20140710
+SUMMARY:ARGENTINA | World Cup | Semifinals | ✈️ | Netherlands
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena C
+ orinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140709-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140709T200000Z
+DTEND:20140709T214500Z
+SUMMARY:Netherlands 0-0 Argentina
+DESCRIPTION:FIFA World Cup\nArgentina won 4–2 on penalties.
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140713-germany-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140713
+DTEND;VALUE=DATE:20140714
+SUMMARY:ARGENTINA | World Cup | Final | ✈️ | Germany
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Maracan
+ ã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140713-germany-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140713T190000Z
+DTEND:20140713T204500Z
+SUMMARY:Germany 1-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20150613-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150613
 DTEND;VALUE=DATE:20150614
 SUMMARY:ARGENTINA | Copa América | Grup B | 🏟️ | Paraguay
@@ -92,7 +4462,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150613-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150613T213000Z
 DTEND:20150613T231500Z
 SUMMARY:Argentina 2-2 Paraguay
@@ -101,7 +4471,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150617-argentina-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150616T233000Z
 DTEND:20150617T011500Z
 SUMMARY:Argentina 1-0 Uruguay
@@ -110,7 +4480,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150617-argentina-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150617
 DTEND;VALUE=DATE:20150618
 SUMMARY:ARGENTINA | Copa América | Grup B | 🏟️ | Uruguay
@@ -119,7 +4489,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150620-argentina-jamaica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150620
 DTEND;VALUE=DATE:20150621
 SUMMARY:ARGENTINA | Copa América | Grup B | 🏟️ | Jamaica
@@ -128,7 +4498,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150620-argentina-jamaica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150620T213000Z
 DTEND:20150620T231500Z
 SUMMARY:Argentina 1-0 Jamaica
@@ -137,7 +4507,7 @@ LOCATION:Estadio Sausalito\, Viña del Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150627-argentina-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150626T233000Z
 DTEND:20150627T011500Z
 SUMMARY:Argentina 0-0 Colombia
@@ -146,7 +4516,7 @@ LOCATION:Estadio Sausalito\, Viña del Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150627-argentina-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150627
 DTEND;VALUE=DATE:20150628
 SUMMARY:ARGENTINA | Copa América | Quarts de final | 🏟️ | Colombia
@@ -155,7 +4525,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150701-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150630T233000Z
 DTEND:20150701T011500Z
 SUMMARY:Argentina 6-1 Paraguay
@@ -164,7 +4534,7 @@ LOCATION:Estadio Municipal de Concepción\, Concepción
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150701-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150701
 DTEND;VALUE=DATE:20150702
 SUMMARY:ARGENTINA | Copa América | Semifinals | 🏟️ | Paraguay
@@ -173,7 +4543,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150704-chile-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150704
 DTEND;VALUE=DATE:20150705
 SUMMARY:ARGENTINA | Copa América | Final | ✈️ | Chile
@@ -182,7 +4552,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150704-chile-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150704T200000Z
 DTEND:20150704T214500Z
 SUMMARY:Chile 0-0 Argentina
@@ -191,7 +4561,7 @@ LOCATION:Estadio Nacional\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160607-argentina-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160607
 DTEND;VALUE=DATE:20160608
 SUMMARY:ARGENTINA | Copa América | Grup D | 🏟️ | Chile
@@ -200,7 +4570,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · Copa América\nEstadi: Levi's S
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160607-argentina-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160607T020000Z
 DTEND:20160607T034500Z
 SUMMARY:Argentina 2-1 Chile
@@ -209,7 +4579,7 @@ LOCATION:Levi's Stadium\, Santa Clara\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160611-argentina-panama-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160611
 DTEND;VALUE=DATE:20160612
 SUMMARY:ARGENTINA | Copa América | Grup D | 🏟️ | Panama
@@ -218,7 +4588,7 @@ DESCRIPTION:Inici: 03:30 (Europe/Madrid) · Copa América\nEstadi: Soldier
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160611-argentina-panama@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160611T013000Z
 DTEND:20160611T031500Z
 SUMMARY:Argentina 5-0 Panama
@@ -227,7 +4597,7 @@ LOCATION:Soldier Field\, Chicago\, Illinois
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160615-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160615
 DTEND;VALUE=DATE:20160616
 SUMMARY:ARGENTINA | Copa América | Grup D | 🏟️ | Bolivia
@@ -236,7 +4606,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · Copa América\nEstadi: CenturyL
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160615-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160615T020000Z
 DTEND:20160615T034500Z
 SUMMARY:Argentina 3-0 Bolivia
@@ -245,7 +4615,7 @@ LOCATION:CenturyLink Field\, Seattle\, Washington
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160619-argentina-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160618T230000Z
 DTEND:20160619T004500Z
 SUMMARY:Argentina 4-1 Venezuela
@@ -254,7 +4624,7 @@ LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160619-argentina-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160619
 DTEND;VALUE=DATE:20160620
 SUMMARY:ARGENTINA | Copa América | Quarts de final | 🏟️ | Venezuela
@@ -263,7 +4633,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América\nEstadi: Gillette
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160622-united-states-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160622
 DTEND;VALUE=DATE:20160623
 SUMMARY:ARGENTINA | Copa América | Semifinals | ✈️ | United States
@@ -272,7 +4642,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: NRG Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160622-united-states-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160622T010000Z
 DTEND:20160622T024500Z
 SUMMARY:United States 0-4 Argentina
@@ -281,7 +4651,7 @@ LOCATION:NRG Stadium\, Houston\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160626-argentina-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160626
 DTEND;VALUE=DATE:20160627
 SUMMARY:ARGENTINA | Copa América | Final | 🏟️ | Chile
@@ -290,7 +4660,7 @@ DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Copa América\nEstadi: MetLife
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160626-argentina-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160626T120000Z
 DTEND:20160626T134500Z
 SUMMARY:Argentina 0-0 Chile
@@ -298,8 +4668,80 @@ DESCRIPTION:Copa América\nChile won 4–2 on penalties.
 LOCATION:MetLife Stadium\, East Rutherford\, New Jersey
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20180616-argentina-iceland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180616
+DTEND;VALUE=DATE:20180617
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Iceland
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Otkriti
+ e Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180616-argentina-iceland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180616T130000Z
+DTEND:20180616T144500Z
+SUMMARY:Argentina 1-1 Iceland
+DESCRIPTION:FIFA World Cup
+LOCATION:Otkritie Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180621-argentina-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180621
+DTEND;VALUE=DATE:20180622
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Croatia
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nizhny 
+ Novgorod Stadium\, Nizhny Novgorod
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180621-argentina-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180621T180000Z
+DTEND:20180621T194500Z
+SUMMARY:Argentina 0-3 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:Nizhny Novgorod Stadium\, Nizhny Novgorod
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180626-nigeria-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180626
+DTEND;VALUE=DATE:20180627
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Nigeria
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Krestov
+ sky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180626-nigeria-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180626T180000Z
+DTEND:20180626T194500Z
+SUMMARY:Nigeria 1-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Krestovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180630-france-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180630
+DTEND;VALUE=DATE:20180701
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | ✈️ | France
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Kazan A
+ rena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180630-france-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180630T140000Z
+DTEND:20180630T154500Z
+SUMMARY:France 4-3 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Kazan Arena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20190616-argentina-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190615T220000Z
 DTEND:20190615T234500Z
 SUMMARY:Argentina 0-2 Colombia
@@ -308,7 +4750,7 @@ LOCATION:Itaipava Arena Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190616-argentina-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190616
 DTEND;VALUE=DATE:20190617
 SUMMARY:ARGENTINA | Copa América | Grup B | 🏟️ | Colombia
@@ -317,7 +4759,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América\nEstadi: Itaipava
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190620-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190620
 DTEND;VALUE=DATE:20190621
 SUMMARY:ARGENTINA | Copa América | Grup B | 🏟️ | Paraguay
@@ -326,7 +4768,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190620-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190620T003000Z
 DTEND:20190620T021500Z
 SUMMARY:Argentina 1-1 Paraguay
@@ -335,7 +4777,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190623-qatar-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190623
 DTEND;VALUE=DATE:20190624
 SUMMARY:ARGENTINA | Copa América | Grup B | ✈️ | Qatar
@@ -344,7 +4786,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Arena do
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190623-qatar-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190623T190000Z
 DTEND:20190623T204500Z
 SUMMARY:Qatar 0-2 Argentina
@@ -353,7 +4795,7 @@ LOCATION:Arena do Grêmio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190628-venezuela-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190628
 DTEND;VALUE=DATE:20190629
 SUMMARY:ARGENTINA | Copa América | Quarts de final | ✈️ | Venezuela
@@ -362,7 +4804,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190628-venezuela-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190628T190000Z
 DTEND:20190628T204500Z
 SUMMARY:Venezuela 0-2 Argentina
@@ -371,7 +4813,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190703-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190703
 DTEND;VALUE=DATE:20190704
 SUMMARY:ARGENTINA | Copa América | Semifinals | ✈️ | Brazil
@@ -380,7 +4822,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190703-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190703T003000Z
 DTEND:20190703T021500Z
 SUMMARY:Brazil 2-0 Argentina
@@ -389,7 +4831,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190706-argentina-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190706
 DTEND;VALUE=DATE:20190707
 SUMMARY:ARGENTINA | Copa América | Partit pel tercer lloc | 🏟️ | Chil
@@ -399,7 +4841,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Arena Co
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190706-argentina-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190706T190000Z
 DTEND:20190706T204500Z
 SUMMARY:Argentina 2-1 Chile
@@ -408,7 +4850,7 @@ LOCATION:Arena Corinthians\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210614-argentina-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210614
 DTEND;VALUE=DATE:20210615
 SUMMARY:ARGENTINA | Copa América | J1 | 🏟️ | Chile
@@ -417,7 +4859,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210614-argentina-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210614T210000Z
 DTEND:20210614T224500Z
 SUMMARY:Argentina 1-1 Chile
@@ -426,7 +4868,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210619-argentina-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210619
 DTEND;VALUE=DATE:20210620
 SUMMARY:ARGENTINA | Copa América | J2 | 🏟️ | Uruguay
@@ -435,7 +4877,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210619-argentina-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210619T000000Z
 DTEND:20210619T014500Z
 SUMMARY:Argentina 1-0 Uruguay
@@ -444,7 +4886,7 @@ LOCATION:Estádio Nacional Mané Garrincha\, Brasília
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210622-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210622
 DTEND;VALUE=DATE:20210623
 SUMMARY:ARGENTINA | Copa América | J3 | 🏟️ | Paraguay
@@ -453,7 +4895,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210622-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210622T000000Z
 DTEND:20210622T014500Z
 SUMMARY:Argentina 1-0 Paraguay
@@ -462,7 +4904,7 @@ LOCATION:Estádio Nacional Mané Garrincha\, Brasília
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210629-bolivia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210629
 DTEND;VALUE=DATE:20210630
 SUMMARY:ARGENTINA | Copa América | J5 | ✈️ | Bolivia
@@ -471,7 +4913,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Arena Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210629-bolivia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210629T000000Z
 DTEND:20210629T014500Z
 SUMMARY:Bolivia 1-4 Argentina
@@ -480,7 +4922,7 @@ LOCATION:Arena Pantanal\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210704-argentina-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210704
 DTEND;VALUE=DATE:20210705
 SUMMARY:ARGENTINA | Copa América | Quarts de final | 🏟️ | Ecuador
@@ -489,7 +4931,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210704-argentina-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210704T010000Z
 DTEND:20210704T024500Z
 SUMMARY:Argentina 3-0 Ecuador
@@ -498,7 +4940,7 @@ LOCATION:Estádio Olímpico Pedro Ludovico\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210707-argentina-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210707
 DTEND;VALUE=DATE:20210708
 SUMMARY:ARGENTINA | Copa América | Semifinals | 🏟️ | Colombia
@@ -507,7 +4949,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210707-argentina-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210707T010000Z
 DTEND:20210707T024500Z
 SUMMARY:Argentina 1-1 Colombia
@@ -516,7 +4958,7 @@ LOCATION:Estádio Nacional Mané Garrincha\, Brasília
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210711-argentina-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210711
 DTEND;VALUE=DATE:20210712
 SUMMARY:ARGENTINA | Copa América | Final | 🏟️ | Brazil
@@ -525,7 +4967,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210711-argentina-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210711T000000Z
 DTEND:20210711T014500Z
 SUMMARY:Argentina 1-0 Brazil
@@ -533,8 +4975,134 @@ DESCRIPTION:Copa América
 LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20221122-argentina-saudi-arabia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221122
+DTEND;VALUE=DATE:20221123
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Saudi Arabia
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221122-argentina-saudi-arabia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221122T100000Z
+DTEND:20221122T114500Z
+SUMMARY:Argentina 1-2 Saudi Arabia
+DESCRIPTION:FIFA World Cup
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221126-argentina-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221126-argentina-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221126T190000Z
+DTEND:20221126T204500Z
+SUMMARY:Argentina 2-0 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221130-poland-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221130
+DTEND;VALUE=DATE:20221201
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadium
+  974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221130-poland-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221130T190000Z
+DTEND:20221130T204500Z
+SUMMARY:Poland 0-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-argentina-australia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | 🏟️ | Australia
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ahmad b
+ in Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-argentina-australia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221203T190000Z
+DTEND:20221203T204500Z
+SUMMARY:Argentina 2-1 Australia
+DESCRIPTION:FIFA World Cup
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221209-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221209
+DTEND;VALUE=DATE:20221210
+SUMMARY:ARGENTINA | World Cup | Details | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221209-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221209T190000Z
+DTEND:20221209T204500Z
+SUMMARY:Netherlands 2-2 Argentina
+DESCRIPTION:FIFA World Cup\nArgentina won 4–3 on penalties.
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221213-argentina-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221213
+DTEND;VALUE=DATE:20221214
+SUMMARY:ARGENTINA | World Cup | Semifinals | 🏟️ | Croatia
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221213-argentina-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221213T190000Z
+DTEND:20221213T204500Z
+SUMMARY:Argentina 3-0 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221218-argentina-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221218
+DTEND;VALUE=DATE:20221219
+SUMMARY:ARGENTINA | World Cup | Final | 🏟️ | France
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221218-argentina-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221218T150000Z
+DTEND:20221218T164500Z
+SUMMARY:Argentina 3-3 France
+DESCRIPTION:FIFA World Cup\nArgentina won 4–2 on penalties.
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20240621-argentina-canada-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240621
 DTEND;VALUE=DATE:20240622
 SUMMARY:ARGENTINA | Copa América | Grup A | 🏟️ | Canada
@@ -543,7 +5111,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Mercedes
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240621-argentina-canada@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240621T000000Z
 DTEND:20240621T014500Z
 SUMMARY:Argentina 2-0 Canada
@@ -552,7 +5120,7 @@ LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240626-chile-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240626
 DTEND;VALUE=DATE:20240627
 SUMMARY:ARGENTINA | Copa América | Grup A | ✈️ | Chile
@@ -561,7 +5129,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: MetLife
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240626-chile-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240626T010000Z
 DTEND:20240626T024500Z
 SUMMARY:Chile 0-1 Argentina
@@ -570,7 +5138,7 @@ LOCATION:MetLife Stadium\, East Rutherford\, New Jersey
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240630-argentina-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240630
 DTEND;VALUE=DATE:20240701
 SUMMARY:ARGENTINA | Copa América | Grup A | 🏟️ | Peru
@@ -579,7 +5147,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Hard Roc
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240630-argentina-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240630T000000Z
 DTEND:20240630T014500Z
 SUMMARY:Argentina 2-0 Peru
@@ -588,7 +5156,7 @@ LOCATION:Hard Rock Stadium\, Miami Gardens\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240705-argentina-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240705
 DTEND;VALUE=DATE:20240706
 SUMMARY:ARGENTINA | Copa América | Quarts de final | 🏟️ | Ecuador
@@ -597,7 +5165,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: NRG Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240705-argentina-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240705T010000Z
 DTEND:20240705T024500Z
 SUMMARY:Argentina 1-1 Ecuador
@@ -606,7 +5174,7 @@ LOCATION:NRG Stadium\, Houston\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240710-argentina-canada-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240710
 DTEND;VALUE=DATE:20240711
 SUMMARY:ARGENTINA | Copa América | Semifinals | 🏟️ | Canada
@@ -615,7 +5183,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: MetLife
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240710-argentina-canada@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240710T000000Z
 DTEND:20240710T014500Z
 SUMMARY:Argentina 2-0 Canada
@@ -624,7 +5192,7 @@ LOCATION:MetLife Stadium\, East Rutherford\, New Jersey
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240715-argentina-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240715
 DTEND;VALUE=DATE:20240716
 SUMMARY:ARGENTINA | Copa América | Final | 🏟️ | Colombia
@@ -633,11 +5201,154 @@ DESCRIPTION:Inici: 03:22 (Europe/Madrid) · Copa América\nEstadi: Hard Roc
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240715-argentina-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240715T012200Z
 DTEND:20240715T030700Z
 SUMMARY:Argentina 1-0 Colombia
 DESCRIPTION:Copa América
 LOCATION:Hard Rock Stadium\, Miami Gardens\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260616-argentina-algeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Algeria
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arrowhe
+ ad Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260616-argentina-algeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260616T130000Z
+DTEND:20260616T144500Z
+SUMMARY:Argentina 3-0 Algeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260622-argentina-austria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Austria
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: AT&T St
+ adium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260622-argentina-austria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260622T170000Z
+DTEND:20260622T184500Z
+SUMMARY:Argentina 2-0 Austria
+DESCRIPTION:FIFA World Cup
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260627-jordan-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:ARGENTINA | World Cup | Matches | ✈️ | Jordan
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: AT&T St
+ adium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260627-jordan-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260627T140000Z
+DTEND:20260627T154500Z
+SUMMARY:Jordan 1-3 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260703-argentina-cape-verde-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:ARGENTINA | World Cup | Matches | 🏟️ | Cape Verde
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Hard Ro
+ ck Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260703-argentina-cape-verde@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260703T100000Z
+DTEND:20260703T114500Z
+SUMMARY:Argentina 3-2 Cape Verde
+DESCRIPTION:FIFA World Cup
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260707-argentina-egypt-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:ARGENTINA | World Cup | Vuitens de final | 🏟️ | Egypt
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Mercede
+ s-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260707-argentina-egypt@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260707T160000Z
+DTEND:20260707T174500Z
+SUMMARY:Argentina 3-2 Egypt
+DESCRIPTION:FIFA World Cup
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260711-argentina-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:ARGENTINA | World Cup | Quarts de final | 🏟️ | Switzerland
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arrowhe
+ ad Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260711-argentina-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260711T130000Z
+DTEND:20260711T144500Z
+SUMMARY:Argentina 3-1 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260715-england-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:ARGENTINA | World Cup | Semifinals | ✈️ | England
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Mercede
+ s-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260715-england-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260715T070000Z
+DTEND:20260715T084500Z
+SUMMARY:England 1-2 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260719-spain-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:ARGENTINA | World Cup | Final | ✈️ | Spain
+DESCRIPTION:FIFA World Cup\nEstadi: MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260719-spain-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Spain 1-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:MetLife Stadium\, East Rutherford
 END:VEVENT
 END:VCALENDAR

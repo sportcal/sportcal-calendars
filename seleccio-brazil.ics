@@ -4,14 +4,4875 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Brazil · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América.
-X-SPORTCAL-COMBINED:copaamerica
+X-WR-CALDESC:Totes les competicions: Copa América\, Gold Cup\, World Cup.
+X-SPORTCAL-COMBINED:copaamerica,goldcup,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamerica-19160708-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160708
+DTEND;VALUE=DATE:19160709
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160708-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160708
+DTEND;VALUE=DATE:19160709
+SUMMARY:Brazil 1-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160710-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160710
+DTEND;VALUE=DATE:19160711
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160710-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160710
+DTEND;VALUE=DATE:19160711
+SUMMARY:Argentina 1-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160712-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160712
+DTEND;VALUE=DATE:19160713
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19160712-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19160712
+DTEND;VALUE=DATE:19160713
+SUMMARY:Uruguay 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio GEBA\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171003-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171003
+DTEND;VALUE=DATE:19171004
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171003-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171003
+DTEND;VALUE=DATE:19171004
+SUMMARY:Argentina 4-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171007-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171007
+DTEND;VALUE=DATE:19171008
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171007-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171007
+DTEND;VALUE=DATE:19171008
+SUMMARY:Uruguay 4-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171012-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171012
+DTEND;VALUE=DATE:19171013
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19171012-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19171012
+DTEND;VALUE=DATE:19171013
+SUMMARY:Brazil 5-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Parque Pereira\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190511-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190511
+DTEND;VALUE=DATE:19190512
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio das Laranjeiras\, Rio de Janeir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190511-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190511
+DTEND;VALUE=DATE:19190512
+SUMMARY:Brazil 6-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estádio das Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190518-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190518
+DTEND;VALUE=DATE:19190519
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estádio das Laranjeiras\, Rio de Janeir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190518-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190518
+DTEND;VALUE=DATE:19190519
+SUMMARY:Brazil 3-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio das Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190526-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190526
+DTEND;VALUE=DATE:19190527
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio das Laranjeiras\, Rio de Janeir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190526-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190526
+DTEND;VALUE=DATE:19190527
+SUMMARY:Uruguay 2-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estádio das Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190529-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190529
+DTEND;VALUE=DATE:19190530
+SUMMARY:BRAZIL | Copa América | Play-off | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio das Laranjeiras\, Rio de Janeir
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19190529-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19190529
+DTEND;VALUE=DATE:19190530
+SUMMARY:Brazil 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio das Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200911-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200911
+DTEND;VALUE=DATE:19200912
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Valparaíso Sporting Club\, Viñ
+ a del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200911-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200911
+DTEND;VALUE=DATE:19200912
+SUMMARY:Brazil 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Valparaíso Sporting Club\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200918-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200918
+DTEND;VALUE=DATE:19200919
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Valparaíso Sporting Club\, Viñ
+ a del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200918-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200918
+DTEND;VALUE=DATE:19200919
+SUMMARY:Uruguay 6-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Valparaíso Sporting Club\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200925-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200925
+DTEND;VALUE=DATE:19200926
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Valparaíso Sporting Club\, Viñ
+ a del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19200925-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19200925
+DTEND;VALUE=DATE:19200926
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Valparaíso Sporting Club\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211002-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211002
+DTEND;VALUE=DATE:19211003
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211002-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211002
+DTEND;VALUE=DATE:19211003
+SUMMARY:Argentina 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211012-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211012
+DTEND;VALUE=DATE:19211013
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211012-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211012
+DTEND;VALUE=DATE:19211013
+SUMMARY:Paraguay 0-3 Brazil
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211023-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211023
+DTEND;VALUE=DATE:19211024
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19211023-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19211023
+DTEND;VALUE=DATE:19211024
+SUMMARY:Uruguay 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19220917-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19220917
+DTEND;VALUE=DATE:19220918
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19220917-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19220917
+DTEND;VALUE=DATE:19220918
+SUMMARY:Brazil 1-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19220924-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19220924
+DTEND;VALUE=DATE:19220925
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19220924-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19220924
+DTEND;VALUE=DATE:19220925
+SUMMARY:Brazil 1-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221001-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221001
+DTEND;VALUE=DATE:19221002
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221001-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221001
+DTEND;VALUE=DATE:19221002
+SUMMARY:Brazil 0-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221015-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221015
+DTEND;VALUE=DATE:19221016
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221015-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221015
+DTEND;VALUE=DATE:19221016
+SUMMARY:Brazil 2-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221106-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221106
+DTEND;VALUE=DATE:19221107
+SUMMARY:BRAZIL | Copa América | Play-off | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19221106-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19221106
+DTEND;VALUE=DATE:19221107
+SUMMARY:Brazil 3-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estádio de Laranjeiras\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231111-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231111
+DTEND;VALUE=DATE:19231112
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231111-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231111
+DTEND;VALUE=DATE:19231112
+SUMMARY:Brazil 0-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231118-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231118
+DTEND;VALUE=DATE:19231119
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231118-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231118
+DTEND;VALUE=DATE:19231119
+SUMMARY:Argentina 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231125-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231125
+DTEND;VALUE=DATE:19231126
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19231125-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19231125
+DTEND;VALUE=DATE:19231126
+SUMMARY:Uruguay 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251206-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251206
+DTEND;VALUE=DATE:19251207
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251206-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251206
+DTEND;VALUE=DATE:19251207
+SUMMARY:Brazil 5-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251213-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251213
+DTEND;VALUE=DATE:19251214
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Sportivo Barracas Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251213-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251213
+DTEND;VALUE=DATE:19251214
+SUMMARY:Argentina 4-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Sportivo Barracas Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251217-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251217
+DTEND;VALUE=DATE:19251218
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251217-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251217
+DTEND;VALUE=DATE:19251218
+SUMMARY:Paraguay 1-3 Brazil
+DESCRIPTION:Copa América
+LOCATION:Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251225-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251225
+DTEND;VALUE=DATE:19251226
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19251225-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19251225
+DTEND;VALUE=DATE:19251226
+SUMMARY:Brazil 2-2 Argentina
+DESCRIPTION:Copa América
+LOCATION:Boca Juniors Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300714-yugoslavia-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300714
+DTEND;VALUE=DATE:19300715
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Yugoslavia
+DESCRIPTION:Inici: 16:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300714-yugoslavia-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300714T161500Z
+DTEND:19300714T180000Z
+SUMMARY:Yugoslavia 2-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300720-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300720
+DTEND;VALUE=DATE:19300721
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Bolivia
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300720-brazil-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300720T163000Z
+DTEND:19300720T181500Z
+SUMMARY:Brazil 4-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-spain-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340527
+DTEND;VALUE=DATE:19340528
+SUMMARY:BRAZIL | World Cup | Vuitens de final | ✈️ | Spain
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-spain-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340527T150000Z
+DTEND:19340527T164500Z
+SUMMARY:Spain 3-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19361227-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19361227
+DTEND;VALUE=DATE:19361228
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19361227-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19361227
+DTEND;VALUE=DATE:19361228
+SUMMARY:Brazil 3-2 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370103-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370103
+DTEND;VALUE=DATE:19370104
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Brandsen y Del Crucero\, Buenos 
+ Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370103-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370103
+DTEND;VALUE=DATE:19370104
+SUMMARY:Brazil 6-4 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Brandsen y Del Crucero\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370113-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370113
+DTEND;VALUE=DATE:19370114
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370113-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370113
+DTEND;VALUE=DATE:19370114
+SUMMARY:Brazil 5-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370119-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370119
+DTEND;VALUE=DATE:19370120
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370119-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370119
+DTEND;VALUE=DATE:19370120
+SUMMARY:Brazil 3-2 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370130-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370130
+DTEND;VALUE=DATE:19370131
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370130-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370130
+DTEND;VALUE=DATE:19370131
+SUMMARY:Argentina 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370201-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370201
+DTEND;VALUE=DATE:19370202
+SUMMARY:BRAZIL | Copa América | Play-off | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19370201-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19370201
+DTEND;VALUE=DATE:19370202
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380605-brazil-poland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380605
+DTEND;VALUE=DATE:19380606
+SUMMARY:BRAZIL | World Cup | Details | 🏟️ | Poland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380605-brazil-poland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380605T160000Z
+DTEND:19380605T174500Z
+SUMMARY:Brazil 6-5 Poland
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380612-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380612
+DTEND;VALUE=DATE:19380613
+SUMMARY:BRAZIL | World Cup | Details | 🏟️ | Czechoslovakia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc Le
+ scure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380612-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380612T160000Z
+DTEND:19380612T174500Z
+SUMMARY:Brazil 1-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380614-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380614
+DTEND;VALUE=DATE:19380615
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | Czechoslovakia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc Le
+ scure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380614-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380614T170000Z
+DTEND:19380614T184500Z
+SUMMARY:Brazil 2-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380616-italy-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380616
+DTEND;VALUE=DATE:19380617
+SUMMARY:BRAZIL | World Cup | Semifinals | ✈️ | Italy
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380616-italy-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380616T170000Z
+DTEND:19380616T184500Z
+SUMMARY:Italy 2-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380619-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380619
+DTEND;VALUE=DATE:19380620
+SUMMARY:BRAZIL | World Cup | Match for third place | 🏟️ | Sweden
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc Le
+ scure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380619-brazil-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380619T160000Z
+DTEND:19380619T174500Z
+SUMMARY:Brazil 4-2 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420114-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420114
+DTEND;VALUE=DATE:19420115
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420114-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420114
+DTEND;VALUE=DATE:19420115
+SUMMARY:Brazil 6-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420117-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420117
+DTEND;VALUE=DATE:19420118
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420117-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420117
+DTEND;VALUE=DATE:19420118
+SUMMARY:Argentina 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420121-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420121
+DTEND;VALUE=DATE:19420122
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420121-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420121
+DTEND;VALUE=DATE:19420122
+SUMMARY:Brazil 2-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420124-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420124
+DTEND;VALUE=DATE:19420125
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420124-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420124
+DTEND;VALUE=DATE:19420125
+SUMMARY:Uruguay 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420131-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420131
+DTEND;VALUE=DATE:19420201
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420131-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420131
+DTEND;VALUE=DATE:19420201
+SUMMARY:Brazil 5-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420205-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420205
+DTEND;VALUE=DATE:19420206
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19420205-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19420205
+DTEND;VALUE=DATE:19420206
+SUMMARY:Brazil 1-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450121-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450121
+DTEND;VALUE=DATE:19450122
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450121-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450121
+DTEND;VALUE=DATE:19450122
+SUMMARY:Brazil 3-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450128-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450128
+DTEND;VALUE=DATE:19450129
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450128-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450128
+DTEND;VALUE=DATE:19450129
+SUMMARY:Brazil 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450207-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450207
+DTEND;VALUE=DATE:19450208
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450207-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450207
+DTEND;VALUE=DATE:19450208
+SUMMARY:Brazil 3-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450215-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450215
+DTEND;VALUE=DATE:19450216
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450215-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450215
+DTEND;VALUE=DATE:19450216
+SUMMARY:Argentina 3-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450221-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450221
+DTEND;VALUE=DATE:19450222
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450221-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450221
+DTEND;VALUE=DATE:19450222
+SUMMARY:Brazil 9-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450228-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450228
+DTEND;VALUE=DATE:19450301
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19450228-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19450228
+DTEND;VALUE=DATE:19450301
+SUMMARY:Brazil 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460116-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460116
+DTEND;VALUE=DATE:19460117
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460116-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460116
+DTEND;VALUE=DATE:19460117
+SUMMARY:Brazil 3-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460123-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460123
+DTEND;VALUE=DATE:19460124
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460123-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460123
+DTEND;VALUE=DATE:19460124
+SUMMARY:Brazil 4-3 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460129-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460129
+DTEND;VALUE=DATE:19460130
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Independiente\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460129-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460129
+DTEND;VALUE=DATE:19460130
+SUMMARY:Brazil 1-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Independiente\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460203-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460203
+DTEND;VALUE=DATE:19460204
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460203-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460203
+DTEND;VALUE=DATE:19460204
+SUMMARY:Brazil 5-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Gasómetro de Boedo\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460210-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460210
+DTEND;VALUE=DATE:19460211
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19460210-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19460210
+DTEND;VALUE=DATE:19460211
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490403-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490403
+DTEND;VALUE=DATE:19490404
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490403-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490403
+DTEND;VALUE=DATE:19490404
+SUMMARY:Brazil 9-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490410-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490410
+DTEND;VALUE=DATE:19490411
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490410-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490410
+DTEND;VALUE=DATE:19490411
+SUMMARY:Brazil 10-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490413-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490413
+DTEND;VALUE=DATE:19490414
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490413-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490413
+DTEND;VALUE=DATE:19490414
+SUMMARY:Brazil 2-1 Chile
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490417-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490417
+DTEND;VALUE=DATE:19490418
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490417-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490417
+DTEND;VALUE=DATE:19490418
+SUMMARY:Brazil 5-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490424-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490424
+DTEND;VALUE=DATE:19490425
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490424-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490424
+DTEND;VALUE=DATE:19490425
+SUMMARY:Brazil 7-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490430-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490430
+DTEND;VALUE=DATE:19490501
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490430-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490430
+DTEND;VALUE=DATE:19490501
+SUMMARY:Brazil 5-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490508-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490508
+DTEND;VALUE=DATE:19490509
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490508-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490508
+DTEND;VALUE=DATE:19490509
+SUMMARY:Paraguay 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490511-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490511
+DTEND;VALUE=DATE:19490512
+SUMMARY:BRAZIL | Copa América | Play-off | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19490511-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19490511
+DTEND;VALUE=DATE:19490512
+SUMMARY:Brazil 7-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500624-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500624
+DTEND;VALUE=DATE:19500625
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500624-brazil-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500624
+DTEND;VALUE=DATE:19500625
+SUMMARY:Brazil 4-0 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500628-brazil-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500628
+DTEND;VALUE=DATE:19500629
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Switzerland
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500628-brazil-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500628
+DTEND;VALUE=DATE:19500629
+SUMMARY:Brazil 2-2 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500701-brazil-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500701
+DTEND;VALUE=DATE:19500702
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Yugoslavia
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500701-brazil-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500701
+DTEND;VALUE=DATE:19500702
+SUMMARY:Brazil 2-0 Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500709-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500709
+DTEND;VALUE=DATE:19500710
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Sweden
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500709-brazil-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500709
+DTEND;VALUE=DATE:19500710
+SUMMARY:Brazil 7-1 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500713-brazil-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500713
+DTEND;VALUE=DATE:19500714
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500713-brazil-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500713
+DTEND;VALUE=DATE:19500714
+SUMMARY:Brazil 6-1 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500716-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500716
+DTEND;VALUE=DATE:19500717
+SUMMARY:BRAZIL | World Cup | Details | ✈️ | Uruguay
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500716-uruguay-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500716
+DTEND;VALUE=DATE:19500717
+SUMMARY:Uruguay 2-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530301-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530301
+DTEND;VALUE=DATE:19530302
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530301-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530301
+DTEND;VALUE=DATE:19530302
+SUMMARY:Brazil 8-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530312-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530312
+DTEND;VALUE=DATE:19530313
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530312-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530312
+DTEND;VALUE=DATE:19530313
+SUMMARY:Brazil 2-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530315-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530315
+DTEND;VALUE=DATE:19530316
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530315-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530315
+DTEND;VALUE=DATE:19530316
+SUMMARY:Brazil 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530319-peru-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530319
+DTEND;VALUE=DATE:19530320
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530319-peru-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530319
+DTEND;VALUE=DATE:19530320
+SUMMARY:Peru 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530323-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530323
+DTEND;VALUE=DATE:19530324
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530323-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530323
+DTEND;VALUE=DATE:19530324
+SUMMARY:Brazil 3-2 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530327-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530327
+DTEND;VALUE=DATE:19530328
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530327-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530327
+DTEND;VALUE=DATE:19530328
+SUMMARY:Paraguay 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530401-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530401
+DTEND;VALUE=DATE:19530402
+SUMMARY:BRAZIL | Copa América | Play-off | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19530401-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19530401
+DTEND;VALUE=DATE:19530402
+SUMMARY:Paraguay 3-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540616-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540616
+DTEND;VALUE=DATE:19540617
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:FIFA World Cup\nEstadi: Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540616-brazil-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540616
+DTEND;VALUE=DATE:19540617
+SUMMARY:Brazil 5-0 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540619-brazil-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540619
+DTEND;VALUE=DATE:19540620
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Yugoslavia
+DESCRIPTION:FIFA World Cup\nEstadi: Stade Olympique de la Pontaise\, Lausan
+ ne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540619-brazil-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540619
+DTEND;VALUE=DATE:19540620
+SUMMARY:Brazil 1-1 Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540627-hungary-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540627
+DTEND;VALUE=DATE:19540628
+SUMMARY:BRAZIL | World Cup | Details | ✈️ | Hungary
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Wankdor
+ f Stadium\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540627-hungary-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19540627T160000Z
+DTEND:19540627T174500Z
+SUMMARY:Hungary 4-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Wankdorf Stadium\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560124-chile-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560124
+DTEND;VALUE=DATE:19560125
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560124-chile-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560124
+DTEND;VALUE=DATE:19560125
+SUMMARY:Chile 4-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560129-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560129
+DTEND;VALUE=DATE:19560130
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560129-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560129
+DTEND;VALUE=DATE:19560130
+SUMMARY:Brazil 0-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560201-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560201
+DTEND;VALUE=DATE:19560202
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560201-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560201
+DTEND;VALUE=DATE:19560202
+SUMMARY:Brazil 2-1 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560205-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560205
+DTEND;VALUE=DATE:19560206
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560205-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560205
+DTEND;VALUE=DATE:19560206
+SUMMARY:Brazil 1-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560210-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560210
+DTEND;VALUE=DATE:19560211
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19560210-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19560210
+DTEND;VALUE=DATE:19560211
+SUMMARY:Uruguay 0-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570313-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570313
+DTEND;VALUE=DATE:19570314
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570313-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570313
+DTEND;VALUE=DATE:19570314
+SUMMARY:Brazil 4-2 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570321-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570321
+DTEND;VALUE=DATE:19570322
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570321-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570321
+DTEND;VALUE=DATE:19570322
+SUMMARY:Brazil 7-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570324-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570324
+DTEND;VALUE=DATE:19570325
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570324-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570324
+DTEND;VALUE=DATE:19570325
+SUMMARY:Brazil 9-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570328-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570328
+DTEND;VALUE=DATE:19570329
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570328-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570328
+DTEND;VALUE=DATE:19570329
+SUMMARY:Uruguay 3-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570331-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570331
+DTEND;VALUE=DATE:19570401
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570331-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570331
+DTEND;VALUE=DATE:19570401
+SUMMARY:Brazil 1-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570403-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570403
+DTEND;VALUE=DATE:19570404
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19570403-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19570403
+DTEND;VALUE=DATE:19570404
+SUMMARY:Argentina 3-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580608-brazil-austria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580608
+DTEND;VALUE=DATE:19580609
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Austria
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Rimners
+ vallen\, Uddevalla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580608-brazil-austria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580608T180000Z
+DTEND:19580608T194500Z
+SUMMARY:Brazil 3-0 Austria
+DESCRIPTION:FIFA World Cup
+LOCATION:Rimnersvallen\, Uddevalla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-brazil-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580611
+DTEND;VALUE=DATE:19580612
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | England
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ullevi\
+ , Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-brazil-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580611T180000Z
+DTEND:19580611T194500Z
+SUMMARY:Brazil 0-0 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-brazil-soviet-union-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580615
+DTEND;VALUE=DATE:19580616
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Soviet Union
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ullevi\
+ , Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-brazil-soviet-union@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580615T180000Z
+DTEND:19580615T194500Z
+SUMMARY:Brazil 2-0 Soviet Union
+DESCRIPTION:FIFA World Cup
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580619-brazil-wales-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580619
+DTEND;VALUE=DATE:19580620
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | Wales
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ullevi\
+ , Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580619-brazil-wales@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580619T180000Z
+DTEND:19580619T194500Z
+SUMMARY:Brazil 1-0 Wales
+DESCRIPTION:FIFA World Cup
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580624-brazil-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580624
+DTEND;VALUE=DATE:19580625
+SUMMARY:BRAZIL | World Cup | Semifinals | 🏟️ | France
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Råsund
+ a Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580624-brazil-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580624T180000Z
+DTEND:19580624T194500Z
+SUMMARY:Brazil 5-2 France
+DESCRIPTION:FIFA World Cup
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580629-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580629
+DTEND;VALUE=DATE:19580630
+SUMMARY:BRAZIL | World Cup | Final | 🏟️ | Sweden
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Råsund
+ a Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580629-brazil-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580629T140000Z
+DTEND:19580629T154500Z
+SUMMARY:Brazil 5-2 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590310-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590310
+DTEND;VALUE=DATE:19590311
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590310-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590310
+DTEND;VALUE=DATE:19590311
+SUMMARY:Brazil 2-2 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590315-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590315
+DTEND;VALUE=DATE:19590316
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590315-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590315
+DTEND;VALUE=DATE:19590316
+SUMMARY:Brazil 3-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590321-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590321
+DTEND;VALUE=DATE:19590322
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590321-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590321
+DTEND;VALUE=DATE:19590322
+SUMMARY:Brazil 4-2 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590326-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590326
+DTEND;VALUE=DATE:19590327
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590326-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590326
+DTEND;VALUE=DATE:19590327
+SUMMARY:Brazil 3-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590329-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590329
+DTEND;VALUE=DATE:19590330
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590329-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590329
+DTEND;VALUE=DATE:19590330
+SUMMARY:Brazil 4-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590404-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590404
+DTEND;VALUE=DATE:19590405
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19590404-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19590404
+DTEND;VALUE=DATE:19590405
+SUMMARY:Argentina 1-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591205-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591205
+DTEND;VALUE=DATE:19591206
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591205-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591205
+DTEND;VALUE=DATE:19591206
+SUMMARY:Brazil 3-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591212-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591212
+DTEND;VALUE=DATE:19591213
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591212-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591212
+DTEND;VALUE=DATE:19591213
+SUMMARY:Uruguay 3-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591219-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591219
+DTEND;VALUE=DATE:19591220
+SUMMARY:BRAZIL | Copa América | Matches | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591219-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591219
+DTEND;VALUE=DATE:19591220
+SUMMARY:Brazil 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591222-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591222
+DTEND;VALUE=DATE:19591223
+SUMMARY:BRAZIL | Copa América | Matches | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19591222-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19591222
+DTEND;VALUE=DATE:19591223
+SUMMARY:Argentina 4-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Modelo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620530-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620530
+DTEND;VALUE=DATE:19620531
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620530-brazil-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620530
+DTEND;VALUE=DATE:19620531
+SUMMARY:Brazil 2-0 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620602-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620602
+DTEND;VALUE=DATE:19620603
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Czechoslovakia
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620602-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620602
+DTEND;VALUE=DATE:19620603
+SUMMARY:Brazil 0-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620606-brazil-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620606
+DTEND;VALUE=DATE:19620607
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620606-brazil-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620606
+DTEND;VALUE=DATE:19620607
+SUMMARY:Brazil 2-1 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620610-brazil-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620610
+DTEND;VALUE=DATE:19620611
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | England
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620610-brazil-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620610
+DTEND;VALUE=DATE:19620611
+SUMMARY:Brazil 3-1 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620613-brazil-chile-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620613
+DTEND;VALUE=DATE:19620614
+SUMMARY:BRAZIL | World Cup | Semifinals | 🏟️ | Chile
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620613-brazil-chile@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620613
+DTEND;VALUE=DATE:19620614
+SUMMARY:Brazil 4-2 Chile
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620617-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620617
+DTEND;VALUE=DATE:19620618
+SUMMARY:BRAZIL | World Cup | Final | 🏟️ | Czechoslovakia
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620617-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620617
+DTEND;VALUE=DATE:19620618
+SUMMARY:Brazil 3-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630310-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630310
+DTEND;VALUE=DATE:19630311
+SUMMARY:Brazil 1-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630314-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630314
+DTEND;VALUE=DATE:19630315
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630314-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630314
+DTEND;VALUE=DATE:19630315
+SUMMARY:Brazil 5-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630317-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630317
+DTEND;VALUE=DATE:19630318
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630317-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630317
+DTEND;VALUE=DATE:19630318
+SUMMARY:Paraguay 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630324-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630324
+DTEND;VALUE=DATE:19630325
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630324-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630324
+DTEND;VALUE=DATE:19630325
+SUMMARY:Argentina 3-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630327-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630327
+DTEND;VALUE=DATE:19630328
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630327-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630327
+DTEND;VALUE=DATE:19630328
+SUMMARY:Brazil 2-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-bolivia-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19630331-bolivia-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19630331
+DTEND;VALUE=DATE:19630401
+SUMMARY:Bolivia 5-4 Brazil
+DESCRIPTION:Copa América
+LOCATION:Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660712-brazil-bulgaria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19660712
+DTEND;VALUE=DATE:19660713
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Bulgaria
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Goodiso
+ n Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660712-brazil-bulgaria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19660712T133000Z
+DTEND:19660712T151500Z
+SUMMARY:Brazil 2-0 Bulgaria
+DESCRIPTION:FIFA World Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660715-hungary-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19660715
+DTEND;VALUE=DATE:19660716
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Hungary
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Goodiso
+ n Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660715-hungary-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19660715T133000Z
+DTEND:19660715T151500Z
+SUMMARY:Hungary 3-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660719-portugal-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19660719
+DTEND;VALUE=DATE:19660720
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Portugal
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Goodiso
+ n Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19660719-portugal-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19660719T133000Z
+DTEND:19660719T151500Z
+SUMMARY:Portugal 3-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700603-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700603
+DTEND;VALUE=DATE:19700604
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Czechoslovakia
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700603-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700603
+DTEND;VALUE=DATE:19700604
+SUMMARY:Brazil 4-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700607-brazil-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700607
+DTEND;VALUE=DATE:19700608
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | England
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700607-brazil-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700607
+DTEND;VALUE=DATE:19700608
+SUMMARY:Brazil 1-0 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700610-brazil-romania-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700610
+DTEND;VALUE=DATE:19700611
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Romania
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700610-brazil-romania@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700610
+DTEND;VALUE=DATE:19700611
+SUMMARY:Brazil 3-2 Romania
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700614-brazil-peru-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700614
+DTEND;VALUE=DATE:19700615
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | Peru
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700614-brazil-peru@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700614
+DTEND;VALUE=DATE:19700615
+SUMMARY:Brazil 4-2 Peru
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700617-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700617
+DTEND;VALUE=DATE:19700618
+SUMMARY:BRAZIL | World Cup | Semifinals | 🏟️ | Uruguay
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700617-brazil-uruguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700617
+DTEND;VALUE=DATE:19700618
+SUMMARY:Brazil 3-1 Uruguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700621-brazil-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700621
+DTEND;VALUE=DATE:19700622
+SUMMARY:BRAZIL | World Cup | Final | 🏟️ | Italy
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700621-brazil-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700621
+DTEND;VALUE=DATE:19700622
+SUMMARY:Brazil 4-1 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740613-brazil-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740613
+DTEND;VALUE=DATE:19740614
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Yugoslavia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Waldsta
+ dion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740613-brazil-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740613T160000Z
+DTEND:19740613T174500Z
+SUMMARY:Brazil 0-0 Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740618-scotland-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740618
+DTEND;VALUE=DATE:19740619
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Scotland
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Waldsta
+ dion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740618-scotland-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740618T183000Z
+DTEND:19740618T201500Z
+SUMMARY:Scotland 0-0 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740622-zaire-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740622
+DTEND;VALUE=DATE:19740623
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Zaire
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parksta
+ dion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740622-zaire-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740622T150000Z
+DTEND:19740622T164500Z
+SUMMARY:Zaire 0-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-brazil-east-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740626
+DTEND;VALUE=DATE:19740627
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | East Germany
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Nieders
+ achsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-brazil-east-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740626T183000Z
+DTEND:19740626T201500Z
+SUMMARY:Brazil 1-0 East Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Niedersachsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740630
+DTEND;VALUE=DATE:19740701
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Argentina
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nieders
+ achsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-argentina-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740630T150000Z
+DTEND:19740630T164500Z
+SUMMARY:Argentina 1-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Niedersachsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-netherlands-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740703
+DTEND;VALUE=DATE:19740704
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-netherlands-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740703T183000Z
+DTEND:19740703T201500Z
+SUMMARY:Netherlands 2-0 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740706-brazil-poland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740706
+DTEND;VALUE=DATE:19740707
+SUMMARY:BRAZIL | World Cup | Match for third place | 🏟️ | Poland
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740706-brazil-poland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740706T150000Z
+DTEND:19740706T164500Z
+SUMMARY:Brazil 0-1 Poland
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750731-venezuela-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750731
+DTEND;VALUE=DATE:19750801
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup A | ✈️ | Venezuel
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750731-venezuela-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750731
+DTEND;VALUE=DATE:19750801
+SUMMARY:Venezuela 0-4 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750806-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750806
+DTEND;VALUE=DATE:19750807
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup A | 🏟️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750806-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750806
+DTEND;VALUE=DATE:19750807
+SUMMARY:Brazil 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750813-brazil-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750813
+DTEND;VALUE=DATE:19750814
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup A | 🏟️ | Venezue
+ la
+DESCRIPTION:Copa América\nEstadi: Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750813-brazil-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750813
+DTEND;VALUE=DATE:19750814
+SUMMARY:Brazil 6-0 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750816-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750816
+DTEND;VALUE=DATE:19750817
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup A | ✈️ | Argentin
+ a
+DESCRIPTION:Copa América\nEstadi: Cor de León\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750816-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750816
+DTEND;VALUE=DATE:19750817
+SUMMARY:Argentina 0-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Cor de León\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750930-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750930
+DTEND;VALUE=DATE:19751001
+SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19750930-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19750930
+DTEND;VALUE=DATE:19751001
+SUMMARY:Brazil 1-3 Peru
+DESCRIPTION:Copa América
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19751004-peru-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19751004
+DTEND;VALUE=DATE:19751005
+SUMMARY:BRAZIL | Copa América | Semifinals | ✈️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Alianza Lima\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19751004-peru-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19751004
+DTEND;VALUE=DATE:19751005
+SUMMARY:Peru 0-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Alianza Lima\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780603-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780603
+DTEND;VALUE=DATE:19780604
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Sweden
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio José Maria Minella\, Mar del P
+ lata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780603-brazil-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780603
+DTEND;VALUE=DATE:19780604
+SUMMARY:Brazil 1-1 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Maria Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780607-brazil-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780607
+DTEND;VALUE=DATE:19780608
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio José Maria Minella\, Mar del P
+ lata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780607-brazil-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780607
+DTEND;VALUE=DATE:19780608
+SUMMARY:Brazil 0-0 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Maria Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780611-brazil-austria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780611
+DTEND;VALUE=DATE:19780612
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Austria
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio José Maria Minella\, Mar del P
+ lata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780611-brazil-austria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780611
+DTEND;VALUE=DATE:19780612
+SUMMARY:Brazil 1-0 Austria
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Maria Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780614-brazil-peru-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780614
+DTEND;VALUE=DATE:19780615
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Peru
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780614-brazil-peru@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780614
+DTEND;VALUE=DATE:19780615
+SUMMARY:Brazil 3-0 Peru
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780618-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780618
+DTEND;VALUE=DATE:19780619
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Argentina
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780618-argentina-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780618
+DTEND;VALUE=DATE:19780619
+SUMMARY:Argentina 0-0 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780621-brazil-poland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780621
+DTEND;VALUE=DATE:19780622
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Poland
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780621-brazil-poland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780621
+DTEND;VALUE=DATE:19780622
+SUMMARY:Brazil 3-1 Poland
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780624-brazil-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780624
+DTEND;VALUE=DATE:19780625
+SUMMARY:BRAZIL | World Cup | Match for third place | 🏟️ | Italy
+DESCRIPTION:FIFA World Cup\nEstadi: River Plate Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780624-brazil-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780624
+DTEND;VALUE=DATE:19780625
+SUMMARY:Brazil 2-1 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:River Plate Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790726-bolivia-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790726
+DTEND;VALUE=DATE:19790727
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | ✈️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790726-bolivia-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790726
+DTEND;VALUE=DATE:19790727
+SUMMARY:Bolivia 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790802-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790802
+DTEND;VALUE=DATE:19790803
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790802-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790802
+DTEND;VALUE=DATE:19790803
+SUMMARY:Brazil 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790816-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790816
+DTEND;VALUE=DATE:19790817
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790816-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790816
+DTEND;VALUE=DATE:19790817
+SUMMARY:Brazil 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790823-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790823
+DTEND;VALUE=DATE:19790824
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | ✈️ | Argentin
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19790823-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19790823
+DTEND;VALUE=DATE:19790824
+SUMMARY:Argentina 2-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19791024-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:BRAZIL | Copa América | Semifinals | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19791024-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Paraguay 2-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19791031-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19791031
+DTEND;VALUE=DATE:19791101
+SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Maracaná\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19791031-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19791031
+DTEND;VALUE=DATE:19791101
+SUMMARY:Brazil 2-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Maracaná\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820614-brazil-soviet-union-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820614
+DTEND;VALUE=DATE:19820615
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Soviet Union
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ramón 
+ Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820614-brazil-soviet-union@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820614T190000Z
+DTEND:19820614T204500Z
+SUMMARY:Brazil 2-1 Soviet Union
+DESCRIPTION:FIFA World Cup
+LOCATION:Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820618-brazil-scotland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820618
+DTEND;VALUE=DATE:19820619
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Scotland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820618-brazil-scotland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820618T190000Z
+DTEND:19820618T204500Z
+SUMMARY:Brazil 4-1 Scotland
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820623-brazil-new-zealand-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820623
+DTEND;VALUE=DATE:19820624
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | New Zealand
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820623-brazil-new-zealand@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820623T190000Z
+DTEND:19820623T204500Z
+SUMMARY:Brazil 4-0 New Zealand
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820702-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820702
+DTEND;VALUE=DATE:19820703
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Argentina
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Sarrià
+  Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820702-argentina-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820702T151500Z
+DTEND:19820702T170000Z
+SUMMARY:Argentina 1-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Sarrià Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820705-italy-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820705
+DTEND;VALUE=DATE:19820706
+SUMMARY:BRAZIL | World Cup | Details | ✈️ | Italy
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Sarrià
+  Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820705-italy-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820705T151500Z
+DTEND:19820705T170000Z
+SUMMARY:Italy 3-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Sarrià Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830817-ecuador-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830817
+DTEND;VALUE=DATE:19830818
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | ✈️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830817-ecuador-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830817
+DTEND;VALUE=DATE:19830818
+SUMMARY:Ecuador 0-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830824-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830824
+DTEND;VALUE=DATE:19830825
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | ✈️ | Argentin
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830824-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830824
+DTEND;VALUE=DATE:19830825
+SUMMARY:Argentina 1-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830901-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830901
+DTEND;VALUE=DATE:19830902
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830901-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830901
+DTEND;VALUE=DATE:19830902
+SUMMARY:Brazil 5-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830914-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Argenti
+ na
+DESCRIPTION:Copa América\nEstadi: Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19830914-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:Brazil 0-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831013-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831013
+DTEND;VALUE=DATE:19831014
+SUMMARY:BRAZIL | Copa América | Semifinals | ✈️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831013-paraguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831013
+DTEND;VALUE=DATE:19831014
+SUMMARY:Paraguay 1-1 Brazil
+DESCRIPTION:Copa América
+LOCATION:Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831020-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831020
+DTEND;VALUE=DATE:19831021
+SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Parque de Sabiá\, Uberlandia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831020-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831020
+DTEND;VALUE=DATE:19831021
+SUMMARY:Brazil 0-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Parque de Sabiá\, Uberlandia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831027-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831027
+DTEND;VALUE=DATE:19831028
+SUMMARY:BRAZIL | Copa América | Final | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831027-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831027
+DTEND;VALUE=DATE:19831028
+SUMMARY:Uruguay 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831104-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831104
+DTEND;VALUE=DATE:19831105
+SUMMARY:BRAZIL | Copa América | Final | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19831104-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19831104
+DTEND;VALUE=DATE:19831105
+SUMMARY:Brazil 1-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860601-spain-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860601
+DTEND;VALUE=DATE:19860602
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860601-spain-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860601T040000Z
+DTEND:19860601T054500Z
+SUMMARY:Spain 0-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860606-brazil-algeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860606
+DTEND;VALUE=DATE:19860607
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Algeria
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860606-brazil-algeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860606T040000Z
+DTEND:19860606T054500Z
+SUMMARY:Brazil 1-0 Algeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860612-northern-ireland-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860612
+DTEND;VALUE=DATE:19860613
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Northern Ireland
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860612-northern-ireland-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860612T040000Z
+DTEND:19860612T054500Z
+SUMMARY:Northern Ireland 0-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860616-brazil-poland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860616
+DTEND;VALUE=DATE:19860617
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Poland
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860616-brazil-poland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860616T040000Z
+DTEND:19860616T054500Z
+SUMMARY:Brazil 4-0 Poland
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860621-brazil-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860621
+DTEND;VALUE=DATE:19860622
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | France
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860621-brazil-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860621T040000Z
+DTEND:19860621T054500Z
+SUMMARY:Brazil 1-1 France
+DESCRIPTION:FIFA World Cup\nFrance won 4–3 on penalties.
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870628-brazil-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870628
+DTEND;VALUE=DATE:19870629
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Venezue
+ la
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Chateau Carreras\, Có
+ rdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870628-brazil-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870628
+DTEND;VALUE=DATE:19870629
+SUMMARY:Brazil 5-0 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Chateau Carreras\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870703-chile-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870703
+DTEND;VALUE=DATE:19870704
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Olímpico Chateau Carreras\, Có
+ rdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19870703-chile-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19870703
+DTEND;VALUE=DATE:19870704
+SUMMARY:Chile 4-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Chateau Carreras\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890701-brazil-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890701
+DTEND;VALUE=DATE:19890702
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup A | 🏟️ | Venezue
+ la
+DESCRIPTION:Copa América\nEstadi: Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890701-brazil-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890701
+DTEND;VALUE=DATE:19890702
+SUMMARY:Brazil 3-1 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890703-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890703
+DTEND;VALUE=DATE:19890704
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup A | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890703-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890703
+DTEND;VALUE=DATE:19890704
+SUMMARY:Brazil 0-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890707-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890707
+DTEND;VALUE=DATE:19890708
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup A | 🏟️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890707-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890707
+DTEND;VALUE=DATE:19890708
+SUMMARY:Brazil 0-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890709-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890709
+DTEND;VALUE=DATE:19890710
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup A | 🏟️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Estádio do Arruda\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890709-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890709
+DTEND;VALUE=DATE:19890710
+SUMMARY:Brazil 2-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estádio do Arruda\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890712-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890712
+DTEND;VALUE=DATE:19890713
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890712-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890712
+DTEND;VALUE=DATE:19890713
+SUMMARY:Brazil 2-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890714-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890714
+DTEND;VALUE=DATE:19890715
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890714-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890714
+DTEND;VALUE=DATE:19890715
+SUMMARY:Brazil 3-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890716-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890716
+DTEND;VALUE=DATE:19890717
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19890716-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19890716
+DTEND;VALUE=DATE:19890717
+SUMMARY:Brazil 1-0 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900610
+DTEND;VALUE=DATE:19900611
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Sweden
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-brazil-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900610T190000Z
+DTEND:19900610T204500Z
+SUMMARY:Brazil 2-1 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900616-brazil-costa-rica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900616
+DTEND;VALUE=DATE:19900617
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900616-brazil-costa-rica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900616T150000Z
+DTEND:19900616T164500Z
+SUMMARY:Brazil 1-0 Costa Rica
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900620-brazil-scotland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900620
+DTEND;VALUE=DATE:19900621
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Scotland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900620-brazil-scotland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900620T190000Z
+DTEND:19900620T204500Z
+SUMMARY:Brazil 1-0 Scotland
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900624-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900624
+DTEND;VALUE=DATE:19900625
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Argentina
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900624-brazil-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900624T150000Z
+DTEND:19900624T164500Z
+SUMMARY:Brazil 0-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910709-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910709
+DTEND;VALUE=DATE:19910710
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup B | 🏟️ | Bolivia
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910709-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910709
+DTEND;VALUE=DATE:19910710
+SUMMARY:Brazil 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910711-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910711
+DTEND;VALUE=DATE:19910712
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup B | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910711-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910711
+DTEND;VALUE=DATE:19910712
+SUMMARY:Brazil 1-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910713-colombia-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910713
+DTEND;VALUE=DATE:19910714
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup B | ✈️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910713-colombia-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910713
+DTEND;VALUE=DATE:19910714
+SUMMARY:Colombia 2-0 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910715-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910715
+DTEND;VALUE=DATE:19910716
+SUMMARY:BRAZIL | Copa América | Primera ronda - Grup B | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910715-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910715
+DTEND;VALUE=DATE:19910716
+SUMMARY:Brazil 3-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910717-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910717
+DTEND;VALUE=DATE:19910718
+SUMMARY:BRAZIL | Copa América | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910717-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910717
+DTEND;VALUE=DATE:19910718
+SUMMARY:Argentina 3-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910719-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910719
+DTEND;VALUE=DATE:19910720
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910719-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910719
+DTEND;VALUE=DATE:19910720
+SUMMARY:Brazil 2-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910721-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910721
+DTEND;VALUE=DATE:19910722
+SUMMARY:BRAZIL | Copa América | Final round | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19910721-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19910721
+DTEND;VALUE=DATE:19910722
+SUMMARY:Brazil 2-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930618-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930618
+DTEND;VALUE=DATE:19930619
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Alejandro Serrano Aguilar\, Cuen
+ ca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930618-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930618
+DTEND;VALUE=DATE:19930619
+SUMMARY:Brazil 0-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930621-chile-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930621
+DTEND;VALUE=DATE:19930622
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | ✈️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Alejandro Serrano Aguilar\, Cuen
+ ca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930621-chile-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930621
+DTEND;VALUE=DATE:19930622
+SUMMARY:Chile 3-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930624-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930624
+DTEND;VALUE=DATE:19930625
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Alejandro Serrano Aguilar\, Cuen
+ ca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930624-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930624
+DTEND;VALUE=DATE:19930625
+SUMMARY:Brazil 3-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930627-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930627
+DTEND;VALUE=DATE:19930628
+SUMMARY:BRAZIL | Copa América | Quarts de final | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19930627-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19930627
+DTEND;VALUE=DATE:19930628
+SUMMARY:Argentina 1-1 Brazil
+DESCRIPTION:Copa América\nArgentina won 6–5 on penalties.
+LOCATION:Estadio Monumental\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940620-brazil-russia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940620
+DTEND;VALUE=DATE:19940621
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Russia
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stanfor
+ d Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940620-brazil-russia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940620T080000Z
+DTEND:19940620T094500Z
+SUMMARY:Brazil 2-0 Russia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stanford Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940624-brazil-cameroon-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940624
+DTEND;VALUE=DATE:19940625
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Cameroon
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stanfor
+ d Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940624-brazil-cameroon@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940624T080000Z
+DTEND:19940624T094500Z
+SUMMARY:Brazil 3-0 Cameroon
+DESCRIPTION:FIFA World Cup
+LOCATION:Stanford Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940628-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940628
+DTEND;VALUE=DATE:19940629
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Sweden
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Pontiac
+  Silverdome\, Pontiac
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940628-brazil-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940628T080000Z
+DTEND:19940628T094500Z
+SUMMARY:Brazil 1-1 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Pontiac Silverdome\, Pontiac
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940704
+DTEND;VALUE=DATE:19940705
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | United States
+DESCRIPTION:Inici: 21:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stanfor
+ d Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-brazil-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940704T193000Z
+DTEND:19940704T211500Z
+SUMMARY:Brazil 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stanford Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940709-netherlands-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940709
+DTEND;VALUE=DATE:19940710
+SUMMARY:BRAZIL | World Cup | Quarts de final | ✈️ | Netherlands
+DESCRIPTION:Inici: 09:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Cotton 
+ Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940709-netherlands-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940709T073000Z
+DTEND:19940709T091500Z
+SUMMARY:Netherlands 2-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940713-sweden-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940713
+DTEND;VALUE=DATE:19940714
+SUMMARY:BRAZIL | World Cup | Semifinals | ✈️ | Sweden
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Rose Bo
+ wl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940713-sweden-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940713T113000Z
+DTEND:19940713T131500Z
+SUMMARY:Sweden 0-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940717-brazil-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940717
+DTEND;VALUE=DATE:19940718
+SUMMARY:BRAZIL | World Cup | Final | 🏟️ | Italy
+DESCRIPTION:Inici: 21:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Rose Bo
+ wl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940717-brazil-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940717T193000Z
+DTEND:19940717T211500Z
+SUMMARY:Brazil 0-0 Italy
+DESCRIPTION:FIFA World Cup\nBrazil won 3–2 on penalties.
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950707-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950707
+DTEND;VALUE=DATE:19950708
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Ecuador
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950707-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950707
+DTEND;VALUE=DATE:19950708
+SUMMARY:Brazil 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950710-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950710
+DTEND;VALUE=DATE:19950711
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950710-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950710
+DTEND;VALUE=DATE:19950711
+SUMMARY:Brazil 2-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950713-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950713
+DTEND;VALUE=DATE:19950714
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950713-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950713
+DTEND;VALUE=DATE:19950714
+SUMMARY:Brazil 3-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950717-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950717-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:Brazil 2-2 Argentina
+DESCRIPTION:Copa América\nBrazil won 4–2 on penalties.
+LOCATION:Estadio Atilio Paiva Olivera\, Rivera
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950720-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950720
+DTEND;VALUE=DATE:19950721
+SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | United States
+DESCRIPTION:Copa América\nEstadi: Estadio Campus Municipal\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950720-brazil-united-states@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950720
+DTEND;VALUE=DATE:19950721
+SUMMARY:Brazil 1-0 United States
+DESCRIPTION:Copa América
+LOCATION:Estadio Campus Municipal\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950723-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19950723
+DTEND;VALUE=DATE:19950724
+SUMMARY:BRAZIL | Copa América | Final | ✈️ | Uruguay
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19950723-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:19950723T200000Z
+DTEND:19950723T214500Z
+SUMMARY:Uruguay 1-1 Brazil
+DESCRIPTION:Copa América\nUruguay won 5–3 on penalties.
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960112-brazil-canada-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960112
+DTEND;VALUE=DATE:19960113
+SUMMARY:BRAZIL | Gold Cup | Fase de grups - Grup B | 🏟️ | Canada
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960112-brazil-canada@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960112
+DTEND;VALUE=DATE:19960113
+SUMMARY:Brazil 4-1 Canada
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960114-brazil-honduras-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960114
+DTEND;VALUE=DATE:19960115
+SUMMARY:BRAZIL | Gold Cup | Fase de grups - Grup B | 🏟️ | Honduras
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960114-brazil-honduras@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960114
+DTEND;VALUE=DATE:19960115
+SUMMARY:Brazil 5-0 Honduras
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960118-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960118
+DTEND;VALUE=DATE:19960119
+SUMMARY:BRAZIL | Gold Cup | Semifinals | ✈️ | United States
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960118-united-states-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960118
+DTEND;VALUE=DATE:19960119
+SUMMARY:United States 0-1 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960121-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960121
+DTEND;VALUE=DATE:19960122
+SUMMARY:BRAZIL | Gold Cup | Final | 🏟️ | Mexico
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19960121-brazil-mexico@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19960121
+DTEND;VALUE=DATE:19960122
+SUMMARY:Brazil 0-2 Mexico
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970613-brazil-costa-rica-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970613
+DTEND;VALUE=DATE:19970614
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup C | 🏟️ | Costa R
+ ica
+DESCRIPTION:Copa América\nEstadi: Estadio Ramón Tahuichi Aguilera\, Santa
+  Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970613-brazil-costa-rica@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970613
+DTEND;VALUE=DATE:19970614
+SUMMARY:Brazil 5-0 Costa Rica
+DESCRIPTION:Copa América
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970616-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970616
+DTEND;VALUE=DATE:19970617
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup C | 🏟️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Ramón Tahuichi Aguilera\, Santa
+  Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970616-brazil-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970616
+DTEND;VALUE=DATE:19970617
+SUMMARY:Brazil 3-2 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970619-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970619
+DTEND;VALUE=DATE:19970620
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup C | 🏟️ | Colombi
+ a
+DESCRIPTION:Copa América\nEstadi: Estadio Ramón Tahuichi Aguilera\, Santa
+  Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970619-brazil-colombia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970619
+DTEND;VALUE=DATE:19970620
+SUMMARY:Brazil 2-0 Colombia
+DESCRIPTION:Copa América
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970622-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970622
+DTEND;VALUE=DATE:19970623
+SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Paraguay
+DESCRIPTION:Copa América\nEstadi: Estadio Ramón Tahuichi Aguilera\, Santa
+  Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970622-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970622
+DTEND;VALUE=DATE:19970623
+SUMMARY:Brazil 2-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970626-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970626
+DTEND;VALUE=DATE:19970627
+SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Ramón Tahuichi Aguilera\, Santa
+  Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970626-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970626
+DTEND;VALUE=DATE:19970627
+SUMMARY:Brazil 7-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970629-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19970629
+DTEND;VALUE=DATE:19970630
+SUMMARY:BRAZIL | Copa América | Final | 🏟️ | Bolivia
+DESCRIPTION:Inici: 23:10 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19970629-brazil-bolivia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:19970629T211000Z
+DTEND:19970629T225500Z
+SUMMARY:Brazil 3-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980203-brazil-jamaica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980203
+DTEND;VALUE=DATE:19980204
+SUMMARY:BRAZIL | Gold Cup | Fase de grups - Grup A | 🏟️ | Jamaica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980203-brazil-jamaica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980203
+DTEND;VALUE=DATE:19980204
+SUMMARY:Brazil 0-0 Jamaica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980205-brazil-guatemala-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980205
+DTEND;VALUE=DATE:19980206
+SUMMARY:BRAZIL | Gold Cup | Fase de grups - Grup A | 🏟️ | Guatemala
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980205-brazil-guatemala@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980205
+DTEND;VALUE=DATE:19980206
+SUMMARY:Brazil 1-1 Guatemala
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980208-el-salvador-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980208
+DTEND;VALUE=DATE:19980209
+SUMMARY:BRAZIL | Gold Cup | Fase de grups - Grup A | ✈️ | El Salvador
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980208-el-salvador-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980208
+DTEND;VALUE=DATE:19980209
+SUMMARY:El Salvador 0-4 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980210-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980210
+DTEND;VALUE=DATE:19980211
+SUMMARY:BRAZIL | Gold Cup | Semifinals | ✈️ | United States
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980210-united-states-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980210
+DTEND;VALUE=DATE:19980211
+SUMMARY:United States 1-0 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980215-brazil-jamaica-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980215
+DTEND;VALUE=DATE:19980216
+SUMMARY:BRAZIL | Gold Cup | Partit pel tercer lloc | 🏟️ | Jamaica
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Los Angeles Memorial Coliseum\, Los 
+ Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-19980215-brazil-jamaica@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:19980215
+DTEND;VALUE=DATE:19980216
+SUMMARY:Brazil 1-0 Jamaica
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Los Angeles Memorial Coliseum\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980610-brazil-scotland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980610
+DTEND;VALUE=DATE:19980611
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Scotland
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980610-brazil-scotland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980610T153000Z
+DTEND:19980610T171500Z
+SUMMARY:Brazil 2-1 Scotland
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980616-brazil-morocco-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980616
+DTEND;VALUE=DATE:19980617
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Morocco
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980616-brazil-morocco@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980616T190000Z
+DTEND:19980616T204500Z
+SUMMARY:Brazil 3-0 Morocco
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980623-brazil-norway-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980623
+DTEND;VALUE=DATE:19980624
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Norway
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980623-brazil-norway@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980623T190000Z
+DTEND:19980623T204500Z
+SUMMARY:Brazil 1-2 Norway
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980627-brazil-chile-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980627
+DTEND;VALUE=DATE:19980628
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Chile
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980627-brazil-chile@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980627T190000Z
+DTEND:19980627T204500Z
+SUMMARY:Brazil 4-1 Chile
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980703-brazil-denmark-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980703
+DTEND;VALUE=DATE:19980704
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | Denmark
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980703-brazil-denmark@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980703T190000Z
+DTEND:19980703T204500Z
+SUMMARY:Brazil 3-2 Denmark
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980707-brazil-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980707
+DTEND;VALUE=DATE:19980708
+SUMMARY:BRAZIL | World Cup | Semifinals | 🏟️ | Netherlands
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980707-brazil-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980707T190000Z
+DTEND:19980707T204500Z
+SUMMARY:Brazil 1-1 Netherlands
+DESCRIPTION:FIFA World Cup\nBrazil won 4–2 on penalties.
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980712-brazil-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980712
+DTEND;VALUE=DATE:19980713
+SUMMARY:BRAZIL | World Cup | Final | 🏟️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980712-brazil-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980712T190000Z
+DTEND:19980712T204500Z
+SUMMARY:Brazil 0-3 France
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990630-brazil-venezuela-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990630
+DTEND;VALUE=DATE:19990701
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Venezue
+ la
+DESCRIPTION:Copa América\nEstadi: Estadio Antonio Oddone Sarubbi\, Ciudad 
+ del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990630-brazil-venezuela@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990630
+DTEND;VALUE=DATE:19990701
+SUMMARY:Brazil 7-0 Venezuela
+DESCRIPTION:Copa América
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990703-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990703
+DTEND;VALUE=DATE:19990704
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Antonio Oddone Sarubbi\, Ciudad 
+ del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990703-brazil-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990703
+DTEND;VALUE=DATE:19990704
+SUMMARY:Brazil 2-1 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990706-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990706
+DTEND;VALUE=DATE:19990707
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Antonio Oddone Sarubbi\, Ciudad 
+ del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990706-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990706
+DTEND;VALUE=DATE:19990707
+SUMMARY:Brazil 1-0 Chile
+DESCRIPTION:Copa América\nMatch abandoned\; result declared final as shown
+ .
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990711-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990711
+DTEND;VALUE=DATE:19990712
+SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Antonio Oddone Sarubbi\, Ciudad 
+ del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990711-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990711
+DTEND;VALUE=DATE:19990712
+SUMMARY:Brazil 2-1 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990714-mexico-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990714
+DTEND;VALUE=DATE:19990715
+SUMMARY:BRAZIL | Copa América | Semifinals | ✈️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Antonio Oddone Sarubbi\, Ciudad 
+ del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990714-mexico-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990714
+DTEND;VALUE=DATE:19990715
+SUMMARY:Mexico 0-2 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990718-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990718
+DTEND;VALUE=DATE:19990719
+SUMMARY:BRAZIL | Copa América | Final | ✈️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-19990718-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:19990718
+DTEND;VALUE=DATE:19990719
+SUMMARY:Uruguay 0-3 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010712-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010712
+DTEND;VALUE=DATE:20010713
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010712-brazil-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010712
+DTEND;VALUE=DATE:20010713
+SUMMARY:Brazil 0-1 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010715-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010715
+DTEND;VALUE=DATE:20010716
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Peru
+DESCRIPTION:Copa América\nEstadi: Estadio Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010715-brazil-peru@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010715
+DTEND;VALUE=DATE:20010716
+SUMMARY:Brazil 2-0 Peru
+DESCRIPTION:Copa América
+LOCATION:Estadio Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010718-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010718
+DTEND;VALUE=DATE:20010719
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010718-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010718
+DTEND;VALUE=DATE:20010719
+SUMMARY:Brazil 3-1 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010723-brazil-honduras-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010723
+DTEND;VALUE=DATE:20010724
+SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Honduras
+DESCRIPTION:Copa América\nEstadi: Estadio Palogrande\, Manizales
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20010723-brazil-honduras@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20010723
+DTEND;VALUE=DATE:20010724
+SUMMARY:Brazil 0-2 Honduras
+DESCRIPTION:Copa América
+LOCATION:Estadio Palogrande\, Manizales
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020603-brazil-turkiye-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020603
+DTEND;VALUE=DATE:20020604
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Türkiye
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Munsu F
+ ootball Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020603-brazil-turkiye@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020603T090000Z
+DTEND:20020603T104500Z
+SUMMARY:Brazil 2-1 Türkiye
+DESCRIPTION:FIFA World Cup
+LOCATION:Munsu Football Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-brazil-china-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020608
+DTEND;VALUE=DATE:20020609
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | China
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Jeju Wo
+ rld Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-brazil-china@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020608T113000Z
+DTEND:20020608T131500Z
+SUMMARY:Brazil 4-0 China
+DESCRIPTION:FIFA World Cup
+LOCATION:Jeju World Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020613-costa-rica-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020613
+DTEND;VALUE=DATE:20020614
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Costa Rica
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Suwon W
+ orld Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020613-costa-rica-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020613T063000Z
+DTEND:20020613T081500Z
+SUMMARY:Costa Rica 2-5 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Suwon World Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020617-brazil-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020617
+DTEND;VALUE=DATE:20020618
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Belgium
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Kobe Wi
+ ng Stadium\, Kobe
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020617-brazil-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020617T113000Z
+DTEND:20020617T131500Z
+SUMMARY:Brazil 2-0 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Kobe Wing Stadium\, Kobe
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-england-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020621
+DTEND;VALUE=DATE:20020622
+SUMMARY:BRAZIL | World Cup | Quarts de final | ✈️ | England
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadium
+  Ecopa\, Fukuroi
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-england-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020621T063000Z
+DTEND:20020621T081500Z
+SUMMARY:England 1-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadium Ecopa\, Fukuroi
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020626-brazil-turkiye-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020626
+DTEND;VALUE=DATE:20020627
+SUMMARY:BRAZIL | World Cup | Semifinals | 🏟️ | Türkiye
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Saitama
+  Stadium\, Saitama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020626-brazil-turkiye@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020626T113000Z
+DTEND:20020626T131500Z
+SUMMARY:Brazil 1-0 Türkiye
+DESCRIPTION:FIFA World Cup
+LOCATION:Saitama Stadium\, Saitama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020630-germany-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020630
+DTEND;VALUE=DATE:20020701
+SUMMARY:BRAZIL | World Cup | Final | ✈️ | Germany
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Interna
+ tional Stadium\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020630-germany-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020630T110000Z
+DTEND:20020630T124500Z
+SUMMARY:Germany 0-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:International Stadium\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030713-mexico-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030713
+DTEND;VALUE=DATE:20030714
+SUMMARY:BRAZIL | Gold Cup | Fase de grups - Grup A | ✈️ | Mexico
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Esta
+ dio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030713-mexico-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20030713T170000Z
+DTEND:20030713T184500Z
+SUMMARY:Mexico 1-0 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030716-brazil-honduras-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030716
+DTEND;VALUE=DATE:20030717
+SUMMARY:BRAZIL | Gold Cup | Fase de grups - Grup A | 🏟️ | Honduras
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF Gold Cup\nEstadi: Esta
+ dio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030716-brazil-honduras@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART:20030716T020000Z
+DTEND:20030716T034500Z
+SUMMARY:Brazil 2-1 Honduras
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030719-colombia-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:BRAZIL | Gold Cup | Quarts de final | ✈️ | Colombia
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030719-colombia-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:Colombia 0-2 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030723-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030723
+DTEND;VALUE=DATE:20030724
+SUMMARY:BRAZIL | Gold Cup | Semifinals | ✈️ | United States
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030723-united-states-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030723
+DTEND;VALUE=DATE:20030724
+SUMMARY:United States 1-2 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Orange Bowl\, Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030727-mexico-brazil-dia@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030727
+DTEND;VALUE=DATE:20030728
+SUMMARY:BRAZIL | Gold Cup | Final | ✈️ | Mexico
+DESCRIPTION:CONCACAF Gold Cup\nEstadi: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:goldcup-20030727-mexico-brazil@sportcal
+DTSTAMP:20261218T204904Z
+DTSTART;VALUE=DATE:20030727
+DTEND;VALUE=DATE:20030728
+SUMMARY:Mexico 1-0 Brazil
+DESCRIPTION:CONCACAF Gold Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040708-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040708
+DTEND;VALUE=DATE:20040709
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup C | 🏟️ | Chile
+DESCRIPTION:Copa América\nEstadi: Estadio Arequipa\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040708-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040708
+DTEND;VALUE=DATE:20040709
+SUMMARY:Brazil 1-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Arequipa\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040711-brazil-costa-rica-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040711
+DTEND;VALUE=DATE:20040712
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup C | 🏟️ | Costa R
+ ica
+DESCRIPTION:Copa América\nEstadi: Estadio Arequipa\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040711-brazil-costa-rica@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040711
+DTEND;VALUE=DATE:20040712
+SUMMARY:Brazil 4-1 Costa Rica
+DESCRIPTION:Copa América
+LOCATION:Estadio Arequipa\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040714-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040714
+DTEND;VALUE=DATE:20040715
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup C | 🏟️ | Paragua
+ y
+DESCRIPTION:Copa América\nEstadi: Estadio Arequipa\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040714-brazil-paraguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040714
+DTEND;VALUE=DATE:20040715
+SUMMARY:Brazil 1-2 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Estadio Arequipa\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040718-mexico-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040718
+DTEND;VALUE=DATE:20040719
+SUMMARY:BRAZIL | Copa América | Quarts de final | ✈️ | Mexico
+DESCRIPTION:Copa América\nEstadi: Estadio Miguel Grau\, Piura
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040718-mexico-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040718
+DTEND;VALUE=DATE:20040719
+SUMMARY:Mexico 0-4 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Miguel Grau\, Piura
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040721-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040721
+DTEND;VALUE=DATE:20040722
+SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | Uruguay
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040721-brazil-uruguay@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040721
+DTEND;VALUE=DATE:20040722
+SUMMARY:Brazil 1-1 Uruguay
+DESCRIPTION:Copa América\nBrazil won 5–3 on penalties.
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040725-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040725
+DTEND;VALUE=DATE:20040726
+SUMMARY:BRAZIL | Copa América | Final | ✈️ | Argentina
+DESCRIPTION:Copa América\nEstadi: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20040725-argentina-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20040725
+DTEND;VALUE=DATE:20040726
+SUMMARY:Argentina 2-2 Brazil
+DESCRIPTION:Copa América\nBrazil won 4–2 on penalties.
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060613-brazil-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060613
+DTEND;VALUE=DATE:20060614
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Croatia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060613-brazil-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060613T190000Z
+DTEND:20060613T204500Z
+SUMMARY:Brazil 1-0 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060618-brazil-australia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060618
+DTEND;VALUE=DATE:20060619
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Australia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Allianz
+  Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060618-brazil-australia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060618T160000Z
+DTEND:20060618T174500Z
+SUMMARY:Brazil 2-0 Australia
+DESCRIPTION:FIFA World Cup
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-japan-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060622
+DTEND;VALUE=DATE:20060623
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Japan
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-japan-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060622T190000Z
+DTEND:20060622T204500Z
+SUMMARY:Japan 1-4 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060627-brazil-ghana-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060627
+DTEND;VALUE=DATE:20060628
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Ghana
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060627-brazil-ghana@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060627T150000Z
+DTEND:20060627T164500Z
+SUMMARY:Brazil 3-0 Ghana
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060701-brazil-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060701
+DTEND;VALUE=DATE:20060702
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Waldsta
+ dion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060701-brazil-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060701T190000Z
+DTEND:20060701T204500Z
+SUMMARY:Brazil 0-1 France
+DESCRIPTION:FIFA World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070628-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070628
+DTEND;VALUE=DATE:20070629
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Mexico
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Polidepo
+ rtivo Cachamay\, Ciudad Guayana
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070628-brazil-mexico@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070628T005000Z
+DTEND:20070628T023500Z
+SUMMARY:Brazil 0-2 Mexico
+DESCRIPTION:Copa América
+LOCATION:Polideportivo Cachamay\, Ciudad Guayana
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070701-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070701
+DTEND;VALUE=DATE:20070702
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Chile
+DESCRIPTION:Inici: 22:05 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Monumental de Maturín\, Maturín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070701-brazil-chile@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070701T200500Z
+DTEND:20070701T215000Z
+SUMMARY:Brazil 3-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Estadio Monumental de Maturín\, Maturín
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070705-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070705
+DTEND;VALUE=DATE:20070706
+SUMMARY:BRAZIL | Copa América | Fase de grups - Grup B | 🏟️ | Ecuador
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Olímpico Luis Ramos\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070705-brazil-ecuador@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070705T005000Z
+DTEND:20070705T023500Z
+SUMMARY:Brazil 1-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Luis Ramos\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070708-chile-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070708
+DTEND;VALUE=DATE:20070709
+SUMMARY:BRAZIL | Copa América | Quarts de final | ✈️ | Chile
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ Olímpico Luis Ramos\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070708-chile-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070708T005000Z
+DTEND:20070708T023500Z
+SUMMARY:Chile 1-6 Brazil
+DESCRIPTION:Copa América
+LOCATION:Estadio Olímpico Luis Ramos\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070711-uruguay-brazil-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070711
+DTEND;VALUE=DATE:20070712
+SUMMARY:BRAZIL | Copa América | Semifinals | ✈️ | Uruguay
+DESCRIPTION:Inici: 02:50 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070711-uruguay-brazil@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070711T005000Z
+DTEND:20070711T023500Z
+SUMMARY:Uruguay 2-2 Brazil
+DESCRIPTION:Copa América\nBrazil won 5–4 on penalties.
+LOCATION:Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070715-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART;VALUE=DATE:20070715
+DTEND;VALUE=DATE:20070716
+SUMMARY:BRAZIL | Copa América | Final | 🏟️ | Argentina
+DESCRIPTION:Inici: 23:05 (Europe/Madrid) · Copa América\nEstadi: Estadio 
+ José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20070715-brazil-argentina@sportcal
+DTSTAMP:20261218T205059Z
+DTSTART:20070715T210500Z
+DTEND:20070715T225000Z
+SUMMARY:Brazil 3-0 Argentina
+DESCRIPTION:Copa América
+LOCATION:Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100615-brazil-north-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100615
+DTEND;VALUE=DATE:20100616
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | North Korea
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100615-brazil-north-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100615T183000Z
+DTEND:20100615T201500Z
+SUMMARY:Brazil 2-1 North Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100620-brazil-ivory-coast-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100620
+DTEND;VALUE=DATE:20100621
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Ivory Coast
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100620-brazil-ivory-coast@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100620T183000Z
+DTEND:20100620T201500Z
+SUMMARY:Brazil 3-1 Ivory Coast
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100625-portugal-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100625
+DTEND;VALUE=DATE:20100626
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Portugal
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100625-portugal-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100625T140000Z
+DTEND:20100625T154500Z
+SUMMARY:Portugal 0-0 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-brazil-chile-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100628
+DTEND;VALUE=DATE:20100629
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Chile
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-brazil-chile@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100628T183000Z
+DTEND:20100628T201500Z
+SUMMARY:Brazil 3-0 Chile
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100702-netherlands-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100702
+DTEND;VALUE=DATE:20100703
+SUMMARY:BRAZIL | World Cup | Quarts de final | ✈️ | Netherlands
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nelson 
+ Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100702-netherlands-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100702T140000Z
+DTEND:20100702T154500Z
+SUMMARY:Netherlands 2-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20110703-brazil-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110703
 DTEND;VALUE=DATE:20110704
 SUMMARY:BRAZIL | Copa América | Grup B | 🏟️ | Venezuela
@@ -20,7 +4881,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110703-brazil-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110703T190000Z
 DTEND:20110703T204500Z
 SUMMARY:Brazil 0-0 Venezuela
@@ -29,7 +4890,7 @@ LOCATION:Estadio Ciudad de La Plata\, La Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110709-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110709
 DTEND;VALUE=DATE:20110710
 SUMMARY:BRAZIL | Copa América | Grup B | 🏟️ | Paraguay
@@ -38,7 +4899,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110709-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110709T190000Z
 DTEND:20110709T204500Z
 SUMMARY:Brazil 2-2 Paraguay
@@ -47,7 +4908,7 @@ LOCATION:Estadio Mario Alberto Kempes\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110714-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110714
 DTEND;VALUE=DATE:20110715
 SUMMARY:BRAZIL | Copa América | Grup B | 🏟️ | Ecuador
@@ -56,7 +4917,7 @@ DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110714-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110714T004500Z
 DTEND:20110714T023000Z
 SUMMARY:Brazil 4-2 Ecuador
@@ -65,7 +4926,7 @@ LOCATION:Estadio Mario Alberto Kempes\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110717-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20110717
 DTEND;VALUE=DATE:20110718
 SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Paraguay
@@ -74,7 +4935,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20110717-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20110717T190000Z
 DTEND:20110717T204500Z
 SUMMARY:Brazil 0-0 Paraguay
@@ -82,8 +4943,134 @@ DESCRIPTION:Copa América\nParaguay won 2–0 on penalties.
 LOCATION:Estadio Ciudad de La Plata\, La Plata
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20140612-brazil-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140612
+DTEND;VALUE=DATE:20140613
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Croatia
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ e São Paulo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140612-brazil-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140612T200000Z
+DTEND:20140612T214500Z
+SUMMARY:Brazil 3-1 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena de São Paulo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140617-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140617
+DTEND;VALUE=DATE:20140618
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140617-brazil-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140617T190000Z
+DTEND:20140617T204500Z
+SUMMARY:Brazil 0-0 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-cameroon-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140623
+DTEND;VALUE=DATE:20140624
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Cameroon
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-cameroon-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140623T200000Z
+DTEND:20140623T214500Z
+SUMMARY:Cameroon 1-4 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140628-brazil-chile-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140628
+DTEND;VALUE=DATE:20140629
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Chile
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140628-brazil-chile@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140628T160000Z
+DTEND:20140628T174500Z
+SUMMARY:Brazil 1-1 Chile
+DESCRIPTION:FIFA World Cup\nBrazil won 3–2 on penalties.
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140704-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140704
+DTEND;VALUE=DATE:20140705
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | Colombia
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140704-brazil-colombia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140704T200000Z
+DTEND:20140704T214500Z
+SUMMARY:Brazil 2-1 Colombia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140708-brazil-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140708
+DTEND;VALUE=DATE:20140709
+SUMMARY:BRAZIL | World Cup | Details | 🏟️ | Germany
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140708-brazil-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140708T200000Z
+DTEND:20140708T214500Z
+SUMMARY:Brazil 1-7 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140712-brazil-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140712
+DTEND;VALUE=DATE:20140713
+SUMMARY:BRAZIL | World Cup | Match for third place | 🏟️ | Netherlands
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140712-brazil-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140712T200000Z
+DTEND:20140712T214500Z
+SUMMARY:Brazil 0-3 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20150614-brazil-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150614
 DTEND;VALUE=DATE:20150615
 SUMMARY:BRAZIL | Copa América | Grup C | 🏟️ | Peru
@@ -92,7 +5079,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150614-brazil-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150614T213000Z
 DTEND:20150614T231500Z
 SUMMARY:Brazil 2-1 Peru
@@ -101,7 +5088,7 @@ LOCATION:Estadio Municipal Germán Becker\, Temuco
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150618-brazil-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150618
 DTEND;VALUE=DATE:20150619
 SUMMARY:BRAZIL | Copa América | Grup C | 🏟️ | Colombia
@@ -110,7 +5097,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150618-brazil-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150618T000000Z
 DTEND:20150618T014500Z
 SUMMARY:Brazil 0-1 Colombia
@@ -119,7 +5106,7 @@ LOCATION:Estadio Monumental David Arellano\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150621-brazil-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150621
 DTEND;VALUE=DATE:20150622
 SUMMARY:BRAZIL | Copa América | Grup C | 🏟️ | Venezuela
@@ -128,7 +5115,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150621-brazil-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150621T213000Z
 DTEND:20150621T231500Z
 SUMMARY:Brazil 2-1 Venezuela
@@ -137,7 +5124,7 @@ LOCATION:Estadio Monumental David Arellano\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150627-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20150627
 DTEND;VALUE=DATE:20150628
 SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Paraguay
@@ -146,7 +5133,7 @@ DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa América\nEstadi: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20150627-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20150627T213000Z
 DTEND:20150627T231500Z
 SUMMARY:Brazil 1-1 Paraguay
@@ -155,7 +5142,7 @@ LOCATION:Estadio Municipal de Concepción\, Concepción
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160605-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160605
 DTEND;VALUE=DATE:20160606
 SUMMARY:BRAZIL | Copa América | Grup B | 🏟️ | Ecuador
@@ -164,7 +5151,7 @@ DESCRIPTION:Inici: 04:00 (Europe/Madrid) · Copa América\nEstadi: Rose Bow
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160605-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160605T020000Z
 DTEND:20160605T034500Z
 SUMMARY:Brazil 0-0 Ecuador
@@ -173,7 +5160,7 @@ LOCATION:Rose Bowl\, Pasadena\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160609-brazil-haiti@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160608T233000Z
 DTEND:20160609T011500Z
 SUMMARY:Brazil 7-1 Haiti
@@ -182,7 +5169,7 @@ LOCATION:Camping World Stadium\, Orlando\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160609-brazil-haiti-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160609
 DTEND;VALUE=DATE:20160610
 SUMMARY:BRAZIL | Copa América | Grup B | 🏟️ | Haiti
@@ -191,7 +5178,7 @@ DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa América\nEstadi: Camping
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160613-brazil-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20160613
 DTEND;VALUE=DATE:20160614
 SUMMARY:BRAZIL | Copa América | Grup B | 🏟️ | Peru
@@ -200,7 +5187,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Gillette
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20160613-brazil-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20160613T003000Z
 DTEND:20160613T021500Z
 SUMMARY:Brazil 0-1 Peru
@@ -208,8 +5195,98 @@ DESCRIPTION:Copa América
 LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20180617-brazil-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180617
+DTEND;VALUE=DATE:20180618
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Switzerland
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Rostov 
+ Arena\, Rostov-on-Don
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180617-brazil-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180617T180000Z
+DTEND:20180617T194500Z
+SUMMARY:Brazil 1-1 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Rostov Arena\, Rostov-on-Don
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180622-brazil-costa-rica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180622
+DTEND;VALUE=DATE:20180623
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Krestov
+ sky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180622-brazil-costa-rica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180622T120000Z
+DTEND:20180622T134500Z
+SUMMARY:Brazil 2-0 Costa Rica
+DESCRIPTION:FIFA World Cup
+LOCATION:Krestovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180627-serbia-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180627
+DTEND;VALUE=DATE:20180628
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Serbia
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Otkriti
+ e Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180627-serbia-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180627T180000Z
+DTEND:20180627T194500Z
+SUMMARY:Serbia 0-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Otkritie Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180702-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180702
+DTEND;VALUE=DATE:20180703
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Mexico
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Cosmos 
+ Arena\, Samara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180702-brazil-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180702T140000Z
+DTEND:20180702T154500Z
+SUMMARY:Brazil 2-0 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Cosmos Arena\, Samara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180706-brazil-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180706
+DTEND;VALUE=DATE:20180707
+SUMMARY:BRAZIL | World Cup | Quarts de final | 🏟️ | Belgium
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Kazan A
+ rena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180706-brazil-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180706T180000Z
+DTEND:20180706T194500Z
+SUMMARY:Brazil 1-2 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Kazan Arena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20190615-brazil-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190615
 DTEND;VALUE=DATE:20190616
 SUMMARY:BRAZIL | Copa América | Grup A | 🏟️ | Bolivia
@@ -218,7 +5295,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190615-brazil-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190615T003000Z
 DTEND:20190615T021500Z
 SUMMARY:Brazil 3-0 Bolivia
@@ -227,7 +5304,7 @@ LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190619-brazil-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190619
 DTEND;VALUE=DATE:20190620
 SUMMARY:BRAZIL | Copa América | Grup A | 🏟️ | Venezuela
@@ -236,7 +5313,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Itaipava
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190619-brazil-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190619T003000Z
 DTEND:20190619T021500Z
 SUMMARY:Brazil 0-0 Venezuela
@@ -245,7 +5322,7 @@ LOCATION:Itaipava Arena Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190622-peru-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190622
 DTEND;VALUE=DATE:20190623
 SUMMARY:BRAZIL | Copa América | Grup A | ✈️ | Peru
@@ -254,7 +5331,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América\nEstadi: Arena Co
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190622-peru-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190622T190000Z
 DTEND:20190622T204500Z
 SUMMARY:Peru 0-5 Brazil
@@ -263,7 +5340,7 @@ LOCATION:Arena Corinthians\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190628-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190628
 DTEND;VALUE=DATE:20190629
 SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Paraguay
@@ -272,7 +5349,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Arena do
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190628-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190628T003000Z
 DTEND:20190628T021500Z
 SUMMARY:Brazil 0-0 Paraguay
@@ -281,7 +5358,7 @@ LOCATION:Arena do Grêmio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190703-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190703
 DTEND;VALUE=DATE:20190704
 SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | Argentina
@@ -290,7 +5367,7 @@ DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190703-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190703T003000Z
 DTEND:20190703T021500Z
 SUMMARY:Brazil 2-0 Argentina
@@ -299,7 +5376,7 @@ LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190707-brazil-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20190707
 DTEND;VALUE=DATE:20190708
 SUMMARY:BRAZIL | Copa América | Final | 🏟️ | Peru
@@ -308,7 +5385,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20190707-brazil-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20190707T200000Z
 DTEND:20190707T214500Z
 SUMMARY:Brazil 3-1 Peru
@@ -317,7 +5394,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210613-brazil-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210613
 DTEND;VALUE=DATE:20210614
 SUMMARY:BRAZIL | Copa América | J1 | 🏟️ | Venezuela
@@ -326,7 +5403,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210613-brazil-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210613T210000Z
 DTEND:20210613T224500Z
 SUMMARY:Brazil 3-0 Venezuela
@@ -335,7 +5412,7 @@ LOCATION:Estádio Nacional Mané Garrincha\, Brasília
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210618-brazil-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210618
 DTEND;VALUE=DATE:20210619
 SUMMARY:BRAZIL | Copa América | J2 | 🏟️ | Peru
@@ -344,7 +5421,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210618-brazil-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210618T000000Z
 DTEND:20210618T014500Z
 SUMMARY:Brazil 4-0 Peru
@@ -353,7 +5430,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210624-brazil-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210624
 DTEND;VALUE=DATE:20210625
 SUMMARY:BRAZIL | Copa América | J4 | 🏟️ | Colombia
@@ -362,7 +5439,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210624-brazil-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210624T000000Z
 DTEND:20210624T014500Z
 SUMMARY:Brazil 2-1 Colombia
@@ -371,7 +5448,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210627-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210627
 DTEND;VALUE=DATE:20210628
 SUMMARY:BRAZIL | Copa América | J5 | 🏟️ | Ecuador
@@ -380,7 +5457,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210627-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210627T210000Z
 DTEND:20210627T224500Z
 SUMMARY:Brazil 1-1 Ecuador
@@ -389,7 +5466,7 @@ LOCATION:Estádio Olímpico Pedro Ludovico\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210703-brazil-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210703
 DTEND;VALUE=DATE:20210704
 SUMMARY:BRAZIL | Copa América | Quarts de final | 🏟️ | Chile
@@ -398,7 +5475,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210703-brazil-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210703T000000Z
 DTEND:20210703T014500Z
 SUMMARY:Brazil 1-0 Chile
@@ -407,7 +5484,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210706-brazil-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210705T230000Z
 DTEND:20210706T004500Z
 SUMMARY:Brazil 1-0 Peru
@@ -416,7 +5493,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210706-brazil-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210706
 DTEND;VALUE=DATE:20210707
 SUMMARY:BRAZIL | Copa América | Semifinals | 🏟️ | Peru
@@ -425,7 +5502,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210711-argentina-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20210711
 DTEND;VALUE=DATE:20210712
 SUMMARY:BRAZIL | Copa América | Final | ✈️ | Argentina
@@ -434,7 +5511,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América\nEstadi: Estádio
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20210711-argentina-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20210711T000000Z
 DTEND:20210711T014500Z
 SUMMARY:Argentina 1-0 Brazil
@@ -442,8 +5519,98 @@ DESCRIPTION:Copa América
 LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20221124-brazil-serbia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221124
+DTEND;VALUE=DATE:20221125
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Serbia
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221124-brazil-serbia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221124T190000Z
+DTEND:20221124T204500Z
+SUMMARY:Brazil 2-0 Serbia
+DESCRIPTION:FIFA World Cup
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221128-brazil-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221128
+DTEND;VALUE=DATE:20221129
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Switzerland
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadium
+  974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221128-brazil-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221128T160000Z
+DTEND:20221128T174500Z
+SUMMARY:Brazil 1-0 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221202-cameroon-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221202
+DTEND;VALUE=DATE:20221203
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Cameroon
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221202-cameroon-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221202T190000Z
+DTEND:20221202T204500Z
+SUMMARY:Cameroon 1-0 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221205-brazil-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221205
+DTEND;VALUE=DATE:20221206
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | South Korea
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadium
+  974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221205-brazil-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221205T190000Z
+DTEND:20221205T204500Z
+SUMMARY:Brazil 4-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221209-croatia-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221209
+DTEND;VALUE=DATE:20221210
+SUMMARY:BRAZIL | World Cup | Quarts de final | ✈️ | Croatia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Educati
+ on City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221209-croatia-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221209T150000Z
+DTEND:20221209T164500Z
+SUMMARY:Croatia 1-1 Brazil
+DESCRIPTION:FIFA World Cup\nCroatia won 4–2 on penalties.
+LOCATION:Education City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamerica-20240625-brazil-costa-rica-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240625
 DTEND;VALUE=DATE:20240626
 SUMMARY:BRAZIL | Copa América | Grup D | 🏟️ | Costa Rica
@@ -452,7 +5619,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: SoFi Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240625-brazil-costa-rica@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240625T010000Z
 DTEND:20240625T024500Z
 SUMMARY:Brazil 0-0 Costa Rica
@@ -461,7 +5628,7 @@ LOCATION:SoFi Stadium\, Inglewood\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240629-paraguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240629
 DTEND;VALUE=DATE:20240630
 SUMMARY:BRAZIL | Copa América | Grup D | ✈️ | Paraguay
@@ -470,7 +5637,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Allegian
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240629-paraguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240629T010000Z
 DTEND:20240629T024500Z
 SUMMARY:Paraguay 1-4 Brazil
@@ -479,7 +5646,7 @@ LOCATION:Allegiant Stadium\, Paradise\, Nevada
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240703-brazil-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240703
 DTEND;VALUE=DATE:20240704
 SUMMARY:BRAZIL | Copa América | Grup D | 🏟️ | Colombia
@@ -488,7 +5655,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Levi's S
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240703-brazil-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240703T010000Z
 DTEND:20240703T024500Z
 SUMMARY:Brazil 1-1 Colombia
@@ -497,7 +5664,7 @@ LOCATION:Levi's Stadium\, Santa Clara\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240707-uruguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART;VALUE=DATE:20240707
 DTEND;VALUE=DATE:20240708
 SUMMARY:BRAZIL | Copa América | Quarts de final | ✈️ | Uruguay
@@ -506,11 +5673,101 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa América\nEstadi: Allegian
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamerica-20240707-uruguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205059Z
 DTSTART:20240707T010000Z
 DTEND:20240707T024500Z
 SUMMARY:Uruguay 0-0 Brazil
 DESCRIPTION:Copa América\nUruguay won 4–2 on penalties.
 LOCATION:Allegiant Stadium\, Paradise\, Nevada
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260613-brazil-morocco-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Morocco
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA World Cup\nEstadi: MetLife
+  Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260613-brazil-morocco@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260613T100000Z
+DTEND:20260613T114500Z
+SUMMARY:Brazil 1-1 Morocco
+DESCRIPTION:FIFA World Cup
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260619-brazil-haiti-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Haiti
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Lincoln
+  Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260619-brazil-haiti@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260619T123000Z
+DTEND:20260619T141500Z
+SUMMARY:Brazil 3-0 Haiti
+DESCRIPTION:FIFA World Cup
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-scotland-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:BRAZIL | World Cup | Matches | ✈️ | Scotland
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Hard Ro
+ ck Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-scotland-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260624T100000Z
+DTEND:20260624T114500Z
+SUMMARY:Scotland 0-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260629-brazil-japan-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:BRAZIL | World Cup | Matches | 🏟️ | Japan
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: NRG Sta
+ dium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260629-brazil-japan@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260629T170000Z
+DTEND:20260629T184500Z
+SUMMARY:Brazil 2-1 Japan
+DESCRIPTION:FIFA World Cup
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260705-brazil-norway-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:BRAZIL | World Cup | Vuitens de final | 🏟️ | Norway
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: MetLife
+  Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260705-brazil-norway@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260705T080000Z
+DTEND:20260705T094500Z
+SUMMARY:Brazil 1-2 Norway
+DESCRIPTION:FIFA World Cup
+LOCATION:MetLife Stadium\, East Rutherford
 END:VEVENT
 END:VCALENDAR

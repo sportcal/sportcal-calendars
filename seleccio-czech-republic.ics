@@ -4,11 +4,497 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Czech Republic · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Nations League.
-X-SPORTCAL-COMBINED:nationsleague
+X-WR-CALDESC:Totes les competicions: Nations League\, Euro\, World Cup.
+X-SPORTCAL-COMBINED:nationsleague,uefaeuro,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:uefaeuro-19960609-germany-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960609
+DTEND;VALUE=DATE:19960610
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Old Trafford
+ \, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960609-germany-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960609T160000Z
+DTEND:19960609T174500Z
+SUMMARY:Germany 2-0 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960614-czech-republic-italy-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960614
+DTEND;VALUE=DATE:19960615
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Euro\nEstadi: Anfield\, Li
+ verpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960614-czech-republic-italy@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960614T183000Z
+DTEND:19960614T201500Z
+SUMMARY:Czech Republic 2-1 Italy
+DESCRIPTION:UEFA Euro
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960619-russia-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960619
+DTEND;VALUE=DATE:19960620
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Russia
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Euro\nEstadi: Anfield\, Li
+ verpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960619-russia-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960619T183000Z
+DTEND:19960619T201500Z
+SUMMARY:Russia 3-3 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960623-czech-republic-portugal-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960623
+DTEND;VALUE=DATE:19960624
+SUMMARY:CZECH REPUBLIC | Euro | Quarts de final | 🏟️ | Portugal
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · UEFA Euro\nEstadi: Villa Park\,
+  Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960623-czech-republic-portugal@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960623T173000Z
+DTEND:19960623T191500Z
+SUMMARY:Czech Republic 1-0 Portugal
+DESCRIPTION:UEFA Euro
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960626-france-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960626
+DTEND;VALUE=DATE:19960627
+SUMMARY:CZECH REPUBLIC | Euro | Semifinals | ✈️ | France
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · UEFA Euro\nEstadi: Old Trafford
+ \, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960626-france-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960626T150000Z
+DTEND:19960626T164500Z
+SUMMARY:France 0-0 Czech Republic
+DESCRIPTION:UEFA Euro\nCzech Republic won 6–5 on penalties.
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960630-czech-republic-germany-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960630
+DTEND;VALUE=DATE:19960701
+SUMMARY:CZECH REPUBLIC | Euro | Final | 🏟️ | Germany
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · UEFA Euro\nEstadi: Wembley Stad
+ ium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960630-czech-republic-germany@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960630T180000Z
+DTEND:19960630T194500Z
+SUMMARY:Czech Republic 1-2 Germany
+DESCRIPTION:UEFA Euro
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000611-netherlands-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000611
+DTEND;VALUE=DATE:20000612
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Amsterdam Ar
+ ena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000611-netherlands-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000611T184500Z
+DTEND:20000611T203000Z
+SUMMARY:Netherlands 1-0 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000616-czech-republic-france-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000616
+DTEND;VALUE=DATE:20000617
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | France
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Jan Breydel 
+ Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000616-czech-republic-france@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000616T160000Z
+DTEND:20000616T174500Z
+SUMMARY:Czech Republic 1-2 France
+DESCRIPTION:UEFA Euro
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000621-denmark-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000621
+DTEND;VALUE=DATE:20000622
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Denmark
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stade Mauric
+ e Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000621-denmark-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000621T184500Z
+DTEND:20000621T203000Z
+SUMMARY:Denmark 0-2 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040615-czech-republic-latvia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040615
+DTEND;VALUE=DATE:20040616
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | Latvia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Mun
+ icipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040615-czech-republic-latvia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040615T160000Z
+DTEND:20040615T174500Z
+SUMMARY:Czech Republic 2-1 Latvia
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040619-netherlands-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040619
+DTEND;VALUE=DATE:20040620
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Mun
+ icipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040619-netherlands-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040619T184500Z
+DTEND:20040619T203000Z
+SUMMARY:Netherlands 2-3 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040623-germany-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040623
+DTEND;VALUE=DATE:20040624
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Jos
+ é Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040623-germany-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040623T184500Z
+DTEND:20040623T203000Z
+SUMMARY:Germany 1-2 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040627-czech-republic-denmark-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040627
+DTEND;VALUE=DATE:20040628
+SUMMARY:CZECH REPUBLIC | Euro | Quarts de final | 🏟️ | Denmark
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio do 
+ Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040627-czech-republic-denmark@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040627T184500Z
+DTEND:20040627T203000Z
+SUMMARY:Czech Republic 3-0 Denmark
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040701-greece-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040701
+DTEND;VALUE=DATE:20040702
+SUMMARY:CZECH REPUBLIC | Euro | Semifinals | ✈️ | Greece
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio do 
+ Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040701-greece-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040701T184500Z
+DTEND:20040701T203000Z
+SUMMARY:Greece 1-0 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060612
+DTEND;VALUE=DATE:20060613
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | ✈️ | United States
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena A
+ ufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060612T160000Z
+DTEND:20060612T174500Z
+SUMMARY:United States 0-3 Czech Republic
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-czech-republic-ghana-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060617
+DTEND;VALUE=DATE:20060618
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | Ghana
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: RheinEn
+ ergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-czech-republic-ghana@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060617T160000Z
+DTEND:20060617T174500Z
+SUMMARY:Czech Republic 0-2 Ghana
+DESCRIPTION:FIFA World Cup
+LOCATION:RheinEnergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-czech-republic-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060622
+DTEND;VALUE=DATE:20060623
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Volkspa
+ rkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-czech-republic-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060622T140000Z
+DTEND:20060622T154500Z
+SUMMARY:Czech Republic 0-2 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080607-switzerland-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20080607
+DTEND;VALUE=DATE:20080608
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Switzerland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: St. Jakob-Pa
+ rk\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080607-switzerland-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20080607T160000Z
+DTEND:20080607T174500Z
+SUMMARY:Switzerland 0-1 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080611-czech-republic-portugal-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20080611
+DTEND;VALUE=DATE:20080612
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Gen
+ ève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080611-czech-republic-portugal@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20080611T160000Z
+DTEND:20080611T174500Z
+SUMMARY:Czech Republic 1-3 Portugal
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080615-turkiye-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20080615
+DTEND;VALUE=DATE:20080616
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Türkiye
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Gen
+ ève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080615-turkiye-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20080615T184500Z
+DTEND:20080615T203000Z
+SUMMARY:Türkiye 3-2 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120608-russia-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120608
+DTEND;VALUE=DATE:20120609
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Russia
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stadion Miej
+ ski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120608-russia-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120608T184500Z
+DTEND:20120608T203000Z
+SUMMARY:Russia 4-1 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120612-greece-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120612
+DTEND;VALUE=DATE:20120613
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Greece
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stadion Miej
+ ski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120612-greece-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120612T160000Z
+DTEND:20120612T174500Z
+SUMMARY:Greece 1-2 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120616-czech-republic-poland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120616
+DTEND;VALUE=DATE:20120617
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | Poland
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stadion Miej
+ ski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120616-czech-republic-poland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120616T184500Z
+DTEND:20120616T203000Z
+SUMMARY:Czech Republic 1-0 Poland
+DESCRIPTION:UEFA Euro
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120621-czech-republic-portugal-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120621
+DTEND;VALUE=DATE:20120622
+SUMMARY:CZECH REPUBLIC | Euro | Quarts de final | 🏟️ | Portugal
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: National Sta
+ dium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120621-czech-republic-portugal@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120621T184500Z
+DTEND:20120621T203000Z
+SUMMARY:Czech Republic 0-1 Portugal
+DESCRIPTION:UEFA Euro
+LOCATION:National Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160613-spain-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160613
+DTEND;VALUE=DATE:20160614
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stadium Muni
+ cipal\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160613-spain-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160613T130000Z
+DTEND:20160613T144500Z
+SUMMARY:Spain 1-0 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Stadium Municipal\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160617-czech-republic-croatia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160617
+DTEND;VALUE=DATE:20160618
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | Croatia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade Geoffr
+ oy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160617-czech-republic-croatia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160617T160000Z
+DTEND:20160617T174500Z
+SUMMARY:Czech Republic 2-2 Croatia
+DESCRIPTION:UEFA Euro
+LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160621-czech-republic-turkiye-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160621
+DTEND;VALUE=DATE:20160622
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | Türkiye
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade Bollae
+ rt-Delelis\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160621-czech-republic-turkiye@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160621T190000Z
+DTEND:20160621T204500Z
+SUMMARY:Czech Republic 0-2 Türkiye
+DESCRIPTION:UEFA Euro
+LOCATION:Stade Bollaert-Delelis\, Lens
+END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20180906-czech-republic-ukraine-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -197,6 +683,95 @@ DESCRIPTION:UEFA Nations League
 LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
+UID:uefaeuro-20210614-scotland-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210614
+DTEND;VALUE=DATE:20210615
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Scotland
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · UEFA Euro\nEstadi: Hampden Park
+ \, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210614-scotland-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20210614T140000Z
+DTEND:20210614T154500Z
+SUMMARY:Scotland 0-2 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210618-croatia-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210618
+DTEND;VALUE=DATE:20210619
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Croatia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · UEFA Euro\nEstadi: Hampden Park
+ \, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210618-croatia-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20210618T170000Z
+DTEND:20210618T184500Z
+SUMMARY:Croatia 1-1 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210622-czech-republic-england-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | England
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · UEFA Euro\nEstadi: Wembley Stad
+ ium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210622-czech-republic-england@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20210622T200000Z
+DTEND:20210622T214500Z
+SUMMARY:Czech Republic 0-1 England
+DESCRIPTION:UEFA Euro
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210627-netherlands-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210627
+DTEND;VALUE=DATE:20210628
+SUMMARY:CZECH REPUBLIC | Euro | Vuitens de final | ✈️ | Netherlands
+DESCRIPTION:UEFA Euro\nEstadi: Puskás Aréna\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210627-netherlands-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210627
+DTEND;VALUE=DATE:20210628
+SUMMARY:Netherlands 0-2 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Puskás Aréna\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210703-czech-republic-denmark-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210703
+DTEND;VALUE=DATE:20210704
+SUMMARY:CZECH REPUBLIC | Euro | Quarts de final | 🏟️ | Denmark
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · UEFA Euro\nEstadi: Olympic Stad
+ ium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210703-czech-republic-denmark@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20210703T140000Z
+DTEND:20210703T154500Z
+SUMMARY:Czech Republic 1-2 Denmark
+DESCRIPTION:UEFA Euro
+LOCATION:Olympic Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
 UID:nationsleague-20220602-czech-republic-switzerland-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220602
@@ -309,6 +884,60 @@ DESCRIPTION:UEFA Nations League
 LOCATION:Kybunpark\, St. Gallen
 END:VEVENT
 BEGIN:VEVENT
+UID:uefaeuro-20240618-portugal-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240618
+DTEND;VALUE=DATE:20240619
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Portugal
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Red Bull Are
+ na\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240618-portugal-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240618T190000Z
+DTEND:20240618T204500Z
+SUMMARY:Portugal 2-1 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Red Bull Arena\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240622-georgia-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240622
+DTEND;VALUE=DATE:20240623
+SUMMARY:CZECH REPUBLIC | Euro | Matches | ✈️ | Georgia
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Volksparksta
+ dion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240622-georgia-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240622T130000Z
+DTEND:20240622T144500Z
+SUMMARY:Georgia 1-1 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240626-czech-republic-turkiye-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240626
+DTEND;VALUE=DATE:20240627
+SUMMARY:CZECH REPUBLIC | Euro | Matches | 🏟️ | Türkiye
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Volksparksta
+ dion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240626-czech-republic-turkiye@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240626T190000Z
+DTEND:20240626T204500Z
+SUMMARY:Czech Republic 1-2 Türkiye
+DESCRIPTION:UEFA Euro
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
 UID:nationsleague-20240907-georgia-czech-republic-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240907
@@ -418,6 +1047,60 @@ DTEND:20241119T213000Z
 SUMMARY:Czech Republic 2-1 Georgia
 DESCRIPTION:UEFA Nations League
 LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-south-korea-czech-republic-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | ✈️ | South Korea
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-south-korea-czech-republic@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260611T140000Z
+DTEND:20260611T154500Z
+SUMMARY:South Korea 2-1 Czech Republic
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-czech-republic-south-africa-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | South Africa
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Mercede
+ s-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-czech-republic-south-africa@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260618T160000Z
+DTEND:20260618T174500Z
+SUMMARY:Czech Republic 1-1 South Africa
+DESCRIPTION:FIFA World Cup
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-czech-republic-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-czech-republic-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260624T130000Z
+DTEND:20260624T144500Z
+SUMMARY:Czech Republic 0-3 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20260926-czech-republic-croatia-dia@sportcal

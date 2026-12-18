@@ -4,11 +4,173 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Slovenia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Nations League.
-X-SPORTCAL-COMBINED:nationsleague
+X-WR-CALDESC:Totes les competicions: Nations League\, Euro\, World Cup.
+X-SPORTCAL-COMBINED:nationsleague,uefaeuro,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:uefaeuro-20000613-fr-yugoslavia-slovenia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000613
+DTEND;VALUE=DATE:20000614
+SUMMARY:SLOVENIA | Euro | Matches | ✈️ | FR Yugoslavia
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stade du Pay
+ s de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000613-fr-yugoslavia-slovenia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000613T184500Z
+DTEND:20000613T203000Z
+SUMMARY:FR Yugoslavia 3-3 Slovenia
+DESCRIPTION:UEFA Euro
+LOCATION:Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000618-slovenia-spain-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000618
+DTEND;VALUE=DATE:20000619
+SUMMARY:SLOVENIA | Euro | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Amsterdam Ar
+ ena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000618-slovenia-spain@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000618T160000Z
+DTEND:20000618T174500Z
+SUMMARY:Slovenia 1-2 Spain
+DESCRIPTION:UEFA Euro
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000621-slovenia-norway-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000621
+DTEND;VALUE=DATE:20000622
+SUMMARY:SLOVENIA | Euro | Matches | 🏟️ | Norway
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: GelreDome\, 
+ Arnhem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000621-slovenia-norway@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000621T160000Z
+DTEND:20000621T174500Z
+SUMMARY:Slovenia 0-0 Norway
+DESCRIPTION:UEFA Euro
+LOCATION:GelreDome\, Arnhem
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020602-spain-slovenia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020602
+DTEND;VALUE=DATE:20020603
+SUMMARY:SLOVENIA | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Gwangju
+  World Cup Stadium\, Gwangju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020602-spain-slovenia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020602T113000Z
+DTEND:20020602T131500Z
+SUMMARY:Spain 3-1 Slovenia
+DESCRIPTION:FIFA World Cup
+LOCATION:Gwangju World Cup Stadium\, Gwangju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-south-africa-slovenia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020608
+DTEND;VALUE=DATE:20020609
+SUMMARY:SLOVENIA | World Cup | Matches | ✈️ | South Africa
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daegu W
+ orld Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-south-africa-slovenia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020608T063000Z
+DTEND:20020608T081500Z
+SUMMARY:South Africa 1-0 Slovenia
+DESCRIPTION:FIFA World Cup
+LOCATION:Daegu World Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020612-slovenia-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020612
+DTEND;VALUE=DATE:20020613
+SUMMARY:SLOVENIA | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Jeju Wo
+ rld Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020612-slovenia-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020612T113000Z
+DTEND:20020612T131500Z
+SUMMARY:Slovenia 1-3 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Jeju World Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100613-algeria-slovenia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100613
+DTEND;VALUE=DATE:20100614
+SUMMARY:SLOVENIA | World Cup | Matches | ✈️ | Algeria
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Peter M
+ okaba Stadium\, Polokwane
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100613-algeria-slovenia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100613T113000Z
+DTEND:20100613T131500Z
+SUMMARY:Algeria 0-1 Slovenia
+DESCRIPTION:FIFA World Cup
+LOCATION:Peter Mokaba Stadium\, Polokwane
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-slovenia-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100618
+DTEND;VALUE=DATE:20100619
+SUMMARY:SLOVENIA | World Cup | Matches | 🏟️ | United States
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-slovenia-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100618T140000Z
+DTEND:20100618T154500Z
+SUMMARY:Slovenia 2-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-slovenia-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:SLOVENIA | World Cup | Matches | 🏟️ | England
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nelson 
+ Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-slovenia-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100623T140000Z
+DTEND:20100623T154500Z
+SUMMARY:Slovenia 0-1 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20180906-slovenia-bulgaria-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -332,6 +494,78 @@ DTEND:20220927T203000Z
 SUMMARY:Sweden 1-1 Slovenia
 DESCRIPTION:UEFA Nations League
 LOCATION:Friends Arena\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240616-slovenia-denmark-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240616
+DTEND;VALUE=DATE:20240617
+SUMMARY:SLOVENIA | Euro | Matches | 🏟️ | Denmark
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: MHPArena\, S
+ tuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240616-slovenia-denmark@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240616T160000Z
+DTEND:20240616T174500Z
+SUMMARY:Slovenia 1-1 Denmark
+DESCRIPTION:UEFA Euro
+LOCATION:MHPArena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240620-slovenia-serbia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240620
+DTEND;VALUE=DATE:20240621
+SUMMARY:SLOVENIA | Euro | Matches | 🏟️ | Serbia
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Allianz Aren
+ a\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240620-slovenia-serbia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240620T130000Z
+DTEND:20240620T144500Z
+SUMMARY:Slovenia 1-1 Serbia
+DESCRIPTION:UEFA Euro
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240625-england-slovenia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240625
+DTEND;VALUE=DATE:20240626
+SUMMARY:SLOVENIA | Euro | Matches | ✈️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: RheinEnergie
+ Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240625-england-slovenia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240625T190000Z
+DTEND:20240625T204500Z
+SUMMARY:England 0-0 Slovenia
+DESCRIPTION:UEFA Euro
+LOCATION:RheinEnergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240701-portugal-slovenia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:SLOVENIA | Euro | Vuitens de final | ✈️ | Portugal
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Waldstadion\
+ , Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240701-portugal-slovenia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240701T190000Z
+DTEND:20240701T204500Z
+SUMMARY:Portugal 0-0 Slovenia
+DESCRIPTION:UEFA Euro\nPortugal won 3–0 on penalties.
+LOCATION:Waldstadion\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20240906-slovenia-austria-dia@sportcal

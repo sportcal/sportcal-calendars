@@ -4,14 +4,698 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Kuwait · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Asian Cup.
-X-SPORTCAL-COMBINED:afcasiancup
+X-WR-CALDESC:Totes les competicions: Asian Cup\, World Cup.
+X-SPORTCAL-COMBINED:afcasiancup,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:asia
 BEGIN:VEVENT
+UID:afcasiancup-19720508-thailand-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720508
+DTEND;VALUE=DATE:19720509
+SUMMARY:KUWAIT | Asian Cup | Group allocation matches | ✈️ | Thailand
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720508-thailand-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720508
+DTEND;VALUE=DATE:19720509
+SUMMARY:Thailand 0-2 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720512-south-korea-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720512
+DTEND;VALUE=DATE:19720513
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | ✈️ | South Korea
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720512-south-korea-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720512
+DTEND;VALUE=DATE:19720513
+SUMMARY:South Korea 1-2 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720514-khmer-republic-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720514
+DTEND;VALUE=DATE:19720515
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | ✈️ | Khmer Republ
+ ic
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19720514-khmer-republic-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19720514
+DTEND;VALUE=DATE:19720515
+SUMMARY:Khmer Republic 4-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Bangkok
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760603-kuwait-malaysia-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760603
+DTEND;VALUE=DATE:19760604
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | 🏟️ | Malaysia
+DESCRIPTION:AFC Asian Cup\nEstadi: Reza Pahlavi Stadium\, Tabriz
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760603-kuwait-malaysia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760603
+DTEND;VALUE=DATE:19760604
+SUMMARY:Kuwait 2-0 Malaysia
+DESCRIPTION:AFC Asian Cup
+LOCATION:Reza Pahlavi Stadium\, Tabriz
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760607-kuwait-china-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760607
+DTEND;VALUE=DATE:19760608
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | 🏟️ | China
+DESCRIPTION:AFC Asian Cup\nEstadi: Reza Pahlavi Stadium\, Tabriz
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760607-kuwait-china@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760607
+DTEND;VALUE=DATE:19760608
+SUMMARY:Kuwait 1-0 China
+DESCRIPTION:AFC Asian Cup
+LOCATION:Reza Pahlavi Stadium\, Tabriz
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760611-kuwait-iraq-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760611
+DTEND;VALUE=DATE:19760612
+SUMMARY:KUWAIT | Asian Cup | Semifinals | 🏟️ | Iraq
+DESCRIPTION:AFC Asian Cup\nEstadi: Aryamehr Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760611-kuwait-iraq@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760611
+DTEND;VALUE=DATE:19760612
+SUMMARY:Kuwait 3-2 Iraq
+DESCRIPTION:AFC Asian Cup
+LOCATION:Aryamehr Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760613-iran-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760613
+DTEND;VALUE=DATE:19760614
+SUMMARY:KUWAIT | Asian Cup | Final | ✈️ | Iran
+DESCRIPTION:AFC Asian Cup\nEstadi: Aryamehr Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19760613-iran-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19760613
+DTEND;VALUE=DATE:19760614
+SUMMARY:Iran 1-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Aryamehr Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800915-united-arab-emirates-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800915
+DTEND;VALUE=DATE:19800916
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | ✈️ | United Arab 
+ Emirates
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800915-united-arab-emirates-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800915
+DTEND;VALUE=DATE:19800916
+SUMMARY:United Arab Emirates 1-1 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800918-kuwait-malaysia-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800918
+DTEND;VALUE=DATE:19800919
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | 🏟️ | Malaysia
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800918-kuwait-malaysia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800918
+DTEND;VALUE=DATE:19800919
+SUMMARY:Kuwait 3-1 Malaysia
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800921-kuwait-south-korea-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800921
+DTEND;VALUE=DATE:19800922
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | 🏟️ | South Korea
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800921-kuwait-south-korea@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800921
+DTEND;VALUE=DATE:19800922
+SUMMARY:Kuwait 0-3 South Korea
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800925-kuwait-qatar-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800925
+DTEND;VALUE=DATE:19800926
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | 🏟️ | Qatar
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800925-kuwait-qatar@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800925
+DTEND;VALUE=DATE:19800926
+SUMMARY:Kuwait 4-0 Qatar
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800928-iran-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800928
+DTEND;VALUE=DATE:19800929
+SUMMARY:KUWAIT | Asian Cup | Semifinals | ✈️ | Iran
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800928-iran-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800928
+DTEND;VALUE=DATE:19800929
+SUMMARY:Iran 1-2 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800930-kuwait-south-korea-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800930
+DTEND;VALUE=DATE:19801001
+SUMMARY:KUWAIT | Asian Cup | Final | 🏟️ | South Korea
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800930-kuwait-south-korea@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800930
+DTEND;VALUE=DATE:19801001
+SUMMARY:Kuwait 3-0 South Korea
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820617-czechoslovakia-kuwait-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820617
+DTEND;VALUE=DATE:19820618
+SUMMARY:KUWAIT | World Cup | Matches | ✈️ | Czechoslovakia
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820617-czechoslovakia-kuwait@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820617T151500Z
+DTEND:19820617T170000Z
+SUMMARY:Czechoslovakia 1-1 Kuwait
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820621-france-kuwait-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820621
+DTEND;VALUE=DATE:19820622
+SUMMARY:KUWAIT | World Cup | Matches | ✈️ | France
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820621-france-kuwait@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820621T151500Z
+DTEND:19820621T170000Z
+SUMMARY:France 4-1 Kuwait
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820625-england-kuwait-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820625
+DTEND;VALUE=DATE:19820626
+SUMMARY:KUWAIT | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: San Mam
+ és\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820625-england-kuwait@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820625T151500Z
+DTEND:19820625T170000Z
+SUMMARY:England 1-0 Kuwait
+DESCRIPTION:FIFA World Cup
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841203-kuwait-qatar-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841203
+DTEND;VALUE=DATE:19841204
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | 🏟️ | Qatar
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841203-kuwait-qatar@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841203
+DTEND;VALUE=DATE:19841204
+SUMMARY:Kuwait 1-0 Qatar
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841205-south-korea-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841205
+DTEND;VALUE=DATE:19841206
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | ✈️ | South Korea
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841205-south-korea-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841205
+DTEND;VALUE=DATE:19841206
+SUMMARY:South Korea 0-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841209-kuwait-syria-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841209
+DTEND;VALUE=DATE:19841210
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | 🏟️ | Syria
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841209-kuwait-syria@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841209
+DTEND;VALUE=DATE:19841210
+SUMMARY:Kuwait 3-1 Syria
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841211-kuwait-saudi-arabia-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841211
+DTEND;VALUE=DATE:19841212
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | 🏟️ | Saudi Arabi
+ a
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841211-kuwait-saudi-arabia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841211
+DTEND;VALUE=DATE:19841212
+SUMMARY:Kuwait 0-1 Saudi Arabia
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841214-china-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841214
+DTEND;VALUE=DATE:19841215
+SUMMARY:KUWAIT | Asian Cup | Semifinals | ✈️ | China
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841214-china-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841214
+DTEND;VALUE=DATE:19841215
+SUMMARY:China 1-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841216-iran-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841216
+DTEND;VALUE=DATE:19841217
+SUMMARY:KUWAIT | Asian Cup | Third-place play-off | ✈️ | Iran
+DESCRIPTION:AFC Asian Cup\nEstadi: National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19841216-iran-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19841216
+DTEND;VALUE=DATE:19841217
+SUMMARY:Iran 1-1 Kuwait
+DESCRIPTION:AFC Asian Cup\nKuwait won 5–3 on penalties.
+LOCATION:National Stadium\, Singapore
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881203-kuwait-bahrain-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881203
+DTEND;VALUE=DATE:19881204
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | 🏟️ | Bahrain
+DESCRIPTION:AFC Asian Cup\nEstadi: Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881203-kuwait-bahrain@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881203
+DTEND;VALUE=DATE:19881204
+SUMMARY:Kuwait 0-0 Bahrain
+DESCRIPTION:AFC Asian Cup
+LOCATION:Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881205-saudi-arabia-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881205
+DTEND;VALUE=DATE:19881206
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | ✈️ | Saudi Arabia
+DESCRIPTION:AFC Asian Cup\nEstadi: Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881205-saudi-arabia-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881205
+DTEND;VALUE=DATE:19881206
+SUMMARY:Saudi Arabia 0-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881208-syria-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881208
+DTEND;VALUE=DATE:19881209
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | ✈️ | Syria
+DESCRIPTION:AFC Asian Cup\nEstadi: Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881208-syria-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881208
+DTEND;VALUE=DATE:19881209
+SUMMARY:Syria 1-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881210-kuwait-china-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881210
+DTEND;VALUE=DATE:19881211
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | 🏟️ | China
+DESCRIPTION:AFC Asian Cup\nEstadi: Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19881210-kuwait-china@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19881210
+DTEND;VALUE=DATE:19881211
+SUMMARY:Kuwait 2-2 China
+DESCRIPTION:AFC Asian Cup
+LOCATION:Al-Ahly Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961204-indonesia-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19961204
+DTEND;VALUE=DATE:19961205
+SUMMARY:KUWAIT | Asian Cup | Primera ronda - Grup A | ✈️ | Indonesia
+DESCRIPTION:Inici: 15:45 (Europe/Madrid) · AFC Asian Cup\nEstadi: Sheikh Z
+ ayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961204-indonesia-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19961204T144500Z
+DTEND:19961204T163000Z
+SUMMARY:Indonesia 2-2 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sheikh Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961207-united-arab-emirates-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19961207
+DTEND;VALUE=DATE:19961208
+SUMMARY:KUWAIT | Asian Cup | Primera ronda - Grup A | ✈️ | United Arab 
+ Emirates
+DESCRIPTION:Inici: 13:45 (Europe/Madrid) · AFC Asian Cup\nEstadi: Sheikh Z
+ ayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961207-united-arab-emirates-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19961207T124500Z
+DTEND:19961207T143000Z
+SUMMARY:United Arab Emirates 3-2 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sheikh Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961210-kuwait-south-korea-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19961210
+DTEND;VALUE=DATE:19961211
+SUMMARY:KUWAIT | Asian Cup | Primera ronda - Grup A | 🏟️ | South Korea
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Sheikh Z
+ ayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961210-kuwait-south-korea@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19961210T150000Z
+DTEND:19961210T164500Z
+SUMMARY:Kuwait 2-0 South Korea
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sheikh Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961215-kuwait-japan-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19961215
+DTEND;VALUE=DATE:19961216
+SUMMARY:KUWAIT | Asian Cup | Quarts de final | 🏟️ | Japan
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · AFC Asian Cup\nEstadi: Tahnoun 
+ Bin Mohamed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961215-kuwait-japan@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19961215T153000Z
+DTEND:19961215T171500Z
+SUMMARY:Kuwait 2-0 Japan
+DESCRIPTION:AFC Asian Cup
+LOCATION:Tahnoun Bin Mohamed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961219-united-arab-emirates-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19961219
+DTEND;VALUE=DATE:19961220
+SUMMARY:KUWAIT | Asian Cup | Semifinals | ✈️ | United Arab Emirates
+DESCRIPTION:Inici: 13:45 (Europe/Madrid) · AFC Asian Cup\nEstadi: Sheikh Z
+ ayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961219-united-arab-emirates-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19961219T124500Z
+DTEND:19961219T143000Z
+SUMMARY:United Arab Emirates 1-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sheikh Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961221-iran-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19961221
+DTEND;VALUE=DATE:19961222
+SUMMARY:KUWAIT | Asian Cup | Partit pel tercer lloc | ✈️ | Iran
+DESCRIPTION:Inici: 13:45 (Europe/Madrid) · AFC Asian Cup\nEstadi: Sheikh Z
+ ayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19961221-iran-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19961221T124500Z
+DTEND:19961221T143000Z
+SUMMARY:Iran 1-1 Kuwait
+DESCRIPTION:AFC Asian Cup\nIran won 3–2 on penalties.
+LOCATION:Sheikh Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001013-kuwait-indonesia-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:20001013
+DTEND;VALUE=DATE:20001014
+SUMMARY:KUWAIT | Asian Cup | Primera ronda - Grup B | 🏟️ | Indonesia
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · AFC Asian Cup\nEstadi: Internat
+ ional Olympic Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001013-kuwait-indonesia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:20001013T164500Z
+DTEND:20001013T183000Z
+SUMMARY:Kuwait 0-0 Indonesia
+DESCRIPTION:AFC Asian Cup
+LOCATION:International Olympic Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001016-south-korea-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:20001016
+DTEND;VALUE=DATE:20001017
+SUMMARY:KUWAIT | Asian Cup | Primera ronda - Grup B | ✈️ | South Korea
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · AFC Asian Cup\nEstadi: Internat
+ ional Olympic Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001016-south-korea-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:20001016T164500Z
+DTEND:20001016T183000Z
+SUMMARY:South Korea 0-1 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:International Olympic Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001019-china-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:20001019
+DTEND;VALUE=DATE:20001020
+SUMMARY:KUWAIT | Asian Cup | Primera ronda - Grup B | ✈️ | China
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · AFC Asian Cup\nEstadi: Internat
+ ional Olympic Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001019-china-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:20001019T163000Z
+DTEND:20001019T181500Z
+SUMMARY:China 0-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:International Olympic Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001024-kuwait-saudi-arabia-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:20001024
+DTEND;VALUE=DATE:20001025
+SUMMARY:KUWAIT | Asian Cup | Quarts de final | 🏟️ | Saudi Arabia
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · AFC Asian Cup\nEstadi: Sports C
+ ity Stadium\, Beirut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20001024-kuwait-saudi-arabia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:20001024T164500Z
+DTEND:20001024T183000Z
+SUMMARY:Kuwait 2-3 Saudi Arabia
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sports City Stadium\, Beirut
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20040719-kuwait-united-arab-emirates-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:20040719
+DTEND;VALUE=DATE:20040720
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | 🏟️ | United Arab
+  Emirates
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Shandong
+  Sports Center\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20040719-kuwait-united-arab-emirates@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:20040719T130000Z
+DTEND:20040719T144500Z
+SUMMARY:Kuwait 3-1 United Arab Emirates
+DESCRIPTION:AFC Asian Cup
+LOCATION:Shandong Sports Center\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20040723-jordan-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:20040723
+DTEND;VALUE=DATE:20040724
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | ✈️ | Jordan
+DESCRIPTION:Inici: 12:30 (Europe/Madrid) · AFC Asian Cup\nEstadi: Shandong
+  Sports Center\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20040723-jordan-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:20040723T103000Z
+DTEND:20040723T121500Z
+SUMMARY:Jordan 2-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Shandong Sports Center\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20040727-south-korea-kuwait-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:20040727
+DTEND;VALUE=DATE:20040728
+SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup B | ✈️ | South Korea
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Shandong
+  Sports Center\, Jinan
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-20040727-south-korea-kuwait@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:20040727T110000Z
+DTEND:20040727T124500Z
+SUMMARY:South Korea 4-0 Kuwait
+DESCRIPTION:AFC Asian Cup
+LOCATION:Shandong Sports Center\, Jinan
+END:VEVENT
+BEGIN:VEVENT
 UID:afcasiancup-20110108-kuwait-china-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART;VALUE=DATE:20110108
 DTEND;VALUE=DATE:20110109
 SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | 🏟️ | China
@@ -20,7 +704,7 @@ DESCRIPTION:Inici: 14:15 (Europe/Madrid) · AFC Asian Cup\nEstadi: Thani bi
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20110108-kuwait-china@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART:20110108T131500Z
 DTEND:20110108T150000Z
 SUMMARY:Kuwait 0-2 China
@@ -29,7 +713,7 @@ LOCATION:Thani bin Jassim Stadium\, Al Rayyan
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20110112-uzbekistan-kuwait-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART;VALUE=DATE:20110112
 DTEND;VALUE=DATE:20110113
 SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | ✈️ | Uzbekistan
@@ -38,7 +722,7 @@ DESCRIPTION:Inici: 14:15 (Europe/Madrid) · AFC Asian Cup\nEstadi: Thani bi
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20110112-uzbekistan-kuwait@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART:20110112T131500Z
 DTEND:20110112T150000Z
 SUMMARY:Uzbekistan 2-1 Kuwait
@@ -47,7 +731,7 @@ LOCATION:Thani bin Jassim Stadium\, Al Rayyan
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20110116-qatar-kuwait-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART;VALUE=DATE:20110116
 DTEND;VALUE=DATE:20110117
 SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | ✈️ | Qatar
@@ -56,7 +740,7 @@ DESCRIPTION:Inici: 17:15 (Europe/Madrid) · AFC Asian Cup\nEstadi: Khalifa
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20110116-qatar-kuwait@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART:20110116T161500Z
 DTEND:20110116T180000Z
 SUMMARY:Qatar 3-0 Kuwait
@@ -65,7 +749,7 @@ LOCATION:Khalifa International Stadium\, Al Rayyan
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20150109-australia-kuwait-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART;VALUE=DATE:20150109
 DTEND;VALUE=DATE:20150110
 SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | ✈️ | Australia
@@ -74,7 +758,7 @@ DESCRIPTION:Inici: 10:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Melbourn
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20150109-australia-kuwait@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART:20150109T090000Z
 DTEND:20150109T104500Z
 SUMMARY:Australia 4-1 Kuwait
@@ -83,7 +767,7 @@ LOCATION:Melbourne Rectangular Stadium\, Melbourne
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20150113-kuwait-south-korea-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART;VALUE=DATE:20150113
 DTEND;VALUE=DATE:20150114
 SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | 🏟️ | South Korea
@@ -92,7 +776,7 @@ DESCRIPTION:Inici: 08:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Canberra
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20150113-kuwait-south-korea@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART:20150113T070000Z
 DTEND:20150113T084500Z
 SUMMARY:Kuwait 0-1 South Korea
@@ -101,7 +785,7 @@ LOCATION:Canberra Stadium\, Canberra
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20150117-oman-kuwait-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART;VALUE=DATE:20150117
 DTEND;VALUE=DATE:20150118
 SUMMARY:KUWAIT | Asian Cup | Fase de grups - Grup A | ✈️ | Oman
@@ -110,7 +794,7 @@ DESCRIPTION:Inici: 10:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Newcastl
 END:VEVENT
 BEGIN:VEVENT
 UID:afcasiancup-20150117-oman-kuwait@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205004Z
 DTSTART:20150117T090000Z
 DTEND:20150117T104500Z
 SUMMARY:Oman 1-0 Kuwait

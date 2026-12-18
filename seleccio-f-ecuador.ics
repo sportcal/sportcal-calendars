@@ -4,14 +4,302 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ecuador · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América Fem.
-X-SPORTCAL-COMBINED:copaamericafem
+X-WR-CALDESC:Totes les competicions: Copa América Fem\, Women's World Cup.
+X-SPORTCAL-COMBINED:copaamericafem,wwc
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:F
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamericafem-19950108-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950108
+DTEND;VALUE=DATE:19950109
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | ✈️ | Brazil
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950108-brazil-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950108T193000Z
+DTEND:19950108T211500Z
+SUMMARY:Brazil 13-0 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950111-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950111
+DTEND;VALUE=DATE:19950112
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | ✈️ | Argentina
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950111-argentina-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950111T010000Z
+DTEND:19950111T024500Z
+SUMMARY:Argentina 5-1 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950112-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950112
+DTEND;VALUE=DATE:19950113
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | ✈️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950112-chile-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950112
+DTEND;VALUE=DATE:19950113
+SUMMARY:Chile 2-2 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950114
+DTEND;VALUE=DATE:19950115
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | 🏟️ | Bolivia
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950114
+DTEND;VALUE=DATE:19950115
+SUMMARY:Ecuador 6-1 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980303-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980303
+DTEND;VALUE=DATE:19980304
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | ✈️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980303-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980303
+DTEND;VALUE=DATE:19980304
+SUMMARY:Uruguay 2-2 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980305
+DTEND;VALUE=DATE:19980306
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | 🏟️ | Bolivia
+DESCRIPTION:Inici: 17:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980305T161000Z
+DTEND:19980305T175500Z
+SUMMARY:Ecuador 5-2 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980307-ecuador-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980307
+DTEND;VALUE=DATE:19980308
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | 🏟️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980307-ecuador-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980307
+DTEND;VALUE=DATE:19980308
+SUMMARY:Ecuador 3-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:ECUADOR | Copa América Fem | Fase de grups | ✈️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-argentina-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:Argentina 2-0 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980313-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980313
+DTEND;VALUE=DATE:19980314
+SUMMARY:ECUADOR | Copa América Fem | Semifinals | ✈️ | Brazil
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980313-brazil-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980313
+DTEND;VALUE=DATE:19980314
+SUMMARY:Brazil 11-1 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980315-peru-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980315
+DTEND;VALUE=DATE:19980316
+SUMMARY:ECUADOR | Copa América Fem | Third place playoff | ✈️ | Peru
+DESCRIPTION:Inici: 14:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980315-peru-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980315T131000Z
+DTEND:19980315T145500Z
+SUMMARY:Peru 3-3 Ecuador
+DESCRIPTION:Copa América Femenina\nPeru won 5–4 on penalties.
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-ecuador-venezuela-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:ECUADOR | Copa América Fem | Primera ronda | 🏟️ | Venezuela
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Federativo Reina del Ci
+ sne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-ecuador-venezuela@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:Ecuador 2-0 Venezuela
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030413-ecuador-colombia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030413
+DTEND;VALUE=DATE:20030414
+SUMMARY:ECUADOR | Copa América Fem | Primera ronda | 🏟️ | Colombia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Federativo Reina del Ci
+ sne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030413-ecuador-colombia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030413
+DTEND;VALUE=DATE:20030414
+SUMMARY:Ecuador 1-1 Colombia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061110-chile-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061110
+DTEND;VALUE=DATE:20061111
+SUMMARY:ECUADOR | Copa América Fem | Primera ronda | ✈️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061110-chile-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061110
+DTEND;VALUE=DATE:20061111
+SUMMARY:Chile 1-2 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061114-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061114
+DTEND;VALUE=DATE:20061115
+SUMMARY:ECUADOR | Copa América Fem | Primera ronda | 🏟️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061114-ecuador-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061114
+DTEND;VALUE=DATE:20061115
+SUMMARY:Ecuador 0-1 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061116-ecuador-colombia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061116
+DTEND;VALUE=DATE:20061117
+SUMMARY:ECUADOR | Copa América Fem | Primera ronda | 🏟️ | Colombia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061116-ecuador-colombia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061116
+DTEND;VALUE=DATE:20061117
+SUMMARY:Ecuador 2-2 Colombia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061118-uruguay-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061118
+DTEND;VALUE=DATE:20061119
+SUMMARY:ECUADOR | Copa América Fem | Primera ronda | ✈️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061118-uruguay-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061118
+DTEND;VALUE=DATE:20061119
+SUMMARY:Uruguay 1-0 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20101105-ecuador-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101105
 DTEND;VALUE=DATE:20101106
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Chile
@@ -20,7 +308,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101105-ecuador-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101105T000000Z
 DTEND:20101105T014500Z
 SUMMARY:Ecuador 1-2 Chile
@@ -29,7 +317,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101107-ecuador-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101107
 DTEND;VALUE=DATE:20101108
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Peru
@@ -38,7 +326,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101107-ecuador-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101107T000000Z
 DTEND:20101107T014500Z
 SUMMARY:Ecuador 2-1 Peru
@@ -47,7 +335,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101110-bolivia-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:ECUADOR | Copa América Fem | Grup A | ✈️ | Bolivia
@@ -56,7 +344,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101110-bolivia-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101110T210000Z
 DTEND:20101110T224500Z
 SUMMARY:Bolivia 3-4 Ecuador
@@ -65,7 +353,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-ecuador-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101113
 DTEND;VALUE=DATE:20101114
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Argentina
@@ -74,7 +362,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-ecuador-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101113T000000Z
 DTEND:20101113T014500Z
 SUMMARY:Ecuador 1-0 Argentina
@@ -83,7 +371,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140912-ecuador-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140912
 DTEND;VALUE=DATE:20140913
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Peru
@@ -92,7 +380,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140912-ecuador-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140912T001000Z
 DTEND:20140912T015500Z
 SUMMARY:Ecuador 1-0 Peru
@@ -101,7 +389,7 @@ LOCATION:Estadio Olímpico de Riobamba\, Riobamba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140913-ecuador-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140913
 DTEND;VALUE=DATE:20140914
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Venezuela
@@ -110,7 +398,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140913-ecuador-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140913T201000Z
 DTEND:20140913T215500Z
 SUMMARY:Ecuador 1-0 Venezuela
@@ -119,7 +407,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-ecuador-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140917
 DTEND;VALUE=DATE:20140918
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Colombia
@@ -128,7 +416,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-ecuador-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140917T201000Z
 DTEND:20140917T215500Z
 SUMMARY:Ecuador 0-1 Colombia
@@ -137,7 +425,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-ecuador-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140920
 DTEND;VALUE=DATE:20140921
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Uruguay
@@ -146,7 +434,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-ecuador-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140920T001000Z
 DTEND:20140920T015500Z
 SUMMARY:Ecuador 1-2 Uruguay
@@ -155,7 +443,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140924-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140924
 DTEND;VALUE=DATE:20140925
 SUMMARY:ECUADOR | Copa América Fem | Final stage | ✈️ | Brazil
@@ -164,7 +452,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140924-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140924T201000Z
 DTEND:20140924T215500Z
 SUMMARY:Brazil 4-0 Ecuador
@@ -173,7 +461,7 @@ LOCATION:Estadio Chillogallo\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140926-colombia-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140926
 DTEND;VALUE=DATE:20140927
 SUMMARY:ECUADOR | Copa América Fem | Final stage | ✈️ | Colombia
@@ -182,7 +470,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140926-colombia-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140926T210000Z
 DTEND:20140926T224500Z
 SUMMARY:Colombia 2-1 Ecuador
@@ -191,7 +479,7 @@ LOCATION:Estadio Rumiñahui\, Sangolquí
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140928-argentina-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140928
 DTEND;VALUE=DATE:20140929
 SUMMARY:ECUADOR | Copa América Fem | Final stage | ✈️ | Argentina
@@ -200,7 +488,7 @@ DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140928-argentina-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140928T150000Z
 DTEND:20140928T164500Z
 SUMMARY:Argentina 2-3 Ecuador
@@ -208,8 +496,62 @@ DESCRIPTION:Copa América Femenina
 LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
+UID:wwc-20150609-cameroon-ecuador@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150608T230000Z
+DTEND:20150609T004500Z
+SUMMARY:Cameroon 6-0 Ecuador
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-cameroon-ecuador-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150609
+DTEND;VALUE=DATE:20150610
+SUMMARY:ECUADOR | Women's World Cup | Grup C | ✈️ | Cameroon
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-switzerland-ecuador@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150612T230000Z
+DTEND:20150613T004500Z
+SUMMARY:Switzerland 10-1 Ecuador
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-switzerland-ecuador-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:ECUADOR | Women's World Cup | Grup C | ✈️ | Switzerland
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-ecuador-japan-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150616
+DTEND;VALUE=DATE:20150617
+SUMMARY:ECUADOR | Women's World Cup | Grup C | 🏟️ | Japan
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Investors Group Field\, Winnipeg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-ecuador-japan@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150616T210000Z
+DTEND:20150616T224500Z
+SUMMARY:Ecuador 0-1 Japan
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Investors Group Field\, Winnipeg
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20180405-ecuador-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180405
 DTEND;VALUE=DATE:20180406
 SUMMARY:ECUADOR | Copa América Fem | Grup B | 🏟️ | Venezuela
@@ -218,7 +560,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180405-ecuador-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180405T194500Z
 DTEND:20180405T213000Z
 SUMMARY:Ecuador 0-1 Venezuela
@@ -227,7 +569,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180408-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180407T220000Z
 DTEND:20180407T234500Z
 SUMMARY:Brazil 8-0 Ecuador
@@ -236,7 +578,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180408-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180408
 DTEND;VALUE=DATE:20180409
 SUMMARY:ECUADOR | Copa América Fem | Grup B | ✈️ | Brazil
@@ -245,7 +587,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180410-ecuador-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180409T220000Z
 DTEND:20180409T234500Z
 SUMMARY:Ecuador 3-6 Argentina
@@ -254,7 +596,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180410-ecuador-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180410
 DTEND;VALUE=DATE:20180411
 SUMMARY:ECUADOR | Copa América Fem | Grup B | 🏟️ | Argentina
@@ -263,7 +605,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180411-ecuador-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180411
 DTEND;VALUE=DATE:20180412
 SUMMARY:ECUADOR | Copa América Fem | Grup B | 🏟️ | Bolivia
@@ -272,7 +614,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180411-ecuador-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180411T194500Z
 DTEND:20180411T213000Z
 SUMMARY:Ecuador 0-1 Bolivia
@@ -281,7 +623,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220708-bolivia-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220708
 DTEND;VALUE=DATE:20220709
 SUMMARY:ECUADOR | Copa América Fem | Grup A | ✈️ | Bolivia
@@ -290,7 +632,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220708-bolivia-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220708T210000Z
 DTEND:20220708T224500Z
 SUMMARY:Bolivia 1-6 Ecuador
@@ -299,7 +641,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220715-chile-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220715
 DTEND;VALUE=DATE:20220716
 SUMMARY:ECUADOR | Copa América Fem | Grup A | ✈️ | Chile
@@ -308,7 +650,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220715-chile-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220715T000000Z
 DTEND:20220715T014500Z
 SUMMARY:Chile 2-1 Ecuador
@@ -317,7 +659,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220718-ecuador-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220718
 DTEND;VALUE=DATE:20220719
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Colombia
@@ -326,7 +668,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220718-ecuador-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220718T000000Z
 DTEND:20220718T014500Z
 SUMMARY:Ecuador 1-2 Colombia
@@ -335,7 +677,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220721-ecuador-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220721
 DTEND;VALUE=DATE:20220722
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Paraguay
@@ -344,7 +686,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220721-ecuador-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220721T000000Z
 DTEND:20220721T014500Z
 SUMMARY:Ecuador 1-2 Paraguay
@@ -353,7 +695,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250712-ecuador-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250712
 DTEND;VALUE=DATE:20250713
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Uruguay
@@ -362,7 +704,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250712-ecuador-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250712T000000Z
 DTEND:20250712T014500Z
 SUMMARY:Ecuador 2-2 Uruguay
@@ -371,7 +713,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250716-peru-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250716
 DTEND;VALUE=DATE:20250717
 SUMMARY:ECUADOR | Copa América Fem | Grup A | ✈️ | Peru
@@ -380,7 +722,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250716-peru-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250716T000000Z
 DTEND:20250716T014500Z
 SUMMARY:Peru 1-3 Ecuador
@@ -389,7 +731,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250722-chile-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250722
 DTEND;VALUE=DATE:20250723
 SUMMARY:ECUADOR | Copa América Fem | Grup A | ✈️ | Chile
@@ -398,7 +740,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250722-chile-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250722T000000Z
 DTEND:20250722T014500Z
 SUMMARY:Chile 2-1 Ecuador
@@ -407,7 +749,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250725-ecuador-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250725
 DTEND;VALUE=DATE:20250726
 SUMMARY:ECUADOR | Copa América Fem | Grup A | 🏟️ | Argentina
@@ -416,7 +758,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250725-ecuador-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250725T000000Z
 DTEND:20250725T014500Z
 SUMMARY:Ecuador 0-2 Argentina

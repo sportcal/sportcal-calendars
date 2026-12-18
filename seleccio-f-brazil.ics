@@ -4,14 +4,908 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Brazil · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América Fem.
-X-SPORTCAL-COMBINED:copaamericafem
+X-WR-CALDESC:Totes les competicions: W Championship\, Copa América Fem\, W
+  Gold Cup\, Women's World Cup.
+X-SPORTCAL-COMBINED:concacafwchampionship,copaamericafem,wgoldcup,wwc
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:F
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamericafem-19910428-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19910428
+DTEND;VALUE=DATE:19910429
+SUMMARY:BRAZIL | Copa América Fem | Matches | 🏟️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Willie Davids\, Maring
+ á
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19910428-brazil-chile@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19910428
+DTEND;VALUE=DATE:19910429
+SUMMARY:Brazil 6-1 Chile
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19910505-brazil-venezuela-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19910505
+DTEND;VALUE=DATE:19910506
+SUMMARY:BRAZIL | Copa América Fem | Matches | 🏟️ | Venezuela
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Willie Davids\, Maring
+ á
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19910505-brazil-venezuela@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19910505
+DTEND;VALUE=DATE:19910506
+SUMMARY:Brazil 6-0 Venezuela
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911117-japan-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911117
+DTEND;VALUE=DATE:19911118
+SUMMARY:BRAZIL | Women's World Cup | Grup B | ✈️ | Japan
+DESCRIPTION:FIFA Women's World Cup\nEstadi: New Plaza Stadium\, Foshan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911117-japan-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911117
+DTEND;VALUE=DATE:19911118
+SUMMARY:Japan 0-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:New Plaza Stadium\, Foshan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911119-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911119
+DTEND;VALUE=DATE:19911120
+SUMMARY:BRAZIL | Women's World Cup | Grup B | 🏟️ | United States
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Ying Tung Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911119-brazil-united-states@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911119
+DTEND;VALUE=DATE:19911120
+SUMMARY:Brazil 0-5 United States
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Ying Tung Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911121-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911121
+DTEND;VALUE=DATE:19911122
+SUMMARY:BRAZIL | Women's World Cup | Grup B | 🏟️ | Sweden
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Ying Tung Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911121-brazil-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911121
+DTEND;VALUE=DATE:19911122
+SUMMARY:Brazil 0-2 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Ying Tung Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950108-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950108
+DTEND;VALUE=DATE:19950109
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Ecuador
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950108-brazil-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950108T193000Z
+DTEND:19950108T211500Z
+SUMMARY:Brazil 13-0 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950111-brazil-chile@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950110T230000Z
+DTEND:19950111T004500Z
+SUMMARY:Brazil 6-1 Chile
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950111-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950111
+DTEND;VALUE=DATE:19950112
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Chile
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950114
+DTEND;VALUE=DATE:19950115
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Argentina
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950114T190000Z
+DTEND:19950114T204500Z
+SUMMARY:Brazil 8-0 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950118-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950118
+DTEND;VALUE=DATE:19950119
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Bolivia
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950118-brazil-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950118
+DTEND;VALUE=DATE:19950119
+SUMMARY:Brazil 15-0 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950122-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950122
+DTEND;VALUE=DATE:19950123
+SUMMARY:BRAZIL | Copa América Fem | Final | 🏟️ | Argentina
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950122-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950122T190000Z
+DTEND:19950122T204500Z
+SUMMARY:Brazil 2-0 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950605-sweden-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950605
+DTEND;VALUE=DATE:19950606
+SUMMARY:BRAZIL | Women's World Cup | Grup A | ✈️ | Sweden
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Olympia\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950605-sweden-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950605
+DTEND;VALUE=DATE:19950606
+SUMMARY:Sweden 0-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympia\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950607-brazil-japan-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950607
+DTEND;VALUE=DATE:19950608
+SUMMARY:BRAZIL | Women's World Cup | Grup A | 🏟️ | Japan
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950607-brazil-japan@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950607
+DTEND;VALUE=DATE:19950608
+SUMMARY:Brazil 1-2 Japan
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950609-brazil-germany-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950609
+DTEND;VALUE=DATE:19950610
+SUMMARY:BRAZIL | Women's World Cup | Grup A | 🏟️ | Germany
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950609-brazil-germany@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950609
+DTEND;VALUE=DATE:19950610
+SUMMARY:Brazil 1-6 Germany
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980302-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980302
+DTEND;VALUE=DATE:19980303
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Peru
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980302-brazil-peru@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980302T190000Z
+DTEND:19980302T204500Z
+SUMMARY:Brazil 15-0 Peru
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980305
+DTEND;VALUE=DATE:19980306
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Colombia
+DESCRIPTION:Inici: 21:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-brazil-colombia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980305T201000Z
+DTEND:19980305T215500Z
+SUMMARY:Brazil 12-1 Colombia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980306-brazil-venezuela-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980306
+DTEND;VALUE=DATE:19980307
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Venezuela
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980306-brazil-venezuela@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980306T190000Z
+DTEND:19980306T204500Z
+SUMMARY:Brazil 14-0 Venezuela
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980310-brazil-chile-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980310
+DTEND;VALUE=DATE:19980311
+SUMMARY:BRAZIL | Copa América Fem | Fase de grups | 🏟️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980310-brazil-chile@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980310
+DTEND;VALUE=DATE:19980311
+SUMMARY:Brazil 7-0 Chile
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980313-brazil-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980313
+DTEND;VALUE=DATE:19980314
+SUMMARY:BRAZIL | Copa América Fem | Semifinals | 🏟️ | Ecuador
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980313-brazil-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980313
+DTEND;VALUE=DATE:19980314
+SUMMARY:Brazil 11-1 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980315-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980315
+DTEND;VALUE=DATE:19980316
+SUMMARY:BRAZIL | Copa América Fem | Final | 🏟️ | Argentina
+DESCRIPTION:Inici: 16:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980315-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980315T151000Z
+DTEND:19980315T165500Z
+SUMMARY:Brazil 7-1 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990619-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990619
+DTEND;VALUE=DATE:19990620
+SUMMARY:BRAZIL | Women's World Cup | Grup B | 🏟️ | Mexico
+DESCRIPTION:Inici: 23:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990619-brazil-mexico@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990619T213000Z
+DTEND:19990619T231500Z
+SUMMARY:Brazil 7-1 Mexico
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990625-brazil-italy@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990624T220000Z
+DTEND:19990624T234500Z
+SUMMARY:Brazil 2-0 Italy
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990625-brazil-italy-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990625
+DTEND;VALUE=DATE:19990626
+SUMMARY:BRAZIL | Women's World Cup | Grup B | 🏟️ | Italy
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990627-germany-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990627
+DTEND;VALUE=DATE:19990628
+SUMMARY:BRAZIL | Women's World Cup | Grup B | ✈️ | Germany
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Jack Kent Cooke Stadium\, Landover
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990627-germany-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990627T173000Z
+DTEND:19990627T191500Z
+SUMMARY:Germany 3-3 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Jack Kent Cooke Stadium\, Landover
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990702-brazil-nigeria-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990702
+DTEND;VALUE=DATE:19990703
+SUMMARY:BRAZIL | Women's World Cup | Quarts de final | 🏟️ | Nigeria
+DESCRIPTION:Inici: 03:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Jack Kent Cooke Stadium\, Landover
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990702-brazil-nigeria@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990702T013000Z
+DTEND:19990702T031500Z
+SUMMARY:Brazil 4-3 Nigeria
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Jack Kent Cooke Stadium\, Landover
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990704-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990704
+DTEND;VALUE=DATE:19990705
+SUMMARY:BRAZIL | Women's World Cup | Semifinals | ✈️ | United States
+DESCRIPTION:Inici: 22:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stanford Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990704-united-states-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990704T203000Z
+DTEND:19990704T221500Z
+SUMMARY:United States 2-0 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stanford Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990710-brazil-norway-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990710
+DTEND;VALUE=DATE:19990711
+SUMMARY:BRAZIL | Women's World Cup | Third place playoff | 🏟️ | Norway
+DESCRIPTION:Inici: 19:15 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990710-brazil-norway@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990710T171500Z
+DTEND:19990710T190000Z
+SUMMARY:Brazil 0-0 Norway
+DESCRIPTION:FIFA Women's World Cup\nBrazil won 5–4 on penalties.
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000623-brazil-costa-rica-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000623
+DTEND;VALUE=DATE:20000624
+SUMMARY:BRAZIL | W Championship | Primera ronda | 🏟️ | Costa Rica
+DESCRIPTION:Concacaf W Championship\nEstadi: Hersheypark Stadium\, Hershey\
+ , Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000623-brazil-costa-rica@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000623
+DTEND;VALUE=DATE:20000624
+SUMMARY:Brazil 8-0 Costa Rica
+DESCRIPTION:Concacaf W Championship
+LOCATION:Hersheypark Stadium\, Hershey\, Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000625-brazil-trinidad-and-tobago-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000625
+DTEND;VALUE=DATE:20000626
+SUMMARY:BRAZIL | W Championship | Primera ronda | 🏟️ | Trinidad and To
+ bago
+DESCRIPTION:Concacaf W Championship\nEstadi: Cardinal Stadium\, Louisville\
+ , Kentucky
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000625-brazil-trinidad-and-tobago@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000625
+DTEND;VALUE=DATE:20000626
+SUMMARY:Brazil 11-0 Trinidad and Tobago
+DESCRIPTION:Concacaf W Championship
+LOCATION:Cardinal Stadium\, Louisville\, Kentucky
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000627-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000627
+DTEND;VALUE=DATE:20000628
+SUMMARY:BRAZIL | W Championship | Primera ronda | ✈️ | United States
+DESCRIPTION:Concacaf W Championship\nEstadi: Foxboro Stadium\, Foxborough\,
+  Massachusetts
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000627-united-states-brazil@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000627
+DTEND;VALUE=DATE:20000628
+SUMMARY:United States 0-0 Brazil
+DESCRIPTION:Concacaf W Championship
+LOCATION:Foxboro Stadium\, Foxborough\, Massachusetts
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000701-china-brazil-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000701
+DTEND;VALUE=DATE:20000702
+SUMMARY:BRAZIL | W Championship | Fase eliminatòria | ✈️ | China
+DESCRIPTION:Concacaf W Championship\nEstadi: Cardinal Stadium\, Louisville\
+ , Kentucky
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000701-china-brazil@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000701
+DTEND;VALUE=DATE:20000702
+SUMMARY:China 2-3 Brazil
+DESCRIPTION:Concacaf W Championship
+LOCATION:Cardinal Stadium\, Louisville\, Kentucky
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000703-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000703
+DTEND;VALUE=DATE:20000704
+SUMMARY:BRAZIL | W Championship | Fase eliminatòria | 🏟️ | United Sta
+ tes
+DESCRIPTION:Concacaf W Championship\nEstadi: Foxboro Stadium\, Foxborough\,
+  Massachusetts
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwchampionship-20000703-brazil-united-states@sportcal
+DTSTAMP:20261218T203915Z
+DTSTART;VALUE=DATE:20000703
+DTEND;VALUE=DATE:20000704
+SUMMARY:Brazil 0-1 United States
+DESCRIPTION:Concacaf W Championship
+LOCATION:Foxboro Stadium\, Foxborough\, Massachusetts
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030423-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030423
+DTEND;VALUE=DATE:20030424
+SUMMARY:BRAZIL | Copa América Fem | Final round | 🏟️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030423-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030423
+DTEND;VALUE=DATE:20030424
+SUMMARY:Brazil 3-2 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030425-brazil-peru-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030425
+DTEND;VALUE=DATE:20030426
+SUMMARY:BRAZIL | Copa América Fem | Final round | 🏟️ | Peru
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030425-brazil-peru@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030425
+DTEND;VALUE=DATE:20030426
+SUMMARY:Brazil 3-0 Peru
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030427-brazil-colombia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030427
+DTEND;VALUE=DATE:20030428
+SUMMARY:BRAZIL | Copa América Fem | Final round | 🏟️ | Colombia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030427-brazil-colombia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030427
+DTEND;VALUE=DATE:20030428
+SUMMARY:Brazil 12-0 Colombia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030921-brazil-south-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030921
+DTEND;VALUE=DATE:20030922
+SUMMARY:BRAZIL | Women's World Cup | Grup B | 🏟️ | South Korea
+DESCRIPTION:Inici: 21:15 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030921-brazil-south-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030921T191500Z
+DTEND:20030921T210000Z
+SUMMARY:Brazil 3-0 South Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030924-norway-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:BRAZIL | Women's World Cup | Grup B | ✈️ | Norway
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030924-norway-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030924T210000Z
+DTEND:20030924T224500Z
+SUMMARY:Norway 1-4 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030927-france-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030927
+DTEND;VALUE=DATE:20030928
+SUMMARY:BRAZIL | Women's World Cup | Grup B | ✈️ | France
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030927-france-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030927T164500Z
+DTEND:20030927T183000Z
+SUMMARY:France 1-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20031001-brazil-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20031001
+DTEND;VALUE=DATE:20031002
+SUMMARY:BRAZIL | Women's World Cup | Quarts de final | 🏟️ | Sweden
+DESCRIPTION:Inici: 22:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20031001-brazil-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20031001T203000Z
+DTEND:20031001T221500Z
+SUMMARY:Brazil 1-2 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061111-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061111
+DTEND;VALUE=DATE:20061112
+SUMMARY:BRAZIL | Copa América Fem | Primera ronda | ✈️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061111-paraguay-brazil@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061111
+DTEND;VALUE=DATE:20061112
+SUMMARY:Paraguay 1-4 Brazil
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061113-peru-brazil-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061113
+DTEND;VALUE=DATE:20061114
+SUMMARY:BRAZIL | Copa América Fem | Primera ronda | ✈️ | Peru
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061113-peru-brazil@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061113
+DTEND;VALUE=DATE:20061114
+SUMMARY:Peru 0-2 Brazil
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061117-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061117
+DTEND;VALUE=DATE:20061118
+SUMMARY:BRAZIL | Copa América Fem | Primera ronda | 🏟️ | Bolivia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061117-brazil-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061117
+DTEND;VALUE=DATE:20061118
+SUMMARY:Brazil 6-1 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061119-brazil-venezuela-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061119
+DTEND;VALUE=DATE:20061120
+SUMMARY:BRAZIL | Copa América Fem | Primera ronda | 🏟️ | Venezuela
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061119-brazil-venezuela@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061119
+DTEND;VALUE=DATE:20061120
+SUMMARY:Brazil 6-0 Venezuela
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061122-brazil-uruguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061122
+DTEND;VALUE=DATE:20061123
+SUMMARY:BRAZIL | Copa América Fem | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061122-brazil-uruguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061122
+DTEND;VALUE=DATE:20061123
+SUMMARY:Brazil 6-0 Uruguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061124-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061124
+DTEND;VALUE=DATE:20061125
+SUMMARY:BRAZIL | Copa América Fem | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061124-brazil-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061124
+DTEND;VALUE=DATE:20061125
+SUMMARY:Brazil 6-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061126-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061126
+DTEND;VALUE=DATE:20061127
+SUMMARY:BRAZIL | Copa América Fem | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061126-argentina-brazil@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061126
+DTEND;VALUE=DATE:20061127
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070912-new-zealand-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070912
+DTEND;VALUE=DATE:20070913
+SUMMARY:BRAZIL | Women's World Cup | Grup D | ✈️ | New Zealand
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070912-new-zealand-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070912T090000Z
+DTEND:20070912T104500Z
+SUMMARY:New Zealand 0-5 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070915-brazil-china-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070915
+DTEND;VALUE=DATE:20070916
+SUMMARY:BRAZIL | Women's World Cup | Grup D | 🏟️ | China
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070915-brazil-china@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070915T120000Z
+DTEND:20070915T134500Z
+SUMMARY:Brazil 4-0 China
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070920-brazil-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:BRAZIL | Women's World Cup | Grup D | 🏟️ | Denmark
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Yellow Dragon Stadium\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070920-brazil-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070920T120000Z
+DTEND:20070920T134500Z
+SUMMARY:Brazil 1-0 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Yellow Dragon Stadium\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070923-brazil-australia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070923
+DTEND;VALUE=DATE:20070924
+SUMMARY:BRAZIL | Women's World Cup | Quarts de final | 🏟️ | Australia
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070923-brazil-australia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070923T120000Z
+DTEND:20070923T134500Z
+SUMMARY:Brazil 3-2 Australia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070927-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070927
+DTEND;VALUE=DATE:20070928
+SUMMARY:BRAZIL | Women's World Cup | Semifinals | ✈️ | United States
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Yellow Dragon Stadium\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070927-united-states-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070927T120000Z
+DTEND:20070927T134500Z
+SUMMARY:United States 0-4 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Yellow Dragon Stadium\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070930-germany-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070930
+DTEND;VALUE=DATE:20071001
+SUMMARY:BRAZIL | Women's World Cup | Final | ✈️ | Germany
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hongkou Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070930-germany-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070930T120000Z
+DTEND:20070930T134500Z
+SUMMARY:Germany 2-0 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hongkou Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20101106-brazil-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101106
 DTEND;VALUE=DATE:20101107
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Venezuela
@@ -20,7 +914,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101106-brazil-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101106T000000Z
 DTEND:20101106T014500Z
 SUMMARY:Brazil 4-0 Venezuela
@@ -29,7 +923,7 @@ LOCATION:Estadio Federativo Reina del Cisne\, Loja
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101107-uruguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101107
 DTEND;VALUE=DATE:20101108
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Uruguay
@@ -38,7 +932,7 @@ DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101107-uruguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101107T180000Z
 DTEND:20101107T194500Z
 SUMMARY:Uruguay 0-4 Brazil
@@ -47,7 +941,7 @@ LOCATION:Estadio Federativo Reina del Cisne\, Loja
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101112-colombia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101112
 DTEND;VALUE=DATE:20101113
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Colombia
@@ -56,7 +950,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101112-colombia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101112T000000Z
 DTEND:20101112T014500Z
 SUMMARY:Colombia 1-2 Brazil
@@ -65,7 +959,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101113
 DTEND;VALUE=DATE:20101114
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Paraguay
@@ -74,7 +968,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101113T210000Z
 DTEND:20101113T224500Z
 SUMMARY:Brazil 3-0 Paraguay
@@ -83,7 +977,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101118-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101118
 DTEND;VALUE=DATE:20101119
 SUMMARY:BRAZIL | Copa América Fem | Second stage | 🏟️ | Argentina
@@ -92,7 +986,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101118-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101118T000000Z
 DTEND:20101118T014500Z
 SUMMARY:Brazil 4-0 Argentina
@@ -101,7 +995,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101120-brazil-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101120
 DTEND;VALUE=DATE:20101121
 SUMMARY:BRAZIL | Copa América Fem | Second stage | 🏟️ | Colombia
@@ -110,7 +1004,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101120-brazil-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101120T000000Z
 DTEND:20101120T014500Z
 SUMMARY:Brazil 5-0 Colombia
@@ -119,7 +1013,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101121-chile-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101121
 DTEND;VALUE=DATE:20101122
 SUMMARY:BRAZIL | Copa América Fem | Second stage | ✈️ | Chile
@@ -128,7 +1022,7 @@ DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101121-chile-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101121T170000Z
 DTEND:20101121T184500Z
 SUMMARY:Chile 1-3 Brazil
@@ -136,8 +1030,81 @@ DESCRIPTION:Copa América Femenina
 LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
+UID:wwc-20110629-brazil-australia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:BRAZIL | Women's World Cup | Grup D | 🏟️ | Australia
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Borussia-Park\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110629-brazil-australia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110629T161500Z
+DTEND:20110629T180000Z
+SUMMARY:Brazil 1-0 Australia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Borussia-Park\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110703-brazil-norway-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110703
+DTEND;VALUE=DATE:20110704
+SUMMARY:BRAZIL | Women's World Cup | Grup D | 🏟️ | Norway
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Volkswagen Arena\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110703-brazil-norway@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110703T161500Z
+DTEND:20110703T180000Z
+SUMMARY:Brazil 3-0 Norway
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Volkswagen Arena\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110706-equatorial-guinea-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110706
+DTEND;VALUE=DATE:20110707
+SUMMARY:BRAZIL | Women's World Cup | Grup D | ✈️ | Equatorial Guinea
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110706-equatorial-guinea-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110706T160000Z
+DTEND:20110706T174500Z
+SUMMARY:Equatorial Guinea 0-3 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110710-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110710
+DTEND;VALUE=DATE:20110711
+SUMMARY:BRAZIL | Women's World Cup | Quarts de final | 🏟️ | United Sta
+ tes
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110710-brazil-united-states@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110710T153000Z
+DTEND:20110710T171500Z
+SUMMARY:Brazil 2-2 United States
+DESCRIPTION:FIFA Women's World Cup\nUnited States won 5–3 on penalties.
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20140913-brazil-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140913
 DTEND;VALUE=DATE:20140914
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Bolivia
@@ -146,7 +1113,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140913-brazil-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140913T001000Z
 DTEND:20140913T015500Z
 SUMMARY:Brazil 6-0 Bolivia
@@ -155,7 +1122,7 @@ LOCATION:Estadio Federativo Reina del Cisne\, Loja
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-paraguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140914
 DTEND;VALUE=DATE:20140915
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Paraguay
@@ -164,7 +1131,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-paraguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140914T201000Z
 DTEND:20140914T215500Z
 SUMMARY:Paraguay 1-4 Brazil
@@ -173,7 +1140,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140919-chile-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140919
 DTEND;VALUE=DATE:20140920
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Chile
@@ -182,7 +1149,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140919-chile-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140919T001000Z
 DTEND:20140919T015500Z
 SUMMARY:Chile 0-2 Brazil
@@ -191,7 +1158,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140920
 DTEND;VALUE=DATE:20140921
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Argentina
@@ -200,7 +1167,7 @@ DESCRIPTION:Inici: 23:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140920T211000Z
 DTEND:20140920T225500Z
 SUMMARY:Brazil 0-2 Argentina
@@ -209,7 +1176,7 @@ LOCATION:Estadio Jorge Andrade\, Azogues
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140924-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140924
 DTEND;VALUE=DATE:20140925
 SUMMARY:BRAZIL | Copa América Fem | Final stage | 🏟️ | Ecuador
@@ -218,7 +1185,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140924-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140924T201000Z
 DTEND:20140924T215500Z
 SUMMARY:Brazil 4-0 Ecuador
@@ -227,7 +1194,7 @@ LOCATION:Estadio Chillogallo\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140927-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140926T231000Z
 DTEND:20140927T005500Z
 SUMMARY:Brazil 6-0 Argentina
@@ -236,7 +1203,7 @@ LOCATION:Estadio Rumiñahui\, Sangolquí
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140927-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140927
 DTEND;VALUE=DATE:20140928
 SUMMARY:BRAZIL | Copa América Fem | Final stage | 🏟️ | Argentina
@@ -245,7 +1212,7 @@ DESCRIPTION:Inici: 01:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140928-colombia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140928
 DTEND;VALUE=DATE:20140929
 SUMMARY:BRAZIL | Copa América Fem | Final stage | ✈️ | Colombia
@@ -254,7 +1221,7 @@ DESCRIPTION:Inici: 19:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140928-colombia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140928T171000Z
 DTEND:20140928T185500Z
 SUMMARY:Colombia 0-0 Brazil
@@ -262,8 +1229,80 @@ DESCRIPTION:Copa América Femenina
 LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
+UID:wwc-20150610-brazil-south-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150609T230000Z
+DTEND:20150610T004500Z
+SUMMARY:Brazil 2-0 South Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150610-brazil-south-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150610
+DTEND;VALUE=DATE:20150611
+SUMMARY:BRAZIL | Women's World Cup | Grup E | 🏟️ | South Korea
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-brazil-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:BRAZIL | Women's World Cup | Grup E | 🏟️ | Spain
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-brazil-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150613T200000Z
+DTEND:20150613T214500Z
+SUMMARY:Brazil 1-0 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150618-costa-rica-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150617T230000Z
+DTEND:20150618T004500Z
+SUMMARY:Costa Rica 0-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150618-costa-rica-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150618
+DTEND;VALUE=DATE:20150619
+SUMMARY:BRAZIL | Women's World Cup | Grup E | ✈️ | Costa Rica
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150621-brazil-australia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150621
+DTEND;VALUE=DATE:20150622
+SUMMARY:BRAZIL | Women's World Cup | Vuitens de final | 🏟️ | Australia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150621-brazil-australia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150621T170000Z
+DTEND:20150621T184500Z
+SUMMARY:Brazil 0-1 Australia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20180406-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180405T220000Z
 DTEND:20180405T234500Z
 SUMMARY:Brazil 3-1 Argentina
@@ -272,7 +1311,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180406-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180406
 DTEND;VALUE=DATE:20180407
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Argentina
@@ -281,7 +1320,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180408-brazil-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180407T220000Z
 DTEND:20180407T234500Z
 SUMMARY:Brazil 8-0 Ecuador
@@ -290,7 +1329,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180408-brazil-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180408
 DTEND;VALUE=DATE:20180409
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Ecuador
@@ -299,7 +1338,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180412-brazil-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180411T220000Z
 DTEND:20180411T234500Z
 SUMMARY:Brazil 4-0 Venezuela
@@ -308,7 +1347,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180412-brazil-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180412
 DTEND;VALUE=DATE:20180413
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Venezuela
@@ -317,7 +1356,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180414-bolivia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180413T220000Z
 DTEND:20180413T234500Z
 SUMMARY:Bolivia 0-7 Brazil
@@ -326,7 +1365,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180414-bolivia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180414
 DTEND;VALUE=DATE:20180415
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Bolivia
@@ -335,7 +1374,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180417-brazil-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180416T220000Z
 DTEND:20180416T234500Z
 SUMMARY:Brazil 3-1 Chile
@@ -344,7 +1383,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180417-brazil-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180417
 DTEND;VALUE=DATE:20180418
 SUMMARY:BRAZIL | Copa América Fem | Final stage | 🏟️ | Chile
@@ -353,7 +1392,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180419-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180419
 DTEND;VALUE=DATE:20180420
 SUMMARY:BRAZIL | Copa América Fem | Final stage | 🏟️ | Argentina
@@ -362,7 +1401,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180419-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180419T194500Z
 DTEND:20180419T213000Z
 SUMMARY:Brazil 3-0 Argentina
@@ -371,7 +1410,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180423-brazil-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180422T220000Z
 DTEND:20180422T234500Z
 SUMMARY:Brazil 3-0 Colombia
@@ -380,7 +1419,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180423-brazil-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180423
 DTEND;VALUE=DATE:20180424
 SUMMARY:BRAZIL | Copa América Fem | Final stage | 🏟️ | Colombia
@@ -388,8 +1427,80 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
   Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
+UID:wwc-20190609-brazil-jamaica-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190609
+DTEND;VALUE=DATE:20190610
+SUMMARY:BRAZIL | Women's World Cup | Grup C | 🏟️ | Jamaica
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade des Alpes\, Grenoble
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190609-brazil-jamaica@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190609T133000Z
+DTEND:20190609T151500Z
+SUMMARY:Brazil 3-0 Jamaica
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade des Alpes\, Grenoble
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190613-australia-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190613
+DTEND;VALUE=DATE:20190614
+SUMMARY:BRAZIL | Women's World Cup | Grup C | ✈️ | Australia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190613-australia-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190613T160000Z
+DTEND:20190613T174500Z
+SUMMARY:Australia 3-2 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190618-italy-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190618
+DTEND;VALUE=DATE:20190619
+SUMMARY:BRAZIL | Women's World Cup | Grup C | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190618-italy-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190618T190000Z
+DTEND:20190618T204500Z
+SUMMARY:Italy 0-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190623-france-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190623
+DTEND;VALUE=DATE:20190624
+SUMMARY:BRAZIL | Women's World Cup | Vuitens de final | ✈️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190623-france-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190623T190000Z
+DTEND:20190623T204500Z
+SUMMARY:France 2-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20220710-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220710
 DTEND;VALUE=DATE:20220711
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Argentina
@@ -398,7 +1509,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220710-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220710T000000Z
 DTEND:20220710T014500Z
 SUMMARY:Brazil 4-0 Argentina
@@ -407,7 +1518,7 @@ LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220712-uruguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220712
 DTEND;VALUE=DATE:20220713
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Uruguay
@@ -416,7 +1527,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220712-uruguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220712T210000Z
 DTEND:20220712T224500Z
 SUMMARY:Uruguay 0-3 Brazil
@@ -425,7 +1536,7 @@ LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220718-venezuela-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220718
 DTEND;VALUE=DATE:20220719
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Venezuela
@@ -434,7 +1545,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220718-venezuela-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220718T210000Z
 DTEND:20220718T224500Z
 SUMMARY:Venezuela 0-4 Brazil
@@ -443,7 +1554,7 @@ LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220722-brazil-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220722
 DTEND;VALUE=DATE:20220723
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Peru
@@ -452,7 +1563,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220722-brazil-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220722T000000Z
 DTEND:20220722T014500Z
 SUMMARY:Brazil 6-0 Peru
@@ -461,7 +1572,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220727-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220727
 DTEND;VALUE=DATE:20220728
 SUMMARY:BRAZIL | Copa América Fem | Semifinals | 🏟️ | Paraguay
@@ -470,7 +1581,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220727-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220727T000000Z
 DTEND:20220727T014500Z
 SUMMARY:Brazil 2-0 Paraguay
@@ -479,7 +1590,7 @@ LOCATION:Estadio Alfonso López\, Bucaramanga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220731-colombia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220731
 DTEND;VALUE=DATE:20220801
 SUMMARY:BRAZIL | Copa América Fem | Final | ✈️ | Colombia
@@ -488,7 +1599,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220731-colombia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220731T000000Z
 DTEND:20220731T014500Z
 SUMMARY:Colombia 0-1 Brazil
@@ -496,8 +1607,171 @@ DESCRIPTION:Copa América Femenina
 LOCATION:Estadio Alfonso López\, Bucaramanga
 END:VEVENT
 BEGIN:VEVENT
+UID:wwc-20230724-brazil-panama-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230724
+DTEND;VALUE=DATE:20230725
+SUMMARY:BRAZIL | Women's World Cup | Grup F | 🏟️ | Panama
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230724-brazil-panama@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230724T110000Z
+DTEND:20230724T124500Z
+SUMMARY:Brazil 4-0 Panama
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230729-france-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:BRAZIL | Women's World Cup | Grup F | ✈️ | France
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230729-france-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230729T100000Z
+DTEND:20230729T114500Z
+SUMMARY:France 2-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-jamaica-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:BRAZIL | Women's World Cup | Grup F | ✈️ | Jamaica
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Melbourne Rectangular Stadium\, Melbourne
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-jamaica-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230802T100000Z
+DTEND:20230802T114500Z
+SUMMARY:Jamaica 0-0 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Melbourne Rectangular Stadium\, Melbourne
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240222-brazil-puerto-rico-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240222
+DTEND;VALUE=DATE:20240223
+SUMMARY:BRAZIL | W Gold Cup | Fase de grups - Grup B | 🏟️ | Puerto Ric
+ o
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240222-brazil-puerto-rico@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240222T061500Z
+DTEND:20240222T080000Z
+SUMMARY:Brazil 1-0 Puerto Rico
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240225-colombia-brazil-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:BRAZIL | W Gold Cup | Fase de grups - Grup B | ✈️ | Colombia
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240225-colombia-brazil@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240225T061500Z
+DTEND:20240225T080000Z
+SUMMARY:Colombia 0-1 Brazil
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240228-brazil-panama-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:BRAZIL | W Gold Cup | Fase de grups - Grup B | 🏟️ | Panama
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240228-brazil-panama@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240228T061500Z
+DTEND:20240228T080000Z
+SUMMARY:Brazil 5-0 Panama
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:BRAZIL | W Gold Cup | Quarts de final | 🏟️ | Argentina
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: BM
+ O Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240303T061500Z
+DTEND:20240303T080000Z
+SUMMARY:Brazil 5-1 Argentina
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:BMO Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240307-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240307
+DTEND;VALUE=DATE:20240308
+SUMMARY:BRAZIL | W Gold Cup | Semifinals | 🏟️ | Mexico
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240307-brazil-mexico@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240307T030000Z
+DTEND:20240307T044500Z
+SUMMARY:Brazil 3-0 Mexico
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240311-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240311
+DTEND;VALUE=DATE:20240312
+SUMMARY:BRAZIL | W Gold Cup | Final | ✈️ | United States
+DESCRIPTION:Inici: 05:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240311-united-states-brazil@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240311T041500Z
+DTEND:20240311T060000Z
+SUMMARY:United States 1-0 Brazil
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20250714-brazil-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250714
 DTEND;VALUE=DATE:20250715
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Venezuela
@@ -506,7 +1780,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250714-brazil-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250714T000000Z
 DTEND:20250714T014500Z
 SUMMARY:Brazil 2-0 Venezuela
@@ -515,7 +1789,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250716-bolivia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250716
 DTEND;VALUE=DATE:20250717
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Bolivia
@@ -524,7 +1798,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250716-bolivia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250716T210000Z
 DTEND:20250716T224500Z
 SUMMARY:Bolivia 0-6 Brazil
@@ -533,7 +1807,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250723-paraguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250723
 DTEND;VALUE=DATE:20250724
 SUMMARY:BRAZIL | Copa América Fem | Grup B | ✈️ | Paraguay
@@ -542,7 +1816,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250723-paraguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250723T000000Z
 DTEND:20250723T014500Z
 SUMMARY:Paraguay 1-4 Brazil
@@ -551,7 +1825,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250726-brazil-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250726
 DTEND;VALUE=DATE:20250727
 SUMMARY:BRAZIL | Copa América Fem | Grup B | 🏟️ | Colombia
@@ -560,7 +1834,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250726-brazil-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250726T000000Z
 DTEND:20250726T014500Z
 SUMMARY:Brazil 0-0 Colombia
@@ -569,7 +1843,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250730-brazil-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250730
 DTEND;VALUE=DATE:20250731
 SUMMARY:BRAZIL | Copa América Fem | Semifinals | 🏟️ | Uruguay
@@ -578,7 +1852,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250730-brazil-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250730T000000Z
 DTEND:20250730T014500Z
 SUMMARY:Brazil 5-1 Uruguay
@@ -587,7 +1861,7 @@ LOCATION:Estadio Rodrigo Paz Delgado\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250802-colombia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250802
 DTEND;VALUE=DATE:20250803
 SUMMARY:BRAZIL | Copa América Fem | Final | ✈️ | Colombia
@@ -596,11 +1870,47 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250802-colombia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250802T210000Z
 DTEND:20250802T224500Z
 SUMMARY:Colombia 4-4 Brazil
 DESCRIPTION:Copa América Femenina\nBrazil won 5–4 on penalties.
 LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270624-brazil-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:BRAZIL | Women's World Cup | Grup A | 🏟️ | New Zealand
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270624-brazil-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270624T190000Z
+DTEND:20270624T204500Z
+SUMMARY:Brazil - New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-brazil-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270629T230000Z
+DTEND:20270630T004500Z
+SUMMARY:Brazil - North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-brazil-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:BRAZIL | Women's World Cup | Grup A | 🏟️ | North Korea
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Neo Química Arena\, São Paulo
 END:VEVENT
 END:VCALENDAR

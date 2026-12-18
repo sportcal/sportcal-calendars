@@ -1,0 +1,355 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zambia · Totes les competicions
+X-WR-CALDESC:Totes les competicions: WAFCON\, Women's World Cup.
+X-SPORTCAL-COMBINED:wafcon,wwc
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:africa
+BEGIN:VEVENT
+UID:wafcon-20141011-namibia-zambia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup A | ✈️ | Namibia
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Sam Nujoma Stadium\, Windhoek
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20141011-namibia-zambia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20141011T150000Z
+DTEND:20141011T164500Z
+SUMMARY:Namibia 2-0 Zambia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Sam Nujoma Stadium\, Windhoek
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20141014-zambia-nigeria-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20141014
+DTEND;VALUE=DATE:20141015
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup A | 🏟️ | Nigeria
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Sam Nujoma Stadium\, Windhoek
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20141014-zambia-nigeria@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20141014T150000Z
+DTEND:20141014T164500Z
+SUMMARY:Zambia 0-6 Nigeria
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Sam Nujoma Stadium\, Windhoek
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20141017-zambia-ivory-coast-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20141017
+DTEND;VALUE=DATE:20141018
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup A | 🏟️ | Ivory Coast
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Independence Stadium\, Windhoek
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20141017-zambia-ivory-coast@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20141017T150000Z
+DTEND:20141017T164500Z
+SUMMARY:Zambia 1-1 Ivory Coast
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Independence Stadium\, Windhoek
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20181118-zambia-equatorial-guinea-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20181118
+DTEND;VALUE=DATE:20181119
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup B | 🏟️ | Equatorial Gui
+ nea
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Cape Coast Sports Stadiu
+ m\, Cape Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20181118-zambia-equatorial-guinea@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20181118
+DTEND;VALUE=DATE:20181119
+SUMMARY:Zambia 5-0 Equatorial Guinea
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Cape Coast Sports Stadium\, Cape Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20181121-nigeria-zambia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20181121
+DTEND;VALUE=DATE:20181122
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup B | ✈️ | Nigeria
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Cape Coast Sports Stadiu
+ m\, Cape Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20181121-nigeria-zambia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20181121
+DTEND;VALUE=DATE:20181122
+SUMMARY:Nigeria 4-0 Zambia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Cape Coast Sports Stadium\, Cape Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20181124-south-africa-zambia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup B | ✈️ | South Africa
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Accra Sports Stadium\, A
+ ccra
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20181124-south-africa-zambia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:South Africa 1-1 Zambia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Accra Sports Stadium\, Accra
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220703-cameroon-zambia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220703
+DTEND;VALUE=DATE:20220704
+SUMMARY:ZAMBIA | WAFCON | Matches | ✈️ | Cameroon
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220703-cameroon-zambia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220703T170000Z
+DTEND:20220703T184500Z
+SUMMARY:Cameroon 0-0 Zambia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220706-zambia-tunisia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220706
+DTEND;VALUE=DATE:20220707
+SUMMARY:ZAMBIA | WAFCON | Matches | 🏟️ | Tunisia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220706-zambia-tunisia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220706T170000Z
+DTEND:20220706T184500Z
+SUMMARY:Zambia 1-0 Tunisia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220709-zambia-togo-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220709
+DTEND;VALUE=DATE:20220710
+SUMMARY:ZAMBIA | WAFCON | Matches | 🏟️ | Togo
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220709-zambia-togo@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220709T200000Z
+DTEND:20220709T214500Z
+SUMMARY:Zambia 4-1 Togo
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220713-zambia-senegal-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220713
+DTEND;VALUE=DATE:20220714
+SUMMARY:ZAMBIA | WAFCON | Quarts de final | 🏟️ | Senegal
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220713-zambia-senegal@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220713T170000Z
+DTEND:20220713T184500Z
+SUMMARY:Zambia 1-1 Senegal
+DESCRIPTION:Women's Africa Cup of Nations\nZambia won 4–2 on penalties.
+LOCATION:Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220718-zambia-south-africa-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220718
+DTEND;VALUE=DATE:20220719
+SUMMARY:ZAMBIA | WAFCON | Semifinals | 🏟️ | South Africa
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220718-zambia-south-africa@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220718T170000Z
+DTEND:20220718T184500Z
+SUMMARY:Zambia 0-1 South Africa
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220722-nigeria-zambia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220722
+DTEND;VALUE=DATE:20220723
+SUMMARY:ZAMBIA | WAFCON | Partit pel tercer lloc | ✈️ | Nigeria
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220722-nigeria-zambia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220722T200000Z
+DTEND:20220722T214500Z
+SUMMARY:Nigeria 0-1 Zambia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Mohammed V\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230722-zambia-japan-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:ZAMBIA | Women's World Cup | Grup C | 🏟️ | Japan
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230722-zambia-japan@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230722T070000Z
+DTEND:20230722T084500Z
+SUMMARY:Zambia 0-5 Japan
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230726-spain-zambia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20230727
+SUMMARY:ZAMBIA | Women's World Cup | Grup C | ✈️ | Spain
+DESCRIPTION:Inici: 09:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230726-spain-zambia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230726T073000Z
+DTEND:20230726T091500Z
+SUMMARY:Spain 5-0 Zambia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230731-costa-rica-zambia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230731
+DTEND;VALUE=DATE:20230801
+SUMMARY:ZAMBIA | Women's World Cup | Grup C | ✈️ | Costa Rica
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230731-costa-rica-zambia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230731T070000Z
+DTEND:20230731T084500Z
+SUMMARY:Costa Rica 1-3 Zambia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250705-morocco-zambia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250705
+DTEND;VALUE=DATE:20250706
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup A | ✈️ | Morocco
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Rabat Olympic Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250705-morocco-zambia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250705T200000Z
+DTEND:20250705T214500Z
+SUMMARY:Morocco 2-2 Zambia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Rabat Olympic Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250709-zambia-senegal-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250709
+DTEND;VALUE=DATE:20250710
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup A | 🏟️ | Senegal
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: El Bachir Stadium\, Mohammedia
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250709-zambia-senegal@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250709T160000Z
+DTEND:20250709T174500Z
+SUMMARY:Zambia 3-2 Senegal
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:El Bachir Stadium\, Mohammedia
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250712-zambia-dr-congo-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250712
+DTEND;VALUE=DATE:20250713
+SUMMARY:ZAMBIA | WAFCON | Fase de grups - Grup A | 🏟️ | DR Congo
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: El Bachir Stadium\, Mohammedia
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250712-zambia-dr-congo@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250712T190000Z
+DTEND:20250712T204500Z
+SUMMARY:Zambia 1-0 DR Congo
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:El Bachir Stadium\, Mohammedia
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250718-nigeria-zambia-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250718
+DTEND;VALUE=DATE:20250719
+SUMMARY:ZAMBIA | WAFCON | Quarts de final | ✈️ | Nigeria
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Larbi Zaouli Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250718-nigeria-zambia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250718T170000Z
+DTEND:20250718T184500Z
+SUMMARY:Nigeria 5-0 Zambia
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Larbi Zaouli Stadium\, Casablanca
+END:VEVENT
+END:VCALENDAR

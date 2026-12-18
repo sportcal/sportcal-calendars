@@ -4,11 +4,155 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Slovakia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Nations League.
-X-SPORTCAL-COMBINED:nationsleague
+X-WR-CALDESC:Totes les competicions: Nations League\, Euro\, World Cup.
+X-SPORTCAL-COMBINED:nationsleague,uefaeuro,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:worldcup-20100615-new-zealand-slovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100615
+DTEND;VALUE=DATE:20100616
+SUMMARY:SLOVAKIA | World Cup | Matches | ✈️ | New Zealand
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Royal B
+ afokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100615-new-zealand-slovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100615T113000Z
+DTEND:20100615T131500Z
+SUMMARY:New Zealand 1-1 Slovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100620-slovakia-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100620
+DTEND;VALUE=DATE:20100621
+SUMMARY:SLOVAKIA | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Free St
+ ate Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100620-slovakia-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100620T113000Z
+DTEND:20100620T131500Z
+SUMMARY:Slovakia 0-2 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Free State Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100624-slovakia-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100624
+DTEND;VALUE=DATE:20100625
+SUMMARY:SLOVAKIA | World Cup | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100624-slovakia-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100624T140000Z
+DTEND:20100624T154500Z
+SUMMARY:Slovakia 3-2 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-netherlands-slovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100628
+DTEND;VALUE=DATE:20100629
+SUMMARY:SLOVAKIA | World Cup | Vuitens de final | ✈️ | Netherlands
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-netherlands-slovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100628T140000Z
+DTEND:20100628T154500Z
+SUMMARY:Netherlands 2-1 Slovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160611-wales-slovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160611
+DTEND;VALUE=DATE:20160612
+SUMMARY:SLOVAKIA | Euro | Matches | ✈️ | Wales
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Bor
+ deaux\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160611-wales-slovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160611T160000Z
+DTEND:20160611T174500Z
+SUMMARY:Wales 2-1 Slovakia
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Bordeaux\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160615-russia-slovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160615
+DTEND;VALUE=DATE:20160616
+SUMMARY:SLOVAKIA | Euro | Matches | ✈️ | Russia
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade Pierre
+ -Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160615-russia-slovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160615T130000Z
+DTEND:20160615T144500Z
+SUMMARY:Russia 1-2 Slovakia
+DESCRIPTION:UEFA Euro
+LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160620-slovakia-england-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160620
+DTEND;VALUE=DATE:20160621
+SUMMARY:SLOVAKIA | Euro | Matches | 🏟️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade Geoffr
+ oy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160620-slovakia-england@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160620T190000Z
+DTEND:20160620T204500Z
+SUMMARY:Slovakia 0-0 England
+DESCRIPTION:UEFA Euro
+LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160626-germany-slovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160626
+DTEND;VALUE=DATE:20160627
+SUMMARY:SLOVAKIA | Euro | Vuitens de final | ✈️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade Pierre
+ -Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160626-germany-slovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160626T160000Z
+DTEND:20160626T174500Z
+SUMMARY:Germany 3-0 Slovakia
+DESCRIPTION:UEFA Euro
+LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20180909-ukraine-slovakia-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -194,6 +338,59 @@ DESCRIPTION:UEFA Nations League
 LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
+UID:uefaeuro-20210614-poland-slovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210614
+DTEND;VALUE=DATE:20210615
+SUMMARY:SLOVAKIA | Euro | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · UEFA Euro\nEstadi: Krestovsky S
+ tadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210614-poland-slovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20210614T150000Z
+DTEND:20210614T164500Z
+SUMMARY:Poland 1-2 Slovakia
+DESCRIPTION:UEFA Euro
+LOCATION:Krestovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210618-sweden-slovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210618
+DTEND;VALUE=DATE:20210619
+SUMMARY:SLOVAKIA | Euro | Matches | ✈️ | Sweden
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · UEFA Euro\nEstadi: Krestovsky S
+ tadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210618-sweden-slovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20210618T120000Z
+DTEND:20210618T134500Z
+SUMMARY:Sweden 1-0 Slovakia
+DESCRIPTION:UEFA Euro
+LOCATION:Krestovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210623-slovakia-spain-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:SLOVAKIA | Euro | Matches | 🏟️ | Spain
+DESCRIPTION:UEFA Euro\nEstadi: Estadio de La Cartuja\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210623-slovakia-spain@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:Slovakia 0-5 Spain
+DESCRIPTION:UEFA Euro
+LOCATION:Estadio de La Cartuja\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:nationsleague-20220603-belarus-slovakia-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220603
@@ -300,6 +497,78 @@ DTEND:20220925T174500Z
 SUMMARY:Slovakia 1-1 Belarus
 DESCRIPTION:UEFA Nations League
 LOCATION:TSC Arena\, Bačka Topola (Serbia)
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240617-belgium-slovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240617
+DTEND;VALUE=DATE:20240618
+SUMMARY:SLOVAKIA | Euro | Matches | ✈️ | Belgium
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Waldstadion\
+ , Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240617-belgium-slovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240617T160000Z
+DTEND:20240617T174500Z
+SUMMARY:Belgium 0-1 Slovakia
+DESCRIPTION:UEFA Euro
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240621-slovakia-ukraine-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240621
+DTEND;VALUE=DATE:20240622
+SUMMARY:SLOVAKIA | Euro | Matches | 🏟️ | Ukraine
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Merkur Spiel
+ -Arena\, Düsseldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240621-slovakia-ukraine@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240621T130000Z
+DTEND:20240621T144500Z
+SUMMARY:Slovakia 1-2 Ukraine
+DESCRIPTION:UEFA Euro
+LOCATION:Merkur Spiel-Arena\, Düsseldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240626-slovakia-romania-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240626
+DTEND;VALUE=DATE:20240627
+SUMMARY:SLOVAKIA | Euro | Matches | 🏟️ | Romania
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Waldstadion\
+ , Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240626-slovakia-romania@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240626T160000Z
+DTEND:20240626T174500Z
+SUMMARY:Slovakia 1-1 Romania
+DESCRIPTION:UEFA Euro
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240630-england-slovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:SLOVAKIA | Euro | Vuitens de final | ✈️ | England
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Arena AufSch
+ alke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240630-england-slovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240630T160000Z
+DTEND:20240630T174500Z
+SUMMARY:England 2-1 Slovakia
+DESCRIPTION:UEFA Euro
+LOCATION:Arena AufSchalke\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20240905-estonia-slovakia-dia@sportcal

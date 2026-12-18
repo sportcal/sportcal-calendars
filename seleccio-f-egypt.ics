@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Egypt · Totes les competicions
+X-WR-CALDESC:Totes les competicions: WAFCON.
+X-SPORTCAL-COMBINED:wafcon
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:africa
+BEGIN:VEVENT
+UID:wafcon-19981017-dr-congo-egypt-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:19981017
+DTEND;VALUE=DATE:19981018
+SUMMARY:EGYPT | WAFCON | Fase de grups - Grup A | ✈️ | DR Congo
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Ahmadu Bello Stadium\, K
+ aduna
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-19981017-dr-congo-egypt@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:19981017
+DTEND;VALUE=DATE:19981018
+SUMMARY:DR Congo 4-1 Egypt
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Ahmadu Bello Stadium\, Kaduna
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-19981020-morocco-egypt-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:19981020
+DTEND;VALUE=DATE:19981021
+SUMMARY:EGYPT | WAFCON | Fase de grups - Grup A | ✈️ | Morocco
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Ahmadu Bello Stadium\, K
+ aduna
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-19981020-morocco-egypt@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:19981020
+DTEND;VALUE=DATE:19981021
+SUMMARY:Morocco 4-1 Egypt
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Ahmadu Bello Stadium\, Kaduna
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-19981023-nigeria-egypt-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:19981023
+DTEND;VALUE=DATE:19981024
+SUMMARY:EGYPT | WAFCON | Fase de grups - Grup A | ✈️ | Nigeria
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Ahmadu Bello Stadium\, K
+ aduna
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-19981023-nigeria-egypt@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:19981023
+DTEND;VALUE=DATE:19981024
+SUMMARY:Nigeria 6-0 Egypt
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Ahmadu Bello Stadium\, Kaduna
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161119-cameroon-egypt-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20161119
+DTEND;VALUE=DATE:20161120
+SUMMARY:EGYPT | WAFCON | Fase de grups - Grup A | ✈️ | Cameroon
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Ahmadou Ahidjo\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161119-cameroon-egypt@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20161119T143000Z
+DTEND:20161119T161500Z
+SUMMARY:Cameroon 2-0 Egypt
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Ahmadou Ahidjo\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161122-zimbabwe-egypt-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20161122
+DTEND;VALUE=DATE:20161123
+SUMMARY:EGYPT | WAFCON | Fase de grups - Grup A | ✈️ | Zimbabwe
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Ahmadou Ahidjo\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161122-zimbabwe-egypt@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20161122T180000Z
+DTEND:20161122T194500Z
+SUMMARY:Zimbabwe 0-1 Egypt
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Ahmadou Ahidjo\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161125-egypt-south-africa-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20161125
+DTEND;VALUE=DATE:20161126
+SUMMARY:EGYPT | WAFCON | Fase de grups - Grup A | 🏟️ | South Africa
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Municipal de Limbe\, Limbe
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161125-egypt-south-africa@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20161125T150000Z
+DTEND:20161125T164500Z
+SUMMARY:Egypt 0-5 South Africa
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Municipal de Limbe\, Limbe
+END:VEVENT
+END:VCALENDAR

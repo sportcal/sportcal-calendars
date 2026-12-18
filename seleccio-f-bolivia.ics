@@ -10,8 +10,258 @@ X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:F
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamericafem-19950108-chile-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950108
+DTEND;VALUE=DATE:19950109
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | ✈️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950108-chile-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950108
+DTEND;VALUE=DATE:19950109
+SUMMARY:Chile 11-0 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950112-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950112
+DTEND;VALUE=DATE:19950113
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | ✈️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950112-argentina-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950112
+DTEND;VALUE=DATE:19950113
+SUMMARY:Argentina 12-0 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950114
+DTEND;VALUE=DATE:19950115
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | ✈️ | Ecuador
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950114
+DTEND;VALUE=DATE:19950115
+SUMMARY:Ecuador 6-1 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950118-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950118
+DTEND;VALUE=DATE:19950119
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | ✈️ | Brazil
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950118-brazil-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950118
+DTEND;VALUE=DATE:19950119
+SUMMARY:Brazil 15-0 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980301-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980301
+DTEND;VALUE=DATE:19980302
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | ✈️ | Argentina
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980301-argentina-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980301T190000Z
+DTEND:19980301T204500Z
+SUMMARY:Argentina 9-0 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-ecuador-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980305
+DTEND;VALUE=DATE:19980306
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | ✈️ | Ecuador
+DESCRIPTION:Inici: 17:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-ecuador-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980305T161000Z
+DTEND:19980305T175500Z
+SUMMARY:Ecuador 5-2 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980307-uruguay-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980307
+DTEND;VALUE=DATE:19980308
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | ✈️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980307-uruguay-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980307
+DTEND;VALUE=DATE:19980308
+SUMMARY:Uruguay 1-1 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-bolivia-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:BOLIVIA | Copa América Fem | Fase de grups | 🏟️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-bolivia-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:Bolivia 2-3 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:BOLIVIA | Copa América Fem | Primera ronda | ✈️ | Peru
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-peru-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:Peru 3-1 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030411-bolivia-chile-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030411
+DTEND;VALUE=DATE:20030412
+SUMMARY:BOLIVIA | Copa América Fem | Primera ronda | 🏟️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030411-bolivia-chile@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030411
+DTEND;VALUE=DATE:20030412
+SUMMARY:Bolivia 7-1 Chile
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061111-bolivia-venezuela-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061111
+DTEND;VALUE=DATE:20061112
+SUMMARY:BOLIVIA | Copa América Fem | Primera ronda | 🏟️ | Venezuela
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061111-bolivia-venezuela@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061111
+DTEND;VALUE=DATE:20061112
+SUMMARY:Bolivia 1-1 Venezuela
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061113-bolivia-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061113
+DTEND;VALUE=DATE:20061114
+SUMMARY:BOLIVIA | Copa América Fem | Primera ronda | 🏟️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061113-bolivia-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061113
+DTEND;VALUE=DATE:20061114
+SUMMARY:Bolivia 1-5 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061115-peru-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061115
+DTEND;VALUE=DATE:20061116
+SUMMARY:BOLIVIA | Copa América Fem | Primera ronda | ✈️ | Peru
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061115-peru-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061115
+DTEND;VALUE=DATE:20061116
+SUMMARY:Peru 2-1 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061117-brazil-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061117
+DTEND;VALUE=DATE:20061118
+SUMMARY:BOLIVIA | Copa América Fem | Primera ronda | ✈️ | Brazil
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061117-brazil-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061117
+DTEND;VALUE=DATE:20061118
+SUMMARY:Brazil 6-1 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20101104-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | ✈️ | Argentina
@@ -20,7 +270,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101104-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101104T220000Z
 DTEND:20101104T234500Z
 SUMMARY:Argentina 3-0 Bolivia
@@ -29,7 +279,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101108-chile-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101108
 DTEND;VALUE=DATE:20101109
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | ✈️ | Chile
@@ -38,7 +288,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101108-chile-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101108T220000Z
 DTEND:20101108T234500Z
 SUMMARY:Chile 3-0 Bolivia
@@ -47,7 +297,7 @@ LOCATION:Estadio Olímpico\, Riobamba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101110-bolivia-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | 🏟️ | Ecuador
@@ -56,7 +306,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101110-bolivia-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101110T210000Z
 DTEND:20101110T224500Z
 SUMMARY:Bolivia 3-4 Ecuador
@@ -65,7 +315,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101112-bolivia-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101112
 DTEND;VALUE=DATE:20101113
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | 🏟️ | Peru
@@ -74,7 +324,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101112-bolivia-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101112T220000Z
 DTEND:20101112T234500Z
 SUMMARY:Bolivia 2-1 Peru
@@ -83,7 +333,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140913-brazil-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140913
 DTEND;VALUE=DATE:20140914
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | ✈️ | Brazil
@@ -92,7 +342,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140913-brazil-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140913T001000Z
 DTEND:20140913T015500Z
 SUMMARY:Brazil 6-0 Bolivia
@@ -101,7 +351,7 @@ LOCATION:Estadio Federativo Reina del Cisne\, Loja
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-bolivia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140914
 DTEND;VALUE=DATE:20140915
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | 🏟️ | Argentina
@@ -110,7 +360,7 @@ DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-bolivia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140914T180000Z
 DTEND:20140914T194500Z
 SUMMARY:Bolivia 0-6 Argentina
@@ -119,7 +369,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-chile-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140916T220000Z
 DTEND:20140916T234500Z
 SUMMARY:Chile 3-0 Bolivia
@@ -128,7 +378,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-chile-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140917
 DTEND;VALUE=DATE:20140918
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | ✈️ | Chile
@@ -137,7 +387,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140919-bolivia-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140918T220000Z
 DTEND:20140918T234500Z
 SUMMARY:Bolivia 2-10 Paraguay
@@ -146,7 +396,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140919-bolivia-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140919
 DTEND;VALUE=DATE:20140920
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | 🏟️ | Paraguay
@@ -155,7 +405,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180407-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180407
 DTEND;VALUE=DATE:20180408
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | ✈️ | Argentina
@@ -164,7 +414,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180407-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180407T194500Z
 DTEND:20180407T213000Z
 SUMMARY:Argentina 3-0 Bolivia
@@ -173,7 +423,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180409-venezuela-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180409
 DTEND;VALUE=DATE:20180410
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | ✈️ | Venezuela
@@ -182,7 +432,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180409-venezuela-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180409T194500Z
 DTEND:20180409T213000Z
 SUMMARY:Venezuela 8-0 Bolivia
@@ -191,7 +441,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180411-ecuador-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180411
 DTEND;VALUE=DATE:20180412
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | ✈️ | Ecuador
@@ -200,7 +450,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180411-ecuador-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180411T194500Z
 DTEND:20180411T213000Z
 SUMMARY:Ecuador 0-1 Bolivia
@@ -209,7 +459,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180414-bolivia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180413T220000Z
 DTEND:20180413T234500Z
 SUMMARY:Bolivia 0-7 Brazil
@@ -218,7 +468,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180414-bolivia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180414
 DTEND;VALUE=DATE:20180415
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | 🏟️ | Brazil
@@ -227,7 +477,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220708-bolivia-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220708
 DTEND;VALUE=DATE:20220709
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | 🏟️ | Ecuador
@@ -236,7 +486,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220708-bolivia-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220708T210000Z
 DTEND:20220708T224500Z
 SUMMARY:Bolivia 1-6 Ecuador
@@ -245,7 +495,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220712-bolivia-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220712
 DTEND;VALUE=DATE:20220713
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | 🏟️ | Colombia
@@ -254,7 +504,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220712-bolivia-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220712T000000Z
 DTEND:20220712T014500Z
 SUMMARY:Bolivia 0-3 Colombia
@@ -263,7 +513,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220714-paraguay-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220714
 DTEND;VALUE=DATE:20220715
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | ✈️ | Paraguay
@@ -272,7 +522,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220714-paraguay-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220714T210000Z
 DTEND:20220714T224500Z
 SUMMARY:Paraguay 2-0 Bolivia
@@ -281,7 +531,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220717-chile-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220717
 DTEND;VALUE=DATE:20220718
 SUMMARY:BOLIVIA | Copa América Fem | Grup A | ✈️ | Chile
@@ -290,7 +540,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220717-chile-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220717T210000Z
 DTEND:20220717T224500Z
 SUMMARY:Chile 5-0 Bolivia
@@ -299,7 +549,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250713-bolivia-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250713
 DTEND;VALUE=DATE:20250714
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | 🏟️ | Paraguay
@@ -308,7 +558,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250713-bolivia-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250713T210000Z
 DTEND:20250713T224500Z
 SUMMARY:Bolivia 0-4 Paraguay
@@ -317,7 +567,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250716-bolivia-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250716
 DTEND;VALUE=DATE:20250717
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | 🏟️ | Brazil
@@ -326,7 +576,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250716-bolivia-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250716T210000Z
 DTEND:20250716T224500Z
 SUMMARY:Bolivia 0-6 Brazil
@@ -335,7 +585,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250719-venezuela-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250719
 DTEND;VALUE=DATE:20250720
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | ✈️ | Venezuela
@@ -344,7 +594,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250719-venezuela-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250719T210000Z
 DTEND:20250719T224500Z
 SUMMARY:Venezuela 7-1 Bolivia
@@ -353,7 +603,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250722-colombia-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250722
 DTEND;VALUE=DATE:20250723
 SUMMARY:BOLIVIA | Copa América Fem | Grup B | ✈️ | Colombia
@@ -362,7 +612,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250722-colombia-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250722T210000Z
 DTEND:20250722T224500Z
 SUMMARY:Colombia 8-0 Bolivia

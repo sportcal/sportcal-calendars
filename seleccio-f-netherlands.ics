@@ -4,11 +4,619 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Netherlands · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League.
-X-SPORTCAL-COMBINED:uefawomenseuro,uwnl
+X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League\
+ , Women's World Cup.
+X-SPORTCAL-COMBINED:uefawomenseuro,uwnl,wwc
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:F
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:uefawomenseuro-20090823-ukraine-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090823
+DTEND;VALUE=DATE:20090824
+SUMMARY:NETHERLANDS | Women's Euro | Fase de grups | ✈️ | Ukraine
+DESCRIPTION:UEFA Women's Euro\nEstadi: Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090823-ukraine-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090823
+DTEND;VALUE=DATE:20090824
+SUMMARY:Ukraine 0-2 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090826-netherlands-finland-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090826
+DTEND;VALUE=DATE:20090827
+SUMMARY:NETHERLANDS | Women's Euro | Fase de grups | 🏟️ | Finland
+DESCRIPTION:UEFA Women's Euro\nEstadi: Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090826-netherlands-finland@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090826
+DTEND;VALUE=DATE:20090827
+SUMMARY:Netherlands 1-2 Finland
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090829-denmark-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090829
+DTEND;VALUE=DATE:20090830
+SUMMARY:NETHERLANDS | Women's Euro | Fase de grups | ✈️ | Denmark
+DESCRIPTION:UEFA Women's Euro\nEstadi: Lahden Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090829-denmark-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090829
+DTEND;VALUE=DATE:20090830
+SUMMARY:Denmark 1-2 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Lahden Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090903-netherlands-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090903
+DTEND;VALUE=DATE:20090904
+SUMMARY:NETHERLANDS | Women's Euro | Fase eliminatòria | 🏟️ | France
+DESCRIPTION:UEFA Women's Euro\nEstadi: Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090903-netherlands-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090903
+DTEND;VALUE=DATE:20090904
+SUMMARY:Netherlands 0-0 France
+DESCRIPTION:UEFA Women's Euro\nNetherlands won 5–4 on penalties.
+LOCATION:Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090906-england-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090906
+DTEND;VALUE=DATE:20090907
+SUMMARY:NETHERLANDS | Women's Euro | Fase eliminatòria | ✈️ | England
+DESCRIPTION:UEFA Women's Euro\nEstadi: Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090906-england-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090906
+DTEND;VALUE=DATE:20090907
+SUMMARY:England 2-1 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130711-germany-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130711
+DTEND;VALUE=DATE:20130712
+SUMMARY:NETHERLANDS | Women's Euro | Fase de grups | ✈️ | Germany
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Myre
+ sjöhus Arena\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130711-germany-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130711T183000Z
+DTEND:20130711T201500Z
+SUMMARY:Germany 0-0 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Myresjöhus Arena\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130714-norway-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130714
+DTEND;VALUE=DATE:20130715
+SUMMARY:NETHERLANDS | Women's Euro | Fase de grups | ✈️ | Norway
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Guld
+ fågeln Arena\, Kalmar
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130714-norway-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130714T160000Z
+DTEND:20130714T174500Z
+SUMMARY:Norway 1-0 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Guldfågeln Arena\, Kalmar
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130717-netherlands-iceland-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130717
+DTEND;VALUE=DATE:20130718
+SUMMARY:NETHERLANDS | Women's Euro | Fase de grups | 🏟️ | Iceland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Myre
+ sjöhus Arena\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130717-netherlands-iceland@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130717T160000Z
+DTEND:20130717T174500Z
+SUMMARY:Netherlands 0-1 Iceland
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Myresjöhus Arena\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150607-new-zealand-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150607
+DTEND;VALUE=DATE:20150608
+SUMMARY:NETHERLANDS | Women's World Cup | Grup A | ✈️ | New Zealand
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150607-new-zealand-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150607T010000Z
+DTEND:20150607T024500Z
+SUMMARY:New Zealand 0-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150612-china-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150611T220000Z
+DTEND:20150611T234500Z
+SUMMARY:China 1-0 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150612-china-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150612
+DTEND;VALUE=DATE:20150613
+SUMMARY:NETHERLANDS | Women's World Cup | Grup A | ✈️ | China
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-netherlands-canada@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150615T233000Z
+DTEND:20150616T011500Z
+SUMMARY:Netherlands 1-1 Canada
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-netherlands-canada-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150616
+DTEND;VALUE=DATE:20150617
+SUMMARY:NETHERLANDS | Women's World Cup | Grup A | 🏟️ | Canada
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150624-japan-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150624
+DTEND;VALUE=DATE:20150625
+SUMMARY:NETHERLANDS | Women's World Cup | Vuitens de final | ✈️ | Japan
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150624-japan-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150624T020000Z
+DTEND:20150624T034500Z
+SUMMARY:Japan 2-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170716-netherlands-norway-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170716
+DTEND;VALUE=DATE:20170717
+SUMMARY:NETHERLANDS | Women's Euro | Matches | 🏟️ | Norway
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
+ ion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170716-netherlands-norway@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170716T160000Z
+DTEND:20170716T174500Z
+SUMMARY:Netherlands 1-0 Norway
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170720-netherlands-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170720
+DTEND;VALUE=DATE:20170721
+SUMMARY:NETHERLANDS | Women's Euro | Matches | 🏟️ | Denmark
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Spar
+ ta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170720-netherlands-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170720T184500Z
+DTEND:20170720T203000Z
+SUMMARY:Netherlands 1-0 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Sparta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170724-belgium-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170724
+DTEND;VALUE=DATE:20170725
+SUMMARY:NETHERLANDS | Women's Euro | Matches | ✈️ | Belgium
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Koni
+ ng Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170724-belgium-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170724T184500Z
+DTEND:20170724T203000Z
+SUMMARY:Belgium 1-2 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170729-netherlands-sweden-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170729
+DTEND;VALUE=DATE:20170730
+SUMMARY:NETHERLANDS | Women's Euro | Quarts de final | 🏟️ | Sweden
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De V
+ ijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170729-netherlands-sweden@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170729T160000Z
+DTEND:20170729T174500Z
+SUMMARY:Netherlands 2-0 Sweden
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Vijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170803-netherlands-england-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170803
+DTEND;VALUE=DATE:20170804
+SUMMARY:NETHERLANDS | Women's Euro | Semifinals | 🏟️ | England
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De G
+ rolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170803-netherlands-england@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170803T184500Z
+DTEND:20170803T203000Z
+SUMMARY:Netherlands 3-0 England
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170806-netherlands-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:NETHERLANDS | Women's Euro | Final | 🏟️ | Denmark
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De G
+ rolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170806-netherlands-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170806T150000Z
+DTEND:20170806T164500Z
+SUMMARY:Netherlands 4-2 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190611-new-zealand-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190611
+DTEND;VALUE=DATE:20190612
+SUMMARY:NETHERLANDS | Women's World Cup | Grup E | ✈️ | New Zealand
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190611-new-zealand-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190611T130000Z
+DTEND:20190611T144500Z
+SUMMARY:New Zealand 0-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190615-netherlands-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190615
+DTEND;VALUE=DATE:20190616
+SUMMARY:NETHERLANDS | Women's World Cup | Grup E | 🏟️ | Cameroon
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190615-netherlands-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190615T130000Z
+DTEND:20190615T144500Z
+SUMMARY:Netherlands 3-1 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190620-netherlands-canada-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190620
+DTEND;VALUE=DATE:20190621
+SUMMARY:NETHERLANDS | Women's World Cup | Grup E | 🏟️ | Canada
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Auguste-Delaune\, Reims
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190620-netherlands-canada@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190620T160000Z
+DTEND:20190620T174500Z
+SUMMARY:Netherlands 2-1 Canada
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Auguste-Delaune\, Reims
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190625-netherlands-japan-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190625
+DTEND;VALUE=DATE:20190626
+SUMMARY:NETHERLANDS | Women's World Cup | Vuitens de final | 🏟️ | Japa
+ n
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190625-netherlands-japan@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190625T190000Z
+DTEND:20190625T204500Z
+SUMMARY:Netherlands 2-1 Japan
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190629-italy-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190629
+DTEND;VALUE=DATE:20190630
+SUMMARY:NETHERLANDS | Women's World Cup | Quarts de final | ✈️ | Italy
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190629-italy-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190629T130000Z
+DTEND:20190629T144500Z
+SUMMARY:Italy 0-2 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190703-netherlands-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190703
+DTEND;VALUE=DATE:20190704
+SUMMARY:NETHERLANDS | Women's World Cup | Semifinals | 🏟️ | Sweden
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Parc Olympique Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190703-netherlands-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190703T190000Z
+DTEND:20190703T204500Z
+SUMMARY:Netherlands 1-0 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190707-united-states-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190707
+DTEND;VALUE=DATE:20190708
+SUMMARY:NETHERLANDS | Women's World Cup | Final | ✈️ | United States
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Parc Olympique Lyonnais\, Déci
+ nes-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190707-united-states-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190707
+DTEND;VALUE=DATE:20190708
+SUMMARY:United States 2-0 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220709-netherlands-sweden-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220709
+DTEND;VALUE=DATE:20220710
+SUMMARY:NETHERLANDS | Women's Euro | Matches | 🏟️ | Sweden
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Bram
+ all Lane\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220709-netherlands-sweden@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220709T190000Z
+DTEND:20220709T204500Z
+SUMMARY:Netherlands 1-1 Sweden
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Bramall Lane\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220713-netherlands-portugal-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220713
+DTEND;VALUE=DATE:20220714
+SUMMARY:NETHERLANDS | Women's Euro | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Leig
+ h Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220713-netherlands-portugal@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220713T190000Z
+DTEND:20220713T204500Z
+SUMMARY:Netherlands 3-2 Portugal
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220717-switzerland-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220717
+DTEND;VALUE=DATE:20220718
+SUMMARY:NETHERLANDS | Women's Euro | Matches | ✈️ | Switzerland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Bram
+ all Lane\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220717-switzerland-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220717T160000Z
+DTEND:20220717T174500Z
+SUMMARY:Switzerland 1-4 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Bramall Lane\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220723-france-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220723
+DTEND;VALUE=DATE:20220724
+SUMMARY:NETHERLANDS | Women's Euro | Quarts de final | ✈️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: New 
+ York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220723-france-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220723T190000Z
+DTEND:20220723T204500Z
+SUMMARY:France 1-0 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-netherlands-portugal-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:NETHERLANDS | Women's World Cup | Grup E | 🏟️ | Portugal
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-netherlands-portugal@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:Netherlands 1-0 Portugal
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230727-united-states-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230727
+DTEND;VALUE=DATE:20230728
+SUMMARY:NETHERLANDS | Women's World Cup | Grup E | ✈️ | United States
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Wellington Regional Stadium\, W
+ ellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230727-united-states-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230727
+DTEND;VALUE=DATE:20230728
+SUMMARY:United States 1-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230801-vietnam-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230801
+DTEND;VALUE=DATE:20230802
+SUMMARY:NETHERLANDS | Women's World Cup | Grup E | ✈️ | Vietnam
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230801-vietnam-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230801
+DTEND;VALUE=DATE:20230802
+SUMMARY:Vietnam 0-7 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230806-netherlands-south-africa-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230806
+DTEND;VALUE=DATE:20230807
+SUMMARY:NETHERLANDS | Women's World Cup | Vuitens de final | 🏟️ | Sout
+ h Africa
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230806-netherlands-south-africa@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230806T020000Z
+DTEND:20230806T034500Z
+SUMMARY:Netherlands 2-0 South Africa
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230811-spain-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230811
+DTEND;VALUE=DATE:20230812
+SUMMARY:NETHERLANDS | Women's World Cup | Quarts de final | ✈️ | Spain
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230811-spain-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230811T010000Z
+DTEND:20230811T024500Z
+SUMMARY:Spain 2-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
 BEGIN:VEVENT
 UID:uwnl-20230922-belgium-netherlands-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -277,7 +885,7 @@ LOCATION:Koning Willem II Stadion\, Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250705-wales-netherlands-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250705
 DTEND;VALUE=DATE:20250706
 SUMMARY:NETHERLANDS | Women's Euro | Grup D | ✈️ | Wales
@@ -286,7 +894,7 @@ DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Allm
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250705-wales-netherlands@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250705T160000Z
 DTEND:20250705T174500Z
 SUMMARY:Wales 0-3 Netherlands
@@ -295,7 +903,7 @@ LOCATION:Allmend Stadion Luzern\, Lucerne
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250709-england-netherlands-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250709
 DTEND;VALUE=DATE:20250710
 SUMMARY:NETHERLANDS | Women's Euro | Grup D | ✈️ | England
@@ -304,7 +912,7 @@ DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250709-england-netherlands@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250709T160000Z
 DTEND:20250709T174500Z
 SUMMARY:England 4-0 Netherlands
@@ -313,7 +921,7 @@ LOCATION:Stadion Letzigrund\, Zurich
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250713-netherlands-france-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250713
 DTEND;VALUE=DATE:20250714
 SUMMARY:NETHERLANDS | Women's Euro | Grup D | 🏟️ | France
@@ -322,11 +930,65 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250713-netherlands-france@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250713T190000Z
 DTEND:20250713T204500Z
 SUMMARY:Netherlands 2-5 France
 DESCRIPTION:UEFA Women's Euro
 LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270628-netherlands-algeria-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:NETHERLANDS | Women's World Cup | Grup G | 🏟️ | Algeria
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270628-netherlands-algeria@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270628T180000Z
+DTEND:20270628T194500Z
+SUMMARY:Netherlands - Algeria
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270704-japan-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270703T230000Z
+DTEND:20270704T004500Z
+SUMMARY:Japan - Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270704-japan-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:NETHERLANDS | Women's World Cup | Grup G | ✈️ | Japan
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270708-mexico-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:NETHERLANDS | Women's World Cup | Grup G | ✈️ | Mexico
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270708-mexico-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270708T190000Z
+DTEND:20270708T204500Z
+SUMMARY:Mexico - Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Castelão\, Fortaleza
 END:VEVENT
 END:VCALENDAR

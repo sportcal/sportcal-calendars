@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Burundi · Totes les competicions
+X-WR-CALDESC:Totes les competicions: WAFCON.
+X-SPORTCAL-COMBINED:wafcon
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:africa
+BEGIN:VEVENT
+UID:wafcon-20220704-burundi-botswana-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220704
+DTEND;VALUE=DATE:20220705
+SUMMARY:BURUNDI | WAFCON | Matches | 🏟️ | Botswana
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220704-burundi-botswana@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220704T200000Z
+DTEND:20220704T214500Z
+SUMMARY:Burundi 2-4 Botswana
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220707-south-africa-burundi-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220707
+DTEND;VALUE=DATE:20220708
+SUMMARY:BURUNDI | WAFCON | Matches | ✈️ | South Africa
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220707-south-africa-burundi@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220707T170000Z
+DTEND:20220707T184500Z
+SUMMARY:South Africa 3-1 Burundi
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220710-nigeria-burundi-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220710
+DTEND;VALUE=DATE:20220711
+SUMMARY:BURUNDI | WAFCON | Matches | ✈️ | Nigeria
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220710-nigeria-burundi@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220710T200000Z
+DTEND:20220710T214500Z
+SUMMARY:Nigeria 4-0 Burundi
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+END:VCALENDAR

@@ -4,14 +4,534 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Argentina · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América Fem.
-X-SPORTCAL-COMBINED:copaamericafem
+X-WR-CALDESC:Totes les competicions: Copa América Fem\, W Gold Cup\, Women
+ 's World Cup.
+X-SPORTCAL-COMBINED:copaamericafem,wgoldcup,wwc
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:F
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamericafem-19950111-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950111
+DTEND;VALUE=DATE:19950112
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | 🏟️ | Ecuador
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950111-argentina-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950111T010000Z
+DTEND:19950111T024500Z
+SUMMARY:Argentina 5-1 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950112-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950112
+DTEND;VALUE=DATE:19950113
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | 🏟️ | Bolivia
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950112-argentina-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950112
+DTEND;VALUE=DATE:19950113
+SUMMARY:Argentina 12-0 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950114
+DTEND;VALUE=DATE:19950115
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | ✈️ | Brazil
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950114-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950114T190000Z
+DTEND:19950114T204500Z
+SUMMARY:Brazil 8-0 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950118-argentina-chile-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950118
+DTEND;VALUE=DATE:19950119
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | 🏟️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estádio Parque do Sabiá\, Ube
+ rlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950118-argentina-chile@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950118
+DTEND;VALUE=DATE:19950119
+SUMMARY:Argentina 1-0 Chile
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950122-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19950122
+DTEND;VALUE=DATE:19950123
+SUMMARY:ARGENTINA | Copa América Fem | Final | ✈️ | Brazil
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19950122-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19950122T190000Z
+DTEND:19950122T204500Z
+SUMMARY:Brazil 2-0 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estádio Parque do Sabiá\, Uberlândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980301-argentina-bolivia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980301
+DTEND;VALUE=DATE:19980302
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | 🏟️ | Bolivia
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980301-argentina-bolivia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980301T190000Z
+DTEND:19980301T204500Z
+SUMMARY:Argentina 9-0 Bolivia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980303-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980303
+DTEND;VALUE=DATE:19980304
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | 🏟️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980303-argentina-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980303
+DTEND;VALUE=DATE:19980304
+SUMMARY:Argentina 3-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980305
+DTEND;VALUE=DATE:19980306
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | 🏟️ | Uruguay
+DESCRIPTION:Inici: 19:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980305-argentina-uruguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980305T181000Z
+DTEND:19980305T195500Z
+SUMMARY:Argentina 2-1 Uruguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-argentina-ecuador-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:ARGENTINA | Copa América Fem | Fase de grups | 🏟️ | Ecuador
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-argentina-ecuador@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:Argentina 2-0 Ecuador
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980313-argentina-peru-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980313
+DTEND;VALUE=DATE:19980314
+SUMMARY:ARGENTINA | Copa América Fem | Semifinals | 🏟️ | Peru
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980313-argentina-peru@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980313
+DTEND;VALUE=DATE:19980314
+SUMMARY:Argentina 1-1 Peru
+DESCRIPTION:Copa América Femenina\nArgentina won 4–3 on penalties.
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980315-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980315
+DTEND;VALUE=DATE:19980316
+SUMMARY:ARGENTINA | Copa América Fem | Final | ✈️ | Brazil
+DESCRIPTION:Inici: 16:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980315-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980315T151000Z
+DTEND:19980315T165500Z
+SUMMARY:Brazil 7-1 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:ARGENTINA | Copa América Fem | Primera ronda | 🏟️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Padre Ernesto Martearen
+ a\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-argentina-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:Argentina 3-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Padre Ernesto Martearena\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030413-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030413
+DTEND;VALUE=DATE:20030414
+SUMMARY:ARGENTINA | Copa América Fem | Primera ronda | 🏟️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Padre Ernesto Martearen
+ a\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030413-argentina-uruguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030413
+DTEND;VALUE=DATE:20030414
+SUMMARY:Argentina 8-0 Uruguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Padre Ernesto Martearena\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030423-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030423
+DTEND;VALUE=DATE:20030424
+SUMMARY:ARGENTINA | Copa América Fem | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030423-brazil-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030423
+DTEND;VALUE=DATE:20030424
+SUMMARY:Brazil 3-2 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030425-colombia-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030425
+DTEND;VALUE=DATE:20030426
+SUMMARY:ARGENTINA | Copa América Fem | Final round | ✈️ | Colombia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030425-colombia-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030425
+DTEND;VALUE=DATE:20030426
+SUMMARY:Colombia 2-3 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030427-peru-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030427
+DTEND;VALUE=DATE:20030428
+SUMMARY:ARGENTINA | Copa América Fem | Final round | ✈️ | Peru
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030427-peru-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030427
+DTEND;VALUE=DATE:20030428
+SUMMARY:Peru 1-1 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Monumental "U"\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030921-japan-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030921
+DTEND;VALUE=DATE:20030922
+SUMMARY:ARGENTINA | Women's World Cup | Grup C | ✈️ | Japan
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Columbus Crew Stadium\, Columbus
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030921-japan-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030921T003000Z
+DTEND:20030921T021500Z
+SUMMARY:Japan 6-0 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Columbus Crew Stadium\, Columbus
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030925-canada-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030925
+DTEND;VALUE=DATE:20030926
+SUMMARY:ARGENTINA | Women's World Cup | Grup C | ✈️ | Canada
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Columbus Crew Stadium\, Columbus
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030925-canada-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030925T003000Z
+DTEND:20030925T021500Z
+SUMMARY:Canada 3-0 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Columbus Crew Stadium\, Columbus
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030927-argentina-germany-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030927
+DTEND;VALUE=DATE:20030928
+SUMMARY:ARGENTINA | Women's World Cup | Grup C | 🏟️ | Germany
+DESCRIPTION:Inici: 21:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030927-argentina-germany@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030927T193000Z
+DTEND:20030927T211500Z
+SUMMARY:Argentina 1-6 Germany
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061110-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061110
+DTEND;VALUE=DATE:20061111
+SUMMARY:ARGENTINA | Copa América Fem | Primera ronda | 🏟️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061110-argentina-uruguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061110
+DTEND;VALUE=DATE:20061111
+SUMMARY:Argentina 2-1 Uruguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061112-chile-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061112
+DTEND;VALUE=DATE:20061113
+SUMMARY:ARGENTINA | Copa América Fem | Primera ronda | ✈️ | Chile
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061112-chile-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061112
+DTEND;VALUE=DATE:20061113
+SUMMARY:Chile 0-8 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061114-ecuador-argentina-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061114
+DTEND;VALUE=DATE:20061115
+SUMMARY:ARGENTINA | Copa América Fem | Primera ronda | ✈️ | Ecuador
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061114-ecuador-argentina@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061114
+DTEND;VALUE=DATE:20061115
+SUMMARY:Ecuador 0-1 Argentina
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061118-argentina-colombia-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061118
+DTEND;VALUE=DATE:20061119
+SUMMARY:ARGENTINA | Copa América Fem | Primera ronda | 🏟️ | Colombia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061118-argentina-colombia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061118
+DTEND;VALUE=DATE:20061119
+SUMMARY:Argentina 6-0 Colombia
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061122-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061122
+DTEND;VALUE=DATE:20061123
+SUMMARY:ARGENTINA | Copa América Fem | Final round | 🏟️ | Paraguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061122-argentina-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061122
+DTEND;VALUE=DATE:20061123
+SUMMARY:Argentina 0-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061124-argentina-uruguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061124
+DTEND;VALUE=DATE:20061125
+SUMMARY:ARGENTINA | Copa América Fem | Final round | 🏟️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061124-argentina-uruguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061124
+DTEND;VALUE=DATE:20061125
+SUMMARY:Argentina 2-0 Uruguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061126-argentina-brazil-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061126
+DTEND;VALUE=DATE:20061127
+SUMMARY:ARGENTINA | Copa América Fem | Final round | 🏟️ | Brazil
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061126-argentina-brazil@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061126
+DTEND;VALUE=DATE:20061127
+SUMMARY:Argentina 2-0 Brazil
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070910-germany-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070910
+DTEND;VALUE=DATE:20070911
+SUMMARY:ARGENTINA | Women's World Cup | Grup A | ✈️ | Germany
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hongkou Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070910-germany-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070910T120000Z
+DTEND:20070910T134500Z
+SUMMARY:Germany 11-0 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hongkou Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070914-argentina-japan-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070914
+DTEND;VALUE=DATE:20070915
+SUMMARY:ARGENTINA | Women's World Cup | Grup A | 🏟️ | Japan
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hongkou Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070914-argentina-japan@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070914T090000Z
+DTEND:20070914T104500Z
+SUMMARY:Argentina 0-1 Japan
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hongkou Football Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070917-england-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070917
+DTEND;VALUE=DATE:20070918
+SUMMARY:ARGENTINA | Women's World Cup | Grup A | ✈️ | England
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Chengdu Sports Centre Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070917-england-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070917T120000Z
+DTEND:20070917T134500Z
+SUMMARY:England 6-1 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Chengdu Sports Centre Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20101104-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | 🏟️ | Bolivia
@@ -20,7 +540,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101104-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101104T220000Z
 DTEND:20101104T234500Z
 SUMMARY:Argentina 3-0 Bolivia
@@ -29,7 +549,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101106-chile-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101106
 DTEND;VALUE=DATE:20101107
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | ✈️ | Chile
@@ -38,7 +558,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101106-chile-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101106T220000Z
 DTEND:20101106T234500Z
 SUMMARY:Chile 1-2 Argentina
@@ -47,7 +567,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101109-argentina-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101109
 DTEND;VALUE=DATE:20101110
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | 🏟️ | Peru
@@ -56,7 +576,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101109-argentina-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101109T000000Z
 DTEND:20101109T014500Z
 SUMMARY:Argentina 2-0 Peru
@@ -65,7 +585,7 @@ LOCATION:Estadio Olímpico\, Riobamba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-ecuador-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101113
 DTEND;VALUE=DATE:20101114
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | ✈️ | Ecuador
@@ -74,7 +594,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-ecuador-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101113T000000Z
 DTEND:20101113T014500Z
 SUMMARY:Ecuador 1-0 Argentina
@@ -83,7 +603,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101118-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101118
 DTEND;VALUE=DATE:20101119
 SUMMARY:ARGENTINA | Copa América Fem | Second stage | ✈️ | Brazil
@@ -92,7 +612,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101118-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101118T000000Z
 DTEND:20101118T014500Z
 SUMMARY:Brazil 4-0 Argentina
@@ -101,7 +621,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101119-chile-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101119
 DTEND;VALUE=DATE:20101120
 SUMMARY:ARGENTINA | Copa América Fem | Second stage | ✈️ | Chile
@@ -110,7 +630,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101119-chile-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101119T220000Z
 DTEND:20101119T234500Z
 SUMMARY:Chile 0-0 Argentina
@@ -119,7 +639,7 @@ LOCATION:Estadio La Cocha\, Latacunga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101121-colombia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101121
 DTEND;VALUE=DATE:20101122
 SUMMARY:ARGENTINA | Copa América Fem | Second stage | ✈️ | Colombia
@@ -128,7 +648,7 @@ DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101121-colombia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101121T150000Z
 DTEND:20101121T164500Z
 SUMMARY:Colombia 1-0 Argentina
@@ -137,7 +657,7 @@ LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140913-argentina-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140912T220000Z
 DTEND:20140912T234500Z
 SUMMARY:Argentina 0-1 Chile
@@ -146,7 +666,7 @@ LOCATION:Estadio Federativo Reina del Cisne\, Loja
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140913-argentina-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140913
 DTEND;VALUE=DATE:20140914
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | 🏟️ | Chile
@@ -155,7 +675,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-bolivia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140914
 DTEND;VALUE=DATE:20140915
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | ✈️ | Bolivia
@@ -164,7 +684,7 @@ DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-bolivia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140914T180000Z
 DTEND:20140914T194500Z
 SUMMARY:Bolivia 0-6 Argentina
@@ -173,7 +693,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140917
 DTEND;VALUE=DATE:20140918
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | 🏟️ | Paraguay
@@ -182,7 +702,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140917T001000Z
 DTEND:20140917T015500Z
 SUMMARY:Argentina 1-0 Paraguay
@@ -191,7 +711,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140920
 DTEND;VALUE=DATE:20140921
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | ✈️ | Brazil
@@ -200,7 +720,7 @@ DESCRIPTION:Inici: 23:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140920T211000Z
 DTEND:20140920T225500Z
 SUMMARY:Brazil 0-2 Argentina
@@ -209,7 +729,7 @@ LOCATION:Estadio Jorge Andrade\, Azogues
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140924-colombia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140924
 DTEND;VALUE=DATE:20140925
 SUMMARY:ARGENTINA | Copa América Fem | Final stage | ✈️ | Colombia
@@ -218,7 +738,7 @@ DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140924-colombia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140924T180000Z
 DTEND:20140924T194500Z
 SUMMARY:Colombia 0-0 Argentina
@@ -227,7 +747,7 @@ LOCATION:Estadio Chillogallo\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140927-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140926T231000Z
 DTEND:20140927T005500Z
 SUMMARY:Brazil 6-0 Argentina
@@ -236,7 +756,7 @@ LOCATION:Estadio Rumiñahui\, Sangolquí
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140927-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140927
 DTEND;VALUE=DATE:20140928
 SUMMARY:ARGENTINA | Copa América Fem | Final stage | ✈️ | Brazil
@@ -245,7 +765,7 @@ DESCRIPTION:Inici: 01:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140928-argentina-ecuador-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140928
 DTEND;VALUE=DATE:20140929
 SUMMARY:ARGENTINA | Copa América Fem | Final stage | 🏟️ | Ecuador
@@ -254,7 +774,7 @@ DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140928-argentina-ecuador@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140928T150000Z
 DTEND:20140928T164500Z
 SUMMARY:Argentina 2-3 Ecuador
@@ -263,7 +783,7 @@ LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180406-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180405T220000Z
 DTEND:20180405T234500Z
 SUMMARY:Brazil 3-1 Argentina
@@ -272,7 +792,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180406-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180406
 DTEND;VALUE=DATE:20180407
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | ✈️ | Brazil
@@ -281,7 +801,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180407-argentina-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180407
 DTEND;VALUE=DATE:20180408
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | 🏟️ | Bolivia
@@ -290,7 +810,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180407-argentina-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180407T194500Z
 DTEND:20180407T213000Z
 SUMMARY:Argentina 3-0 Bolivia
@@ -299,7 +819,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180410-ecuador-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180409T220000Z
 DTEND:20180409T234500Z
 SUMMARY:Ecuador 3-6 Argentina
@@ -308,7 +828,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180410-ecuador-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180410
 DTEND;VALUE=DATE:20180411
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | ✈️ | Ecuador
@@ -317,7 +837,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180413-argentina-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180413
 DTEND;VALUE=DATE:20180414
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | 🏟️ | Venezuela
@@ -326,7 +846,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180413-argentina-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180413T194500Z
 DTEND:20180413T213000Z
 SUMMARY:Argentina 2-0 Venezuela
@@ -335,7 +855,7 @@ LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180416-colombia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180416
 DTEND;VALUE=DATE:20180417
 SUMMARY:ARGENTINA | Copa América Fem | Final stage | ✈️ | Colombia
@@ -344,7 +864,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180416-colombia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180416T194500Z
 DTEND:20180416T213000Z
 SUMMARY:Colombia 1-3 Argentina
@@ -353,7 +873,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180419-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180419
 DTEND;VALUE=DATE:20180420
 SUMMARY:ARGENTINA | Copa América Fem | Final stage | ✈️ | Brazil
@@ -362,7 +882,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180419-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180419T194500Z
 DTEND:20180419T213000Z
 SUMMARY:Brazil 3-0 Argentina
@@ -371,7 +891,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180422-chile-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180422
 DTEND;VALUE=DATE:20180423
 SUMMARY:ARGENTINA | Copa América Fem | Final stage | ✈️ | Chile
@@ -380,7 +900,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180422-chile-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180422T194500Z
 DTEND:20180422T213000Z
 SUMMARY:Chile 4-0 Argentina
@@ -388,8 +908,62 @@ DESCRIPTION:Copa América Femenina
 LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
+UID:wwc-20190610-argentina-japan-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190610
+DTEND;VALUE=DATE:20190611
+SUMMARY:ARGENTINA | Women's World Cup | Grup D | 🏟️ | Japan
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190610-argentina-japan@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190610T160000Z
+DTEND:20190610T174500Z
+SUMMARY:Argentina 0-0 Japan
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190614-england-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190614
+DTEND;VALUE=DATE:20190615
+SUMMARY:ARGENTINA | Women's World Cup | Grup D | ✈️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190614-england-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190614T190000Z
+DTEND:20190614T204500Z
+SUMMARY:England 1-0 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190619-scotland-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:ARGENTINA | Women's World Cup | Grup D | ✈️ | Scotland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190619-scotland-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190619T190000Z
+DTEND:20190619T204500Z
+SUMMARY:Scotland 3-3 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20220710-brazil-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220710
 DTEND;VALUE=DATE:20220711
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | ✈️ | Brazil
@@ -398,7 +972,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220710-brazil-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220710T000000Z
 DTEND:20220710T014500Z
 SUMMARY:Brazil 4-0 Argentina
@@ -407,7 +981,7 @@ LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220713-argentina-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220713
 DTEND;VALUE=DATE:20220714
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | 🏟️ | Peru
@@ -416,7 +990,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220713-argentina-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220713T000000Z
 DTEND:20220713T014500Z
 SUMMARY:Argentina 4-0 Peru
@@ -425,7 +999,7 @@ LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220715-argentina-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220715
 DTEND;VALUE=DATE:20220716
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | 🏟️ | Uruguay
@@ -434,7 +1008,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220715-argentina-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220715T210000Z
 DTEND:20220715T224500Z
 SUMMARY:Argentina 5-0 Uruguay
@@ -443,7 +1017,7 @@ LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220722-venezuela-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220722
 DTEND;VALUE=DATE:20220723
 SUMMARY:ARGENTINA | Copa América Fem | Grup B | ✈️ | Venezuela
@@ -452,7 +1026,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220722-venezuela-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220722T000000Z
 DTEND:20220722T014500Z
 SUMMARY:Venezuela 0-1 Argentina
@@ -461,7 +1035,7 @@ LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220726-colombia-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220726
 DTEND;VALUE=DATE:20220727
 SUMMARY:ARGENTINA | Copa América Fem | Semifinals | ✈️ | Colombia
@@ -470,7 +1044,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220726-colombia-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220726T000000Z
 DTEND:20220726T014500Z
 SUMMARY:Colombia 1-0 Argentina
@@ -479,7 +1053,7 @@ LOCATION:Estadio Alfonso López\, Bucaramanga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220730-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220730
 DTEND;VALUE=DATE:20220731
 SUMMARY:ARGENTINA | Copa América Fem | Partit pel tercer lloc | 🏟️ | 
@@ -489,7 +1063,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220730-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220730T000000Z
 DTEND:20220730T014500Z
 SUMMARY:Argentina 3-1 Paraguay
@@ -497,8 +1071,136 @@ DESCRIPTION:Copa América Femenina
 LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
+UID:wwc-20230724-italy-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230724
+DTEND;VALUE=DATE:20230725
+SUMMARY:ARGENTINA | Women's World Cup | Grup G | ✈️ | Italy
+DESCRIPTION:Inici: 08:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230724-italy-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230724T060000Z
+DTEND:20230724T074500Z
+SUMMARY:Italy 1-0 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230728-argentina-south-africa-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230728
+DTEND;VALUE=DATE:20230729
+SUMMARY:ARGENTINA | Women's World Cup | Grup G | 🏟️ | South Africa
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230728-argentina-south-africa@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230728T000000Z
+DTEND:20230728T014500Z
+SUMMARY:Argentina 2-2 South Africa
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-argentina-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:ARGENTINA | Women's World Cup | Grup G | 🏟️ | Sweden
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-argentina-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230802T070000Z
+DTEND:20230802T084500Z
+SUMMARY:Argentina 0-2 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240221-mexico-argentina-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240221
+DTEND;VALUE=DATE:20240222
+SUMMARY:ARGENTINA | W Gold Cup | Fase de grups - Grup A | ✈️ | Mexico
+DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Di
+ gnity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240221-mexico-argentina@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240221T033000Z
+DTEND:20240221T051500Z
+SUMMARY:Mexico 0-0 Argentina
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240224-argentina-united-states-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:ARGENTINA | W Gold Cup | Fase de grups - Grup A | 🏟️ | United 
+ States
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Di
+ gnity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240224-argentina-united-states@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240224T061500Z
+DTEND:20240224T080000Z
+SUMMARY:Argentina 0-4 United States
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240227-argentina-dominican-republic-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:ARGENTINA | W Gold Cup | Fase de grups - Grup A | 🏟️ | Dominic
+ an Republic
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Di
+ gnity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240227-argentina-dominican-republic@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240227T030000Z
+DTEND:20240227T044500Z
+SUMMARY:Argentina 3-0 Dominican Republic
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:ARGENTINA | W Gold Cup | Quarts de final | ✈️ | Brazil
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: BM
+ O Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240303T061500Z
+DTEND:20240303T080000Z
+SUMMARY:Brazil 5-1 Argentina
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:BMO Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20250715-uruguay-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250715
 DTEND;VALUE=DATE:20250716
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | ✈️ | Uruguay
@@ -507,7 +1209,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250715-uruguay-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250715T210000Z
 DTEND:20250715T224500Z
 SUMMARY:Uruguay 0-1 Argentina
@@ -516,7 +1218,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250719-argentina-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250719
 DTEND;VALUE=DATE:20250720
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | 🏟️ | Chile
@@ -525,7 +1227,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250719-argentina-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250719T000000Z
 DTEND:20250719T014500Z
 SUMMARY:Argentina 2-1 Chile
@@ -534,7 +1236,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250721-argentina-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250721
 DTEND;VALUE=DATE:20250722
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | 🏟️ | Peru
@@ -543,7 +1245,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250721-argentina-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250721T210000Z
 DTEND:20250721T224500Z
 SUMMARY:Argentina 1-0 Peru
@@ -552,7 +1254,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250725-ecuador-argentina-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250725
 DTEND;VALUE=DATE:20250726
 SUMMARY:ARGENTINA | Copa América Fem | Grup A | ✈️ | Ecuador
@@ -561,7 +1263,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250725-ecuador-argentina@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250725T000000Z
 DTEND:20250725T014500Z
 SUMMARY:Ecuador 0-2 Argentina
@@ -570,7 +1272,7 @@ LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250729-argentina-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250729
 DTEND;VALUE=DATE:20250730
 SUMMARY:ARGENTINA | Copa América Fem | Semifinals | 🏟️ | Colombia
@@ -579,7 +1281,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250729-argentina-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250729T000000Z
 DTEND:20250729T014500Z
 SUMMARY:Argentina 0-0 Colombia
@@ -588,7 +1290,7 @@ LOCATION:Estadio Rodrigo Paz Delgado\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250802-argentina-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250802
 DTEND;VALUE=DATE:20250803
 SUMMARY:ARGENTINA | Copa América Fem | Partit pel tercer lloc | 🏟️ | 
@@ -598,11 +1300,65 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250802-argentina-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250802T000000Z
 DTEND:20250802T014500Z
 SUMMARY:Argentina 2-2 Uruguay
 DESCRIPTION:Copa América Femenina\nArgentina won 5–4 on penalties.
 LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270626-malawi-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:ARGENTINA | Women's World Cup | Grup C | ✈️ | Malawi
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270626-malawi-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270626T210000Z
+DTEND:20270626T224500Z
+SUMMARY:Malawi - Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270701-argentina-australia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ARGENTINA | Women's World Cup | Grup C | 🏟️ | Australia
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270701-argentina-australia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270701T000000Z
+DTEND:20270701T014500Z
+SUMMARY:Argentina - Australia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270706-argentina-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270705T220000Z
+DTEND:20270705T234500Z
+SUMMARY:Argentina - Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270706-argentina-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:ARGENTINA | Women's World Cup | Grup C | 🏟️ | Spain
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 END:VCALENDAR

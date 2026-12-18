@@ -4,11 +4,1538 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Netherlands · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Nations League.
-X-SPORTCAL-COMBINED:nationsleague
+X-WR-CALDESC:Totes les competicions: Nations League\, Euro\, World Cup.
+X-SPORTCAL-COMBINED:nationsleague,uefaeuro,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:worldcup-19340527-switzerland-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340527
+DTEND;VALUE=DATE:19340528
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | ✈️ | Switzerland
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-switzerland-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340527T150000Z
+DTEND:19340527T164500Z
+SUMMARY:Switzerland 3-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380605-czechoslovakia-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380605
+DTEND;VALUE=DATE:19380606
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | ✈️ | Czechoslovaki
+ a
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade M
+ unicipal\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380605-czechoslovakia-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380605T160000Z
+DTEND:19380605T174500Z
+SUMMARY:Czechoslovakia 3-0 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Municipal\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740615-uruguay-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740615
+DTEND;VALUE=DATE:19740616
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Uruguay
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nieders
+ achsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740615-uruguay-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740615T150000Z
+DTEND:19740615T164500Z
+SUMMARY:Uruguay 0-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Niedersachsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740619-netherlands-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740619
+DTEND;VALUE=DATE:19740620
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Sweden
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740619-netherlands-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740619T183000Z
+DTEND:19740619T201500Z
+SUMMARY:Netherlands 0-0 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740623-bulgaria-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740623
+DTEND;VALUE=DATE:19740624
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Bulgaria
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740623-bulgaria-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740623T150000Z
+DTEND:19740623T164500Z
+SUMMARY:Bulgaria 1-4 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740626
+DTEND;VALUE=DATE:19740627
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Argentina
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Parksta
+ dion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740626-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740626T183000Z
+DTEND:19740626T201500Z
+SUMMARY:Netherlands 4-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-east-germany-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740630
+DTEND;VALUE=DATE:19740701
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | East Germany
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parksta
+ dion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740630-east-germany-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740630T150000Z
+DTEND:19740630T164500Z
+SUMMARY:East Germany 0-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-netherlands-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740703
+DTEND;VALUE=DATE:19740704
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Brazil
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740703-netherlands-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740703T183000Z
+DTEND:19740703T201500Z
+SUMMARY:Netherlands 2-0 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740707-netherlands-west-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19740707
+DTEND;VALUE=DATE:19740708
+SUMMARY:NETHERLANDS | World Cup | Final | 🏟️ | West Germany
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19740707-netherlands-west-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19740707T150000Z
+DTEND:19740707T164500Z
+SUMMARY:Netherlands 1-2 West Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19760616-czechoslovakia-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19760616
+DTEND;VALUE=DATE:19760617
+SUMMARY:NETHERLANDS | Euro | Semifinals | ✈️ | Czechoslovakia
+DESCRIPTION:Inici: 21:15 (Europe/Madrid) · UEFA Euro\nEstadi: Stadion Maks
+ imir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19760616-czechoslovakia-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19760616T191500Z
+DTEND:19760616T210000Z
+SUMMARY:Czechoslovakia 3-1 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19760619-netherlands-yugoslavia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19760619
+DTEND;VALUE=DATE:19760620
+SUMMARY:NETHERLANDS | Euro | Partit pel tercer lloc | 🏟️ | Yugoslavia
+DESCRIPTION:Inici: 21:15 (Europe/Madrid) · UEFA Euro\nEstadi: Stadion Maks
+ imir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19760619-netherlands-yugoslavia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19760619T191500Z
+DTEND:19760619T210000Z
+SUMMARY:Netherlands 3-2 Yugoslavia
+DESCRIPTION:UEFA Euro
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780603-netherlands-iran-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780603
+DTEND;VALUE=DATE:19780604
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Iran
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780603-netherlands-iran@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780603
+DTEND;VALUE=DATE:19780604
+SUMMARY:Netherlands 3-0 Iran
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780607-netherlands-peru-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780607
+DTEND;VALUE=DATE:19780608
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Peru
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780607-netherlands-peru@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780607
+DTEND;VALUE=DATE:19780608
+SUMMARY:Netherlands 0-0 Peru
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780611-scotland-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780611
+DTEND;VALUE=DATE:19780612
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Scotland
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780611-scotland-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780611
+DTEND;VALUE=DATE:19780612
+SUMMARY:Scotland 3-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Ciudad de Mendoza\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780614-austria-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780614
+DTEND;VALUE=DATE:19780615
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Austria
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Chateau Carreras\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780614-austria-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780614
+DTEND;VALUE=DATE:19780615
+SUMMARY:Austria 1-5 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Chateau Carreras\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780618-netherlands-west-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780618
+DTEND;VALUE=DATE:19780619
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | West Germany
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Chateau Carreras\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780618-netherlands-west-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780618
+DTEND;VALUE=DATE:19780619
+SUMMARY:Netherlands 2-2 West Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Chateau Carreras\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780621-italy-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780621
+DTEND;VALUE=DATE:19780622
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780621-italy-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780621
+DTEND;VALUE=DATE:19780622
+SUMMARY:Italy 1-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780625-argentina-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19780625
+DTEND;VALUE=DATE:19780626
+SUMMARY:NETHERLANDS | World Cup | Final | ✈️ | Argentina
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: River P
+ late Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19780625-argentina-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19780625T180000Z
+DTEND:19780625T194500Z
+SUMMARY:Argentina 3-1 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:River Plate Stadium\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19800611-netherlands-greece-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19800611
+DTEND;VALUE=DATE:19800612
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Greece
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Euro\nEstadi: Stadio San P
+ aolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19800611-netherlands-greece@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19800611T183000Z
+DTEND:19800611T201500Z
+SUMMARY:Netherlands 1-0 Greece
+DESCRIPTION:UEFA Euro
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19800614-west-germany-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19800614
+DTEND;VALUE=DATE:19800615
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | West Germany
+DESCRIPTION:Inici: 17:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stadio San P
+ aolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19800614-west-germany-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19800614T154500Z
+DTEND:19800614T173000Z
+SUMMARY:West Germany 3-2 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19800617-netherlands-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19800617
+DTEND;VALUE=DATE:19800618
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Czechoslovakia
+DESCRIPTION:Inici: 17:45 (Europe/Madrid) · UEFA Euro\nEstadi: San Siro\, M
+ ilan
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19800617-netherlands-czechoslovakia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19800617T154500Z
+DTEND:19800617T173000Z
+SUMMARY:Netherlands 1-1 Czechoslovakia
+DESCRIPTION:UEFA Euro
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880612-netherlands-soviet-union-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880612
+DTEND;VALUE=DATE:19880613
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Soviet Union
+DESCRIPTION:Inici: 20:15 (Europe/Madrid) · UEFA Euro\nEstadi: Müngersdorf
+ er Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880612-netherlands-soviet-union@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880612T181500Z
+DTEND:19880612T200000Z
+SUMMARY:Netherlands 0-1 Soviet Union
+DESCRIPTION:UEFA Euro
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880615-england-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880615
+DTEND;VALUE=DATE:19880616
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | England
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · UEFA Euro\nEstadi: Rheinstadion
+ \, Düsseldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880615-england-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880615T151500Z
+DTEND:19880615T170000Z
+SUMMARY:England 1-3 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Rheinstadion\, Düsseldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880618-republic-of-ireland-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880618
+DTEND;VALUE=DATE:19880619
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | Republic of Ireland
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · UEFA Euro\nEstadi: Parkstadion\
+ , Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880618-republic-of-ireland-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880618T133000Z
+DTEND:19880618T151500Z
+SUMMARY:Republic of Ireland 0-1 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880621-west-germany-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880621
+DTEND;VALUE=DATE:19880622
+SUMMARY:NETHERLANDS | Euro | Semifinals | ✈️ | West Germany
+DESCRIPTION:Inici: 20:15 (Europe/Madrid) · UEFA Euro\nEstadi: Volksparksta
+ dion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880621-west-germany-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880621T181500Z
+DTEND:19880621T200000Z
+SUMMARY:West Germany 1-2 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880625-soviet-union-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19880625
+DTEND;VALUE=DATE:19880626
+SUMMARY:NETHERLANDS | Euro | Final | ✈️ | Soviet Union
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · UEFA Euro\nEstadi: Olympiastadi
+ on\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19880625-soviet-union-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19880625T133000Z
+DTEND:19880625T151500Z
+SUMMARY:Soviet Union 0-2 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900612-netherlands-egypt-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900612
+DTEND;VALUE=DATE:19900613
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Egypt
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900612-netherlands-egypt@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900612T190000Z
+DTEND:19900612T204500Z
+SUMMARY:Netherlands 1-1 Egypt
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900616-england-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900616
+DTEND;VALUE=DATE:19900617
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900616-england-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900616T190000Z
+DTEND:19900616T204500Z
+SUMMARY:England 0-0 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-republic-of-ireland-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900621
+DTEND;VALUE=DATE:19900622
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Republic of Ireland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-republic-of-ireland-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900621T190000Z
+DTEND:19900621T204500Z
+SUMMARY:Republic of Ireland 1-1 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900624-west-germany-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900624
+DTEND;VALUE=DATE:19900625
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | ✈️ | West Germany
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: San Sir
+ o\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900624-west-germany-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900624T190000Z
+DTEND:19900624T204500Z
+SUMMARY:West Germany 2-1 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920612-netherlands-scotland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19920612
+DTEND;VALUE=DATE:19920613
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Scotland
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · UEFA Euro\nEstadi: Ullevi\, Got
+ henburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920612-netherlands-scotland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19920612T151500Z
+DTEND:19920612T170000Z
+SUMMARY:Netherlands 1-0 Scotland
+DESCRIPTION:UEFA Euro
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920615-netherlands-cis-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19920615
+DTEND;VALUE=DATE:19920616
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | CIS
+DESCRIPTION:Inici: 20:15 (Europe/Madrid) · UEFA Euro\nEstadi: Ullevi\, Got
+ henburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920615-netherlands-cis@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19920615T181500Z
+DTEND:19920615T200000Z
+SUMMARY:Netherlands 0-0 CIS
+DESCRIPTION:UEFA Euro
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920618-netherlands-germany-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19920618
+DTEND;VALUE=DATE:19920619
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 20:15 (Europe/Madrid) · UEFA Euro\nEstadi: Ullevi\, Got
+ henburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920618-netherlands-germany@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19920618T181500Z
+DTEND:19920618T200000Z
+SUMMARY:Netherlands 3-1 Germany
+DESCRIPTION:UEFA Euro
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920622-netherlands-denmark-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19920622
+DTEND;VALUE=DATE:19920623
+SUMMARY:NETHERLANDS | Euro | Semifinals | 🏟️ | Denmark
+DESCRIPTION:Inici: 20:15 (Europe/Madrid) · UEFA Euro\nEstadi: Ullevi\, Got
+ henburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19920622-netherlands-denmark@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19920622T181500Z
+DTEND:19920622T200000Z
+SUMMARY:Netherlands 2-2 Denmark
+DESCRIPTION:UEFA Euro\nDenmark won 5–4 on penalties.
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940620-netherlands-saudi-arabia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940620
+DTEND;VALUE=DATE:19940621
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Saudi Arabia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: RFK Sta
+ dium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940620-netherlands-saudi-arabia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940620T113000Z
+DTEND:19940620T131500Z
+SUMMARY:Netherlands 2-1 Saudi Arabia
+DESCRIPTION:FIFA World Cup
+LOCATION:RFK Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940625-belgium-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940625
+DTEND;VALUE=DATE:19940626
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Belgium
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Citrus 
+ Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940625-belgium-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940625T163000Z
+DTEND:19940625T181500Z
+SUMMARY:Belgium 1-0 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Citrus Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940629-morocco-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940629
+DTEND;VALUE=DATE:19940630
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Morocco
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Citrus 
+ Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940629-morocco-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940629T163000Z
+DTEND:19940629T181500Z
+SUMMARY:Morocco 1-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Citrus Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-netherlands-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940704
+DTEND;VALUE=DATE:19940705
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | 🏟️ | Republic of 
+ Ireland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Citrus 
+ Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-netherlands-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940704T160000Z
+DTEND:19940704T174500Z
+SUMMARY:Netherlands 2-0 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Citrus Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940709-netherlands-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940709
+DTEND;VALUE=DATE:19940710
+SUMMARY:NETHERLANDS | World Cup | Quarts de final | 🏟️ | Brazil
+DESCRIPTION:Inici: 09:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Cotton 
+ Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940709-netherlands-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940709T073000Z
+DTEND:19940709T091500Z
+SUMMARY:Netherlands 2-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960610-netherlands-scotland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960610
+DTEND;VALUE=DATE:19960611
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Scotland
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · UEFA Euro\nEstadi: Villa Park\,
+  Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960610-netherlands-scotland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960610T153000Z
+DTEND:19960610T171500Z
+SUMMARY:Netherlands 0-0 Scotland
+DESCRIPTION:UEFA Euro
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960613-switzerland-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960613
+DTEND;VALUE=DATE:19960614
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | Switzerland
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Euro\nEstadi: Villa Park\,
+  Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960613-switzerland-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960613T183000Z
+DTEND:19960613T201500Z
+SUMMARY:Switzerland 0-2 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960618-netherlands-england-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960618
+DTEND;VALUE=DATE:19960619
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | England
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Euro\nEstadi: Wembley Stad
+ ium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960618-netherlands-england@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960618T183000Z
+DTEND:19960618T201500Z
+SUMMARY:Netherlands 1-4 England
+DESCRIPTION:UEFA Euro
+LOCATION:Wembley Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960622-france-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:19960622
+DTEND;VALUE=DATE:19960623
+SUMMARY:NETHERLANDS | Euro | Quarts de final | ✈️ | France
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · UEFA Euro\nEstadi: Anfield\, Li
+ verpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-19960622-france-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:19960622T173000Z
+DTEND:19960622T191500Z
+SUMMARY:France 0-0 Netherlands
+DESCRIPTION:UEFA Euro\nFrance won 5–4 on penalties.
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980613-netherlands-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980613
+DTEND;VALUE=DATE:19980614
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Belgium
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980613-netherlands-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980613T190000Z
+DTEND:19980613T204500Z
+SUMMARY:Netherlands 0-0 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980620-netherlands-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980620
+DTEND;VALUE=DATE:19980621
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | South Korea
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980620-netherlands-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980620T190000Z
+DTEND:19980620T204500Z
+SUMMARY:Netherlands 5-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-netherlands-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980625
+DTEND;VALUE=DATE:19980626
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade G
+ eoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-netherlands-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980625T140000Z
+DTEND:19980625T154500Z
+SUMMARY:Netherlands 2-2 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980629-netherlands-fr-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980629
+DTEND;VALUE=DATE:19980630
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | 🏟️ | FR Yugoslavi
+ a
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e Toulouse\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980629-netherlands-fr-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980629T190000Z
+DTEND:19980629T204500Z
+SUMMARY:Netherlands 2-1 FR Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de Toulouse\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980704-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980704
+DTEND;VALUE=DATE:19980705
+SUMMARY:NETHERLANDS | World Cup | Quarts de final | 🏟️ | Argentina
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980704-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980704T143000Z
+DTEND:19980704T161500Z
+SUMMARY:Netherlands 2-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980707-brazil-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980707
+DTEND;VALUE=DATE:19980708
+SUMMARY:NETHERLANDS | World Cup | Semifinals | ✈️ | Brazil
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980707-brazil-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980707T190000Z
+DTEND:19980707T204500Z
+SUMMARY:Brazil 1-1 Netherlands
+DESCRIPTION:FIFA World Cup\nBrazil won 4–2 on penalties.
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980711-netherlands-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980711
+DTEND;VALUE=DATE:19980712
+SUMMARY:NETHERLANDS | World Cup | Match for third place | 🏟️ | Croatia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980711-netherlands-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980711T190000Z
+DTEND:19980711T204500Z
+SUMMARY:Netherlands 1-2 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000611-netherlands-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000611
+DTEND;VALUE=DATE:20000612
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Czech Republic
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Amsterdam Ar
+ ena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000611-netherlands-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000611T184500Z
+DTEND:20000611T203000Z
+SUMMARY:Netherlands 1-0 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000616-denmark-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000616
+DTEND;VALUE=DATE:20000617
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | Denmark
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Feijenoord S
+ tadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000616-denmark-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000616T184500Z
+DTEND:20000616T203000Z
+SUMMARY:Denmark 0-3 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000621-france-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000621
+DTEND;VALUE=DATE:20000622
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | France
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Amsterdam Ar
+ ena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000621-france-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000621T184500Z
+DTEND:20000621T203000Z
+SUMMARY:France 2-3 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000625-netherlands-fr-yugoslavia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000625
+DTEND;VALUE=DATE:20000626
+SUMMARY:NETHERLANDS | Euro | Quarts de final | 🏟️ | FR Yugoslavia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Feijenoord S
+ tadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000625-netherlands-fr-yugoslavia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000625T160000Z
+DTEND:20000625T174500Z
+SUMMARY:Netherlands 6-1 FR Yugoslavia
+DESCRIPTION:UEFA Euro
+LOCATION:Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000629-italy-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20000629
+DTEND;VALUE=DATE:20000630
+SUMMARY:NETHERLANDS | Euro | Semifinals | ✈️ | Italy
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Amsterdam Ar
+ ena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20000629-italy-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20000629T160000Z
+DTEND:20000629T174500Z
+SUMMARY:Italy 0-0 Netherlands
+DESCRIPTION:UEFA Euro\nItaly won 3–1 on penalties.
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040615-germany-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040615
+DTEND;VALUE=DATE:20040616
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio do 
+ Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040615-germany-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040615T184500Z
+DTEND:20040615T203000Z
+SUMMARY:Germany 1-1 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040619-netherlands-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040619
+DTEND;VALUE=DATE:20040620
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Czech Republic
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Mun
+ icipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040619-netherlands-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040619T184500Z
+DTEND:20040619T203000Z
+SUMMARY:Netherlands 2-3 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040623-netherlands-latvia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040623
+DTEND;VALUE=DATE:20040624
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Latvia
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Mun
+ icipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040623-netherlands-latvia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040623T184500Z
+DTEND:20040623T203000Z
+SUMMARY:Netherlands 3-0 Latvia
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040626-sweden-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040626
+DTEND;VALUE=DATE:20040627
+SUMMARY:NETHERLANDS | Euro | Quarts de final | ✈️ | Sweden
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Alg
+ arve\, Faro/Loulé
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040626-sweden-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040626T184500Z
+DTEND:20040626T203000Z
+SUMMARY:Sweden 0-0 Netherlands
+DESCRIPTION:UEFA Euro\nNetherlands won 5–4 on penalties.
+LOCATION:Estádio Algarve\, Faro/Loulé
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040630-portugal-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040630
+DTEND;VALUE=DATE:20040701
+SUMMARY:NETHERLANDS | Euro | Semifinals | ✈️ | Portugal
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Jos
+ é Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040630-portugal-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040630T184500Z
+DTEND:20040630T203000Z
+SUMMARY:Portugal 2-1 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060611-serbia-and-montenegro-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060611
+DTEND;VALUE=DATE:20060612
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Serbia and Montenegro
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Zentral
+ stadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060611-serbia-and-montenegro-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060611T130000Z
+DTEND:20060611T144500Z
+SUMMARY:Serbia and Montenegro 0-1 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060616-netherlands-ivory-coast-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060616
+DTEND;VALUE=DATE:20060617
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Ivory Coast
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Gottlie
+ b-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060616-netherlands-ivory-coast@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060616T160000Z
+DTEND:20060616T174500Z
+SUMMARY:Netherlands 2-1 Ivory Coast
+DESCRIPTION:FIFA World Cup
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060621-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060621
+DTEND;VALUE=DATE:20060622
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Argentina
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Waldsta
+ dion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060621-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060621T190000Z
+DTEND:20060621T204500Z
+SUMMARY:Netherlands 0-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060625-portugal-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060625
+DTEND;VALUE=DATE:20060626
+SUMMARY:NETHERLANDS | World Cup | Details | ✈️ | Portugal
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Franken
+ stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060625-portugal-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060625T190000Z
+DTEND:20060625T204500Z
+SUMMARY:Portugal 1-0 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080609-netherlands-italy-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20080609
+DTEND;VALUE=DATE:20080610
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Sui
+ sse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080609-netherlands-italy@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20080609T184500Z
+DTEND:20080609T203000Z
+SUMMARY:Netherlands 3-0 Italy
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080613-netherlands-france-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20080613
+DTEND;VALUE=DATE:20080614
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | France
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Sui
+ sse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080613-netherlands-france@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20080613T184500Z
+DTEND:20080613T203000Z
+SUMMARY:Netherlands 4-1 France
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080617-netherlands-romania-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20080617
+DTEND;VALUE=DATE:20080618
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Romania
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Sui
+ sse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080617-netherlands-romania@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20080617T184500Z
+DTEND:20080617T203000Z
+SUMMARY:Netherlands 2-0 Romania
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080621-netherlands-russia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20080621
+DTEND;VALUE=DATE:20080622
+SUMMARY:NETHERLANDS | Euro | Quarts de final | 🏟️ | Russia
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: St. Jakob-Pa
+ rk\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20080621-netherlands-russia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20080621T184500Z
+DTEND:20080621T203000Z
+SUMMARY:Netherlands 1-3 Russia
+DESCRIPTION:UEFA Euro
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100614-netherlands-denmark-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100614
+DTEND;VALUE=DATE:20100615
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Denmark
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100614-netherlands-denmark@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100614T113000Z
+DTEND:20100614T131500Z
+SUMMARY:Netherlands 2-0 Denmark
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100619-netherlands-japan-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100619
+DTEND;VALUE=DATE:20100620
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Japan
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100619-netherlands-japan@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100619T113000Z
+DTEND:20100619T131500Z
+SUMMARY:Netherlands 1-0 Japan
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100624-cameroon-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100624
+DTEND;VALUE=DATE:20100625
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Cameroon
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Cape To
+ wn Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100624-cameroon-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100624T183000Z
+DTEND:20100624T201500Z
+SUMMARY:Cameroon 1-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Cape Town Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-netherlands-slovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100628
+DTEND;VALUE=DATE:20100629
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | 🏟️ | Slovakia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-netherlands-slovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100628T140000Z
+DTEND:20100628T154500Z
+SUMMARY:Netherlands 2-1 Slovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100702-netherlands-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100702
+DTEND;VALUE=DATE:20100703
+SUMMARY:NETHERLANDS | World Cup | Quarts de final | 🏟️ | Brazil
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nelson 
+ Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100702-netherlands-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100702T140000Z
+DTEND:20100702T154500Z
+SUMMARY:Netherlands 2-1 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100706-uruguay-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100706
+DTEND;VALUE=DATE:20100707
+SUMMARY:NETHERLANDS | World Cup | Semifinals | ✈️ | Uruguay
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Cape To
+ wn Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100706-uruguay-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100706T183000Z
+DTEND:20100706T201500Z
+SUMMARY:Uruguay 2-3 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Cape Town Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100711-netherlands-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100711
+DTEND;VALUE=DATE:20100712
+SUMMARY:NETHERLANDS | World Cup | Final | 🏟️ | Spain
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100711-netherlands-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100711T183000Z
+DTEND:20100711T201500Z
+SUMMARY:Netherlands 0-1 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120609-netherlands-denmark-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120609
+DTEND;VALUE=DATE:20120610
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Denmark
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Metalist Sta
+ dium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120609-netherlands-denmark@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120609T160000Z
+DTEND:20120609T174500Z
+SUMMARY:Netherlands 0-1 Denmark
+DESCRIPTION:UEFA Euro
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120613-netherlands-germany-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Metalist Sta
+ dium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120613-netherlands-germany@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120613T184500Z
+DTEND:20120613T203000Z
+SUMMARY:Netherlands 1-2 Germany
+DESCRIPTION:UEFA Euro
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120617-portugal-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20120617
+DTEND;VALUE=DATE:20120618
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | Portugal
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Metalist Sta
+ dium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20120617-portugal-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20120617T184500Z
+DTEND:20120617T203000Z
+SUMMARY:Portugal 2-1 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140613-spain-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140613
+DTEND;VALUE=DATE:20140614
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140613-spain-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140613T190000Z
+DTEND:20140613T204500Z
+SUMMARY:Spain 1-5 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Itaipava Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140618-australia-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140618
+DTEND;VALUE=DATE:20140619
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Australia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140618-australia-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140618T160000Z
+DTEND:20140618T174500Z
+SUMMARY:Australia 2-3 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-netherlands-chile-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140623
+DTEND;VALUE=DATE:20140624
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Chile
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ e São Paulo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-netherlands-chile@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140623T160000Z
+DTEND:20140623T174500Z
+SUMMARY:Netherlands 2-0 Chile
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena de São Paulo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140629-netherlands-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140629
+DTEND;VALUE=DATE:20140630
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | 🏟️ | Mexico
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140629-netherlands-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140629T160000Z
+DTEND:20140629T174500Z
+SUMMARY:Netherlands 2-1 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140705-netherlands-costa-rica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140705
+DTEND;VALUE=DATE:20140706
+SUMMARY:NETHERLANDS | World Cup | Quarts de final | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140705-netherlands-costa-rica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140705T200000Z
+DTEND:20140705T214500Z
+SUMMARY:Netherlands 0-0 Costa Rica
+DESCRIPTION:FIFA World Cup\nNetherlands won 4–3 on penalties.
+LOCATION:Itaipava Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140709-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140709
+DTEND;VALUE=DATE:20140710
+SUMMARY:NETHERLANDS | World Cup | Semifinals | 🏟️ | Argentina
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena C
+ orinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140709-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140709T200000Z
+DTEND:20140709T214500Z
+SUMMARY:Netherlands 0-0 Argentina
+DESCRIPTION:FIFA World Cup\nArgentina won 4–2 on penalties.
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140712-brazil-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140712
+DTEND;VALUE=DATE:20140713
+SUMMARY:NETHERLANDS | World Cup | Match for third place | ✈️ | Brazil
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140712-brazil-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140712T200000Z
+DTEND:20140712T214500Z
+SUMMARY:Brazil 0-3 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20180909-france-netherlands-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -229,6 +1756,74 @@ DESCRIPTION:UEFA Nations League
 LOCATION:Silesian Stadium\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
+UID:uefaeuro-20210613-netherlands-ukraine-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210613
+DTEND;VALUE=DATE:20210614
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Ukraine
+DESCRIPTION:UEFA Euro\nEstadi: Johan Cruyff Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210613-netherlands-ukraine@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210613
+DTEND;VALUE=DATE:20210614
+SUMMARY:Netherlands 3-2 Ukraine
+DESCRIPTION:UEFA Euro
+LOCATION:Johan Cruyff Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210617-netherlands-austria-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210617
+DTEND;VALUE=DATE:20210618
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Austria
+DESCRIPTION:UEFA Euro\nEstadi: Johan Cruyff Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210617-netherlands-austria@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210617
+DTEND;VALUE=DATE:20210618
+SUMMARY:Netherlands 2-0 Austria
+DESCRIPTION:UEFA Euro
+LOCATION:Johan Cruyff Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210621-north-macedonia-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210621
+DTEND;VALUE=DATE:20210622
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | North Macedonia
+DESCRIPTION:UEFA Euro\nEstadi: Johan Cruyff Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210621-north-macedonia-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210621
+DTEND;VALUE=DATE:20210622
+SUMMARY:North Macedonia 0-3 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Johan Cruyff Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210627-netherlands-czech-republic-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210627
+DTEND;VALUE=DATE:20210628
+SUMMARY:NETHERLANDS | Euro | Vuitens de final | 🏟️ | Czech Republic
+DESCRIPTION:UEFA Euro\nEstadi: Puskás Aréna\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20210627-netherlands-czech-republic@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20210627
+DTEND;VALUE=DATE:20210628
+SUMMARY:Netherlands 0-2 Czech Republic
+DESCRIPTION:UEFA Euro
+LOCATION:Puskás Aréna\, Budapest
+END:VEVENT
+BEGIN:VEVENT
 UID:nationsleague-20220603-belgium-netherlands-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220603
@@ -337,6 +1932,97 @@ DESCRIPTION:UEFA Nations League
 LOCATION:Johan Cruyff Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
+UID:worldcup-20221121-senegal-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221121
+DTEND;VALUE=DATE:20221122
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Senegal
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Thum
+ ama Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221121-senegal-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221121T160000Z
+DTEND:20221121T174500Z
+SUMMARY:Senegal 0-2 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Thumama Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-netherlands-ecuador-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221125
+DTEND;VALUE=DATE:20221126
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Ecuador
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Khalifa
+  International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-netherlands-ecuador@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221125T160000Z
+DTEND:20221125T174500Z
+SUMMARY:Netherlands 1-1 Ecuador
+DESCRIPTION:FIFA World Cup
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-netherlands-qatar-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221129
+DTEND;VALUE=DATE:20221130
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Qatar
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Bayt
+  Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-netherlands-qatar@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221129T150000Z
+DTEND:20221129T164500Z
+SUMMARY:Netherlands 2-0 Qatar
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Bayt Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-netherlands-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:NETHERLANDS | World Cup | Vuitens de final | 🏟️ | United State
+ s
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Khalifa
+  International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-netherlands-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221203T150000Z
+DTEND:20221203T164500Z
+SUMMARY:Netherlands 3-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221209-netherlands-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221209
+DTEND;VALUE=DATE:20221210
+SUMMARY:NETHERLANDS | World Cup | Details | 🏟️ | Argentina
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lusail 
+ Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221209-netherlands-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221209T190000Z
+DTEND:20221209T204500Z
+SUMMARY:Netherlands 2-2 Argentina
+DESCRIPTION:FIFA World Cup\nArgentina won 4–3 on penalties.
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
 UID:nationsleague-20230614-netherlands-croatia-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230614
@@ -373,6 +2059,114 @@ DTEND:20230618T144500Z
 SUMMARY:Netherlands 2-3 Italy
 DESCRIPTION:UEFA Nations League
 LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240616-poland-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240616
+DTEND;VALUE=DATE:20240617
+SUMMARY:NETHERLANDS | Euro | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · UEFA Euro\nEstadi: Volksparksta
+ dion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240616-poland-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240616T130000Z
+DTEND:20240616T144500Z
+SUMMARY:Poland 1-2 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240621-netherlands-france-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240621
+DTEND;VALUE=DATE:20240622
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Red Bull Are
+ na\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240621-netherlands-france@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240621T190000Z
+DTEND:20240621T204500Z
+SUMMARY:Netherlands 0-0 France
+DESCRIPTION:UEFA Euro
+LOCATION:Red Bull Arena\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240625-netherlands-austria-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240625
+DTEND;VALUE=DATE:20240626
+SUMMARY:NETHERLANDS | Euro | Matches | 🏟️ | Austria
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Olympiastadi
+ on\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240625-netherlands-austria@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240625T160000Z
+DTEND:20240625T174500Z
+SUMMARY:Netherlands 2-3 Austria
+DESCRIPTION:UEFA Euro
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240702-romania-netherlands-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240702
+DTEND;VALUE=DATE:20240703
+SUMMARY:NETHERLANDS | Euro | Vuitens de final | ✈️ | Romania
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Allianz Aren
+ a\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240702-romania-netherlands@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240702T160000Z
+DTEND:20240702T174500Z
+SUMMARY:Romania 0-3 Netherlands
+DESCRIPTION:UEFA Euro
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240706-netherlands-turkiye-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240706
+DTEND;VALUE=DATE:20240707
+SUMMARY:NETHERLANDS | Euro | Quarts de final | 🏟️ | Türkiye
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Olympiastadi
+ on\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240706-netherlands-turkiye@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240706T190000Z
+DTEND:20240706T204500Z
+SUMMARY:Netherlands 2-1 Türkiye
+DESCRIPTION:UEFA Euro
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240710-netherlands-england-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20240710
+DTEND;VALUE=DATE:20240711
+SUMMARY:NETHERLANDS | Euro | Semifinals | 🏟️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Euro\nEstadi: Westfalensta
+ dion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20240710-netherlands-england@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20240710T190000Z
+DTEND:20240710T204500Z
+SUMMARY:Netherlands 1-2 England
+DESCRIPTION:UEFA Euro
+LOCATION:Westfalenstadion\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20240907-netherlands-bosnia-and-herzegovina-dia@sportcal
@@ -519,6 +2313,78 @@ DTEND:20250323T213000Z
 SUMMARY:Spain 3-3 Netherlands
 DESCRIPTION:UEFA Nations League\nSpain won 5–4 on penalties.
 LOCATION:Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260614-netherlands-japan-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Japan
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: AT&T St
+ adium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260614-netherlands-japan@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260614T080000Z
+DTEND:20260614T094500Z
+SUMMARY:Netherlands 2-2 Japan
+DESCRIPTION:FIFA World Cup
+LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260620-netherlands-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Sweden
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: NRG Sta
+ dium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260620-netherlands-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260620T170000Z
+DTEND:20260620T184500Z
+SUMMARY:Netherlands 5-1 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-tunisia-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:NETHERLANDS | World Cup | Matches | ✈️ | Tunisia
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arrowhe
+ ad Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-tunisia-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260625T110000Z
+DTEND:20260625T124500Z
+SUMMARY:Tunisia 1-3 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Arrowhead Stadium\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260629-netherlands-morocco-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:NETHERLANDS | World Cup | Matches | 🏟️ | Morocco
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260629-netherlands-morocco@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260629T130000Z
+DTEND:20260629T144500Z
+SUMMARY:Netherlands 1-1 Morocco
+DESCRIPTION:FIFA World Cup\nMorocco won 3–2 on penalties.
+LOCATION:Estadio BBVA\, Guadalupe
 END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20260924-netherlands-germany-dia@sportcal

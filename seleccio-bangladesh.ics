@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bangladesh · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Asian Cup.
+X-SPORTCAL-COMBINED:afcasiancup
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:asia
+BEGIN:VEVENT
+UID:afcasiancup-19800916-north-korea-bangladesh-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:BANGLADESH | Asian Cup | Fase de grups - Grup A | ✈️ | North Ko
+ rea
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800916-north-korea-bangladesh@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:North Korea 3-2 Bangladesh
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800919-bangladesh-syria-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800919
+DTEND;VALUE=DATE:19800920
+SUMMARY:BANGLADESH | Asian Cup | Fase de grups - Grup A | 🏟️ | Syria
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800919-bangladesh-syria@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800919
+DTEND;VALUE=DATE:19800920
+SUMMARY:Bangladesh 0-1 Syria
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800922-iran-bangladesh-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800922
+DTEND;VALUE=DATE:19800923
+SUMMARY:BANGLADESH | Asian Cup | Fase de grups - Grup A | ✈️ | Iran
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800922-iran-bangladesh@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800922
+DTEND;VALUE=DATE:19800923
+SUMMARY:Iran 7-0 Bangladesh
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800925-china-bangladesh-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800925
+DTEND;VALUE=DATE:19800926
+SUMMARY:BANGLADESH | Asian Cup | Fase de grups - Grup A | ✈️ | China
+DESCRIPTION:AFC Asian Cup\nEstadi: Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19800925-china-bangladesh@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19800925
+DTEND;VALUE=DATE:19800926
+SUMMARY:China 6-0 Bangladesh
+DESCRIPTION:AFC Asian Cup
+LOCATION:Sabah Al-Salem Stadium\, Kuwait City
+END:VEVENT
+END:VCALENDAR

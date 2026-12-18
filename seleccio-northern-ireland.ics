@@ -4,11 +4,317 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Northern Ireland · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Nations League.
-X-SPORTCAL-COMBINED:nationsleague
+X-WR-CALDESC:Totes les competicions: Nations League\, Euro\, World Cup.
+X-SPORTCAL-COMBINED:nationsleague,uefaeuro,worldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:M
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:worldcup-19580608-northern-ireland-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580608
+DTEND;VALUE=DATE:19580609
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | 🏟️ | Czechoslovakia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Örjans
+  Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580608-northern-ireland-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580608T180000Z
+DTEND:19580608T194500Z
+SUMMARY:Northern Ireland 1-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Örjans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-argentina-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580611
+DTEND;VALUE=DATE:19580612
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | Argentina
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Örjans
+  Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-argentina-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580611T180000Z
+DTEND:19580611T194500Z
+SUMMARY:Argentina 3-1 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Örjans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-west-germany-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580615
+DTEND;VALUE=DATE:19580616
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | West Germany
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Malmö 
+ Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-west-germany-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580615T180000Z
+DTEND:19580615T194500Z
+SUMMARY:West Germany 2-2 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580617-northern-ireland-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580617
+DTEND;VALUE=DATE:19580618
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | 🏟️ | Czechoslovakia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Malmö 
+ Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580617-northern-ireland-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580617T180000Z
+DTEND:19580617T194500Z
+SUMMARY:Northern Ireland 2-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580619-france-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580619
+DTEND;VALUE=DATE:19580620
+SUMMARY:NORTHERN IRELAND | World Cup | Quarts de final | ✈️ | France
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Idrotts
+ parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580619-france-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580619T180000Z
+DTEND:19580619T194500Z
+SUMMARY:France 4-0 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Idrottsparken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820617-yugoslavia-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820617
+DTEND;VALUE=DATE:19820618
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | Yugoslavia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: La Roma
+ reda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820617-yugoslavia-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820617T190000Z
+DTEND:19820617T204500Z
+SUMMARY:Yugoslavia 0-0 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820621-honduras-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820621
+DTEND;VALUE=DATE:19820622
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | Honduras
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: La Roma
+ reda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820621-honduras-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820621T190000Z
+DTEND:19820621T204500Z
+SUMMARY:Honduras 1-1 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820625-spain-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820625
+DTEND;VALUE=DATE:19820626
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820625-spain-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820625T190000Z
+DTEND:19820625T204500Z
+SUMMARY:Spain 0-1 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820701-austria-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820701
+DTEND;VALUE=DATE:19820702
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | Austria
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Vicente
+  Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820701-austria-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820701T151500Z
+DTEND:19820701T170000Z
+SUMMARY:Austria 2-2 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820704-france-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820704
+DTEND;VALUE=DATE:19820705
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | France
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Vicente
+  Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820704-france-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820704T151500Z
+DTEND:19820704T170000Z
+SUMMARY:France 4-1 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860603-algeria-northern-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860603
+DTEND;VALUE=DATE:19860604
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | ✈️ | Algeria
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Tres de Marzo\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860603-algeria-northern-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860603T040000Z
+DTEND:19860603T054500Z
+SUMMARY:Algeria 1-1 Northern Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Tres de Marzo\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860607-northern-ireland-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860607
+DTEND;VALUE=DATE:19860608
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Tres de Marzo\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860607-northern-ireland-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860607T040000Z
+DTEND:19860607T054500Z
+SUMMARY:Northern Ireland 1-2 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Tres de Marzo\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860612-northern-ireland-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860612
+DTEND;VALUE=DATE:19860613
+SUMMARY:NORTHERN IRELAND | World Cup | Matches | 🏟️ | Brazil
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860612-northern-ireland-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860612T040000Z
+DTEND:19860612T054500Z
+SUMMARY:Northern Ireland 0-3 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160612-poland-northern-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160612
+DTEND;VALUE=DATE:20160613
+SUMMARY:NORTHERN IRELAND | Euro | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Stade de Nic
+ e\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160612-poland-northern-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160612T160000Z
+DTEND:20160612T174500Z
+SUMMARY:Poland 1-0 Northern Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Stade de Nice\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160616-ukraine-northern-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160616
+DTEND;VALUE=DATE:20160617
+SUMMARY:NORTHERN IRELAND | Euro | Matches | ✈️ | Ukraine
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Parc Olympiq
+ ue Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160616-ukraine-northern-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160616T160000Z
+DTEND:20160616T174500Z
+SUMMARY:Ukraine 0-2 Northern Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160621-northern-ireland-germany-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160621
+DTEND;VALUE=DATE:20160622
+SUMMARY:NORTHERN IRELAND | Euro | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Parc des Pri
+ nces\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160621-northern-ireland-germany@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160621T160000Z
+DTEND:20160621T174500Z
+SUMMARY:Northern Ireland 0-1 Germany
+DESCRIPTION:UEFA Euro
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160625-wales-northern-ireland-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20160625
+DTEND;VALUE=DATE:20160626
+SUMMARY:NORTHERN IRELAND | Euro | Vuitens de final | ✈️ | Wales
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Parc des Pri
+ nces\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20160625-wales-northern-ireland@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20160625T160000Z
+DTEND:20160625T174500Z
+SUMMARY:Wales 1-0 Northern Ireland
+DESCRIPTION:UEFA Euro
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
 BEGIN:VEVENT
 UID:nationsleague-20180908-northern-ireland-bosnia-and-herzegovina-dia@spor
  tcal

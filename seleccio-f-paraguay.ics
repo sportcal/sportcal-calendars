@@ -4,14 +4,248 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Paraguay · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa América Fem.
-X-SPORTCAL-COMBINED:copaamericafem
+X-WR-CALDESC:Totes les competicions: Copa América Fem\, W Gold Cup.
+X-SPORTCAL-COMBINED:copaamericafem,wgoldcup
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:F
 X-SPORTCAL-CONTINENT:south-america
 BEGIN:VEVENT
+UID:copaamericafem-19980301-paraguay-uruguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980301
+DTEND;VALUE=DATE:19980302
+SUMMARY:PARAGUAY | Copa América Fem | Fase de grups | 🏟️ | Uruguay
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
+  Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980301-paraguay-uruguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART:19980301T170000Z
+DTEND:19980301T184500Z
+SUMMARY:Paraguay 3-2 Uruguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980303-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980303
+DTEND;VALUE=DATE:19980304
+SUMMARY:PARAGUAY | Copa América Fem | Fase de grups | ✈️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980303-argentina-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980303
+DTEND;VALUE=DATE:19980304
+SUMMARY:Argentina 3-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980307-ecuador-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980307
+DTEND;VALUE=DATE:19980308
+SUMMARY:PARAGUAY | Copa América Fem | Fase de grups | ✈️ | Ecuador
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980307-ecuador-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980307
+DTEND;VALUE=DATE:19980308
+SUMMARY:Ecuador 3-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-bolivia-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:PARAGUAY | Copa América Fem | Fase de grups | ✈️ | Bolivia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-19980309-bolivia-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:19980309
+DTEND;VALUE=DATE:19980310
+SUMMARY:Bolivia 2-3 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:PARAGUAY | Copa América Fem | Primera ronda | ✈️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Padre Ernesto Martearen
+ a\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030409-argentina-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030409
+DTEND;VALUE=DATE:20030410
+SUMMARY:Argentina 3-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Padre Ernesto Martearena\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030411-uruguay-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030411
+DTEND;VALUE=DATE:20030412
+SUMMARY:PARAGUAY | Copa América Fem | Primera ronda | ✈️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio Padre Ernesto Martearen
+ a\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20030411-uruguay-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20030411
+DTEND;VALUE=DATE:20030412
+SUMMARY:Uruguay 1-3 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio Padre Ernesto Martearena\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061111-paraguay-brazil-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061111
+DTEND;VALUE=DATE:20061112
+SUMMARY:PARAGUAY | Copa América Fem | Primera ronda | 🏟️ | Brazil
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061111-paraguay-brazil@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061111
+DTEND;VALUE=DATE:20061112
+SUMMARY:Paraguay 1-4 Brazil
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061113-bolivia-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061113
+DTEND;VALUE=DATE:20061114
+SUMMARY:PARAGUAY | Copa América Fem | Primera ronda | ✈️ | Bolivia
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061113-bolivia-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061113
+DTEND;VALUE=DATE:20061114
+SUMMARY:Bolivia 1-5 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061115-venezuela-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061115
+DTEND;VALUE=DATE:20061116
+SUMMARY:PARAGUAY | Copa América Fem | Primera ronda | ✈️ | Venezuela
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061115-venezuela-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061115
+DTEND;VALUE=DATE:20061116
+SUMMARY:Venezuela 1-3 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061119-paraguay-peru-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061119
+DTEND;VALUE=DATE:20061120
+SUMMARY:PARAGUAY | Copa América Fem | Primera ronda | 🏟️ | Peru
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061119-paraguay-peru@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061119
+DTEND;VALUE=DATE:20061120
+SUMMARY:Paraguay 2-1 Peru
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061122-argentina-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061122
+DTEND;VALUE=DATE:20061123
+SUMMARY:PARAGUAY | Copa América Fem | Final round | ✈️ | Argentina
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061122-argentina-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061122
+DTEND;VALUE=DATE:20061123
+SUMMARY:Argentina 0-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061124-brazil-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061124
+DTEND;VALUE=DATE:20061125
+SUMMARY:PARAGUAY | Copa América Fem | Final round | ✈️ | Brazil
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061124-brazil-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061124
+DTEND;VALUE=DATE:20061125
+SUMMARY:Brazil 6-0 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061126-uruguay-paraguay-dia@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061126
+DTEND;VALUE=DATE:20061127
+SUMMARY:PARAGUAY | Copa América Fem | Final round | ✈️ | Uruguay
+DESCRIPTION:Copa América Femenina\nEstadi: Estadio José María Minella\, 
+ Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamericafem-20061126-uruguay-paraguay@sportcal
+DTSTAMP:20261218T205152Z
+DTSTART;VALUE=DATE:20061126
+DTEND;VALUE=DATE:20061127
+SUMMARY:Uruguay 3-2 Paraguay
+DESCRIPTION:Copa América Femenina
+LOCATION:Estadio José María Minella\, Mar del Plata
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20101105-paraguay-colombia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101105
 DTEND;VALUE=DATE:20101106
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | 🏟️ | Colombia
@@ -20,7 +254,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101105-paraguay-colombia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101105T220000Z
 DTEND:20101105T234500Z
 SUMMARY:Paraguay 0-3 Colombia
@@ -29,7 +263,7 @@ LOCATION:Estadio Federativo Reina del Cisne\, Loja
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101107-venezuela-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101107
 DTEND;VALUE=DATE:20101108
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | ✈️ | Venezuela
@@ -38,7 +272,7 @@ DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101107-venezuela-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101107T160000Z
 DTEND:20101107T174500Z
 SUMMARY:Venezuela 0-4 Paraguay
@@ -47,7 +281,7 @@ LOCATION:Estadio Federativo Reina del Cisne\, Loja
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101109-paraguay-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101109
 DTEND;VALUE=DATE:20101110
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | 🏟️ | Uruguay
@@ -56,7 +290,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101109-paraguay-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101109T210000Z
 DTEND:20101109T224500Z
 SUMMARY:Paraguay 4-0 Uruguay
@@ -65,7 +299,7 @@ LOCATION:Estadio Jorge Andrade\, Azogues
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20101113
 DTEND;VALUE=DATE:20101114
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | ✈️ | Brazil
@@ -74,7 +308,7 @@ DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20101113-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20101113T210000Z
 DTEND:20101113T224500Z
 SUMMARY:Brazil 3-0 Paraguay
@@ -83,7 +317,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-paraguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140914
 DTEND;VALUE=DATE:20140915
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | 🏟️ | Brazil
@@ -92,7 +326,7 @@ DESCRIPTION:Inici: 22:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140914-paraguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140914T201000Z
 DTEND:20140914T215500Z
 SUMMARY:Paraguay 1-4 Brazil
@@ -101,7 +335,7 @@ LOCATION:Estadio Bellavista\, Ambato
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140917
 DTEND;VALUE=DATE:20140918
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | ✈️ | Argentina
@@ -110,7 +344,7 @@ DESCRIPTION:Inici: 02:10 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140917-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140917T001000Z
 DTEND:20140917T015500Z
 SUMMARY:Argentina 1-0 Paraguay
@@ -119,7 +353,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140919-bolivia-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140918T220000Z
 DTEND:20140918T234500Z
 SUMMARY:Bolivia 2-10 Paraguay
@@ -128,7 +362,7 @@ LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140919-bolivia-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140919
 DTEND;VALUE=DATE:20140920
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | ✈️ | Bolivia
@@ -137,7 +371,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-paraguay-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20140920
 DTEND;VALUE=DATE:20140921
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | 🏟️ | Chile
@@ -146,7 +380,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20140920-paraguay-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20140920T190000Z
 DTEND:20140920T204500Z
 SUMMARY:Paraguay 3-2 Chile
@@ -155,7 +389,7 @@ LOCATION:Estadio Jorge Andrade\, Azogues
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180405-chile-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180404T220000Z
 DTEND:20180404T234500Z
 SUMMARY:Chile 1-1 Paraguay
@@ -164,7 +398,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180405-chile-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180405
 DTEND;VALUE=DATE:20180406
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | ✈️ | Chile
@@ -173,7 +407,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180406-paraguay-peru-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180406
 DTEND;VALUE=DATE:20180407
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | 🏟️ | Peru
@@ -182,7 +416,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180406-paraguay-peru@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180406T194500Z
 DTEND:20180406T213000Z
 SUMMARY:Paraguay 3-0 Peru
@@ -191,7 +425,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180409-colombia-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180408T220000Z
 DTEND:20180408T234500Z
 SUMMARY:Colombia 5-1 Paraguay
@@ -200,7 +434,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180409-colombia-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180409
 DTEND;VALUE=DATE:20180410
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | ✈️ | Colombia
@@ -209,7 +443,7 @@ DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180412-paraguay-uruguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20180412
 DTEND;VALUE=DATE:20180413
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | 🏟️ | Uruguay
@@ -218,7 +452,7 @@ DESCRIPTION:Inici: 21:45 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20180412-paraguay-uruguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20180412T194500Z
 DTEND:20180412T213000Z
 SUMMARY:Paraguay 2-1 Uruguay
@@ -227,7 +461,7 @@ LOCATION:Estadio La Portada\, La Serena
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220709-colombia-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220709
 DTEND;VALUE=DATE:20220710
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | ✈️ | Colombia
@@ -236,7 +470,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220709-colombia-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220709T000000Z
 DTEND:20220709T014500Z
 SUMMARY:Colombia 4-2 Paraguay
@@ -245,7 +479,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220711-paraguay-chile-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220711
 DTEND;VALUE=DATE:20220712
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | 🏟️ | Chile
@@ -254,7 +488,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220711-paraguay-chile@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220711T210000Z
 DTEND:20220711T224500Z
 SUMMARY:Paraguay 3-2 Chile
@@ -263,7 +497,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220714-paraguay-bolivia-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220714
 DTEND;VALUE=DATE:20220715
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | 🏟️ | Bolivia
@@ -272,7 +506,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220714-paraguay-bolivia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220714T210000Z
 DTEND:20220714T224500Z
 SUMMARY:Paraguay 2-0 Bolivia
@@ -281,7 +515,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220721-ecuador-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220721
 DTEND;VALUE=DATE:20220722
 SUMMARY:PARAGUAY | Copa América Fem | Grup A | ✈️ | Ecuador
@@ -290,7 +524,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220721-ecuador-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220721T000000Z
 DTEND:20220721T014500Z
 SUMMARY:Ecuador 1-2 Paraguay
@@ -299,7 +533,7 @@ LOCATION:Estadio Pascual Guerrero\, Cali
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220727-brazil-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220727
 DTEND;VALUE=DATE:20220728
 SUMMARY:PARAGUAY | Copa América Fem | Semifinals | ✈️ | Brazil
@@ -308,7 +542,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220727-brazil-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220727T000000Z
 DTEND:20220727T014500Z
 SUMMARY:Brazil 2-0 Paraguay
@@ -317,7 +551,7 @@ LOCATION:Estadio Alfonso López\, Bucaramanga
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220730-argentina-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20220730
 DTEND;VALUE=DATE:20220731
 SUMMARY:PARAGUAY | Copa América Fem | Partit pel tercer lloc | ✈️ | Ar
@@ -327,7 +561,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20220730-argentina-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20220730T000000Z
 DTEND:20220730T014500Z
 SUMMARY:Argentina 3-1 Paraguay
@@ -335,8 +569,82 @@ DESCRIPTION:Copa América Femenina
 LOCATION:Estadio Centenario\, Armenia
 END:VEVENT
 BEGIN:VEVENT
+UID:wgoldcup-20240223-costa-rica-paraguay-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240223
+DTEND;VALUE=DATE:20240224
+SUMMARY:PARAGUAY | W Gold Cup | Fase de grups - Grup C | ✈️ | Costa Ric
+ a
+DESCRIPTION:Inici: 01:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240223-costa-rica-paraguay@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240223T001500Z
+DTEND:20240223T020000Z
+SUMMARY:Costa Rica 0-1 Paraguay
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240226-paraguay-canada@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240225T230000Z
+DTEND:20240226T004500Z
+SUMMARY:Paraguay 0-4 Canada
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240226-paraguay-canada-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240226
+DTEND;VALUE=DATE:20240227
+SUMMARY:PARAGUAY | W Gold Cup | Fase de grups - Grup C | 🏟️ | Canada
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240229-paraguay-el-salvador-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240229
+DTEND;VALUE=DATE:20240301
+SUMMARY:PARAGUAY | W Gold Cup | Fase de grups - Grup C | 🏟️ | El Salva
+ dor
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240229-paraguay-el-salvador@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240229T030000Z
+DTEND:20240229T044500Z
+SUMMARY:Paraguay 3-2 El Salvador
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240304-mexico-paraguay-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240304
+DTEND;VALUE=DATE:20240305
+SUMMARY:PARAGUAY | W Gold Cup | Quarts de final | ✈️ | Mexico
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: BM
+ O Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240304-mexico-paraguay@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240304T010000Z
+DTEND:20240304T024500Z
+SUMMARY:Mexico 3-2 Paraguay
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:BMO Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
 UID:copaamericafem-20250713-bolivia-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250713
 DTEND;VALUE=DATE:20250714
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | ✈️ | Bolivia
@@ -345,7 +653,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250713-bolivia-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250713T210000Z
 DTEND:20250713T224500Z
 SUMMARY:Bolivia 0-4 Paraguay
@@ -354,7 +662,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250720-colombia-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250720
 DTEND;VALUE=DATE:20250721
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | ✈️ | Colombia
@@ -363,7 +671,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250720-colombia-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250720T000000Z
 DTEND:20250720T014500Z
 SUMMARY:Colombia 4-1 Paraguay
@@ -372,7 +680,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250723-paraguay-brazil-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250723
 DTEND;VALUE=DATE:20250724
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | 🏟️ | Brazil
@@ -381,7 +689,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250723-paraguay-brazil@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250723T000000Z
 DTEND:20250723T014500Z
 SUMMARY:Paraguay 1-4 Brazil
@@ -390,7 +698,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250726-paraguay-venezuela-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250726
 DTEND;VALUE=DATE:20250727
 SUMMARY:PARAGUAY | Copa América Fem | Grup B | 🏟️ | Venezuela
@@ -399,7 +707,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250726-paraguay-venezuela@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250726T000000Z
 DTEND:20250726T014500Z
 SUMMARY:Paraguay 2-1 Venezuela
@@ -408,7 +716,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250728-chile-paraguay-dia@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART;VALUE=DATE:20250728
 DTEND;VALUE=DATE:20250729
 SUMMARY:PARAGUAY | Copa América Fem | Fifth place play-off | ✈️ | Chil
@@ -418,7 +726,7 @@ DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa América Femenina\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:copaamericafem-20250728-chile-paraguay@sportcal
-DTSTAMP:20261218T160237Z
+DTSTAMP:20261218T205152Z
 DTSTART:20250728T210000Z
 DTEND:20250728T224500Z
 SUMMARY:Chile 0-1 Paraguay

@@ -4,11 +4,171 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Portugal · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League.
-X-SPORTCAL-COMBINED:uefawomenseuro,uwnl
+X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League\
+ , Women's World Cup.
+X-SPORTCAL-COMBINED:uefawomenseuro,uwnl,wwc
 X-SPORTCAL-KIND:national-team
 X-SPORTCAL-SEX:F
 X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:uefawomenseuro-20170719-spain-portugal-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170719
+DTEND;VALUE=DATE:20170720
+SUMMARY:PORTUGAL | Women's Euro | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De V
+ ijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170719-spain-portugal@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170719T160000Z
+DTEND:20170719T174500Z
+SUMMARY:Spain 2-0 Portugal
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Vijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170723-scotland-portugal-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170723
+DTEND;VALUE=DATE:20170724
+SUMMARY:PORTUGAL | Women's Euro | Matches | ✈️ | Scotland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Spar
+ ta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170723-scotland-portugal@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170723T160000Z
+DTEND:20170723T174500Z
+SUMMARY:Scotland 1-2 Portugal
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Sparta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170727-portugal-england-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170727
+DTEND;VALUE=DATE:20170728
+SUMMARY:PORTUGAL | Women's Euro | Matches | 🏟️ | England
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Koni
+ ng Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170727-portugal-england@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170727T184500Z
+DTEND:20170727T203000Z
+SUMMARY:Portugal 1-2 England
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220709-portugal-switzerland-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220709
+DTEND;VALUE=DATE:20220710
+SUMMARY:PORTUGAL | Women's Euro | Matches | 🏟️ | Switzerland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Leig
+ h Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220709-portugal-switzerland@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220709T160000Z
+DTEND:20220709T174500Z
+SUMMARY:Portugal 2-2 Switzerland
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220713-netherlands-portugal-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220713
+DTEND;VALUE=DATE:20220714
+SUMMARY:PORTUGAL | Women's Euro | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Leig
+ h Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220713-netherlands-portugal@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220713T190000Z
+DTEND:20220713T204500Z
+SUMMARY:Netherlands 3-2 Portugal
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220717-sweden-portugal-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220717
+DTEND;VALUE=DATE:20220718
+SUMMARY:PORTUGAL | Women's Euro | Matches | ✈️ | Sweden
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Leig
+ h Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220717-sweden-portugal@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220717T160000Z
+DTEND:20220717T174500Z
+SUMMARY:Sweden 5-0 Portugal
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-netherlands-portugal-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:PORTUGAL | Women's World Cup | Grup E | ✈️ | Netherlands
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-netherlands-portugal@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:Netherlands 1-0 Portugal
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230727-portugal-vietnam-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230727
+DTEND;VALUE=DATE:20230728
+SUMMARY:PORTUGAL | Women's World Cup | Grup E | 🏟️ | Vietnam
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230727-portugal-vietnam@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230727
+DTEND;VALUE=DATE:20230728
+SUMMARY:Portugal 2-0 Vietnam
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230801-portugal-united-states-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230801
+DTEND;VALUE=DATE:20230802
+SUMMARY:PORTUGAL | Women's World Cup | Grup E | 🏟️ | United States
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230801-portugal-united-states@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230801
+DTEND;VALUE=DATE:20230802
+SUMMARY:Portugal 0-0 United States
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
 BEGIN:VEVENT
 UID:uwnl-20230922-france-portugal-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -239,7 +399,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250703-spain-portugal-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250703
 DTEND;VALUE=DATE:20250704
 SUMMARY:PORTUGAL | Women's Euro | Grup B | ✈️ | Spain
@@ -248,7 +408,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250703-spain-portugal@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250703T190000Z
 DTEND:20250703T204500Z
 SUMMARY:Spain 5-0 Portugal
@@ -257,7 +417,7 @@ LOCATION:Stadion Wankdorf\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250707-portugal-italy-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250707
 DTEND;VALUE=DATE:20250708
 SUMMARY:PORTUGAL | Women's Euro | Grup B | 🏟️ | Italy
@@ -266,7 +426,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250707-portugal-italy@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250707T190000Z
 DTEND:20250707T204500Z
 SUMMARY:Portugal 1-1 Italy
@@ -275,7 +435,7 @@ LOCATION:Stade de Genève\, Geneva
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250711-portugal-belgium-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250711
 DTEND;VALUE=DATE:20250712
 SUMMARY:PORTUGAL | Women's Euro | Grup B | 🏟️ | Belgium
@@ -284,7 +444,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250711-portugal-belgium@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250711T190000Z
 DTEND:20250711T204500Z
 SUMMARY:Portugal 1-2 Belgium

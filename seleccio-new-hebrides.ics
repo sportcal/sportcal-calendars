@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Hebrides · Totes les competicions
+X-WR-CALDESC:Totes les competicions: OFC Nations Cup.
+X-SPORTCAL-COMBINED:ofcnationscup
+X-SPORTCAL-KIND:national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:oceania
+BEGIN:VEVENT
+UID:ofcnationscup-19730218-new-caledonia-new-hebrides-dia@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730218
+DTEND;VALUE=DATE:19730219
+SUMMARY:NEW HEBRIDES | OFC Nations Cup | Primera ronda | ✈️ | New Caled
+ onia
+DESCRIPTION:OFC Nations Cup\nEstadi: Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730218-new-caledonia-new-hebrides@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730218
+DTEND;VALUE=DATE:19730219
+SUMMARY:New Caledonia 4-1 New Hebrides
+DESCRIPTION:OFC Nations Cup
+LOCATION:Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730220-tahiti-new-hebrides-dia@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730220
+DTEND;VALUE=DATE:19730221
+SUMMARY:NEW HEBRIDES | OFC Nations Cup | Primera ronda | ✈️ | Tahiti
+DESCRIPTION:OFC Nations Cup\nEstadi: Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730220-tahiti-new-hebrides@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730220
+DTEND;VALUE=DATE:19730221
+SUMMARY:Tahiti 1-0 New Hebrides
+DESCRIPTION:OFC Nations Cup
+LOCATION:Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730221-new-hebrides-fiji-dia@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730221
+DTEND;VALUE=DATE:19730222
+SUMMARY:NEW HEBRIDES | OFC Nations Cup | Primera ronda | 🏟️ | Fiji
+DESCRIPTION:OFC Nations Cup\nEstadi: Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730221-new-hebrides-fiji@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730221
+DTEND;VALUE=DATE:19730222
+SUMMARY:New Hebrides 2-1 Fiji
+DESCRIPTION:OFC Nations Cup
+LOCATION:Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730223-new-zealand-new-hebrides-dia@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730223
+DTEND;VALUE=DATE:19730224
+SUMMARY:NEW HEBRIDES | OFC Nations Cup | Primera ronda | ✈️ | New Zeala
+ nd
+DESCRIPTION:OFC Nations Cup\nEstadi: Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730223-new-zealand-new-hebrides@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730223
+DTEND;VALUE=DATE:19730224
+SUMMARY:New Zealand 3-1 New Hebrides
+DESCRIPTION:OFC Nations Cup
+LOCATION:Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730224-new-caledonia-new-hebrides-dia@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730224
+DTEND;VALUE=DATE:19730225
+SUMMARY:NEW HEBRIDES | OFC Nations Cup | Partit pel tercer lloc | ✈️ | 
+ New Caledonia
+DESCRIPTION:OFC Nations Cup\nEstadi: Newmarket Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcnationscup-19730224-new-caledonia-new-hebrides@sportcal
+DTSTAMP:20261218T203750Z
+DTSTART;VALUE=DATE:19730224
+DTEND;VALUE=DATE:19730225
+SUMMARY:New Caledonia 2-1 New Hebrides
+DESCRIPTION:OFC Nations Cup
+LOCATION:Newmarket Park\, Auckland
+END:VEVENT
+END:VCALENDAR
