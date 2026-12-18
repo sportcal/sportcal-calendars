@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Drehu Athletico Club · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20260627-auckland-united-drehu-athletico-club-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:DREHU ATHLETICO CLUB | OFC WCL | Fase de grups - Grup B | ✈️ | 
+ Auckland United
+DESCRIPTION:OFC Women's Champions League\nEstadi: National Stadium\, Honiar
+ a\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260627-auckland-united-drehu-athletico-club@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:Auckland United 11-1 Drehu Athletico Club
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260703-drehu-athletico-club-puaikura-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:DREHU ATHLETICO CLUB | OFC WCL | Fase de grups - Grup B | 🏟️ |
+  Puaikura
+DESCRIPTION:OFC Women's Champions League\nEstadi: National Stadium\, Honiar
+ a\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260703-drehu-athletico-club-puaikura@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Drehu Athletico Club 2-2 Puaikura
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara\, Solomon Islands
+END:VEVENT
+END:VCALENDAR

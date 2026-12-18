@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pachuca · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20250820-pachuca-chorrillo-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:PACHUCA | CONCACAF WCC | Fase de grups - Grup A | 🏟️ | Chorril
+ lo
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250820-pachuca-chorrillo@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250820T020000Z
+DTEND:20250820T034500Z
+SUMMARY:Pachuca 6-0 Chorrillo
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250919-america-pachuca-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:PACHUCA | CONCACAF WCC | Fase de grups - Grup A | ✈️ | América
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Ciudad de los Deportes\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250919-america-pachuca@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250919T010000Z
+DTEND:20250919T024500Z
+SUMMARY:América 1-0 Pachuca
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Ciudad de los Deportes\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251002-pachuca-alajuelense-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:PACHUCA | CONCACAF WCC | Fase de grups - Grup A | 🏟️ | Alajuel
+ ense
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251002-pachuca-alajuelense@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251002T010000Z
+DTEND:20251002T024500Z
+SUMMARY:Pachuca 5-0 Alajuelense
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251016-orlando-pride-pachuca-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251016
+DTEND;VALUE=DATE:20251017
+SUMMARY:PACHUCA | CONCACAF WCC | Fase de grups - Grup A | ✈️ | Orlando 
+ Pride
+DESCRIPTION:Inici: 03:15 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Inter&Co Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251016-orlando-pride-pachuca@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251016T011500Z
+DTEND:20251016T030000Z
+SUMMARY:Orlando Pride 1-1 Pachuca
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Inter&Co Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260521-washington-spirit-pachuca-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:PACHUCA | CONCACAF WCC | Semifinals | ✈️ | Washington Spirit
+DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260521-washington-spirit-pachuca@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20260521T023000Z
+DTEND:20260521T041500Z
+SUMMARY:Washington Spirit 1-0 Pachuca
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260524-gotham-fc-pachuca-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:PACHUCA | CONCACAF WCC | Partit pel tercer lloc | ✈️ | Gotham F
+ C
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260524-gotham-fc-pachuca@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20260523T220000Z
+DTEND:20260523T234500Z
+SUMMARY:Gotham FC 0-3 Pachuca
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+END:VCALENDAR

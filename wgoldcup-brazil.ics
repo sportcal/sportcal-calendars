@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brazil · W Gold Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wgoldcup-20240222-brazil-puerto-rico-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240222
+DTEND;VALUE=DATE:20240223
+SUMMARY:BRAZIL | W Gold Cup | Fase de grups - Grup B | 🏟️ | Puerto Ric
+ o
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240222-brazil-puerto-rico@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240222T061500Z
+DTEND:20240222T080000Z
+SUMMARY:Brazil 1-0 Puerto Rico
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240225-colombia-brazil-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:BRAZIL | W Gold Cup | Fase de grups - Grup B | ✈️ | Colombia
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240225-colombia-brazil@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240225T061500Z
+DTEND:20240225T080000Z
+SUMMARY:Colombia 0-1 Brazil
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240228-brazil-panama-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:BRAZIL | W Gold Cup | Fase de grups - Grup B | 🏟️ | Panama
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240228-brazil-panama@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240228T061500Z
+DTEND:20240228T080000Z
+SUMMARY:Brazil 5-0 Panama
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:BRAZIL | W Gold Cup | Quarts de final | 🏟️ | Argentina
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: BM
+ O Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240303T061500Z
+DTEND:20240303T080000Z
+SUMMARY:Brazil 5-1 Argentina
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:BMO Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240307-brazil-mexico-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240307
+DTEND;VALUE=DATE:20240308
+SUMMARY:BRAZIL | W Gold Cup | Semifinals | 🏟️ | Mexico
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240307-brazil-mexico@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240307T030000Z
+DTEND:20240307T044500Z
+SUMMARY:Brazil 3-0 Mexico
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240311-united-states-brazil-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240311
+DTEND;VALUE=DATE:20240312
+SUMMARY:BRAZIL | W Gold Cup | Final | ✈️ | United States
+DESCRIPTION:Inici: 05:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240311-united-states-brazil@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240311T041500Z
+DTEND:20240311T060000Z
+SUMMARY:United States 1-0 Brazil
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+END:VCALENDAR

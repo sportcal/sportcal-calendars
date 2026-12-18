@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC 15 de Agosto · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20251108-fc-15-de-agosto-usfas-bamako-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:FC 15 DE AGOSTO | CAF WCL | Fase de grups - Grup A | 🏟️ | USFA
+ S Bamako
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251108-fc-15-de-agosto-usfas-bamako@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251108T130000Z
+DTEND:20251108T144500Z
+SUMMARY:FC 15 de Agosto 1-2 USFAS Bamako
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251111-masar-fc-15-de-agosto-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:FC 15 DE AGOSTO | CAF WCL | Fase de grups - Grup A | ✈️ | Masar
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251111-masar-fc-15-de-agosto@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251111T130000Z
+DTEND:20251111T144500Z
+SUMMARY:Masar 5-0 FC 15 de Agosto
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251115-as-far-fc-15-de-agosto-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:FC 15 DE AGOSTO | CAF WCL | Fase de grups - Grup A | ✈️ | AS FA
+ R
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251115-as-far-fc-15-de-agosto@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251115T130000Z
+DTEND:20251115T144500Z
+SUMMARY:AS FAR 2-0 FC 15 de Agosto
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Suez Canal Stadium\, Ismailia
+END:VEVENT
+END:VCALENDAR

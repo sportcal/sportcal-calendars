@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tupapa Maraerenga · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20250505-henderson-eels-tupapa-maraerenga-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250505
+DTEND;VALUE=DATE:20250506
+SUMMARY:TUPAPA MARAERENGA | OFC WCL | Fase de grups - Grup A | ✈️ | Hen
+ derson Eels
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Fautaua\, Papeete
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250505-henderson-eels-tupapa-maraerenga@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250504T220000Z
+DTEND:20250504T234500Z
+SUMMARY:Henderson Eels 5-0 Tupapa Maraerenga
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Fautaua\, Papeete
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250511-tupapa-maraerenga-ba-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250511
+DTEND;VALUE=DATE:20250512
+SUMMARY:TUPAPA MARAERENGA | OFC WCL | Fase de grups - Grup A | 🏟️ | Ba
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Fautaua\, Papeete
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250511-tupapa-maraerenga-ba@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250510T220000Z
+DTEND:20250510T234500Z
+SUMMARY:Tupapa Maraerenga 1-3 Ba
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Fautaua\, Papeete
+END:VEVENT
+END:VCALENDAR

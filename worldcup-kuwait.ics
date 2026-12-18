@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kuwait · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-19820617-czechoslovakia-kuwait-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820617
+DTEND;VALUE=DATE:19820618
+SUMMARY:KUWAIT | World Cup | Matches | ✈️ | Czechoslovakia
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820617-czechoslovakia-kuwait@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820617T151500Z
+DTEND:19820617T170000Z
+SUMMARY:Czechoslovakia 1-1 Kuwait
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820621-france-kuwait-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820621
+DTEND;VALUE=DATE:19820622
+SUMMARY:KUWAIT | World Cup | Matches | ✈️ | France
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820621-france-kuwait@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820621T151500Z
+DTEND:19820621T170000Z
+SUMMARY:France 4-1 Kuwait
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820625-england-kuwait-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820625
+DTEND;VALUE=DATE:19820626
+SUMMARY:KUWAIT | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: San Mam
+ és\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820625-england-kuwait@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820625T151500Z
+DTEND:19820625T170000Z
+SUMMARY:England 1-0 Kuwait
+DESCRIPTION:FIFA World Cup
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+END:VCALENDAR

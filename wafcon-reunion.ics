@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Réunion · WAFCON
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wafcon-20001111-south-africa-reunion-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20001111
+DTEND;VALUE=DATE:20001112
+SUMMARY:RÉUNION | WAFCON | Fase de grups - Grup A | ✈️ | South Africa
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Boksburg\, South Africa
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20001111-south-africa-reunion@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20001111
+DTEND;VALUE=DATE:20001112
+SUMMARY:South Africa 3-0 Réunion
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Boksburg\, South Africa
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20001114-zimbabwe-reunion-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20001114
+DTEND;VALUE=DATE:20001115
+SUMMARY:RÉUNION | WAFCON | Fase de grups - Grup A | ✈️ | Zimbabwe
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Boksburg\, South Africa
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20001114-zimbabwe-reunion@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20001114
+DTEND;VALUE=DATE:20001115
+SUMMARY:Zimbabwe 2-1 Réunion
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Boksburg\, South Africa
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20001117-uganda-reunion-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20001117
+DTEND;VALUE=DATE:20001118
+SUMMARY:RÉUNION | WAFCON | Fase de grups - Grup A | ✈️ | Uganda
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Johannesburg\, South Afr
+ ica
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20001117-uganda-reunion@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20001117
+DTEND;VALUE=DATE:20001118
+SUMMARY:Uganda 2-1 Réunion
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Johannesburg\, South Africa
+END:VEVENT
+END:VCALENDAR

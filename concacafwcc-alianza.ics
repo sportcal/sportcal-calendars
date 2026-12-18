@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alianza · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20240816-alianza-whitecaps-girls-elite-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:ALIANZA | CONCACAF WCC | Ronda prèvia | 🏟️ | Whitecaps Girls 
+ Elite
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Cuscatlán\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240816-alianza-whitecaps-girls-elite@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240816T000000Z
+DTEND:20240816T014500Z
+SUMMARY:Alianza 0-1 Whitecaps Girls Elite
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Cuscatlán\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250820-alianza-washington-spirit-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:ALIANZA | CONCACAF WCC | Fase de grups - Grup B | 🏟️ | Washing
+ ton Spirit
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250820-alianza-washington-spirit@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250820T000000Z
+DTEND:20250820T014500Z
+SUMMARY:Alianza 0-7 Washington Spirit
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250903-alianza-gotham-fc-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:ALIANZA | CONCACAF WCC | Fase de grups - Grup B | 🏟️ | Gotham 
+ FC
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Jorge "El Mágico" González\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250903-alianza-gotham-fc@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250903T010000Z
+DTEND:20250903T024500Z
+SUMMARY:Alianza 0-2 Gotham FC
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Jorge "El Mágico" González\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250918-monterrey-alianza-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:ALIANZA | CONCACAF WCC | Fase de grups - Grup B | ✈️ | Monterre
+ y
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250918-monterrey-alianza@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250918T010000Z
+DTEND:20250918T024500Z
+SUMMARY:Monterrey 8-0 Alianza
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251017-vancouver-rise-academy-alianza-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251017
+DTEND;VALUE=DATE:20251018
+SUMMARY:ALIANZA | CONCACAF WCC | Fase de grups - Grup B | ✈️ | Vancouve
+ r Rise Academy
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Willoughby Community Park\, Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251017-vancouver-rise-academy-alianza@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251017T020000Z
+DTEND:20251017T034500Z
+SUMMARY:Vancouver Rise Academy 8-0 Alianza
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Willoughby Community Park\, Langley
+END:VEVENT
+END:VCALENDAR

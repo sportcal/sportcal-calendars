@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Simba · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20221030-as-far-simba-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:SIMBA | CAF WCL | Fase de grups - Grup A | ✈️ | AS FAR
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221030-as-far-simba@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:AS FAR 1-0 Simba
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221102-determine-girls-simba-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221102
+DTEND;VALUE=DATE:20221103
+SUMMARY:SIMBA | CAF WCL | Fase de grups - Grup A | ✈️ | Determine Girls
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221102-determine-girls-simba@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221102
+DTEND;VALUE=DATE:20221103
+SUMMARY:Determine Girls 0-2 Simba
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221105-simba-green-buffaloes-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:SIMBA | CAF WCL | Fase de grups - Grup A | 🏟️ | Green Buffaloe
+ s
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade de Marrakech\, Marr
+ akesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221105-simba-green-buffaloes@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:Simba 2-0 Green Buffaloes
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221109-mamelodi-sundowns-simba-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:SIMBA | CAF WCL | Semifinals | ✈️ | Mamelodi Sundowns
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221109-mamelodi-sundowns-simba@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:Mamelodi Sundowns 1-0 Simba
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221112-bayelsa-queens-simba-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:SIMBA | CAF WCL | Third-place match | ✈️ | Bayelsa Queens
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221112-bayelsa-queens-simba@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:Bayelsa Queens 1-0 Simba
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+END:VCALENDAR

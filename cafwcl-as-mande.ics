@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Mandé · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20211105-wadi-degla-as-mande-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211105
+DTEND;VALUE=DATE:20211106
+SUMMARY:AS MANDÉ | CAF WCL | Fase de grups - Grup A | ✈️ | Wadi Degla
+DESCRIPTION:CAF Women's Champions League\nEstadi: 30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211105-wadi-degla-as-mande@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211105
+DTEND;VALUE=DATE:20211106
+SUMMARY:Wadi Degla 3-1 AS Mandé
+DESCRIPTION:CAF Women's Champions League
+LOCATION:30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211108-hasaacas-as-mande-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211108
+DTEND;VALUE=DATE:20211109
+SUMMARY:AS MANDÉ | CAF WCL | Fase de grups - Grup A | ✈️ | Hasaacas
+DESCRIPTION:CAF Women's Champions League\nEstadi: 30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211108-hasaacas-as-mande@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211108
+DTEND;VALUE=DATE:20211109
+SUMMARY:Hasaacas 3-0 AS Mandé
+DESCRIPTION:CAF Women's Champions League
+LOCATION:30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211111-as-mande-malabo-kings-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211111
+DTEND;VALUE=DATE:20211112
+SUMMARY:AS MANDÉ | CAF WCL | Fase de grups - Grup A | 🏟️ | Malabo Kin
+ gs
+DESCRIPTION:CAF Women's Champions League\nEstadi: Al Salam Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211111-as-mande-malabo-kings@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211111
+DTEND;VALUE=DATE:20211112
+SUMMARY:AS Mandé 1-1 Malabo Kings
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Al Salam Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231106-huracanes-as-mande-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231106
+DTEND;VALUE=DATE:20231107
+SUMMARY:AS MANDÉ | CAF WCL | Fase de grups - Grup B | ✈️ | Huracanes
+DESCRIPTION:CAF Women's Champions League\nEstadi: Laurent Pokou Stadium\, S
+ an-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231106-huracanes-as-mande@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231106
+DTEND;VALUE=DATE:20231107
+SUMMARY:Huracanes 1-1 AS Mandé
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Laurent Pokou Stadium\, San-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231109-as-mande-ampem-darkoa-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:AS MANDÉ | CAF WCL | Fase de grups - Grup B | 🏟️ | Ampem Dark
+ oa
+DESCRIPTION:CAF Women's Champions League\nEstadi: Laurent Pokou Stadium\, S
+ an Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231109-as-mande-ampem-darkoa@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:AS Mandé 3-0 Ampem Darkoa
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Laurent Pokou Stadium\, San Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231112-as-mande-as-far-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:AS MANDÉ | CAF WCL | Fase de grups - Grup B | 🏟️ | AS FAR
+DESCRIPTION:CAF Women's Champions League\nEstadi: Laurent Pokou Stadium\, S
+ an Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231112-as-mande-as-far@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:AS Mandé 0-2 AS FAR
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Laurent Pokou Stadium\, San Pédro
+END:VEVENT
+END:VCALENDAR

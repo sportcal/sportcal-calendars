@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Philippines · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20230721-philippines-switzerland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:PHILIPPINES | Women's World Cup | Grup A | 🏟️ | Switzerland
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230721-philippines-switzerland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230721T050000Z
+DTEND:20230721T064500Z
+SUMMARY:Philippines 0-2 Switzerland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-new-zealand-philippines-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:PHILIPPINES | Women's World Cup | Grup A | ✈️ | New Zealand
+DESCRIPTION:Inici: 07:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-new-zealand-philippines@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230725T053000Z
+DTEND:20230725T071500Z
+SUMMARY:New Zealand 0-1 Philippines
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-norway-philippines-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:PHILIPPINES | Women's World Cup | Grup A | ✈️ | Norway
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-norway-philippines@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230730T070000Z
+DTEND:20230730T084500Z
+SUMMARY:Norway 6-0 Philippines
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270629-united-states-philippines-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:PHILIPPINES | Women's World Cup | Grup H | ✈️ | United States
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270629-united-states-philippines@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270629T000000Z
+DTEND:20270629T014500Z
+SUMMARY:United States - Philippines
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270704-sweden-philippines-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:PHILIPPINES | Women's World Cup | Grup H | ✈️ | Sweden
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270704-sweden-philippines@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270704T160000Z
+DTEND:20270704T174500Z
+SUMMARY:Sweden - Philippines
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270709-philippines-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:PHILIPPINES | Women's World Cup | Grup H | 🏟️ | Republic of Ir
+ eland
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270709-philippines-republic-of-ireland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270709T000000Z
+DTEND:20270709T014500Z
+SUMMARY:Philippines - Republic of Ireland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+END:VCALENDAR

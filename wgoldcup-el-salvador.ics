@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:El Salvador · W Gold Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wgoldcup-20240223-canada-el-salvador-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240223
+DTEND;VALUE=DATE:20240224
+SUMMARY:EL SALVADOR | W Gold Cup | Fase de grups - Grup C | ✈️ | Canada
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240223-canada-el-salvador@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240223T030000Z
+DTEND:20240223T044500Z
+SUMMARY:Canada 6-0 El Salvador
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240226-el-salvador-costa-rica-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240226
+DTEND;VALUE=DATE:20240227
+SUMMARY:EL SALVADOR | W Gold Cup | Fase de grups - Grup C | 🏟️ | Costa
+  Rica
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240226-el-salvador-costa-rica@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240226T020000Z
+DTEND:20240226T034500Z
+SUMMARY:El Salvador 0-2 Costa Rica
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240229-paraguay-el-salvador-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240229
+DTEND;VALUE=DATE:20240301
+SUMMARY:EL SALVADOR | W Gold Cup | Fase de grups - Grup C | ✈️ | Paragu
+ ay
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240229-paraguay-el-salvador@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240229T030000Z
+DTEND:20240229T044500Z
+SUMMARY:Paraguay 3-2 El Salvador
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+END:VCALENDAR

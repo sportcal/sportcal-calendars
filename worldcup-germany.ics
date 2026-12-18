@@ -1,0 +1,981 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Germany · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-19340527-germany-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340527
+DTEND;VALUE=DATE:19340528
+SUMMARY:GERMANY | World Cup | Vuitens de final | 🏟️ | Belgium
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Giovanni Berta\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-germany-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340527T150000Z
+DTEND:19340527T164500Z
+SUMMARY:Germany 5-2 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Giovanni Berta\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340531-germany-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340531
+DTEND;VALUE=DATE:19340601
+SUMMARY:GERMANY | World Cup | Quarts de final | 🏟️ | Sweden
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340531-germany-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340531T153000Z
+DTEND:19340531T171500Z
+SUMMARY:Germany 2-1 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340603-czechoslovakia-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340603
+DTEND;VALUE=DATE:19340604
+SUMMARY:GERMANY | World Cup | Semifinals | ✈️ | Czechoslovakia
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340603-czechoslovakia-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340603T153000Z
+DTEND:19340603T171500Z
+SUMMARY:Czechoslovakia 3-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340607-germany-austria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340607
+DTEND;VALUE=DATE:19340608
+SUMMARY:GERMANY | World Cup | Match for third place | 🏟️ | Austria
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Giorgio Ascarelli\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340607-germany-austria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340607T170000Z
+DTEND:19340607T184500Z
+SUMMARY:Germany 3-2 Austria
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Giorgio Ascarelli\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380604-switzerland-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380604
+DTEND;VALUE=DATE:19380605
+SUMMARY:GERMANY | World Cup | Vuitens de final | ✈️ | Switzerland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380604-switzerland-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380604T160000Z
+DTEND:19380604T174500Z
+SUMMARY:Switzerland 1-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380609-switzerland-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380609
+DTEND;VALUE=DATE:19380610
+SUMMARY:GERMANY | World Cup | Vuitens de final | ✈️ | Switzerland
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380609-switzerland-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380609T170000Z
+DTEND:19380609T184500Z
+SUMMARY:Switzerland 4-2 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940617-germany-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940617
+DTEND;VALUE=DATE:19940618
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Bolivia
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Soldier
+  Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940617-germany-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940617T070000Z
+DTEND:19940617T084500Z
+SUMMARY:Germany 1-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940621-germany-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940621
+DTEND;VALUE=DATE:19940622
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Soldier
+  Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940621-germany-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940621T080000Z
+DTEND:19940621T094500Z
+SUMMARY:Germany 1-1 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940627-germany-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940627
+DTEND;VALUE=DATE:19940628
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | South Korea
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Cotton 
+ Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940627-germany-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940627T080000Z
+DTEND:19940627T094500Z
+SUMMARY:Germany 3-2 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940702-germany-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940702
+DTEND;VALUE=DATE:19940703
+SUMMARY:GERMANY | World Cup | Vuitens de final | 🏟️ | Belgium
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Soldier
+  Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940702-germany-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940702T170000Z
+DTEND:19940702T184500Z
+SUMMARY:Germany 3-2 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Soldier Field\, Chicago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940710-bulgaria-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940710
+DTEND;VALUE=DATE:19940711
+SUMMARY:GERMANY | World Cup | Quarts de final | ✈️ | Bulgaria
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Giants 
+ Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940710-bulgaria-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940710T160000Z
+DTEND:19940710T174500Z
+SUMMARY:Bulgaria 2-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980615-germany-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980615
+DTEND;VALUE=DATE:19980616
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | United States
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980615-germany-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980615T190000Z
+DTEND:19980615T204500Z
+SUMMARY:Germany 2-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-germany-fr-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980621
+DTEND;VALUE=DATE:19980622
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | FR Yugoslavia
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade F
+ élix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-germany-fr-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980621T123000Z
+DTEND:19980621T141500Z
+SUMMARY:Germany 2-2 FR Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-germany-iran-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980625
+DTEND;VALUE=DATE:19980626
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Iran
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-germany-iran@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980625T190000Z
+DTEND:19980625T204500Z
+SUMMARY:Germany 2-0 Iran
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980629-germany-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980629
+DTEND;VALUE=DATE:19980630
+SUMMARY:GERMANY | World Cup | Vuitens de final | 🏟️ | Mexico
+DESCRIPTION:Inici: 16:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980629-germany-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980629T143000Z
+DTEND:19980629T161500Z
+SUMMARY:Germany 2-1 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980704-germany-croatia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980704
+DTEND;VALUE=DATE:19980705
+SUMMARY:GERMANY | World Cup | Quarts de final | 🏟️ | Croatia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980704-germany-croatia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980704T190000Z
+DTEND:19980704T204500Z
+SUMMARY:Germany 0-3 Croatia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020601-germany-saudi-arabia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020601
+DTEND;VALUE=DATE:20020602
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Saudi Arabia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Sapporo
+  Dome\, Sapporo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020601-germany-saudi-arabia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020601T113000Z
+DTEND:20020601T131500Z
+SUMMARY:Germany 8-0 Saudi Arabia
+DESCRIPTION:FIFA World Cup
+LOCATION:Sapporo Dome\, Sapporo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-germany-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020605
+DTEND;VALUE=DATE:20020606
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Republic of Ireland
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Kashima
+  Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-germany-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020605T113000Z
+DTEND:20020605T131500Z
+SUMMARY:Germany 1-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Kashima Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020611-cameroon-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020611
+DTEND;VALUE=DATE:20020612
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | Cameroon
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Ecopa S
+ tadium\, Shizuoka
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020611-cameroon-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020611T113000Z
+DTEND:20020611T131500Z
+SUMMARY:Cameroon 0-2 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Ecopa Stadium\, Shizuoka
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020615-germany-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020615
+DTEND;VALUE=DATE:20020616
+SUMMARY:GERMANY | World Cup | Vuitens de final | 🏟️ | Paraguay
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Jeju Wo
+ rld Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020615-germany-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020615T063000Z
+DTEND:20020615T081500Z
+SUMMARY:Germany 1-0 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Jeju World Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-germany-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020621
+DTEND;VALUE=DATE:20020622
+SUMMARY:GERMANY | World Cup | Quarts de final | 🏟️ | United States
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Munsu C
+ up Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-germany-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020621T113000Z
+DTEND:20020621T131500Z
+SUMMARY:Germany 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Munsu Cup Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020625-germany-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020625
+DTEND;VALUE=DATE:20020626
+SUMMARY:GERMANY | World Cup | Semifinals | 🏟️ | South Korea
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Seoul W
+ orld Cup Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020625-germany-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020625T113000Z
+DTEND:20020625T131500Z
+SUMMARY:Germany 1-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Seoul World Cup Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020630-germany-brazil-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020630
+DTEND;VALUE=DATE:20020701
+SUMMARY:GERMANY | World Cup | Final | 🏟️ | Brazil
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Interna
+ tional Stadium\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020630-germany-brazil@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020630T110000Z
+DTEND:20020630T124500Z
+SUMMARY:Germany 0-2 Brazil
+DESCRIPTION:FIFA World Cup
+LOCATION:International Stadium\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060609-germany-costa-rica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060609
+DTEND;VALUE=DATE:20060610
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Allianz
+  Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060609-germany-costa-rica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060609T160000Z
+DTEND:20060609T174500Z
+SUMMARY:Germany 4-2 Costa Rica
+DESCRIPTION:FIFA World Cup
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060614-germany-poland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060614
+DTEND;VALUE=DATE:20060615
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Poland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060614-germany-poland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060614T190000Z
+DTEND:20060614T204500Z
+SUMMARY:Germany 1-0 Poland
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060620-ecuador-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060620
+DTEND;VALUE=DATE:20060621
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | Ecuador
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060620-ecuador-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060620T140000Z
+DTEND:20060620T154500Z
+SUMMARY:Ecuador 0-3 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060624-germany-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060624
+DTEND;VALUE=DATE:20060625
+SUMMARY:GERMANY | World Cup | Vuitens de final | 🏟️ | Sweden
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Allianz
+  Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060624-germany-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060624T150000Z
+DTEND:20060624T164500Z
+SUMMARY:Germany 2-0 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060630-germany-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060630
+DTEND;VALUE=DATE:20060701
+SUMMARY:GERMANY | World Cup | Quarts de final | 🏟️ | Argentina
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060630-germany-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060630T150000Z
+DTEND:20060630T164500Z
+SUMMARY:Germany 1-1 Argentina
+DESCRIPTION:FIFA World Cup\nGermany won 4–2 on penalties.
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060704-germany-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060704
+DTEND;VALUE=DATE:20060705
+SUMMARY:GERMANY | World Cup | Semifinals | 🏟️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060704-germany-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060704T190000Z
+DTEND:20060704T204500Z
+SUMMARY:Germany 0-2 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060708-germany-portugal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060708
+DTEND;VALUE=DATE:20060709
+SUMMARY:GERMANY | World Cup | Match for third place | 🏟️ | Portugal
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Gottlie
+ b-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060708-germany-portugal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060708T190000Z
+DTEND:20060708T204500Z
+SUMMARY:Germany 3-1 Portugal
+DESCRIPTION:FIFA World Cup
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100613-germany-australia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100613
+DTEND;VALUE=DATE:20100614
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Australia
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100613-germany-australia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100613T183000Z
+DTEND:20100613T201500Z
+SUMMARY:Germany 4-0 Australia
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-germany-serbia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100618
+DTEND;VALUE=DATE:20100619
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Serbia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Nelson 
+ Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-germany-serbia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100618T113000Z
+DTEND:20100618T131500Z
+SUMMARY:Germany 0-1 Serbia
+DESCRIPTION:FIFA World Cup
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-ghana-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | Ghana
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-ghana-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100623T183000Z
+DTEND:20100623T201500Z
+SUMMARY:Ghana 0-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100627-germany-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100627
+DTEND;VALUE=DATE:20100628
+SUMMARY:GERMANY | World Cup | Vuitens de final | 🏟️ | England
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Free St
+ ate Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100627-germany-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100627T140000Z
+DTEND:20100627T154500Z
+SUMMARY:Germany 4-1 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Free State Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100703-argentina-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100703
+DTEND;VALUE=DATE:20100704
+SUMMARY:GERMANY | World Cup | Quarts de final | ✈️ | Argentina
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Cape To
+ wn Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100703-argentina-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100703T140000Z
+DTEND:20100703T154500Z
+SUMMARY:Argentina 0-4 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Cape Town Stadium\, Cape Town
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100707-germany-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100707
+DTEND;VALUE=DATE:20100708
+SUMMARY:GERMANY | World Cup | Semifinals | 🏟️ | Spain
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100707-germany-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100707T183000Z
+DTEND:20100707T201500Z
+SUMMARY:Germany 0-1 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100710-uruguay-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100710
+DTEND;VALUE=DATE:20100711
+SUMMARY:GERMANY | World Cup | Match for third place | ✈️ | Uruguay
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Nelson 
+ Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100710-uruguay-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100710T183000Z
+DTEND:20100710T201500Z
+SUMMARY:Uruguay 2-3 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140616-germany-portugal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140616
+DTEND;VALUE=DATE:20140617
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140616-germany-portugal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140616T160000Z
+DTEND:20140616T174500Z
+SUMMARY:Germany 4-0 Portugal
+DESCRIPTION:FIFA World Cup
+LOCATION:Itaipava Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140621-germany-ghana-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140621
+DTEND;VALUE=DATE:20140622
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Ghana
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140621-germany-ghana@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140621T190000Z
+DTEND:20140621T204500Z
+SUMMARY:Germany 2-2 Ghana
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-united-states-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140626
+DTEND;VALUE=DATE:20140627
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | United States
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-united-states-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140626T160000Z
+DTEND:20140626T174500Z
+SUMMARY:United States 0-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Itaipava Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140630-germany-algeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140630
+DTEND;VALUE=DATE:20140701
+SUMMARY:GERMANY | World Cup | Vuitens de final | 🏟️ | Algeria
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140630-germany-algeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140630T200000Z
+DTEND:20140630T214500Z
+SUMMARY:Germany 2-1 Algeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140704-france-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140704
+DTEND;VALUE=DATE:20140705
+SUMMARY:GERMANY | World Cup | Quarts de final | ✈️ | France
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140704-france-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140704T160000Z
+DTEND:20140704T174500Z
+SUMMARY:France 0-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140708-brazil-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140708
+DTEND;VALUE=DATE:20140709
+SUMMARY:GERMANY | World Cup | Details | ✈️ | Brazil
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140708-brazil-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140708T200000Z
+DTEND:20140708T214500Z
+SUMMARY:Brazil 1-7 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140713-germany-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140713
+DTEND;VALUE=DATE:20140714
+SUMMARY:GERMANY | World Cup | Final | 🏟️ | Argentina
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Maracan
+ ã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140713-germany-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140713T190000Z
+DTEND:20140713T204500Z
+SUMMARY:Germany 1-0 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180617-germany-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180617
+DTEND;VALUE=DATE:20180618
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Luzhnik
+ i Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180617-germany-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180617T150000Z
+DTEND:20180617T164500Z
+SUMMARY:Germany 0-1 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180623-germany-sweden-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180623
+DTEND;VALUE=DATE:20180624
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Sweden
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Fisht O
+ lympic Stadium\, Sochi
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180623-germany-sweden@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180623T180000Z
+DTEND:20180623T194500Z
+SUMMARY:Germany 2-1 Sweden
+DESCRIPTION:FIFA World Cup
+LOCATION:Fisht Olympic Stadium\, Sochi
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180627-south-korea-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180627
+DTEND;VALUE=DATE:20180628
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | South Korea
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Kazan A
+ rena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180627-south-korea-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180627T140000Z
+DTEND:20180627T154500Z
+SUMMARY:South Korea 2-0 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Kazan Arena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221123-germany-japan-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221123
+DTEND;VALUE=DATE:20221124
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Japan
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Khalifa
+  International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221123-germany-japan@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221123T130000Z
+DTEND:20221123T144500Z
+SUMMARY:Germany 1-2 Japan
+DESCRIPTION:FIFA World Cup
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221127-spain-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Bayt
+  Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221127-spain-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221127T190000Z
+DTEND:20221127T204500Z
+SUMMARY:Spain 1-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Bayt Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221201-costa-rica-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221201
+DTEND;VALUE=DATE:20221202
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | Costa Rica
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Bayt
+  Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221201-costa-rica-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221201T190000Z
+DTEND:20221201T204500Z
+SUMMARY:Costa Rica 2-4 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Bayt Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260614-germany-curacao-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Curaçao
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: NRG Sta
+ dium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260614-germany-curacao@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260614T170000Z
+DTEND:20260614T184500Z
+SUMMARY:Germany 7-1 Curaçao
+DESCRIPTION:FIFA World Cup
+LOCATION:NRG Stadium\, Houston
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260620-germany-ivory-coast-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Ivory Coast
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: BMO Fie
+ ld\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260620-germany-ivory-coast@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260620T080000Z
+DTEND:20260620T094500Z
+SUMMARY:Germany 2-1 Ivory Coast
+DESCRIPTION:FIFA World Cup
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-ecuador-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:GERMANY | World Cup | Matches | ✈️ | Ecuador
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: MetLife
+  Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-ecuador-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260625T080000Z
+DTEND:20260625T094500Z
+SUMMARY:Ecuador 2-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260629-germany-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:GERMANY | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 10:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Gillett
+ e Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260629-germany-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260629T083000Z
+DTEND:20260629T101500Z
+SUMMARY:Germany 1-1 Paraguay
+DESCRIPTION:FIFA World Cup\nParaguay won 4–3 on penalties.
+LOCATION:Gillette Stadium\, Foxborough
+END:VEVENT
+END:VCALENDAR

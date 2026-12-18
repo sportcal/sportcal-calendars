@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chorrillo · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20250820-pachuca-chorrillo-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:CHORRILLO | CONCACAF WCC | Fase de grups - Grup A | ✈️ | Pachuc
+ a
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250820-pachuca-chorrillo@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250820T020000Z
+DTEND:20250820T034500Z
+SUMMARY:Pachuca 6-0 Chorrillo
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250904-chorrillo-america-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250904
+DTEND;VALUE=DATE:20250905
+SUMMARY:CHORRILLO | CONCACAF WCC | Fase de grups - Grup A | 🏟️ | Amér
+ ica
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Rommel Fernández Stadium\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250904-chorrillo-america@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250904T010000Z
+DTEND:20250904T024500Z
+SUMMARY:Chorrillo 0-9 América
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Rommel Fernández Stadium\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250917-chorrillo-orlando-pride-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:CHORRILLO | CONCACAF WCC | Fase de grups - Grup A | 🏟️ | Orlan
+ do Pride
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Rommel Fernández Stadium\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250917-chorrillo-orlando-pride@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250917T000000Z
+DTEND:20250917T014500Z
+SUMMARY:Chorrillo 0-5 Orlando Pride
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Rommel Fernández Stadium\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251015-alajuelense-chorrillo-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251015
+DTEND;VALUE=DATE:20251016
+SUMMARY:CHORRILLO | CONCACAF WCC | Fase de grups - Grup A | ✈️ | Alajue
+ lense
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Alejandro Morera Soto\, Alajuela
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251015-alajuelense-chorrillo@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251015T010000Z
+DTEND:20251015T024500Z
+SUMMARY:Alajuelense 1-0 Chorrillo
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Alejandro Morera Soto\, Alajuela
+END:VEVENT
+END:VCALENDAR

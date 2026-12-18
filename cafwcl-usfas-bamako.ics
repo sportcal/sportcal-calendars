@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USFAS Bamako · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20251108-fc-15-de-agosto-usfas-bamako-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:USFAS BAMAKO | CAF WCL | Fase de grups - Grup A | ✈️ | FC 15 de
+  Agosto
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251108-fc-15-de-agosto-usfas-bamako@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251108T130000Z
+DTEND:20251108T144500Z
+SUMMARY:FC 15 de Agosto 1-2 USFAS Bamako
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251111-usfas-bamako-as-far-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:USFAS BAMAKO | CAF WCL | Fase de grups - Grup A | 🏟️ | AS FAR
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251111-usfas-bamako-as-far@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251111T160000Z
+DTEND:20251111T174500Z
+SUMMARY:USFAS Bamako 0-2 AS FAR
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251115-usfas-bamako-masar-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:USFAS BAMAKO | CAF WCL | Fase de grups - Grup A | 🏟️ | Masar
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251115-usfas-bamako-masar@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251115T130000Z
+DTEND:20251115T144500Z
+SUMMARY:USFAS Bamako 1-1 Masar
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261102-usfas-bamako-ampem-darkoa-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:USFAS BAMAKO | CAF WCL | Fase de grups - Grup B | 🏟️ | Ampem D
+ arkoa
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261102-usfas-bamako-ampem-darkoa@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20261102T150000Z
+DTEND:20261102T164500Z
+SUMMARY:USFAS Bamako 1-5 Ampem Darkoa
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261105-as-far-usfas-bamako-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:USFAS BAMAKO | CAF WCL | Fase de grups - Grup B | ✈️ | AS FAR
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261105-as-far-usfas-bamako@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20261105T120000Z
+DTEND:20261105T134500Z
+SUMMARY:AS FAR 6-0 USFAS Bamako
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261108-kawempe-muslim-ladies-usfas-bamako-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:USFAS BAMAKO | CAF WCL | Fase de grups - Grup B | ✈️ | Kawempe 
+ Muslim Ladies
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Ismailia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261108-kawempe-muslim-ladies-usfas-bamako@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20261108T120000Z
+DTEND:20261108T134500Z
+SUMMARY:Kawempe Muslim Ladies 3-0 USFAS Bamako
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Ismailia Stadium\, Ismailia
+END:VEVENT
+END:VCALENDAR

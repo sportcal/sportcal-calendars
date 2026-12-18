@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scotland · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20190609-england-scotland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190609
+DTEND;VALUE=DATE:20190610
+SUMMARY:SCOTLAND | Women's World Cup | Grup D | ✈️ | England
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Allianz Riviera\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190609-england-scotland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190609T160000Z
+DTEND:20190609T174500Z
+SUMMARY:England 2-1 Scotland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Allianz Riviera\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190614-japan-scotland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190614
+DTEND;VALUE=DATE:20190615
+SUMMARY:SCOTLAND | Women's World Cup | Grup D | ✈️ | Japan
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190614-japan-scotland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190614T130000Z
+DTEND:20190614T144500Z
+SUMMARY:Japan 2-1 Scotland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190619-scotland-argentina-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:SCOTLAND | Women's World Cup | Grup D | 🏟️ | Argentina
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190619-scotland-argentina@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190619T190000Z
+DTEND:20190619T204500Z
+SUMMARY:Scotland 3-3 Argentina
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+END:VCALENDAR

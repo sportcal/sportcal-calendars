@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Switzerland · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20150609-japan-switzerland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150609
+DTEND;VALUE=DATE:20150610
+SUMMARY:SWITZERLAND | Women's World Cup | Grup C | ✈️ | Japan
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-japan-switzerland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150609T020000Z
+DTEND:20150609T034500Z
+SUMMARY:Japan 1-0 Switzerland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-switzerland-ecuador-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:SWITZERLAND | Women's World Cup | Grup C | 🏟️ | Ecuador
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-switzerland-ecuador@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150612T230000Z
+DTEND:20150613T004500Z
+SUMMARY:Switzerland 10-1 Ecuador
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-switzerland-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150616
+DTEND;VALUE=DATE:20150617
+SUMMARY:SWITZERLAND | Women's World Cup | Grup C | 🏟️ | Cameroon
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-switzerland-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150616T210000Z
+DTEND:20150616T224500Z
+SUMMARY:Switzerland 1-2 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150622-canada-switzerland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150622
+DTEND;VALUE=DATE:20150623
+SUMMARY:SWITZERLAND | Women's World Cup | Vuitens de final | ✈️ | Canad
+ a
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150622-canada-switzerland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150621T233000Z
+DTEND:20150622T011500Z
+SUMMARY:Canada 1-0 Switzerland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230721-philippines-switzerland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:SWITZERLAND | Women's World Cup | Grup A | ✈️ | Philippines
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230721-philippines-switzerland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230721T050000Z
+DTEND:20230721T064500Z
+SUMMARY:Philippines 0-2 Switzerland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-switzerland-norway-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:SWITZERLAND | Women's World Cup | Grup A | 🏟️ | Norway
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-switzerland-norway@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230725T080000Z
+DTEND:20230725T094500Z
+SUMMARY:Switzerland 0-0 Norway
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Waikato Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-switzerland-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:SWITZERLAND | Women's World Cup | Grup A | 🏟️ | New Zealand
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-switzerland-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230730T070000Z
+DTEND:20230730T084500Z
+SUMMARY:Switzerland 0-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230805-switzerland-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230805
+DTEND;VALUE=DATE:20230806
+SUMMARY:SWITZERLAND | Women's World Cup | Vuitens de final | 🏟️ | Spai
+ n
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230805-switzerland-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230805T050000Z
+DTEND:20230805T064500Z
+SUMMARY:Switzerland 1-5 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+END:VCALENDAR

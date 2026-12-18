@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Labasa · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20230601-labasa-kiwi-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:LABASA | OFC WCL | Fase de grups | 🏟️ | Kiwi
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230601-labasa-kiwi@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:Labasa 6-0 Kiwi
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230603-labasa-koloale-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:LABASA | OFC WCL | Fase de grups | 🏟️ | Koloale
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230603-labasa-koloale@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:Labasa 0-1 Koloale
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230605-as-academy-labasa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230605
+DTEND;VALUE=DATE:20230606
+SUMMARY:LABASA | OFC WCL | Fase de grups | ✈️ | AS Academy
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230605-as-academy-labasa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230605
+DTEND;VALUE=DATE:20230606
+SUMMARY:AS Academy 4-1 Labasa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230610-hekari-united-labasa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230610
+DTEND;VALUE=DATE:20230611
+SUMMARY:LABASA | OFC WCL | Fase de grups | ✈️ | Hekari United
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230610-hekari-united-labasa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230610
+DTEND;VALUE=DATE:20230611
+SUMMARY:Hekari United 2-0 Labasa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240312-labasa-auckland-united-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20240312
+DTEND;VALUE=DATE:20240313
+SUMMARY:LABASA | OFC WCL | Fase de grups - Grup B | 🏟️ | Auckland Unit
+ ed
+DESCRIPTION:Inici: 05:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Lawson Tama Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240312-labasa-auckland-united@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20240312T040000Z
+DTEND:20240312T054500Z
+SUMMARY:Labasa 1-1 Auckland United
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Lawson Tama Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240314-labasa-veitongo-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20240314
+DTEND;VALUE=DATE:20240315
+SUMMARY:LABASA | OFC WCL | Fase de grups - Grup B | 🏟️ | Veitongo
+DESCRIPTION:Inici: 05:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240314-labasa-veitongo@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20240314T040000Z
+DTEND:20240314T054500Z
+SUMMARY:Labasa 2-0 Veitongo
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240317-as-academy-labasa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:LABASA | OFC WCL | Fase de grups - Grup B | ✈️ | AS Academy
+DESCRIPTION:Inici: 05:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240317-as-academy-labasa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20240317T040000Z
+DTEND:20240317T054500Z
+SUMMARY:AS Academy 0-0 Labasa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240320-hekari-united-labasa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20240320
+DTEND;VALUE=DATE:20240321
+SUMMARY:LABASA | OFC WCL | Semifinals | ✈️ | Hekari United
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240320-hekari-united-labasa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20240320T000000Z
+DTEND:20240320T014500Z
+SUMMARY:Hekari United 2-0 Labasa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara
+END:VEVENT
+END:VCALENDAR

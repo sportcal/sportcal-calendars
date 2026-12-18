@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Togo · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-20060613-south-korea-togo-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060613
+DTEND;VALUE=DATE:20060614
+SUMMARY:TOGO | World Cup | Matches | ✈️ | South Korea
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Waldsta
+ dion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060613-south-korea-togo@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060613T130000Z
+DTEND:20060613T144500Z
+SUMMARY:South Korea 2-1 Togo
+DESCRIPTION:FIFA World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060619-togo-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060619
+DTEND;VALUE=DATE:20060620
+SUMMARY:TOGO | World Cup | Matches | 🏟️ | Switzerland
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Westfal
+ enstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060619-togo-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060619T130000Z
+DTEND:20060619T144500Z
+SUMMARY:Togo 0-2 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060623-togo-france-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060623
+DTEND;VALUE=DATE:20060624
+SUMMARY:TOGO | World Cup | Matches | 🏟️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: RheinEn
+ ergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060623-togo-france@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060623T190000Z
+DTEND:20060623T204500Z
+SUMMARY:Togo 0-2 France
+DESCRIPTION:FIFA World Cup
+LOCATION:RheinEnergieStadion\, Cologne
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algeria · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20270628-netherlands-algeria-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:ALGERIA | Women's World Cup | Grup G | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270628-netherlands-algeria@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270628T180000Z
+DTEND:20270628T194500Z
+SUMMARY:Netherlands - Algeria
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270703-algeria-mexico-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:ALGERIA | Women's World Cup | Grup G | 🏟️ | Mexico
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270703-algeria-mexico@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270703T160000Z
+DTEND:20270703T174500Z
+SUMMARY:Algeria - Mexico
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270708-algeria-japan-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:ALGERIA | Women's World Cup | Grup G | 🏟️ | Japan
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270708-algeria-japan@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270708T190000Z
+DTEND:20270708T204500Z
+SUMMARY:Algeria - Japan
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+END:VCALENDAR

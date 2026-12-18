@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Botswana · WAFCON
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wafcon-20220704-burundi-botswana-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220704
+DTEND;VALUE=DATE:20220705
+SUMMARY:BOTSWANA | WAFCON | Matches | ✈️ | Burundi
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220704-burundi-botswana@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220704T200000Z
+DTEND:20220704T214500Z
+SUMMARY:Burundi 2-4 Botswana
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220707-botswana-nigeria-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220707
+DTEND;VALUE=DATE:20220708
+SUMMARY:BOTSWANA | WAFCON | Matches | 🏟️ | Nigeria
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220707-botswana-nigeria@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220707T200000Z
+DTEND:20220707T214500Z
+SUMMARY:Botswana 0-2 Nigeria
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220710-south-africa-botswana-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220710
+DTEND;VALUE=DATE:20220711
+SUMMARY:BOTSWANA | WAFCON | Matches | ✈️ | South Africa
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220710-south-africa-botswana@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220710T200000Z
+DTEND:20220710T214500Z
+SUMMARY:South Africa 1-0 Botswana
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220713-morocco-botswana-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220713
+DTEND;VALUE=DATE:20220714
+SUMMARY:BOTSWANA | WAFCON | Quarts de final | ✈️ | Morocco
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220713-morocco-botswana@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220713T200000Z
+DTEND:20220713T214500Z
+SUMMARY:Morocco 2-1 Botswana
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220717-botswana-cameroon-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20220717
+DTEND;VALUE=DATE:20220718
+SUMMARY:BOTSWANA | WAFCON | Repechage | 🏟️ | Cameroon
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20220717-botswana-cameroon@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20220717T200000Z
+DTEND:20220717T214500Z
+SUMMARY:Botswana 0-1 Cameroon
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250706-algeria-botswana-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250706
+DTEND;VALUE=DATE:20250707
+SUMMARY:BOTSWANA | WAFCON | Fase de grups - Grup B | ✈️ | Algeria
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Père Jégo Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250706-algeria-botswana@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250706T190000Z
+DTEND:20250706T204500Z
+SUMMARY:Algeria 1-0 Botswana
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Père Jégo Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250710-botswana-nigeria-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250710
+DTEND;VALUE=DATE:20250711
+SUMMARY:BOTSWANA | WAFCON | Fase de grups - Grup B | 🏟️ | Nigeria
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Larbi Zaouli Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250710-botswana-nigeria@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250710T190000Z
+DTEND:20250710T204500Z
+SUMMARY:Botswana 0-1 Nigeria
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Larbi Zaouli Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250713-tunisia-botswana-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:BOTSWANA | WAFCON | Fase de grups - Grup B | ✈️ | Tunisia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Père Jégo Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250713-tunisia-botswana@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250713T190000Z
+DTEND:20250713T204500Z
+SUMMARY:Tunisia 1-2 Botswana
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Père Jégo Stadium\, Casablanca
+END:VEVENT
+END:VCALENDAR

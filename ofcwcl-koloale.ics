@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Koloale · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20230603-labasa-koloale-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:KOLOALE | OFC WCL | Fase de grups | ✈️ | Labasa
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230603-labasa-koloale@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:Labasa 0-1 Koloale
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230605-kiwi-koloale-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230605
+DTEND;VALUE=DATE:20230606
+SUMMARY:KOLOALE | OFC WCL | Fase de grups | ✈️ | Kiwi
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230605-kiwi-koloale@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230605
+DTEND;VALUE=DATE:20230606
+SUMMARY:Kiwi 1-2 Koloale
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230608-koloale-hekari-united-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:KOLOALE | OFC WCL | Fase de grups | 🏟️ | Hekari United
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230608-koloale-hekari-united@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:Koloale 0-5 Hekari United
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230610-koloale-as-academy-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230610
+DTEND;VALUE=DATE:20230611
+SUMMARY:KOLOALE | OFC WCL | Fase de grups | 🏟️ | AS Academy
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230610-koloale-as-academy@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230610
+DTEND;VALUE=DATE:20230611
+SUMMARY:Koloale 1-4 AS Academy
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+END:VCALENDAR

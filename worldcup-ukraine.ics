@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ukraine · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-20060614-spain-ukraine-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060614
+DTEND;VALUE=DATE:20060615
+SUMMARY:UKRAINE | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Zentral
+ stadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060614-spain-ukraine@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060614T130000Z
+DTEND:20060614T144500Z
+SUMMARY:Spain 4-0 Ukraine
+DESCRIPTION:FIFA World Cup
+LOCATION:Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060619-saudi-arabia-ukraine-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060619
+DTEND;VALUE=DATE:20060620
+SUMMARY:UKRAINE | World Cup | Matches | ✈️ | Saudi Arabia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Volkspa
+ rkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060619-saudi-arabia-ukraine@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060619T160000Z
+DTEND:20060619T174500Z
+SUMMARY:Saudi Arabia 0-4 Ukraine
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060623-ukraine-tunisia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060623
+DTEND;VALUE=DATE:20060624
+SUMMARY:UKRAINE | World Cup | Matches | 🏟️ | Tunisia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060623-ukraine-tunisia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060623T140000Z
+DTEND:20060623T154500Z
+SUMMARY:Ukraine 1-0 Tunisia
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060626-switzerland-ukraine-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060626
+DTEND;VALUE=DATE:20060627
+SUMMARY:UKRAINE | World Cup | Vuitens de final | ✈️ | Switzerland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: RheinEn
+ ergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060626-switzerland-ukraine@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060626T190000Z
+DTEND:20060626T204500Z
+SUMMARY:Switzerland 0-0 Ukraine
+DESCRIPTION:FIFA World Cup\nUkraine won 3–0 on penalties.
+LOCATION:RheinEnergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060630-italy-ukraine-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060630
+DTEND;VALUE=DATE:20060701
+SUMMARY:UKRAINE | World Cup | Quarts de final | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Volkspa
+ rkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060630-italy-ukraine@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060630T190000Z
+DTEND:20060630T204500Z
+SUMMARY:Italy 3-0 Ukraine
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+END:VCALENDAR

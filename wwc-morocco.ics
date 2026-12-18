@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Morocco · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20230724-germany-morocco-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230724
+DTEND;VALUE=DATE:20230725
+SUMMARY:MOROCCO | Women's World Cup | Grup H | ✈️ | Germany
+DESCRIPTION:Inici: 10:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Melbourne Rectangular Stadium\, Melbourne
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230724-germany-morocco@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230724T083000Z
+DTEND:20230724T101500Z
+SUMMARY:Germany 6-0 Morocco
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Melbourne Rectangular Stadium\, Melbourne
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-south-korea-morocco-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:MOROCCO | Women's World Cup | Grup H | ✈️ | South Korea
+DESCRIPTION:Inici: 06:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-south-korea-morocco@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230730T043000Z
+DTEND:20230730T061500Z
+SUMMARY:South Korea 0-1 Morocco
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230803-morocco-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230803
+DTEND;VALUE=DATE:20230804
+SUMMARY:MOROCCO | Women's World Cup | Grup H | 🏟️ | Colombia
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230803-morocco-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230803T100000Z
+DTEND:20230803T114500Z
+SUMMARY:Morocco 1-0 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230808-france-morocco-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:MOROCCO | Women's World Cup | Vuitens de final | ✈️ | France
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230808-france-morocco@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230808T110000Z
+DTEND:20230808T124500Z
+SUMMARY:France 4-0 Morocco
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270625-england-morocco-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:MOROCCO | Women's World Cup | Grup B | ✈️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270625-england-morocco@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270625T190000Z
+DTEND:20270625T204500Z
+SUMMARY:England - Morocco
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-denmark-morocco-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:MOROCCO | Women's World Cup | Grup B | ✈️ | Denmark
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-denmark-morocco@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270630T180000Z
+DTEND:20270630T194500Z
+SUMMARY:Denmark - Morocco
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-morocco-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:MOROCCO | Women's World Cup | Grup B | 🏟️ | Colombia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-morocco-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270705T190000Z
+DTEND:20270705T204500Z
+SUMMARY:Morocco - Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Pernambuco\, Recife
+END:VEVENT
+END:VCALENDAR

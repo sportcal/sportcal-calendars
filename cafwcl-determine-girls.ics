@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Determine Girls · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20221030-green-buffaloes-determine-girls-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:DETERMINE GIRLS | CAF WCL | Fase de grups - Grup A | ✈️ | Green
+  Buffaloes
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221030-green-buffaloes-determine-girls@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:Green Buffaloes 4-0 Determine Girls
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221102-determine-girls-simba-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221102
+DTEND;VALUE=DATE:20221103
+SUMMARY:DETERMINE GIRLS | CAF WCL | Fase de grups - Grup A | 🏟️ | Simb
+ a
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221102-determine-girls-simba@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221102
+DTEND;VALUE=DATE:20221103
+SUMMARY:Determine Girls 0-2 Simba
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221105-determine-girls-as-far-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:DETERMINE GIRLS | CAF WCL | Fase de grups - Grup A | 🏟️ | AS F
+ AR
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221105-determine-girls-as-far@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:Determine Girls 0-2 AS FAR
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+END:VCALENDAR

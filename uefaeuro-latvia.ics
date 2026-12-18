@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Latvia · Euro
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefaeuro-20040615-czech-republic-latvia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040615
+DTEND;VALUE=DATE:20040616
+SUMMARY:LATVIA | Euro | Matches | ✈️ | Czech Republic
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Mun
+ icipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040615-czech-republic-latvia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040615T160000Z
+DTEND:20040615T174500Z
+SUMMARY:Czech Republic 2-1 Latvia
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040619-latvia-germany-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040619
+DTEND;VALUE=DATE:20040620
+SUMMARY:LATVIA | Euro | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio do 
+ Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040619-latvia-germany@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040619T160000Z
+DTEND:20040619T174500Z
+SUMMARY:Latvia 0-0 Germany
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio do Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040623-netherlands-latvia-dia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART;VALUE=DATE:20040623
+DTEND;VALUE=DATE:20040624
+SUMMARY:LATVIA | Euro | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Euro\nEstadi: Estádio Mun
+ icipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefaeuro-20040623-netherlands-latvia@sportcal
+DTSTAMP:20261218T205411Z
+DTSTART:20040623T184500Z
+DTEND:20040623T203000Z
+SUMMARY:Netherlands 3-0 Latvia
+DESCRIPTION:UEFA Euro
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+END:VCALENDAR

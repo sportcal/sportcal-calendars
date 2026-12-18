@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Diego Wave · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20240821-santa-fe-san-diego-wave-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:SAN DIEGO WAVE | CONCACAF WCC | Fase de grups - Grup B | ✈️ | S
+ anta Fe 🇨🇴
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Rommel Fernández\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240821-santa-fe-san-diego-wave@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240821T020000Z
+DTEND:20240821T034500Z
+SUMMARY:Santa Fe 0-2 San Diego Wave
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Rommel Fernández\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240919-san-diego-wave-portland-thorns-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240919
+DTEND;VALUE=DATE:20240920
+SUMMARY:SAN DIEGO WAVE | CONCACAF WCC | Fase de grups - Grup B | 🏟️ | 
+ Portland Thorns
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Snapdragon Stadium\, San Diego
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240919-san-diego-wave-portland-thorns@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240919T020000Z
+DTEND:20240919T034500Z
+SUMMARY:San Diego Wave 3-2 Portland Thorns
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Snapdragon Stadium\, San Diego
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241002-whitecaps-girls-elite-san-diego-wave-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+SUMMARY:SAN DIEGO WAVE | CONCACAF WCC | Fase de grups - Grup B | ✈️ | W
+ hitecaps Girls Elite
+DESCRIPTION:Inici: 03:30 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241002-whitecaps-girls-elite-san-diego-wave@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20241002T013000Z
+DTEND:20241002T031500Z
+SUMMARY:Whitecaps Girls Elite 0-2 San Diego Wave
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241017-san-diego-wave-america-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20241017
+DTEND;VALUE=DATE:20241018
+SUMMARY:SAN DIEGO WAVE | CONCACAF WCC | Fase de grups - Grup B | 🏟️ | 
+ América
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Snapdragon Stadium\, San Diego
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241017-san-diego-wave-america@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20241017T020000Z
+DTEND:20241017T034500Z
+SUMMARY:San Diego Wave 0-1 América
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Snapdragon Stadium\, San Diego
+END:VEVENT
+END:VCALENDAR

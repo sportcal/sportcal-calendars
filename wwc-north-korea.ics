@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:North Korea · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-19990621-north-korea-nigeria-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990621
+DTEND;VALUE=DATE:19990622
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | 🏟️ | Nigeria
+DESCRIPTION:Inici: 03:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990621-north-korea-nigeria@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990621T013000Z
+DTEND:19990621T031500Z
+SUMMARY:North Korea 1-2 Nigeria
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990625-north-korea-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990625
+DTEND;VALUE=DATE:19990626
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | 🏟️ | Denmark
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Civic Stadium\, Portland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990625-north-korea-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990625T010000Z
+DTEND:19990625T024500Z
+SUMMARY:North Korea 3-1 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Civic Stadium\, Portland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990628-united-states-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990628
+DTEND;VALUE=DATE:19990629
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | ✈️ | United States
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Foxboro Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990628-united-states-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990627T230000Z
+DTEND:19990628T004500Z
+SUMMARY:United States 3-0 North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Foxboro Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030920-nigeria-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030920
+DTEND;VALUE=DATE:20030921
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | ✈️ | Nigeria
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030920-nigeria-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030920T184500Z
+DTEND:20030920T203000Z
+SUMMARY:Nigeria 0-3 North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030925-sweden-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030925
+DTEND;VALUE=DATE:20030926
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | ✈️ | Sweden
+DESCRIPTION:Inici: 22:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030925-sweden-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030925T204500Z
+DTEND:20030925T223000Z
+SUMMARY:Sweden 1-0 North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030928-north-korea-united-states-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030928
+DTEND;VALUE=DATE:20030929
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | 🏟️ | United States
+DESCRIPTION:Inici: 21:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Columbus Crew Stadium\, Columbus
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030928-north-korea-united-states@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030928T194500Z
+DTEND:20030928T213000Z
+SUMMARY:North Korea 0-3 United States
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Columbus Crew Stadium\, Columbus
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070911-united-states-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070911
+DTEND;VALUE=DATE:20070912
+SUMMARY:NORTH KOREA | Women's World Cup | Grup B | ✈️ | United States
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Chengdu Sports Centre Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070911-united-states-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070911T090000Z
+DTEND:20070911T104500Z
+SUMMARY:United States 2-2 North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Chengdu Sports Centre Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070914-north-korea-nigeria-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070914
+DTEND;VALUE=DATE:20070915
+SUMMARY:NORTH KOREA | Women's World Cup | Grup B | 🏟️ | Nigeria
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Chengdu Sports Centre Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070914-north-korea-nigeria@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070914T120000Z
+DTEND:20070914T134500Z
+SUMMARY:North Korea 2-0 Nigeria
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Chengdu Sports Centre Stadium\, Chengdu
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070918-north-korea-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070918
+DTEND;VALUE=DATE:20070919
+SUMMARY:NORTH KOREA | Women's World Cup | Grup B | 🏟️ | Sweden
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070918-north-korea-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070918T120000Z
+DTEND:20070918T134500Z
+SUMMARY:North Korea 1-2 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070922-germany-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070922
+DTEND;VALUE=DATE:20070923
+SUMMARY:NORTH KOREA | Women's World Cup | Quarts de final | ✈️ | German
+ y
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070922-germany-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070922T090000Z
+DTEND:20070922T104500Z
+SUMMARY:Germany 3-0 North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110628-united-states-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110628
+DTEND;VALUE=DATE:20110629
+SUMMARY:NORTH KOREA | Women's World Cup | Grup C | ✈️ | United States
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110628-united-states-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110628T161500Z
+DTEND:20110628T180000Z
+SUMMARY:United States 2-0 North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110702-north-korea-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110702
+DTEND;VALUE=DATE:20110703
+SUMMARY:NORTH KOREA | Women's World Cup | Grup C | 🏟️ | Sweden
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Impuls Arena\, Augsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110702-north-korea-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110702T120000Z
+DTEND:20110702T134500Z
+SUMMARY:North Korea 0-1 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Impuls Arena\, Augsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110706-north-korea-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110706
+DTEND;VALUE=DATE:20110707
+SUMMARY:NORTH KOREA | Women's World Cup | Grup C | 🏟️ | Colombia
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110706-north-korea-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110706T184500Z
+DTEND:20110706T203000Z
+SUMMARY:North Korea 0-0 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-brazil-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | ✈️ | Brazil
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-brazil-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270629T230000Z
+DTEND:20270630T004500Z
+SUMMARY:Brazil - North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-new-zealand-north-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:NORTH KOREA | Women's World Cup | Grup A | ✈️ | New Zealand
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-new-zealand-north-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270704T220000Z
+DTEND:20270704T234500Z
+SUMMARY:New Zealand - North Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+END:VCALENDAR

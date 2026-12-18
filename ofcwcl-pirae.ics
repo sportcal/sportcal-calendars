@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pirae · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20250506-pirae-auckland-united-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250506
+DTEND;VALUE=DATE:20250507
+SUMMARY:PIRAE | OFC WCL | Fase de grups - Grup B | 🏟️ | Auckland Unite
+ d
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250506-pirae-auckland-united@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250506T010000Z
+DTEND:20250506T024500Z
+SUMMARY:Pirae 0-11 Auckland United
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250509-pirae-pansa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250509
+DTEND;VALUE=DATE:20250510
+SUMMARY:PIRAE | OFC WCL | Fase de grups - Grup B | 🏟️ | PanSa
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250509-pirae-pansa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250509T010000Z
+DTEND:20250509T024500Z
+SUMMARY:Pirae 6-0 PanSa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250512-hekari-united-pirae-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250512
+DTEND;VALUE=DATE:20250513
+SUMMARY:PIRAE | OFC WCL | Fase de grups - Grup B | ✈️ | Hekari United
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250512-hekari-united-pirae@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250512T010000Z
+DTEND:20250512T024500Z
+SUMMARY:Hekari United 2-0 Pirae
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Pater\, Pirae
+END:VEVENT
+END:VCALENDAR

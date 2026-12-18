@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Whitecaps Girls Elite · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20240816-alianza-whitecaps-girls-elite-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:WHITECAPS GIRLS ELITE | CONCACAF WCC | Ronda prèvia | ✈️ | Ali
+ anza
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Cuscatlán\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240816-alianza-whitecaps-girls-elite@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240816T000000Z
+DTEND:20240816T014500Z
+SUMMARY:Alianza 0-1 Whitecaps Girls Elite
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Cuscatlán\, San Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240822-america-whitecaps-girls-elite-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:WHITECAPS GIRLS ELITE | CONCACAF WCC | Fase de grups - Grup B | ✈
+ ️ | América
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Ciudad de los Deportes\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240822-america-whitecaps-girls-elite@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240822T010000Z
+DTEND:20240822T024500Z
+SUMMARY:América 7-0 Whitecaps Girls Elite
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Ciudad de los Deportes\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240905-santa-fe-whitecaps-girls-elite-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240905
+DTEND;VALUE=DATE:20240906
+SUMMARY:WHITECAPS GIRLS ELITE | CONCACAF WCC | Fase de grups - Grup B | ✈
+ ️ | Santa Fe 🇨🇴
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Universidad Latina\, Penonomé
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240905-santa-fe-whitecaps-girls-elite@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240905T000000Z
+DTEND:20240905T014500Z
+SUMMARY:Santa Fe 1-2 Whitecaps Girls Elite
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Universidad Latina\, Penonomé
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241002-whitecaps-girls-elite-san-diego-wave-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+SUMMARY:WHITECAPS GIRLS ELITE | CONCACAF WCC | Fase de grups - Grup B | 
+ 🏟️ | San Diego Wave
+DESCRIPTION:Inici: 03:30 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241002-whitecaps-girls-elite-san-diego-wave@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20241002T013000Z
+DTEND:20241002T031500Z
+SUMMARY:Whitecaps Girls Elite 0-2 San Diego Wave
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241016-whitecaps-girls-elite-portland-thorns-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:WHITECAPS GIRLS ELITE | CONCACAF WCC | Fase de grups - Grup B | 
+ 🏟️ | Portland Thorns
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241016-whitecaps-girls-elite-portland-thorns@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20241016T020000Z
+DTEND:20241016T034500Z
+SUMMARY:Whitecaps Girls Elite 0-6 Portland Thorns
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+END:VCALENDAR

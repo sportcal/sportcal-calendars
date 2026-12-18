@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kenya · WAFCON
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wafcon-20161120-ghana-kenya-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20161120
+DTEND;VALUE=DATE:20161121
+SUMMARY:KENYA | WAFCON | Fase de grups - Grup B | ✈️ | Ghana
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Municipal de Limbe\, Limbe
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161120-ghana-kenya@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20161120T180000Z
+DTEND:20161120T194500Z
+SUMMARY:Ghana 3-1 Kenya
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Municipal de Limbe\, Limbe
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161123-kenya-mali-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20161123
+DTEND;VALUE=DATE:20161124
+SUMMARY:KENYA | WAFCON | Fase de grups - Grup B | 🏟️ | Mali
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Municipal de Limbe\, Limbe
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161123-kenya-mali@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20161123T180000Z
+DTEND:20161123T194500Z
+SUMMARY:Kenya 1-3 Mali
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Municipal de Limbe\, Limbe
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161126-kenya-nigeria-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20161126
+DTEND;VALUE=DATE:20161127
+SUMMARY:KENYA | WAFCON | Fase de grups - Grup B | 🏟️ | Nigeria
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Stade Municipal de Limbe\, Limbe
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20161126-kenya-nigeria@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20161126T180000Z
+DTEND:20161126T194500Z
+SUMMARY:Kenya 0-4 Nigeria
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Stade Municipal de Limbe\, Limbe
+END:VEVENT
+END:VCALENDAR

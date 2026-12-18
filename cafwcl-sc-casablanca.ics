@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Casablanca · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20231105-athletico-f-c-d-abidjan-sc-casablanca-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:SC CASABLANCA | CAF WCL | Fase de grups - Grup A | ✈️ | Athlét
+ ico F.C. d'Abidjan
+DESCRIPTION:CAF Women's Champions League\nEstadi: Amadou Gon Coulibaly Stad
+ ium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231105-athletico-f-c-d-abidjan-sc-casablanca@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:Athlético F.C. d'Abidjan 1-1 SC Casablanca
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231108-mamelodi-sundowns-sc-casablanca-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:SC CASABLANCA | CAF WCL | Fase de grups - Grup A | ✈️ | Mamelod
+ i Sundowns
+DESCRIPTION:CAF Women's Champions League\nEstadi: Amadou Gon Coulibaly Stad
+ ium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231108-mamelodi-sundowns-sc-casablanca@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:Mamelodi Sundowns 1-0 SC Casablanca
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231111-sc-casablanca-jkt-queens-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:SC CASABLANCA | CAF WCL | Fase de grups - Grup A | 🏟️ | JKT Qu
+ eens
+DESCRIPTION:CAF Women's Champions League\nEstadi: Laurent Pokou Stadium\, S
+ an-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231111-sc-casablanca-jkt-queens@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:SC Casablanca 4-1 JKT Queens
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Laurent Pokou Stadium\, San-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231115-ampem-darkoa-sc-casablanca-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231115
+DTEND;VALUE=DATE:20231116
+SUMMARY:SC CASABLANCA | CAF WCL | Semifinals | ✈️ | Ampem Darkoa
+DESCRIPTION:CAF Women's Champions League\nEstadi: Laurent Pokou Stadium\, S
+ an-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231115-ampem-darkoa-sc-casablanca@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231115
+DTEND;VALUE=DATE:20231116
+SUMMARY:Ampem Darkoa 2-2 SC Casablanca
+DESCRIPTION:CAF Women's Champions League\nSC Casablanca won 3–2 on penalt
+ ies.
+LOCATION:Laurent Pokou Stadium\, San-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231119-mamelodi-sundowns-sc-casablanca-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:SC CASABLANCA | CAF WCL | Final | ✈️ | Mamelodi Sundowns
+DESCRIPTION:CAF Women's Champions League\nEstadi: Amadou Gon Coulibaly Stad
+ ium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231119-mamelodi-sundowns-sc-casablanca@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:Mamelodi Sundowns 3-0 SC Casablanca
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+END:VCALENDAR

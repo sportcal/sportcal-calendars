@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Washington Spirit · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20250820-alianza-washington-spirit-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:WASHINGTON SPIRIT | CONCACAF WCC | Fase de grups - Grup B | ✈️ 
+ | Alianza
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250820-alianza-washington-spirit@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250820T000000Z
+DTEND:20250820T014500Z
+SUMMARY:Alianza 0-7 Washington Spirit
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Las Delicias\, Santa Tecla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250904-washington-spirit-vancouver-rise-academy-dia@sport
+ cal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250904
+DTEND;VALUE=DATE:20250905
+SUMMARY:WASHINGTON SPIRIT | CONCACAF WCC | Fase de grups - Grup B | 🏟️
+  | Vancouver Rise Academy
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250904-washington-spirit-vancouver-rise-academy@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250903T230000Z
+DTEND:20250904T004500Z
+SUMMARY:Washington Spirit 4-0 Vancouver Rise Academy
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251002-gotham-fc-washington-spirit-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:WASHINGTON SPIRIT | CONCACAF WCC | Fase de grups - Grup B | ✈️ 
+ | Gotham FC
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Subaru Park\, Chester
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251002-gotham-fc-washington-spirit@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251001T230000Z
+DTEND:20251002T004500Z
+SUMMARY:Gotham FC 0-0 Washington Spirit
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Subaru Park\, Chester
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251016-washington-spirit-monterrey-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251016
+DTEND;VALUE=DATE:20251017
+SUMMARY:WASHINGTON SPIRIT | CONCACAF WCC | Fase de grups - Grup B | 🏟️
+  | Monterrey
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251016-washington-spirit-monterrey@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251015T221500Z
+DTEND:20251016T000000Z
+SUMMARY:Washington Spirit 4-0 Monterrey
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260521-washington-spirit-pachuca-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:WASHINGTON SPIRIT | CONCACAF WCC | Semifinals | 🏟️ | Pachuca
+DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260521-washington-spirit-pachuca@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20260521T023000Z
+DTEND:20260521T041500Z
+SUMMARY:Washington Spirit 1-0 Pachuca
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260524-america-washington-spirit-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:WASHINGTON SPIRIT | CONCACAF WCC | Final | ✈️ | América
+DESCRIPTION:Inici: 03:30 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20260524-america-washington-spirit@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20260524T013000Z
+DTEND:20260524T031500Z
+SUMMARY:América 5-3 Washington Spirit
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+END:VCALENDAR

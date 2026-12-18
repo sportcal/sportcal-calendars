@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FUS Rabat · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20261101-fus-rabat-lekie-ff-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:FUS RABAT | CAF WCL | Fase de grups - Grup A | 🏟️ | Lekié FF
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261101-fus-rabat-lekie-ff@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20261101T120000Z
+DTEND:20261101T134500Z
+SUMMARY:FUS Rabat 0-0 Lekié FF
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261104-masar-fus-rabat-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:FUS RABAT | CAF WCL | Fase de grups - Grup A | ✈️ | Masar
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261104-masar-fus-rabat@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20261104T150000Z
+DTEND:20261104T164500Z
+SUMMARY:Masar 3-0 FUS Rabat
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261107-mamelodi-sundowns-fus-rabat-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:FUS RABAT | CAF WCL | Fase de grups - Grup A | ✈️ | Mamelodi Su
+ ndowns
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Ismailia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20261107-mamelodi-sundowns-fus-rabat@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20261107T120000Z
+DTEND:20261107T134500Z
+SUMMARY:Mamelodi Sundowns 3-0 FUS Rabat
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Ismailia Stadium\, Ismailia
+END:VEVENT
+END:VCALENDAR

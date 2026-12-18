@@ -4,8 +4,900 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:France · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League.
-X-SPORTCAL-COMBINED:uefawomenseuro,uwnl
+X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League\
+ , Women's World Cup.
+X-SPORTCAL-COMBINED:uefawomenseuro,uwnl,wwc
+BEGIN:VEVENT
+UID:uefawomenseuro-19970629-france-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970629
+DTEND;VALUE=DATE:19970630
+SUMMARY:FRANCE | Women's Euro | Fase de grups - Grup A | 🏟️ | Spain
+DESCRIPTION:UEFA Women's Euro\nEstadi: Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970629-france-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970629
+DTEND;VALUE=DATE:19970630
+SUMMARY:France 1-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970702-russia-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970702
+DTEND;VALUE=DATE:19970703
+SUMMARY:FRANCE | Women's Euro | Fase de grups - Grup A | ✈️ | Russia
+DESCRIPTION:UEFA Women's Euro\nEstadi: Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970702-russia-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970702
+DTEND;VALUE=DATE:19970703
+SUMMARY:Russia 1-3 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970705-sweden-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970705
+DTEND;VALUE=DATE:19970706
+SUMMARY:FRANCE | Women's Euro | Fase de grups - Grup A | ✈️ | Sweden
+DESCRIPTION:UEFA Women's Euro\nEstadi: Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970705-sweden-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970705
+DTEND;VALUE=DATE:19970706
+SUMMARY:Sweden 3-0 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010625-norway-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010625
+DTEND;VALUE=DATE:20010626
+SUMMARY:FRANCE | Women's Euro | Fase de grups | ✈️ | Norway
+DESCRIPTION:UEFA Women's Euro\nEstadi: Donaustadion\, Ulm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010625-norway-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010625
+DTEND;VALUE=DATE:20010626
+SUMMARY:Norway 3-0 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Donaustadion\, Ulm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010628-france-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010628
+DTEND;VALUE=DATE:20010629
+SUMMARY:FRANCE | Women's Euro | Fase de grups | 🏟️ | Denmark
+DESCRIPTION:UEFA Women's Euro\nEstadi: Stadion an der Kreuzeiche\, Reutling
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010628-france-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010628
+DTEND;VALUE=DATE:20010629
+SUMMARY:France 3-4 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadion an der Kreuzeiche\, Reutlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010701-france-italy-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010701
+DTEND;VALUE=DATE:20010702
+SUMMARY:FRANCE | Women's Euro | Fase de grups | 🏟️ | Italy
+DESCRIPTION:UEFA Women's Euro\nEstadi: Donaustadion\, Ulm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010701-france-italy@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010701
+DTEND;VALUE=DATE:20010702
+SUMMARY:France 2-0 Italy
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Donaustadion\, Ulm
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030920-norway-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030920
+DTEND;VALUE=DATE:20030921
+SUMMARY:FRANCE | Women's World Cup | Grup B | ✈️ | Norway
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030920-norway-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030920T160000Z
+DTEND:20030920T174500Z
+SUMMARY:Norway 2-0 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030925-france-south-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030924T234500Z
+DTEND:20030925T013000Z
+SUMMARY:France 1-0 South Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030925-france-south-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030925
+DTEND;VALUE=DATE:20030926
+SUMMARY:FRANCE | Women's World Cup | Grup B | 🏟️ | South Korea
+DESCRIPTION:Inici: 01:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030927-france-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20030927
+DTEND;VALUE=DATE:20030928
+SUMMARY:FRANCE | Women's World Cup | Grup B | 🏟️ | Brazil
+DESCRIPTION:Inici: 18:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20030927-france-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20030927T164500Z
+DTEND:20030927T183000Z
+SUMMARY:France 1-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Robert F. Kennedy Memorial Stadium\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050606-france-italy-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050606
+DTEND;VALUE=DATE:20050607
+SUMMARY:FRANCE | Women's Euro | Primera ronda | 🏟️ | Italy
+DESCRIPTION:UEFA Women's Euro\nEstadi: Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050606-france-italy@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050606
+DTEND;VALUE=DATE:20050607
+SUMMARY:France 3-1 Italy
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050609-norway-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050609
+DTEND;VALUE=DATE:20050610
+SUMMARY:FRANCE | Women's Euro | Primera ronda | ✈️ | Norway
+DESCRIPTION:UEFA Women's Euro\nEstadi: Halliwell Jones Stadium\, Warrington
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050609-norway-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050609
+DTEND;VALUE=DATE:20050610
+SUMMARY:Norway 1-1 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Halliwell Jones Stadium\, Warrington
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050612-france-germany-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050612
+DTEND;VALUE=DATE:20050613
+SUMMARY:FRANCE | Women's Euro | Primera ronda | 🏟️ | Germany
+DESCRIPTION:UEFA Women's Euro\nEstadi: Halliwell Jones Stadium\, Warrington
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050612-france-germany@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050612
+DTEND;VALUE=DATE:20050613
+SUMMARY:France 0-3 Germany
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Halliwell Jones Stadium\, Warrington
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090824-iceland-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090824
+DTEND;VALUE=DATE:20090825
+SUMMARY:FRANCE | Women's Euro | Fase de grups | ✈️ | Iceland
+DESCRIPTION:UEFA Women's Euro\nEstadi: Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090824-iceland-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090824
+DTEND;VALUE=DATE:20090825
+SUMMARY:Iceland 1-3 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090827-france-germany-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090827
+DTEND;VALUE=DATE:20090828
+SUMMARY:FRANCE | Women's Euro | Fase de grups | 🏟️ | Germany
+DESCRIPTION:UEFA Women's Euro\nEstadi: Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090827-france-germany@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090827
+DTEND;VALUE=DATE:20090828
+SUMMARY:France 1-5 Germany
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090830-norway-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090830
+DTEND;VALUE=DATE:20090831
+SUMMARY:FRANCE | Women's Euro | Fase de grups | ✈️ | Norway
+DESCRIPTION:UEFA Women's Euro\nEstadi: Finnair Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090830-norway-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090830
+DTEND;VALUE=DATE:20090831
+SUMMARY:Norway 1-1 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Finnair Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090903-netherlands-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090903
+DTEND;VALUE=DATE:20090904
+SUMMARY:FRANCE | Women's Euro | Fase eliminatòria | ✈️ | Netherlands
+DESCRIPTION:UEFA Women's Euro\nEstadi: Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090903-netherlands-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090903
+DTEND;VALUE=DATE:20090904
+SUMMARY:Netherlands 0-0 France
+DESCRIPTION:UEFA Women's Euro\nNetherlands won 5–4 on penalties.
+LOCATION:Ratina Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110626-nigeria-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110626
+DTEND;VALUE=DATE:20110627
+SUMMARY:FRANCE | Women's World Cup | Grup A | ✈️ | Nigeria
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110626-nigeria-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110626T130000Z
+DTEND:20110626T144500Z
+SUMMARY:Nigeria 0-1 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110630-canada-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110630
+DTEND;VALUE=DATE:20110701
+SUMMARY:FRANCE | Women's World Cup | Grup A | ✈️ | Canada
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110630-canada-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110630T160000Z
+DTEND:20110630T174500Z
+SUMMARY:Canada 0-4 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110705-france-germany-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110705
+DTEND;VALUE=DATE:20110706
+SUMMARY:FRANCE | Women's World Cup | Grup A | 🏟️ | Germany
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Borussia-Park\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110705-france-germany@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110705T184500Z
+DTEND:20110705T203000Z
+SUMMARY:France 2-4 Germany
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Borussia-Park\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110709-england-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110709
+DTEND;VALUE=DATE:20110710
+SUMMARY:FRANCE | Women's World Cup | Quarts de final | ✈️ | England
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110709-england-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110709T160000Z
+DTEND:20110709T174500Z
+SUMMARY:England 1-1 France
+DESCRIPTION:FIFA Women's World Cup\nFrance won 4–3 on penalties.
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110713-france-united-states-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110713
+DTEND;VALUE=DATE:20110714
+SUMMARY:FRANCE | Women's World Cup | Semifinals | 🏟️ | United States
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Borussia-Park\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110713-france-united-states@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110713T160000Z
+DTEND:20110713T174500Z
+SUMMARY:France 1-3 United States
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Borussia-Park\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110716-sweden-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110716
+DTEND;VALUE=DATE:20110717
+SUMMARY:FRANCE | Women's World Cup | Partit pel tercer lloc | ✈️ | Swed
+ en
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110716-sweden-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110716T153000Z
+DTEND:20110716T171500Z
+SUMMARY:Sweden 2-1 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130712-france-russia-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130712
+DTEND;VALUE=DATE:20130713
+SUMMARY:FRANCE | Women's Euro | Fase de grups | 🏟️ | Russia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Nya 
+ Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130712-france-russia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130712T160000Z
+DTEND:20130712T174500Z
+SUMMARY:France 3-1 Russia
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nya Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130715-spain-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130715
+DTEND;VALUE=DATE:20130716
+SUMMARY:FRANCE | Women's Euro | Fase de grups | ✈️ | Spain
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Nya 
+ Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130715-spain-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130715T183000Z
+DTEND:20130715T201500Z
+SUMMARY:Spain 0-1 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nya Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130718-france-england-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130718
+DTEND;VALUE=DATE:20130719
+SUMMARY:FRANCE | Women's Euro | Fase de grups | 🏟️ | England
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Aren
+ a Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130718-france-england@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130718T183000Z
+DTEND:20130718T201500Z
+SUMMARY:France 3-0 England
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Arena Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130722-france-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130722
+DTEND;VALUE=DATE:20130723
+SUMMARY:FRANCE | Women's Euro | Fase eliminatòria | 🏟️ | Denmark
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Aren
+ a Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130722-france-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130722T184500Z
+DTEND:20130722T203000Z
+SUMMARY:France 1-1 Denmark
+DESCRIPTION:UEFA Women's Euro\nDenmark won 4–2 on penalties.
+LOCATION:Arena Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-france-england-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150609
+DTEND;VALUE=DATE:20150610
+SUMMARY:FRANCE | Women's World Cup | Grup F | 🏟️ | England
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-france-england@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150609T170000Z
+DTEND:20150609T184500Z
+SUMMARY:France 1-0 England
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-france-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:FRANCE | Women's World Cup | Grup F | 🏟️ | Colombia
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-france-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150613T170000Z
+DTEND:20150613T184500Z
+SUMMARY:France 0-2 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150617-mexico-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150617
+DTEND;VALUE=DATE:20150618
+SUMMARY:FRANCE | Women's World Cup | Grup F | ✈️ | Mexico
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  TD Place Stadium\, Ottawa
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150617-mexico-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150617T200000Z
+DTEND:20150617T214500Z
+SUMMARY:Mexico 0-5 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:TD Place Stadium\, Ottawa
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150621-france-south-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150621
+DTEND;VALUE=DATE:20150622
+SUMMARY:FRANCE | Women's World Cup | Vuitens de final | 🏟️ | South Kor
+ ea
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150621-france-south-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150621T200000Z
+DTEND:20150621T214500Z
+SUMMARY:France 3-0 South Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150626-germany-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150626
+DTEND;VALUE=DATE:20150627
+SUMMARY:FRANCE | Women's World Cup | Quarts de final | ✈️ | Germany
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150626-germany-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150626T200000Z
+DTEND:20150626T214500Z
+SUMMARY:Germany 1-1 France
+DESCRIPTION:FIFA Women's World Cup\nGermany won 5–4 on penalties.
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170718-france-iceland-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170718
+DTEND;VALUE=DATE:20170719
+SUMMARY:FRANCE | Women's Euro | Matches | 🏟️ | Iceland
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Koni
+ ng Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170718-france-iceland@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170718T184500Z
+DTEND:20170718T203000Z
+SUMMARY:France 1-0 Iceland
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170722-france-austria-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:FRANCE | Women's Euro | Matches | 🏟️ | Austria
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
+ ion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170722-france-austria@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170722T184500Z
+DTEND:20170722T203000Z
+SUMMARY:France 1-1 Austria
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170726-switzerland-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170726
+DTEND;VALUE=DATE:20170727
+SUMMARY:FRANCE | Women's Euro | Matches | ✈️ | Switzerland
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Rat 
+ Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170726-switzerland-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170726T184500Z
+DTEND:20170726T203000Z
+SUMMARY:Switzerland 1-1 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Rat Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170730-england-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:FRANCE | Women's Euro | Quarts de final | ✈️ | England
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De A
+ delaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170730-england-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170730T184500Z
+DTEND:20170730T203000Z
+SUMMARY:England 1-0 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Adelaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190607-france-south-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190607
+DTEND;VALUE=DATE:20190608
+SUMMARY:FRANCE | Women's World Cup | Grup A | 🏟️ | South Korea
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190607-france-south-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190607T190000Z
+DTEND:20190607T204500Z
+SUMMARY:France 4-0 South Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190612-france-norway-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190612
+DTEND;VALUE=DATE:20190613
+SUMMARY:FRANCE | Women's World Cup | Grup A | 🏟️ | Norway
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Allianz Riviera\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190612-france-norway@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190612T190000Z
+DTEND:20190612T204500Z
+SUMMARY:France 2-1 Norway
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Allianz Riviera\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190617-nigeria-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190617
+DTEND;VALUE=DATE:20190618
+SUMMARY:FRANCE | Women's World Cup | Grup A | ✈️ | Nigeria
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190617-nigeria-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190617T190000Z
+DTEND:20190617T204500Z
+SUMMARY:Nigeria 0-1 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190623-france-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190623
+DTEND;VALUE=DATE:20190624
+SUMMARY:FRANCE | Women's World Cup | Vuitens de final | 🏟️ | Brazil
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190623-france-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190623T190000Z
+DTEND:20190623T204500Z
+SUMMARY:France 2-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190628-france-united-states-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190628
+DTEND;VALUE=DATE:20190629
+SUMMARY:FRANCE | Women's World Cup | Quarts de final | 🏟️ | United Sta
+ tes
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190628-france-united-states@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190628T190000Z
+DTEND:20190628T204500Z
+SUMMARY:France 1-2 United States
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220710-france-italy-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220710
+DTEND;VALUE=DATE:20220711
+SUMMARY:FRANCE | Women's Euro | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: New 
+ York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220710-france-italy@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220710T190000Z
+DTEND:20220710T204500Z
+SUMMARY:France 5-1 Italy
+DESCRIPTION:UEFA Women's Euro
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220714-france-belgium-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220714
+DTEND;VALUE=DATE:20220715
+SUMMARY:FRANCE | Women's Euro | Matches | 🏟️ | Belgium
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: New 
+ York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220714-france-belgium@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220714T190000Z
+DTEND:20220714T204500Z
+SUMMARY:France 2-1 Belgium
+DESCRIPTION:UEFA Women's Euro
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220718-iceland-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220718
+DTEND;VALUE=DATE:20220719
+SUMMARY:FRANCE | Women's Euro | Matches | ✈️ | Iceland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: New 
+ York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220718-iceland-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220718T190000Z
+DTEND:20220718T204500Z
+SUMMARY:Iceland 1-1 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220723-france-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220723
+DTEND;VALUE=DATE:20220724
+SUMMARY:FRANCE | Women's Euro | Quarts de final | 🏟️ | Netherlands
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: New 
+ York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220723-france-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220723T190000Z
+DTEND:20220723T204500Z
+SUMMARY:France 1-0 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220727-germany-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220727
+DTEND;VALUE=DATE:20220728
+SUMMARY:FRANCE | Women's Euro | Semifinals | ✈️ | Germany
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
+ ium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220727-germany-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220727T190000Z
+DTEND:20220727T204500Z
+SUMMARY:Germany 2-1 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-france-jamaica-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:FRANCE | Women's World Cup | Grup F | 🏟️ | Jamaica
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-france-jamaica@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230723T100000Z
+DTEND:20230723T114500Z
+SUMMARY:France 0-0 Jamaica
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230729-france-brazil-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:FRANCE | Women's World Cup | Grup F | 🏟️ | Brazil
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230729-france-brazil@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230729T100000Z
+DTEND:20230729T114500Z
+SUMMARY:France 2-1 Brazil
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-panama-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:FRANCE | Women's World Cup | Grup F | ✈️ | Panama
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-panama-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230802T100000Z
+DTEND:20230802T114500Z
+SUMMARY:Panama 3-6 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230808-france-morocco-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:FRANCE | Women's World Cup | Vuitens de final | 🏟️ | Morocco
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230808-france-morocco@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230808T110000Z
+DTEND:20230808T124500Z
+SUMMARY:France 4-0 Morocco
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230812-australia-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:FRANCE | Women's World Cup | Quarts de final | ✈️ | Australia
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230812-australia-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230812T070000Z
+DTEND:20230812T084500Z
+SUMMARY:Australia 0-0 France
+DESCRIPTION:FIFA Women's World Cup\nAustralia won 7–6 on penalties.
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
 BEGIN:VEVENT
 UID:uwnl-20230922-france-portugal-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -273,7 +1165,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250705-france-england-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250705
 DTEND;VALUE=DATE:20250706
 SUMMARY:FRANCE | Women's Euro | Grup D | 🏟️ | England
@@ -282,7 +1174,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250705-france-england@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250705T190000Z
 DTEND:20250705T204500Z
 SUMMARY:France 2-1 England
@@ -291,7 +1183,7 @@ LOCATION:Stadion Letzigrund\, Zurich
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250709-france-wales-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250709
 DTEND;VALUE=DATE:20250710
 SUMMARY:FRANCE | Women's Euro | Grup D | 🏟️ | Wales
@@ -300,7 +1192,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Aren
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250709-france-wales@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250709T190000Z
 DTEND:20250709T204500Z
 SUMMARY:France 4-1 Wales
@@ -309,7 +1201,7 @@ LOCATION:Arena St.Gallen\, St. Gallen
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250713-netherlands-france-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250713
 DTEND;VALUE=DATE:20250714
 SUMMARY:FRANCE | Women's Euro | Grup D | ✈️ | Netherlands
@@ -318,7 +1210,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250713-netherlands-france@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250713T190000Z
 DTEND:20250713T204500Z
 SUMMARY:Netherlands 2-5 France
@@ -327,7 +1219,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250719-france-germany-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250719
 DTEND;VALUE=DATE:20250720
 SUMMARY:FRANCE | Women's Euro | Quarts de final | 🏟️ | Germany
@@ -336,7 +1228,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250719-france-germany@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250719T190000Z
 DTEND:20250719T204500Z
 SUMMARY:France 1-1 Germany
@@ -416,5 +1308,59 @@ DTEND:20251202T194500Z
 SUMMARY:Sweden 2-2 France
 DESCRIPTION:UEFA Women's Nations League
 LOCATION:Nationalarenan\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270627-france-iceland-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:FRANCE | Women's World Cup | Grup F | 🏟️ | Iceland
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270627-france-iceland@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270627T183000Z
+DTEND:20270627T201500Z
+SUMMARY:France - Iceland
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270703-france-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:FRANCE | Women's World Cup | Grup F | 🏟️ | Cameroon
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270703-france-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270703T190000Z
+DTEND:20270703T204500Z
+SUMMARY:France - Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270707-jamaica-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:FRANCE | Women's World Cup | Grup F | ✈️ | Jamaica
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270707-jamaica-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270707T200000Z
+DTEND:20270707T214500Z
+SUMMARY:Jamaica - France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wadi Degla · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20211105-wadi-degla-as-mande-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211105
+DTEND;VALUE=DATE:20211106
+SUMMARY:WADI DEGLA | CAF WCL | Fase de grups - Grup A | 🏟️ | AS Mandé
+DESCRIPTION:CAF Women's Champions League\nEstadi: 30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211105-wadi-degla-as-mande@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211105
+DTEND;VALUE=DATE:20211106
+SUMMARY:Wadi Degla 3-1 AS Mandé
+DESCRIPTION:CAF Women's Champions League
+LOCATION:30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211108-wadi-degla-malabo-kings-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211108
+DTEND;VALUE=DATE:20211109
+SUMMARY:WADI DEGLA | CAF WCL | Fase de grups - Grup A | 🏟️ | Malabo Ki
+ ngs
+DESCRIPTION:CAF Women's Champions League\nEstadi: 30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211108-wadi-degla-malabo-kings@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211108
+DTEND;VALUE=DATE:20211109
+SUMMARY:Wadi Degla 0-3 Malabo Kings
+DESCRIPTION:CAF Women's Champions League
+LOCATION:30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211111-hasaacas-wadi-degla-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211111
+DTEND;VALUE=DATE:20211112
+SUMMARY:WADI DEGLA | CAF WCL | Fase de grups - Grup A | ✈️ | Hasaacas
+DESCRIPTION:CAF Women's Champions League\nEstadi: 30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20211111-hasaacas-wadi-degla@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20211111
+DTEND;VALUE=DATE:20211112
+SUMMARY:Hasaacas 2-2 Wadi Degla
+DESCRIPTION:CAF Women's Champions League
+LOCATION:30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221031-wadi-degla-tp-mazembe-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221031
+DTEND;VALUE=DATE:20221101
+SUMMARY:WADI DEGLA | CAF WCL | Fase de grups - Grup B | 🏟️ | TP Mazemb
+ e
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade de Marrakech\, Marr
+ akesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221031-wadi-degla-tp-mazembe@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221031
+DTEND;VALUE=DATE:20221101
+SUMMARY:Wadi Degla 0-1 TP Mazembe
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221103-mamelodi-sundowns-wadi-degla-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:WADI DEGLA | CAF WCL | Fase de grups - Grup B | ✈️ | Mamelodi S
+ undowns
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade de Marrakech\, Marr
+ akesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221103-mamelodi-sundowns-wadi-degla@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:Mamelodi Sundowns 5-0 Wadi Degla
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221106-bayelsa-queens-wadi-degla-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:WADI DEGLA | CAF WCL | Fase de grups - Grup B | ✈️ | Bayelsa Qu
+ eens
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221106-bayelsa-queens-wadi-degla@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:Bayelsa Queens 3-0 Wadi Degla
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+END:VCALENDAR

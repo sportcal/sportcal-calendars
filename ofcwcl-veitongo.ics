@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Veitongo · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20240312-veitongo-as-academy-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20240312
+DTEND;VALUE=DATE:20240313
+SUMMARY:VEITONGO | OFC WCL | Fase de grups - Grup B | 🏟️ | AS Academy
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Lawson Tama Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240312-veitongo-as-academy@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20240312T010000Z
+DTEND:20240312T024500Z
+SUMMARY:Veitongo 1-4 AS Academy
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Lawson Tama Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240314-labasa-veitongo-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20240314
+DTEND;VALUE=DATE:20240315
+SUMMARY:VEITONGO | OFC WCL | Fase de grups - Grup B | ✈️ | Labasa
+DESCRIPTION:Inici: 05:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240314-labasa-veitongo@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20240314T040000Z
+DTEND:20240314T054500Z
+SUMMARY:Labasa 2-0 Veitongo
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240317-auckland-united-veitongo-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:VEITONGO | OFC WCL | Fase de grups - Grup B | ✈️ | Auckland Uni
+ ted
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: National Stadium\, Honiara
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20240317-auckland-united-veitongo@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20240317T010000Z
+DTEND:20240317T024500Z
+SUMMARY:Auckland United 1-0 Veitongo
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Africa · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20190608-spain-south-africa-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190608
+DTEND;VALUE=DATE:20190609
+SUMMARY:SOUTH AFRICA | Women's World Cup | Grup B | ✈️ | Spain
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190608-spain-south-africa@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190608T160000Z
+DTEND:20190608T174500Z
+SUMMARY:Spain 3-1 South Africa
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190613-south-africa-china-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190613
+DTEND;VALUE=DATE:20190614
+SUMMARY:SOUTH AFRICA | Women's World Cup | Grup B | 🏟️ | China
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190613-south-africa-china@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190613T190000Z
+DTEND:20190613T204500Z
+SUMMARY:South Africa 0-1 China
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190617-south-africa-germany-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190617
+DTEND;VALUE=DATE:20190618
+SUMMARY:SOUTH AFRICA | Women's World Cup | Grup B | 🏟️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190617-south-africa-germany@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190617T160000Z
+DTEND:20190617T174500Z
+SUMMARY:South Africa 0-4 Germany
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-sweden-south-africa-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:SOUTH AFRICA | Women's World Cup | Grup G | ✈️ | Sweden
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230723-sweden-south-africa@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230723T050000Z
+DTEND:20230723T064500Z
+SUMMARY:Sweden 2-1 South Africa
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230728-argentina-south-africa-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230728
+DTEND;VALUE=DATE:20230729
+SUMMARY:SOUTH AFRICA | Women's World Cup | Grup G | ✈️ | Argentina
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230728-argentina-south-africa@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230728T000000Z
+DTEND:20230728T014500Z
+SUMMARY:Argentina 2-2 South Africa
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Forsyth Barr Stadium\, Dunedin
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-south-africa-italy-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:SOUTH AFRICA | Women's World Cup | Grup G | 🏟️ | Italy
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-south-africa-italy@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230802T070000Z
+DTEND:20230802T084500Z
+SUMMARY:South Africa 3-2 Italy
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230806-netherlands-south-africa-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230806
+DTEND;VALUE=DATE:20230807
+SUMMARY:SOUTH AFRICA | Women's World Cup | Vuitens de final | ✈️ | Neth
+ erlands
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230806-netherlands-south-africa@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230806T020000Z
+DTEND:20230806T034500Z
+SUMMARY:Netherlands 2-0 South Africa
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+END:VCALENDAR

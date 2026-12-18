@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UWC Ladies · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20241109-tp-mazembe-uwc-ladies-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:UWC LADIES | CAF WCL | Fase de grups - Grup A | ✈️ | TP Mazembe
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241109-tp-mazembe-uwc-ladies@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20241109T140000Z
+DTEND:20241109T154500Z
+SUMMARY:TP Mazembe 2-0 UWC Ladies
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241112-uwc-ladies-aigles-de-la-medina-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20241112
+DTEND;VALUE=DATE:20241113
+SUMMARY:UWC LADIES | CAF WCL | Fase de grups - Grup A | 🏟️ | Aigles de
+  la Médina
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241112-uwc-ladies-aigles-de-la-medina@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20241112T140000Z
+DTEND:20241112T154500Z
+SUMMARY:UWC Ladies 2-0 Aigles de la Médina
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241115-uwc-ladies-as-far-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+SUMMARY:UWC LADIES | CAF WCL | Fase de grups - Grup A | 🏟️ | AS FAR
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241115-uwc-ladies-as-far@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20241115T170000Z
+DTEND:20241115T184500Z
+SUMMARY:UWC Ladies 0-2 AS FAR
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+END:VCALENDAR

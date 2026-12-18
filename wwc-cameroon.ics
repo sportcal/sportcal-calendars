@@ -1,0 +1,207 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cameroon · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20150609-cameroon-ecuador-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150609
+DTEND;VALUE=DATE:20150610
+SUMMARY:CAMEROON | Women's World Cup | Grup C | 🏟️ | Ecuador
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-cameroon-ecuador@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150608T230000Z
+DTEND:20150609T004500Z
+SUMMARY:Cameroon 6-0 Ecuador
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-japan-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:CAMEROON | Women's World Cup | Grup C | ✈️ | Japan
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-japan-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150613T020000Z
+DTEND:20150613T034500Z
+SUMMARY:Japan 2-1 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BC Place\, Vancouver
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-switzerland-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150616
+DTEND;VALUE=DATE:20150617
+SUMMARY:CAMEROON | Women's World Cup | Grup C | ✈️ | Switzerland
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150616-switzerland-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150616T210000Z
+DTEND:20150616T224500Z
+SUMMARY:Switzerland 1-2 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150621-china-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150621
+DTEND;VALUE=DATE:20150622
+SUMMARY:CAMEROON | Women's World Cup | Vuitens de final | ✈️ | China
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150621-china-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150620T233000Z
+DTEND:20150621T011500Z
+SUMMARY:China 1-0 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190610-canada-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190610
+DTEND;VALUE=DATE:20190611
+SUMMARY:CAMEROON | Women's World Cup | Grup E | ✈️ | Canada
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190610-canada-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190610T190000Z
+DTEND:20190610T204500Z
+SUMMARY:Canada 1-0 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190615-netherlands-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190615
+DTEND;VALUE=DATE:20190616
+SUMMARY:CAMEROON | Women's World Cup | Grup E | ✈️ | Netherlands
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190615-netherlands-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190615T130000Z
+DTEND:20190615T144500Z
+SUMMARY:Netherlands 3-1 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190620-cameroon-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190620
+DTEND;VALUE=DATE:20190621
+SUMMARY:CAMEROON | Women's World Cup | Grup E | 🏟️ | New Zealand
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190620-cameroon-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190620T160000Z
+DTEND:20190620T174500Z
+SUMMARY:Cameroon 2-1 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190623-england-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190623
+DTEND;VALUE=DATE:20190624
+SUMMARY:CAMEROON | Women's World Cup | Vuitens de final | ✈️ | England
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190623-england-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190623T153000Z
+DTEND:20190623T171500Z
+SUMMARY:England 3-0 Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270627-cameroon-jamaica-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:CAMEROON | Women's World Cup | Grup F | 🏟️ | Jamaica
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270627-cameroon-jamaica@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270627T210000Z
+DTEND:20270627T224500Z
+SUMMARY:Cameroon - Jamaica
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270703-france-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:CAMEROON | Women's World Cup | Grup F | ✈️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270703-france-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270703T190000Z
+DTEND:20270703T204500Z
+SUMMARY:France - Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270707-iceland-cameroon-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:CAMEROON | Women's World Cup | Grup F | ✈️ | Iceland
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270707-iceland-cameroon@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270707T200000Z
+DTEND:20270707T214500Z
+SUMMARY:Iceland - Cameroon
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Accelen Fonte Nova\, Salvador
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panama · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20230724-brazil-panama-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230724
+DTEND;VALUE=DATE:20230725
+SUMMARY:PANAMA | Women's World Cup | Grup F | ✈️ | Brazil
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230724-brazil-panama@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230724T110000Z
+DTEND:20230724T124500Z
+SUMMARY:Brazil 4-0 Panama
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Hindmarsh Stadium\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230729-panama-jamaica-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:PANAMA | Women's World Cup | Grup F | 🏟️ | Jamaica
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230729-panama-jamaica@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230729T123000Z
+DTEND:20230729T141500Z
+SUMMARY:Panama 0-1 Jamaica
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-panama-france-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:PANAMA | Women's World Cup | Grup F | 🏟️ | France
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230802-panama-france@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230802T100000Z
+DTEND:20230802T114500Z
+SUMMARY:Panama 3-6 France
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+END:VCALENDAR

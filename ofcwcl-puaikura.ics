@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Puaikura · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20260421-puaikura-nukuhetulu-fc-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:PUAIKURA | OFC WCL | Qualifying stage | 🏟️ | Nukuhetulu FC
+DESCRIPTION:OFC Women's Champions League\nEstadi: CIFA Academy Field\, Mata
+ vera\, Cook Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260421-puaikura-nukuhetulu-fc@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:Puaikura 2-0 Nukuhetulu FC
+DESCRIPTION:OFC Women's Champions League
+LOCATION:CIFA Academy Field\, Matavera\, Cook Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260424-puaikura-pansa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:PUAIKURA | OFC WCL | Qualifying stage | 🏟️ | PanSa
+DESCRIPTION:OFC Women's Champions League\nEstadi: CIFA Academy Field\, Mata
+ vera\, Cook Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260424-puaikura-pansa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Puaikura 3-0 PanSa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:CIFA Academy Field\, Matavera\, Cook Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260630-auckland-united-puaikura-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:PUAIKURA | OFC WCL | Fase de grups - Grup B | ✈️ | Auckland Uni
+ ted
+DESCRIPTION:OFC Women's Champions League\nEstadi: National Stadium\, Honiar
+ a\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260630-auckland-united-puaikura@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Auckland United 7-0 Puaikura
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260703-drehu-athletico-club-puaikura-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:PUAIKURA | OFC WCL | Fase de grups - Grup B | ✈️ | Drehu Athlet
+ ico Club
+DESCRIPTION:OFC Women's Champions League\nEstadi: National Stadium\, Honiar
+ a\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260703-drehu-athletico-club-puaikura@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Drehu Athletico Club 2-2 Puaikura
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260707-hekari-united-puaikura-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:PUAIKURA | OFC WCL | Semifinals | ✈️ | Hekari United
+DESCRIPTION:OFC Women's Champions League\nEstadi: National Stadium\, Honiar
+ a\, Solomon Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260707-hekari-united-puaikura@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:Hekari United 1-0 Puaikura
+DESCRIPTION:OFC Women's Champions League
+LOCATION:National Stadium\, Honiara\, Solomon Islands
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PanSa · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20250506-pansa-hekari-united-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250506
+DTEND;VALUE=DATE:20250507
+SUMMARY:PANSA | OFC WCL | Fase de grups - Grup B | 🏟️ | Hekari United
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250506-pansa-hekari-united@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250505T220000Z
+DTEND:20250505T234500Z
+SUMMARY:PanSa 0-12 Hekari United
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250509-pirae-pansa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250509
+DTEND;VALUE=DATE:20250510
+SUMMARY:PANSA | OFC WCL | Fase de grups - Grup B | ✈️ | Pirae
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250509-pirae-pansa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250509T010000Z
+DTEND:20250509T024500Z
+SUMMARY:Pirae 6-0 PanSa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250512-auckland-united-pansa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20250512
+DTEND;VALUE=DATE:20250513
+SUMMARY:PANSA | OFC WCL | Fase de grups - Grup B | ✈️ | Auckland United
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · OFC Women's Champions League\nE
+ stadi: Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20250512-auckland-united-pansa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART:20250511T220000Z
+DTEND:20250511T234500Z
+SUMMARY:Auckland United 11-0 PanSa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Stade Pater\, Pirae
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260424-puaikura-pansa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:PANSA | OFC WCL | Qualifying stage | ✈️ | Puaikura
+DESCRIPTION:OFC Women's Champions League\nEstadi: CIFA Academy Field\, Mata
+ vera\, Cook Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260424-puaikura-pansa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:Puaikura 3-0 PanSa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:CIFA Academy Field\, Matavera\, Cook Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260427-nukuhetulu-fc-pansa-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:PANSA | OFC WCL | Qualifying stage | ✈️ | Nukuhetulu FC
+DESCRIPTION:OFC Women's Champions League\nEstadi: CIFA Academy Field\, Mata
+ vera\, Cook Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20260427-nukuhetulu-fc-pansa@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:Nukuhetulu FC 5-0 PanSa
+DESCRIPTION:OFC Women's Champions League
+LOCATION:CIFA Academy Field\, Matavera\, Cook Islands
+END:VEVENT
+END:VCALENDAR

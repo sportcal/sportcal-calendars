@@ -4,8 +4,902 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Denmark · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League.
-X-SPORTCAL-COMBINED:uefawomenseuro,uwnl
+X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League\
+ , Women's World Cup.
+X-SPORTCAL-COMBINED:uefawomenseuro,uwnl,wwc
+BEGIN:VEVENT
+UID:uefawomenseuro-19840408-england-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19840408
+DTEND;VALUE=DATE:19840409
+SUMMARY:DENMARK | Women's Euro | Semifinals - Anada | ✈️ | England
+DESCRIPTION:UEFA Women's Euro\nEstadi: Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19840408-england-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19840408
+DTEND;VALUE=DATE:19840409
+SUMMARY:England 2-1 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19840428-denmark-england-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19840428
+DTEND;VALUE=DATE:19840429
+SUMMARY:DENMARK | Women's Euro | Semifinals - Tornada | 🏟️ | England
+DESCRIPTION:UEFA Women's Euro\nEstadi: Hjørring Stadium\, Hjørring
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19840428-denmark-england@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19840428
+DTEND;VALUE=DATE:19840429
+SUMMARY:Denmark 0-1 England
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Hjørring Stadium\, Hjørring
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19910710-norway-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19910710
+DTEND;VALUE=DATE:19910711
+SUMMARY:DENMARK | Women's Euro | Semifinals | ✈️ | Norway
+DESCRIPTION:UEFA Women's Euro\nEstadi: Hjørring Stadium\, Hjørring
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19910710-norway-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19910710
+DTEND;VALUE=DATE:19910711
+SUMMARY:Norway 0-0 Denmark
+DESCRIPTION:UEFA Women's Euro\nNorway won 8–7 on penalties.
+LOCATION:Hjørring Stadium\, Hjørring
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19910714-denmark-italy-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19910714
+DTEND;VALUE=DATE:19910715
+SUMMARY:DENMARK | Women's Euro | Third place playoff | 🏟️ | Italy
+DESCRIPTION:UEFA Women's Euro\nEstadi: Aalborg Stadion\, Aalborg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19910714-denmark-italy@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19910714
+DTEND;VALUE=DATE:19910715
+SUMMARY:Denmark 2-1 Italy
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Aalborg Stadion\, Aalborg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911117-denmark-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911117
+DTEND;VALUE=DATE:19911118
+SUMMARY:DENMARK | Women's World Cup | Grup A | 🏟️ | New Zealand
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911117-denmark-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911117
+DTEND;VALUE=DATE:19911118
+SUMMARY:Denmark 3-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911119-china-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911119
+DTEND;VALUE=DATE:19911120
+SUMMARY:DENMARK | Women's World Cup | Grup A | ✈️ | China
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Guangdong Provincial Stadium\, 
+ Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911119-china-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911119
+DTEND;VALUE=DATE:19911120
+SUMMARY:China 2-2 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Guangdong Provincial Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911121-norway-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911121
+DTEND;VALUE=DATE:19911122
+SUMMARY:DENMARK | Women's World Cup | Grup A | ✈️ | Norway
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Ying Tung Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911121-norway-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911121
+DTEND;VALUE=DATE:19911122
+SUMMARY:Norway 2-1 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Ying Tung Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911124-denmark-germany-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911124
+DTEND;VALUE=DATE:19911125
+SUMMARY:DENMARK | Women's World Cup | Quarts de final | 🏟️ | Germany
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Zhongshan Stadium\, Zhongshan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19911124-denmark-germany@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19911124
+DTEND;VALUE=DATE:19911125
+SUMMARY:Denmark 1-2 Germany
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Zhongshan Stadium\, Zhongshan
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19930629-norway-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19930629
+DTEND;VALUE=DATE:19930630
+SUMMARY:DENMARK | Women's Euro | Semifinals | ✈️ | Norway
+DESCRIPTION:UEFA Women's Euro\nEstadi: Sportilia\, Santa Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19930629-norway-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19930629
+DTEND;VALUE=DATE:19930630
+SUMMARY:Norway 1-0 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Sportilia\, Santa Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19930703-germany-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19930703
+DTEND;VALUE=DATE:19930704
+SUMMARY:DENMARK | Women's Euro | Third place playoff | ✈️ | Germany
+DESCRIPTION:UEFA Women's Euro\nEstadi: Stadio Alfiero Moretti\, Cesenatico
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19930703-germany-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19930703
+DTEND;VALUE=DATE:19930704
+SUMMARY:Germany 1-3 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadio Alfiero Moretti\, Cesenatico
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950606-denmark-australia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950606
+DTEND;VALUE=DATE:19950607
+SUMMARY:DENMARK | Women's World Cup | Grup C | 🏟️ | Australia
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Arosvallen\, Västerås
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950606-denmark-australia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950606
+DTEND;VALUE=DATE:19950607
+SUMMARY:Denmark 5-0 Australia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arosvallen\, Västerås
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950608-united-states-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950608
+DTEND;VALUE=DATE:19950609
+SUMMARY:DENMARK | Women's World Cup | Grup C | ✈️ | United States
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Strömvallen\, Gävle
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950608-united-states-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950608
+DTEND;VALUE=DATE:19950609
+SUMMARY:United States 2-0 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Strömvallen\, Gävle
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950610-china-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950610
+DTEND;VALUE=DATE:19950611
+SUMMARY:DENMARK | Women's World Cup | Grup C | ✈️ | China
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Arosvallen\, Västerås
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950610-china-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950610
+DTEND;VALUE=DATE:19950611
+SUMMARY:China 3-1 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arosvallen\, Västerås
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950613-norway-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950613
+DTEND;VALUE=DATE:19950614
+SUMMARY:DENMARK | Women's World Cup | Quarts de final | ✈️ | Norway
+DESCRIPTION:FIFA Women's World Cup\nEstadi: Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19950613-norway-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19950613
+DTEND;VALUE=DATE:19950614
+SUMMARY:Norway 3-1 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Tingvalla IP\, Karlstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970630-denmark-norway-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970630
+DTEND;VALUE=DATE:19970701
+SUMMARY:DENMARK | Women's Euro | Fase de grups - Grup B | 🏟️ | Norway
+DESCRIPTION:UEFA Women's Euro\nEstadi: Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970630-denmark-norway@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970630
+DTEND;VALUE=DATE:19970701
+SUMMARY:Denmark 0-5 Norway
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970703-italy-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970703
+DTEND;VALUE=DATE:19970704
+SUMMARY:DENMARK | Women's Euro | Fase de grups - Grup B | ✈️ | Italy
+DESCRIPTION:UEFA Women's Euro\nEstadi: Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970703-italy-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970703
+DTEND;VALUE=DATE:19970704
+SUMMARY:Italy 2-2 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970706-denmark-germany-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970706
+DTEND;VALUE=DATE:19970707
+SUMMARY:DENMARK | Women's Euro | Fase de grups - Grup B | 🏟️ | Germany
+DESCRIPTION:UEFA Women's Euro\nEstadi: Melløs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970706-denmark-germany@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970706
+DTEND;VALUE=DATE:19970707
+SUMMARY:Denmark 0-2 Germany
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Melløs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990619-united-states-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990619
+DTEND;VALUE=DATE:19990620
+SUMMARY:DENMARK | Women's World Cup | Grup A | ✈️ | United States
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990619-united-states-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990619T190000Z
+DTEND:19990619T204500Z
+SUMMARY:United States 3-0 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990625-north-korea-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990625
+DTEND;VALUE=DATE:19990626
+SUMMARY:DENMARK | Women's World Cup | Grup A | ✈️ | North Korea
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Civic Stadium\, Portland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990625-north-korea-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990625T010000Z
+DTEND:19990625T024500Z
+SUMMARY:North Korea 3-1 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Civic Stadium\, Portland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990627-nigeria-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:19990627
+DTEND;VALUE=DATE:19990628
+SUMMARY:DENMARK | Women's World Cup | Grup A | ✈️ | Nigeria
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Jack Kent Cooke Stadium\, Landover
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-19990627-nigeria-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:19990627T200000Z
+DTEND:19990627T214500Z
+SUMMARY:Nigeria 2-0 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Jack Kent Cooke Stadium\, Landover
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010625-italy-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010625
+DTEND;VALUE=DATE:20010626
+SUMMARY:DENMARK | Women's Euro | Fase de grups | ✈️ | Italy
+DESCRIPTION:UEFA Women's Euro\nEstadi: Waldstadion\, Aalen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010625-italy-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010625
+DTEND;VALUE=DATE:20010626
+SUMMARY:Italy 2-1 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Waldstadion\, Aalen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010628-france-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010628
+DTEND;VALUE=DATE:20010629
+SUMMARY:DENMARK | Women's Euro | Fase de grups | ✈️ | France
+DESCRIPTION:UEFA Women's Euro\nEstadi: Stadion an der Kreuzeiche\, Reutling
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010628-france-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010628
+DTEND;VALUE=DATE:20010629
+SUMMARY:France 3-4 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadion an der Kreuzeiche\, Reutlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010701-denmark-norway-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010701
+DTEND;VALUE=DATE:20010702
+SUMMARY:DENMARK | Women's Euro | Fase de grups | 🏟️ | Norway
+DESCRIPTION:UEFA Women's Euro\nEstadi: Waldstadion\, Aalen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010701-denmark-norway@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010701
+DTEND;VALUE=DATE:20010702
+SUMMARY:Denmark 1-0 Norway
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Waldstadion\, Aalen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010704-denmark-sweden-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010704
+DTEND;VALUE=DATE:20010705
+SUMMARY:DENMARK | Women's Euro | Fase eliminatòria | 🏟️ | Sweden
+DESCRIPTION:UEFA Women's Euro\nEstadi: Donaustadion\, Ulm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20010704-denmark-sweden@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20010704
+DTEND;VALUE=DATE:20010705
+SUMMARY:Denmark 0-1 Sweden
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Donaustadion\, Ulm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050605-sweden-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050605
+DTEND;VALUE=DATE:20050606
+SUMMARY:DENMARK | Women's Euro | Primera ronda | ✈️ | Sweden
+DESCRIPTION:UEFA Women's Euro\nEstadi: Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050605-sweden-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050605
+DTEND;VALUE=DATE:20050606
+SUMMARY:Sweden 1-1 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050608-england-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050608
+DTEND;VALUE=DATE:20050609
+SUMMARY:DENMARK | Women's Euro | Primera ronda | ✈️ | England
+DESCRIPTION:UEFA Women's Euro\nEstadi: Ewood Park\, Blackburn
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050608-england-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050608
+DTEND;VALUE=DATE:20050609
+SUMMARY:England 1-2 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Ewood Park\, Blackburn
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050611-finland-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050611
+DTEND;VALUE=DATE:20050612
+SUMMARY:DENMARK | Women's Euro | Primera ronda | ✈️ | Finland
+DESCRIPTION:UEFA Women's Euro\nEstadi: Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20050611-finland-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20050611
+DTEND;VALUE=DATE:20050612
+SUMMARY:Finland 2-1 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070912-china-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070912
+DTEND;VALUE=DATE:20070913
+SUMMARY:DENMARK | Women's World Cup | Grup D | ✈️ | China
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070912-china-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070912T120000Z
+DTEND:20070912T134500Z
+SUMMARY:China 3-2 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070915-denmark-new-zealand-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070915
+DTEND;VALUE=DATE:20070916
+SUMMARY:DENMARK | Women's World Cup | Grup D | 🏟️ | New Zealand
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070915-denmark-new-zealand@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070915T090000Z
+DTEND:20070915T104500Z
+SUMMARY:Denmark 2-0 New Zealand
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wuhan Sports Centre Stadium\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070920-brazil-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:DENMARK | Women's World Cup | Grup D | ✈️ | Brazil
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Yellow Dragon Stadium\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20070920-brazil-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20070920T120000Z
+DTEND:20070920T134500Z
+SUMMARY:Brazil 1-0 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Yellow Dragon Stadium\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090823-finland-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090823
+DTEND;VALUE=DATE:20090824
+SUMMARY:DENMARK | Women's Euro | Fase de grups | ✈️ | Finland
+DESCRIPTION:UEFA Women's Euro\nEstadi: Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090823-finland-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090823
+DTEND;VALUE=DATE:20090824
+SUMMARY:Finland 1-0 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090826-ukraine-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090826
+DTEND;VALUE=DATE:20090827
+SUMMARY:DENMARK | Women's Euro | Fase de grups | ✈️ | Ukraine
+DESCRIPTION:UEFA Women's Euro\nEstadi: Finnair Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090826-ukraine-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090826
+DTEND;VALUE=DATE:20090827
+SUMMARY:Ukraine 1-2 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Finnair Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090829-denmark-netherlands-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090829
+DTEND;VALUE=DATE:20090830
+SUMMARY:DENMARK | Women's Euro | Fase de grups | 🏟️ | Netherlands
+DESCRIPTION:UEFA Women's Euro\nEstadi: Lahden Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20090829-denmark-netherlands@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20090829
+DTEND;VALUE=DATE:20090830
+SUMMARY:Denmark 1-2 Netherlands
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Lahden Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130710-sweden-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130710
+DTEND;VALUE=DATE:20130711
+SUMMARY:DENMARK | Women's Euro | Fase de grups | ✈️ | Sweden
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Gaml
+ a Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130710-sweden-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130710T183000Z
+DTEND:20130710T201500Z
+SUMMARY:Sweden 1-1 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Gamla Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130713-italy-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:DENMARK | Women's Euro | Fase de grups | ✈️ | Italy
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Örj
+ ans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130713-italy-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130713T160000Z
+DTEND:20130713T174500Z
+SUMMARY:Italy 2-1 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Örjans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130716-denmark-finland-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130716
+DTEND;VALUE=DATE:20130717
+SUMMARY:DENMARK | Women's Euro | Fase de grups | 🏟️ | Finland
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Gaml
+ a Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130716-denmark-finland@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130716T183000Z
+DTEND:20130716T201500Z
+SUMMARY:Denmark 1-1 Finland
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Gamla Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130722-france-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130722
+DTEND;VALUE=DATE:20130723
+SUMMARY:DENMARK | Women's Euro | Fase eliminatòria | ✈️ | France
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Aren
+ a Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130722-france-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130722T184500Z
+DTEND:20130722T203000Z
+SUMMARY:France 1-1 Denmark
+DESCRIPTION:UEFA Women's Euro\nDenmark won 4–2 on penalties.
+LOCATION:Arena Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130725-norway-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130725
+DTEND;VALUE=DATE:20130726
+SUMMARY:DENMARK | Women's Euro | Fase eliminatòria | ✈️ | Norway
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Nya 
+ Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130725-norway-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130725T183000Z
+DTEND:20130725T201500Z
+SUMMARY:Norway 1-1 Denmark
+DESCRIPTION:UEFA Women's Euro\nNorway won 4–2 on penalties.
+LOCATION:Nya Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170716-denmark-belgium-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170716
+DTEND;VALUE=DATE:20170717
+SUMMARY:DENMARK | Women's Euro | Matches | 🏟️ | Belgium
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De V
+ ijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170716-denmark-belgium@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170716T184500Z
+DTEND:20170716T203000Z
+SUMMARY:Denmark 1-0 Belgium
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Vijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170720-netherlands-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170720
+DTEND;VALUE=DATE:20170721
+SUMMARY:DENMARK | Women's Euro | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Spar
+ ta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170720-netherlands-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170720T184500Z
+DTEND:20170720T203000Z
+SUMMARY:Netherlands 1-0 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Sparta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170724-norway-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170724
+DTEND;VALUE=DATE:20170725
+SUMMARY:DENMARK | Women's Euro | Matches | ✈️ | Norway
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De A
+ delaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170724-norway-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170724T184500Z
+DTEND:20170724T203000Z
+SUMMARY:Norway 0-1 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Adelaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170730-germany-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:DENMARK | Women's Euro | Quarts de final | ✈️ | Germany
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Spar
+ ta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170730-germany-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170730T100000Z
+DTEND:20170730T114500Z
+SUMMARY:Germany 1-2 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Sparta Stadion Het Kasteel\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170803-denmark-austria-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170803
+DTEND;VALUE=DATE:20170804
+SUMMARY:DENMARK | Women's Euro | Semifinals | 🏟️ | Austria
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Rat 
+ Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170803-denmark-austria@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170803T160000Z
+DTEND:20170803T174500Z
+SUMMARY:Denmark 0-0 Austria
+DESCRIPTION:UEFA Women's Euro\nDenmark won 3–0 on penalties.
+LOCATION:Rat Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170806-netherlands-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:DENMARK | Women's Euro | Final | ✈️ | Netherlands
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De G
+ rolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170806-netherlands-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170806T150000Z
+DTEND:20170806T164500Z
+SUMMARY:Netherlands 4-2 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220708-germany-denmark-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:DENMARK | Women's Euro | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Bren
+ tford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220708-germany-denmark@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220708T190000Z
+DTEND:20220708T204500Z
+SUMMARY:Germany 4-0 Denmark
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Brentford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220712-denmark-finland-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220712
+DTEND;VALUE=DATE:20220713
+SUMMARY:DENMARK | Women's Euro | Matches | 🏟️ | Finland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
+ ium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220712-denmark-finland@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220712T160000Z
+DTEND:20220712T174500Z
+SUMMARY:Denmark 1-0 Finland
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220716-denmark-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:DENMARK | Women's Euro | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Bren
+ tford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220716-denmark-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220716T190000Z
+DTEND:20220716T204500Z
+SUMMARY:Denmark 0-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Brentford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230722-denmark-china-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:DENMARK | Women's World Cup | Grup D | 🏟️ | China
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230722-denmark-china@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230722T120000Z
+DTEND:20230722T134500Z
+SUMMARY:Denmark 1-0 China
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230728-england-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230728
+DTEND;VALUE=DATE:20230729
+SUMMARY:DENMARK | Women's World Cup | Grup D | ✈️ | England
+DESCRIPTION:Inici: 10:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230728-england-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230728T083000Z
+DTEND:20230728T101500Z
+SUMMARY:England 1-0 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230801-haiti-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230801
+DTEND;VALUE=DATE:20230802
+SUMMARY:DENMARK | Women's World Cup | Grup D | ✈️ | Haiti
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230801-haiti-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230801T110000Z
+DTEND:20230801T124500Z
+SUMMARY:Haiti 0-2 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230807-australia-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230807
+DTEND;VALUE=DATE:20230808
+SUMMARY:DENMARK | Women's World Cup | Vuitens de final | ✈️ | Australia
+DESCRIPTION:Inici: 12:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stadium Australia\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230807-australia-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230807T103000Z
+DTEND:20230807T121500Z
+SUMMARY:Australia 2-0 Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stadium Australia\, Sydney
+END:VEVENT
 BEGIN:VEVENT
 UID:uwnl-20230922-denmark-germany-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -236,7 +1130,7 @@ LOCATION:Nationalarenan\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250704-denmark-sweden-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250704
 DTEND;VALUE=DATE:20250705
 SUMMARY:DENMARK | Women's Euro | Grup C | 🏟️ | Sweden
@@ -245,7 +1139,7 @@ DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250704-denmark-sweden@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250704T160000Z
 DTEND:20250704T174500Z
 SUMMARY:Denmark 0-1 Sweden
@@ -254,7 +1148,7 @@ LOCATION:Stade de Genève\, Geneva
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250708-germany-denmark-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250708
 DTEND;VALUE=DATE:20250709
 SUMMARY:DENMARK | Women's Euro | Grup C | ✈️ | Germany
@@ -263,7 +1157,7 @@ DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250708-germany-denmark@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250708T160000Z
 DTEND:20250708T174500Z
 SUMMARY:Germany 2-1 Denmark
@@ -272,7 +1166,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250712-poland-denmark-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250712
 DTEND;VALUE=DATE:20250713
 SUMMARY:DENMARK | Women's Euro | Grup C | ✈️ | Poland
@@ -281,11 +1175,65 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Allm
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250712-poland-denmark@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250712T190000Z
 DTEND:20250712T204500Z
 SUMMARY:Poland 3-2 Denmark
 DESCRIPTION:UEFA Women's Euro
 LOCATION:Allmend Stadion Luzern\, Lucerne
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270625-colombia-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:DENMARK | Women's World Cup | Grup B | ✈️ | Colombia
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270625-colombia-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270625T160000Z
+DTEND:20270625T174500Z
+SUMMARY:Colombia - Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-denmark-morocco-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:DENMARK | Women's World Cup | Grup B | 🏟️ | Morocco
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-denmark-morocco@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270630T180000Z
+DTEND:20270630T194500Z
+SUMMARY:Denmark - Morocco
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-denmark-england-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:DENMARK | Women's World Cup | Grup B | 🏟️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-denmark-england@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270705T190000Z
+DTEND:20270705T204500Z
+SUMMARY:Denmark - England
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 END:VCALENDAR

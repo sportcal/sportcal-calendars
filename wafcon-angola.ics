@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Angola · WAFCON
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wafcon-20021208-angola-zimbabwe-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20021208
+DTEND;VALUE=DATE:20021209
+SUMMARY:ANGOLA | WAFCON | Fase de grups - Grup B | 🏟️ | Zimbabwe
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Oghara Township Stadium\
+ , Oghara
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20021208-angola-zimbabwe@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20021208
+DTEND;VALUE=DATE:20021209
+SUMMARY:Angola 1-1 Zimbabwe
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Oghara Township Stadium\, Oghara
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20021211-south-africa-angola-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20021211
+DTEND;VALUE=DATE:20021212
+SUMMARY:ANGOLA | WAFCON | Fase de grups - Grup B | ✈️ | South Africa
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Oghara Township Stadium\
+ , Oghara
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20021211-south-africa-angola@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20021211
+DTEND;VALUE=DATE:20021212
+SUMMARY:South Africa 1-1 Angola
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Oghara Township Stadium\, Oghara
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20021214-cameroon-angola-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20021214
+DTEND;VALUE=DATE:20021215
+SUMMARY:ANGOLA | WAFCON | Fase de grups - Grup B | ✈️ | Cameroon
+DESCRIPTION:Women's Africa Cup of Nations\nEstadi: Oghara Township Stadium\
+ , Oghara
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20021214-cameroon-angola@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20021214
+DTEND;VALUE=DATE:20021215
+SUMMARY:Cameroon 1-0 Angola
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Oghara Township Stadium\, Oghara
+END:VEVENT
+END:VCALENDAR

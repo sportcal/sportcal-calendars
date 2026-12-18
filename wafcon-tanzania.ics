@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tanzania · WAFCON
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wafcon-20101031-south-africa-tanzania-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20101031
+DTEND;VALUE=DATE:20101101
+SUMMARY:TANZANIA | WAFCON | Fase de grups - Grup A | ✈️ | South Africa
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Sinaba Stadium\, Daveyton
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20101031-south-africa-tanzania@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20101031T110000Z
+DTEND:20101031T124500Z
+SUMMARY:South Africa 2-1 Tanzania
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Sinaba Stadium\, Daveyton
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20101104-mali-tanzania-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20101104
+DTEND;VALUE=DATE:20101105
+SUMMARY:TANZANIA | WAFCON | Fase de grups - Grup A | ✈️ | Mali
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Sinaba Stadium\, Daveyton
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20101104-mali-tanzania@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20101104T133000Z
+DTEND:20101104T151500Z
+SUMMARY:Mali 3-2 Tanzania
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Sinaba Stadium\, Daveyton
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20101107-tanzania-nigeria-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20101107
+DTEND;VALUE=DATE:20101108
+SUMMARY:TANZANIA | WAFCON | Fase de grups - Grup A | 🏟️ | Nigeria
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Makhulong Stadium\, Tembisa
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20101107-tanzania-nigeria@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20101107T133000Z
+DTEND:20101107T151500Z
+SUMMARY:Tanzania 0-3 Nigeria
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Makhulong Stadium\, Tembisa
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250707-mali-tanzania-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250707
+DTEND;VALUE=DATE:20250708
+SUMMARY:TANZANIA | WAFCON | Fase de grups - Grup C | ✈️ | Mali
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Berkane Stadium\, Berkane
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250707-mali-tanzania@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250707T190000Z
+DTEND:20250707T204500Z
+SUMMARY:Mali 1-0 Tanzania
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Berkane Stadium\, Berkane
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250711-tanzania-south-africa-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250711
+DTEND;VALUE=DATE:20250712
+SUMMARY:TANZANIA | WAFCON | Fase de grups - Grup C | 🏟️ | South Africa
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Honneur Stadium\, Oujda
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250711-tanzania-south-africa@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250711T190000Z
+DTEND:20250711T204500Z
+SUMMARY:Tanzania 1-1 South Africa
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Honneur Stadium\, Oujda
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250714-ghana-tanzania-dia@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART;VALUE=DATE:20250714
+DTEND;VALUE=DATE:20250715
+SUMMARY:TANZANIA | WAFCON | Fase de grups - Grup C | ✈️ | Ghana
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Women's Africa Cup of Nations\n
+ Estadi: Berkane Stadium\, Berkane
+END:VEVENT
+BEGIN:VEVENT
+UID:wafcon-20250714-ghana-tanzania@sportcal
+DTSTAMP:20261218T203859Z
+DTSTART:20250714T190000Z
+DTEND:20250714T204500Z
+SUMMARY:Ghana 4-1 Tanzania
+DESCRIPTION:Women's Africa Cup of Nations
+LOCATION:Berkane Stadium\, Berkane
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Czech Republic · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060612
+DTEND;VALUE=DATE:20060613
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | ✈️ | United States
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena A
+ ufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060612T160000Z
+DTEND:20060612T174500Z
+SUMMARY:United States 0-3 Czech Republic
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-czech-republic-ghana-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060617
+DTEND;VALUE=DATE:20060618
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | Ghana
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: RheinEn
+ ergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-czech-republic-ghana@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060617T160000Z
+DTEND:20060617T174500Z
+SUMMARY:Czech Republic 0-2 Ghana
+DESCRIPTION:FIFA World Cup
+LOCATION:RheinEnergieStadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-czech-republic-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060622
+DTEND;VALUE=DATE:20060623
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Volkspa
+ rkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-czech-republic-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060622T140000Z
+DTEND:20060622T154500Z
+SUMMARY:Czech Republic 0-2 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-south-korea-czech-republic-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | ✈️ | South Korea
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-south-korea-czech-republic@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260611T140000Z
+DTEND:20260611T154500Z
+SUMMARY:South Korea 2-1 Czech Republic
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-czech-republic-south-africa-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | South Africa
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Mercede
+ s-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-czech-republic-south-africa@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260618T160000Z
+DTEND:20260618T174500Z
+SUMMARY:Czech Republic 1-1 South Africa
+DESCRIPTION:FIFA World Cup
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-czech-republic-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:CZECH REPUBLIC | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-czech-republic-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260624T130000Z
+DTEND:20260624T144500Z
+SUMMARY:Czech Republic 0-3 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+END:VCALENDAR

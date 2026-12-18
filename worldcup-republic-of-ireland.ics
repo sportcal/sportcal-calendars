@@ -1,0 +1,245 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Republic of Ireland · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-19900611-england-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900611
+DTEND;VALUE=DATE:19900612
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900611-england-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900611T190000Z
+DTEND:19900611T204500Z
+SUMMARY:England 1-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900617-republic-of-ireland-egypt-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900617
+DTEND;VALUE=DATE:19900618
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Egypt
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900617-republic-of-ireland-egypt@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900617T150000Z
+DTEND:19900617T164500Z
+SUMMARY:Republic of Ireland 0-0 Egypt
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-republic-of-ireland-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900621
+DTEND;VALUE=DATE:19900622
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Netherlands
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-republic-of-ireland-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900621T190000Z
+DTEND:19900621T204500Z
+SUMMARY:Republic of Ireland 1-1 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio La Favorita\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900625-republic-of-ireland-romania-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900625
+DTEND;VALUE=DATE:19900626
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Vuitens de final | 🏟️ | Roma
+ nia
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900625-republic-of-ireland-romania@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900625T150000Z
+DTEND:19900625T164500Z
+SUMMARY:Republic of Ireland 0-0 Romania
+DESCRIPTION:FIFA World Cup\nRepublic of Ireland won 5–4 on penalties.
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900630-republic-of-ireland-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900630
+DTEND;VALUE=DATE:19900701
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Quarts de final | 🏟️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900630-republic-of-ireland-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900630T190000Z
+DTEND:19900630T204500Z
+SUMMARY:Republic of Ireland 0-1 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-italy-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940618
+DTEND;VALUE=DATE:19940619
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Giants 
+ Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-italy-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940618T080000Z
+DTEND:19940618T094500Z
+SUMMARY:Italy 0-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940624-mexico-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940624
+DTEND;VALUE=DATE:19940625
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Mexico
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Citrus 
+ Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940624-mexico-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940624T163000Z
+DTEND:19940624T181500Z
+SUMMARY:Mexico 2-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Citrus Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940628-republic-of-ireland-norway-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940628
+DTEND;VALUE=DATE:19940629
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Norway
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Giants 
+ Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940628-republic-of-ireland-norway@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940628T163000Z
+DTEND:19940628T181500Z
+SUMMARY:Republic of Ireland 0-0 Norway
+DESCRIPTION:FIFA World Cup
+LOCATION:Giants Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-netherlands-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940704
+DTEND;VALUE=DATE:19940705
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Vuitens de final | ✈️ | Nethe
+ rlands
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Citrus 
+ Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-netherlands-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940704T160000Z
+DTEND:19940704T174500Z
+SUMMARY:Netherlands 2-0 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Citrus Bowl\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020601-republic-of-ireland-cameroon-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020601
+DTEND;VALUE=DATE:20020602
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | 🏟️ | Cameroon
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Niigata
+  Stadium\, Niigata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020601-republic-of-ireland-cameroon@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020601T063000Z
+DTEND:20020601T081500Z
+SUMMARY:Republic of Ireland 1-1 Cameroon
+DESCRIPTION:FIFA World Cup
+LOCATION:Niigata Stadium\, Niigata
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-germany-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020605
+DTEND;VALUE=DATE:20020606
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Kashima
+  Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-germany-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020605T113000Z
+DTEND:20020605T131500Z
+SUMMARY:Germany 1-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:Kashima Soccer Stadium\, Ibaraki
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020611-saudi-arabia-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020611
+DTEND;VALUE=DATE:20020612
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Matches | ✈️ | Saudi Arabia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Interna
+ tional Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020611-saudi-arabia-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020611T113000Z
+DTEND:20020611T131500Z
+SUMMARY:Saudi Arabia 0-3 Republic of Ireland
+DESCRIPTION:FIFA World Cup
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020616-spain-republic-of-ireland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020616
+DTEND;VALUE=DATE:20020617
+SUMMARY:REPUBLIC OF IRELAND | World Cup | Vuitens de final | ✈️ | Spain
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Suwon W
+ orld Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020616-spain-republic-of-ireland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020616T113000Z
+DTEND:20020616T131500Z
+SUMMARY:Spain 1-1 Republic of Ireland
+DESCRIPTION:FIFA World Cup\nSpain won 3–2 on penalties.
+LOCATION:Suwon World Cup Stadium\, Suwon
+END:VEVENT
+END:VCALENDAR

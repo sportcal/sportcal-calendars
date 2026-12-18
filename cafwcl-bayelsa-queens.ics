@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bayelsa Queens · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20221031-mamelodi-sundowns-bayelsa-queens-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221031
+DTEND;VALUE=DATE:20221101
+SUMMARY:BAYELSA QUEENS | CAF WCL | Fase de grups - Grup B | ✈️ | Mamelo
+ di Sundowns
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade de Marrakech\, Marr
+ akesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221031-mamelodi-sundowns-bayelsa-queens@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221031
+DTEND;VALUE=DATE:20221101
+SUMMARY:Mamelodi Sundowns 2-1 Bayelsa Queens
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221103-tp-mazembe-bayelsa-queens-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:BAYELSA QUEENS | CAF WCL | Fase de grups - Grup B | ✈️ | TP Maz
+ embe
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade de Marrakech\, Marr
+ akesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221103-tp-mazembe-bayelsa-queens@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:TP Mazembe 0-2 Bayelsa Queens
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221106-bayelsa-queens-wadi-degla-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:BAYELSA QUEENS | CAF WCL | Fase de grups - Grup B | 🏟️ | Wadi 
+ Degla
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221106-bayelsa-queens-wadi-degla@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:Bayelsa Queens 3-0 Wadi Degla
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221109-as-far-bayelsa-queens-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:BAYELSA QUEENS | CAF WCL | Semifinals | ✈️ | AS FAR
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221109-as-far-bayelsa-queens@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:AS FAR 1-0 Bayelsa Queens
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221112-bayelsa-queens-simba-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:BAYELSA QUEENS | CAF WCL | Third-place match | 🏟️ | Simba
+DESCRIPTION:CAF Women's Champions League\nEstadi: Stade Moulay Hassan\, Rab
+ at
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20221112-bayelsa-queens-simba@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:Bayelsa Queens 1-0 Simba
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Stade Moulay Hassan\, Rabat
+END:VEVENT
+END:VCALENDAR

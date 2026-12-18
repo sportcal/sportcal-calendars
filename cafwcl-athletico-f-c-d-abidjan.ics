@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Athlético F.C. d'Abidjan · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20231105-athletico-f-c-d-abidjan-sc-casablanca-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:ATHLÉTICO F.C. D'ABIDJAN | CAF WCL | Fase de grups - Grup A | 🏟
+ ️ | SC Casablanca
+DESCRIPTION:CAF Women's Champions League\nEstadi: Amadou Gon Coulibaly Stad
+ ium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231105-athletico-f-c-d-abidjan-sc-casablanca@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:Athlético F.C. d'Abidjan 1-1 SC Casablanca
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231108-athletico-f-c-d-abidjan-jkt-queens-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:ATHLÉTICO F.C. D'ABIDJAN | CAF WCL | Fase de grups - Grup A | 🏟
+ ️ | JKT Queens
+DESCRIPTION:CAF Women's Champions League\nEstadi: Amadou Gon Coulibaly Stad
+ ium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231108-athletico-f-c-d-abidjan-jkt-queens@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:Athlético F.C. d'Abidjan 1-2 JKT Queens
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231111-mamelodi-sundowns-athletico-f-c-d-abidjan-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:ATHLÉTICO F.C. D'ABIDJAN | CAF WCL | Fase de grups - Grup A | ✈
+ ️ | Mamelodi Sundowns
+DESCRIPTION:CAF Women's Champions League\nEstadi: Amadou Gon Coulibaly Stad
+ ium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231111-mamelodi-sundowns-athletico-f-c-d-abidjan@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:Mamelodi Sundowns 3-0 Athlético F.C. d'Abidjan
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+END:VCALENDAR

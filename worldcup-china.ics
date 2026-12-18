@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:China · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-20020604-china-costa-rica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020604
+DTEND;VALUE=DATE:20020605
+SUMMARY:CHINA | World Cup | Matches | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Gwangju
+  World Cup Stadium\, Gwangju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020604-china-costa-rica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020604T063000Z
+DTEND:20020604T081500Z
+SUMMARY:China 0-2 Costa Rica
+DESCRIPTION:FIFA World Cup
+LOCATION:Gwangju World Cup Stadium\, Gwangju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-brazil-china-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020608
+DTEND;VALUE=DATE:20020609
+SUMMARY:CHINA | World Cup | Matches | ✈️ | Brazil
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Jeju Wo
+ rld Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-brazil-china@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020608T113000Z
+DTEND:20020608T131500Z
+SUMMARY:Brazil 4-0 China
+DESCRIPTION:FIFA World Cup
+LOCATION:Jeju World Cup Stadium\, Seogwipo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020613-turkiye-china-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020613
+DTEND;VALUE=DATE:20020614
+SUMMARY:CHINA | World Cup | Matches | ✈️ | Türkiye
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Seoul W
+ orld Cup Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020613-turkiye-china@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020613T063000Z
+DTEND:20020613T081500Z
+SUMMARY:Türkiye 3-0 China
+DESCRIPTION:FIFA World Cup
+LOCATION:Seoul World Cup Stadium\, Seoul
+END:VEVENT
+END:VCALENDAR

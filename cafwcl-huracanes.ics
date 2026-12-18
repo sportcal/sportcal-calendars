@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Huracanes · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20231106-huracanes-as-mande-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231106
+DTEND;VALUE=DATE:20231107
+SUMMARY:HURACANES | CAF WCL | Fase de grups - Grup B | 🏟️ | AS Mandé
+DESCRIPTION:CAF Women's Champions League\nEstadi: Laurent Pokou Stadium\, S
+ an-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231106-huracanes-as-mande@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231106
+DTEND;VALUE=DATE:20231107
+SUMMARY:Huracanes 1-1 AS Mandé
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Laurent Pokou Stadium\, San-Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231109-as-far-huracanes-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:HURACANES | CAF WCL | Fase de grups - Grup B | ✈️ | AS FAR
+DESCRIPTION:CAF Women's Champions League\nEstadi: Laurent Pokou Stadium\, S
+ an Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231109-as-far-huracanes@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:AS FAR 1-0 Huracanes
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Laurent Pokou Stadium\, San Pédro
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231112-ampem-darkoa-huracanes-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:HURACANES | CAF WCL | Fase de grups - Grup B | ✈️ | Ampem Darko
+ a
+DESCRIPTION:CAF Women's Champions League\nEstadi: Amadou Gon Coulibaly Stad
+ ium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20231112-ampem-darkoa-huracanes@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Ampem Darkoa 3-1 Huracanes
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+END:VCALENDAR

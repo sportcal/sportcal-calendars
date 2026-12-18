@@ -1,0 +1,542 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Czechoslovakia · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-19340527-czechoslovakia-romania-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340527
+DTEND;VALUE=DATE:19340528
+SUMMARY:CZECHOSLOVAKIA | World Cup | Vuitens de final | 🏟️ | Romania
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Littorio\, Trieste
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-czechoslovakia-romania@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340527T150000Z
+DTEND:19340527T164500Z
+SUMMARY:Czechoslovakia 2-1 Romania
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Littorio\, Trieste
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340531-czechoslovakia-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340531
+DTEND;VALUE=DATE:19340601
+SUMMARY:CZECHOSLOVAKIA | World Cup | Quarts de final | 🏟️ | Switzerlan
+ d
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Benito Mussolini\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340531-czechoslovakia-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340531T153000Z
+DTEND:19340531T171500Z
+SUMMARY:Czechoslovakia 3-2 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Benito Mussolini\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340603-czechoslovakia-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340603
+DTEND;VALUE=DATE:19340604
+SUMMARY:CZECHOSLOVAKIA | World Cup | Semifinals | 🏟️ | Germany
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340603-czechoslovakia-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340603T153000Z
+DTEND:19340603T171500Z
+SUMMARY:Czechoslovakia 3-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340610-italy-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340610
+DTEND;VALUE=DATE:19340611
+SUMMARY:CZECHOSLOVAKIA | World Cup | Final | ✈️ | Italy
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340610-italy-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340610T143000Z
+DTEND:19340610T161500Z
+SUMMARY:Italy 2-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380605-czechoslovakia-netherlands-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380605
+DTEND;VALUE=DATE:19380606
+SUMMARY:CZECHOSLOVAKIA | World Cup | Vuitens de final | 🏟️ | Netherlan
+ ds
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade M
+ unicipal\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380605-czechoslovakia-netherlands@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380605T160000Z
+DTEND:19380605T174500Z
+SUMMARY:Czechoslovakia 3-0 Netherlands
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Municipal\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380612-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380612
+DTEND;VALUE=DATE:19380613
+SUMMARY:CZECHOSLOVAKIA | World Cup | Details | ✈️ | Brazil
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc Le
+ scure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380612-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380612T160000Z
+DTEND:19380612T174500Z
+SUMMARY:Brazil 1-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380614-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19380614
+DTEND;VALUE=DATE:19380615
+SUMMARY:CZECHOSLOVAKIA | World Cup | Quarts de final | ✈️ | Brazil
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc Le
+ scure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19380614-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19380614T170000Z
+DTEND:19380614T184500Z
+SUMMARY:Brazil 2-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540616-uruguay-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540616
+DTEND;VALUE=DATE:19540617
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Uruguay
+DESCRIPTION:FIFA World Cup\nEstadi: Wankdorfstadion\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540616-uruguay-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540616
+DTEND;VALUE=DATE:19540617
+SUMMARY:Uruguay 2-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Wankdorfstadion\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540619-austria-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540619
+DTEND;VALUE=DATE:19540620
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Austria
+DESCRIPTION:FIFA World Cup\nEstadi: Hardturm Stadium\, Zurich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540619-austria-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540619
+DTEND;VALUE=DATE:19540620
+SUMMARY:Austria 5-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Hardturm Stadium\, Zurich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580608-northern-ireland-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580608
+DTEND;VALUE=DATE:19580609
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Northern Ireland
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Örjans
+  Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580608-northern-ireland-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580608T180000Z
+DTEND:19580608T194500Z
+SUMMARY:Northern Ireland 1-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Örjans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-west-germany-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580611
+DTEND;VALUE=DATE:19580612
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | West Germany
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580611-west-germany-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580611T180000Z
+DTEND:19580611T194500Z
+SUMMARY:West Germany 2-2 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-czechoslovakia-argentina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580615
+DTEND;VALUE=DATE:19580616
+SUMMARY:CZECHOSLOVAKIA | World Cup | Details | 🏟️ | Argentina
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Olympia
+ stadion\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580615-czechoslovakia-argentina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580615T180000Z
+DTEND:19580615T194500Z
+SUMMARY:Czechoslovakia 6-1 Argentina
+DESCRIPTION:FIFA World Cup
+LOCATION:Olympiastadion\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580617-northern-ireland-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19580617
+DTEND;VALUE=DATE:19580618
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Northern Ireland
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Malmö 
+ Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19580617-northern-ireland-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19580617T180000Z
+DTEND:19580617T194500Z
+SUMMARY:Northern Ireland 2-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620531-czechoslovakia-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620531
+DTEND;VALUE=DATE:19620601
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620531-czechoslovakia-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620531
+DTEND;VALUE=DATE:19620601
+SUMMARY:Czechoslovakia 1-0 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620602-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620602
+DTEND;VALUE=DATE:19620603
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Brazil
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620602-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620602
+DTEND;VALUE=DATE:19620603
+SUMMARY:Brazil 0-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620607-mexico-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620607
+DTEND;VALUE=DATE:19620608
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Mexico
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620607-mexico-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620607
+DTEND;VALUE=DATE:19620608
+SUMMARY:Mexico 3-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620610-czechoslovakia-hungary-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620610
+DTEND;VALUE=DATE:19620611
+SUMMARY:CZECHOSLOVAKIA | World Cup | Quarts de final | 🏟️ | Hungary
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620610-czechoslovakia-hungary@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620610
+DTEND;VALUE=DATE:19620611
+SUMMARY:Czechoslovakia 1-0 Hungary
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620613-czechoslovakia-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620613
+DTEND;VALUE=DATE:19620614
+SUMMARY:CZECHOSLOVAKIA | World Cup | Semifinals | 🏟️ | Yugoslavia
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620613-czechoslovakia-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620613
+DTEND;VALUE=DATE:19620614
+SUMMARY:Czechoslovakia 3-1 Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620617-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620617
+DTEND;VALUE=DATE:19620618
+SUMMARY:CZECHOSLOVAKIA | World Cup | Final | ✈️ | Brazil
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19620617-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19620617
+DTEND;VALUE=DATE:19620618
+SUMMARY:Brazil 3-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700603-brazil-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700603
+DTEND;VALUE=DATE:19700604
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Brazil
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700603-brazil-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700603
+DTEND;VALUE=DATE:19700604
+SUMMARY:Brazil 4-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700606-romania-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700606
+DTEND;VALUE=DATE:19700607
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Romania
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700606-romania-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700606
+DTEND;VALUE=DATE:19700607
+SUMMARY:Romania 2-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700611-england-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700611
+DTEND;VALUE=DATE:19700612
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | England
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19700611-england-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19700611
+DTEND;VALUE=DATE:19700612
+SUMMARY:England 1-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Jalisco\, Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820617-czechoslovakia-kuwait-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820617
+DTEND;VALUE=DATE:19820618
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | 🏟️ | Kuwait
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820617-czechoslovakia-kuwait@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820617T151500Z
+DTEND:19820617T170000Z
+SUMMARY:Czechoslovakia 1-1 Kuwait
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820620-england-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820620
+DTEND;VALUE=DATE:19820621
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: San Mam
+ és\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820620-england-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820620T151500Z
+DTEND:19820620T170000Z
+SUMMARY:England 2-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820624-france-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19820624
+DTEND;VALUE=DATE:19820625
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | France
+DESCRIPTION:Inici: 17:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19820624-france-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19820624T151500Z
+DTEND:19820624T170000Z
+SUMMARY:France 1-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-united-states-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900610
+DTEND;VALUE=DATE:19900611
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | United States
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-united-states-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900610T150000Z
+DTEND:19900610T164500Z
+SUMMARY:United States 1-5 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900615-austria-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900615
+DTEND;VALUE=DATE:19900616
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Austria
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900615-austria-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900615T150000Z
+DTEND:19900615T164500Z
+SUMMARY:Austria 0-1 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900619-italy-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900619
+DTEND;VALUE=DATE:19900620
+SUMMARY:CZECHOSLOVAKIA | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900619-italy-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900619T190000Z
+DTEND:19900619T204500Z
+SUMMARY:Italy 2-0 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900623-czechoslovakia-costa-rica-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900623
+DTEND;VALUE=DATE:19900624
+SUMMARY:CZECHOSLOVAKIA | World Cup | Vuitens de final | 🏟️ | Costa Ric
+ a
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ San Nicola\, Bari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900623-czechoslovakia-costa-rica@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900623T190000Z
+DTEND:19900623T204500Z
+SUMMARY:Czechoslovakia 4-1 Costa Rica
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio San Nicola\, Bari
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900701-czechoslovakia-west-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900701
+DTEND;VALUE=DATE:19900702
+SUMMARY:CZECHOSLOVAKIA | World Cup | Quarts de final | 🏟️ | West Germa
+ ny
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: San Sir
+ o\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900701-czechoslovakia-west-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900701T150000Z
+DTEND:19900701T164500Z
+SUMMARY:Czechoslovakia 0-1 West Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+END:VCALENDAR

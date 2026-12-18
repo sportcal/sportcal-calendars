@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kiwi · OFC WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofcwcl-20230601-labasa-kiwi-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:KIWI | OFC WCL | Fase de grups | ✈️ | Labasa
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230601-labasa-kiwi@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:Labasa 6-0 Kiwi
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230603-kiwi-hekari-united-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:KIWI | OFC WCL | Fase de grups | 🏟️ | Hekari United
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230603-kiwi-hekari-united@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:Kiwi 0-9 Hekari United
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230605-kiwi-koloale-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230605
+DTEND;VALUE=DATE:20230606
+SUMMARY:KIWI | OFC WCL | Fase de grups | 🏟️ | Koloale
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230605-kiwi-koloale@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230605
+DTEND;VALUE=DATE:20230606
+SUMMARY:Kiwi 1-2 Koloale
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230608-as-academy-kiwi-dia@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:KIWI | OFC WCL | Fase de grups | ✈️ | AS Academy
+DESCRIPTION:OFC Women's Champions League\nEstadi: Sir Hubert Murray Stadium
+ \, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:ofcwcl-20230608-as-academy-kiwi@sportcal
+DTSTAMP:20261218T203845Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:AS Academy 5-0 Kiwi
+DESCRIPTION:OFC Women's Champions League
+LOCATION:Sir Hubert Murray Stadium\, Port Moresby
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Argentina · W Gold Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wgoldcup-20240221-mexico-argentina-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240221
+DTEND;VALUE=DATE:20240222
+SUMMARY:ARGENTINA | W Gold Cup | Fase de grups - Grup A | ✈️ | Mexico
+DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Di
+ gnity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240221-mexico-argentina@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240221T033000Z
+DTEND:20240221T051500Z
+SUMMARY:Mexico 0-0 Argentina
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240224-argentina-united-states-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:ARGENTINA | W Gold Cup | Fase de grups - Grup A | 🏟️ | United 
+ States
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Di
+ gnity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240224-argentina-united-states@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240224T061500Z
+DTEND:20240224T080000Z
+SUMMARY:Argentina 0-4 United States
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240227-argentina-dominican-republic-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:ARGENTINA | W Gold Cup | Fase de grups - Grup A | 🏟️ | Dominic
+ an Republic
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: Di
+ gnity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240227-argentina-dominican-republic@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240227T030000Z
+DTEND:20240227T044500Z
+SUMMARY:Argentina 3-0 Dominican Republic
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina-dia@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:ARGENTINA | W Gold Cup | Quarts de final | ✈️ | Brazil
+DESCRIPTION:Inici: 07:15 (Europe/Madrid) · CONCACAF W Gold Cup\nEstadi: BM
+ O Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:wgoldcup-20240303-brazil-argentina@sportcal
+DTSTAMP:20261218T203734Z
+DTSTART:20240303T061500Z
+DTEND:20240303T080000Z
+SUMMARY:Brazil 5-1 Argentina
+DESCRIPTION:CONCACAF W Gold Cup
+LOCATION:BMO Stadium\, Los Angeles\, California
+END:VEVENT
+END:VCALENDAR

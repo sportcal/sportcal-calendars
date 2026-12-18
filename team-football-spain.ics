@@ -4,8 +4,546 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Spain · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League.
-X-SPORTCAL-COMBINED:uefawomenseuro,uwnl
+X-WR-CALDESC:Totes les competicions: Women's Euro\, Women's Nations League\
+ , Women's World Cup.
+X-SPORTCAL-COMBINED:uefawomenseuro,uwnl,wwc
+BEGIN:VEVENT
+UID:uefawomenseuro-19970629-france-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970629
+DTEND;VALUE=DATE:19970630
+SUMMARY:SPAIN | Women's Euro | Fase de grups - Grup A | ✈️ | France
+DESCRIPTION:UEFA Women's Euro\nEstadi: Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970629-france-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970629
+DTEND;VALUE=DATE:19970630
+SUMMARY:France 1-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970702-spain-sweden-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970702
+DTEND;VALUE=DATE:19970703
+SUMMARY:SPAIN | Women's Euro | Fase de grups - Grup A | 🏟️ | Sweden
+DESCRIPTION:UEFA Women's Euro\nEstadi: Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970702-spain-sweden@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970702
+DTEND;VALUE=DATE:19970703
+SUMMARY:Spain 0-1 Sweden
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970705-russia-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970705
+DTEND;VALUE=DATE:19970706
+SUMMARY:SPAIN | Women's Euro | Fase de grups - Grup A | ✈️ | Russia
+DESCRIPTION:UEFA Women's Euro\nEstadi: Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970705-russia-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970705
+DTEND;VALUE=DATE:19970706
+SUMMARY:Russia 0-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nobelstadion\, Karlskoga
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970709-italy-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970709
+DTEND;VALUE=DATE:19970710
+SUMMARY:SPAIN | Women's Euro | Semifinals | ✈️ | Italy
+DESCRIPTION:UEFA Women's Euro\nEstadi: Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-19970709-italy-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:19970709
+DTEND;VALUE=DATE:19970710
+SUMMARY:Italy 2-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130712-england-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130712
+DTEND;VALUE=DATE:20130713
+SUMMARY:SPAIN | Women's Euro | Fase de grups | ✈️ | England
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Aren
+ a Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130712-england-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130712T183000Z
+DTEND:20130712T201500Z
+SUMMARY:England 2-3 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Arena Linköping\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130715-spain-france-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130715
+DTEND;VALUE=DATE:20130716
+SUMMARY:SPAIN | Women's Euro | Fase de grups | 🏟️ | France
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Nya 
+ Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130715-spain-france@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130715T183000Z
+DTEND:20130715T201500Z
+SUMMARY:Spain 0-1 France
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nya Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130718-russia-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130718
+DTEND;VALUE=DATE:20130719
+SUMMARY:SPAIN | Women's Euro | Fase de grups | ✈️ | Russia
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Nya 
+ Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130718-russia-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130718T183000Z
+DTEND:20130718T201500Z
+SUMMARY:Russia 1-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Nya Parken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130722-norway-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20130722
+DTEND;VALUE=DATE:20130723
+SUMMARY:SPAIN | Women's Euro | Fase eliminatòria | ✈️ | Norway
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Guld
+ fågeln Arena\, Kalmar
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20130722-norway-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20130722T160000Z
+DTEND:20130722T174500Z
+SUMMARY:Norway 3-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Guldfågeln Arena\, Kalmar
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-spain-costa-rica-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150609
+DTEND;VALUE=DATE:20150610
+SUMMARY:SPAIN | Women's World Cup | Grup E | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-spain-costa-rica@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150609T200000Z
+DTEND:20150609T214500Z
+SUMMARY:Spain 1-1 Costa Rica
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-brazil-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:SPAIN | Women's World Cup | Grup E | ✈️ | Brazil
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-brazil-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150613T200000Z
+DTEND:20150613T214500Z
+SUMMARY:Brazil 1-0 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150618-south-korea-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150617T230000Z
+DTEND:20150618T004500Z
+SUMMARY:South Korea 2-1 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:TD Place Stadium\, Ottawa
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150618-south-korea-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150618
+DTEND;VALUE=DATE:20150619
+SUMMARY:SPAIN | Women's World Cup | Grup E | ✈️ | South Korea
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  TD Place Stadium\, Ottawa
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170719-spain-portugal-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170719
+DTEND;VALUE=DATE:20170720
+SUMMARY:SPAIN | Women's Euro | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De V
+ ijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170719-spain-portugal@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170719T160000Z
+DTEND:20170719T174500Z
+SUMMARY:Spain 2-0 Portugal
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Vijverberg\, Doetinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170723-england-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170723
+DTEND;VALUE=DATE:20170724
+SUMMARY:SPAIN | Women's Euro | Matches | ✈️ | England
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Rat 
+ Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170723-england-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170723T184500Z
+DTEND:20170723T203000Z
+SUMMARY:England 2-0 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Rat Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170727-scotland-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170727
+DTEND;VALUE=DATE:20170728
+SUMMARY:SPAIN | Women's Euro | Matches | ✈️ | Scotland
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · UEFA Women's Euro\nEstadi: De A
+ delaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170727-scotland-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170727T184500Z
+DTEND:20170727T203000Z
+SUMMARY:Scotland 1-0 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:De Adelaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170730-austria-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:SPAIN | Women's Euro | Quarts de final | ✈️ | Austria
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Koni
+ ng Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20170730-austria-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20170730T160000Z
+DTEND:20170730T174500Z
+SUMMARY:Austria 0-0 Spain
+DESCRIPTION:UEFA Women's Euro\nAustria won 5–3 on penalties.
+LOCATION:Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190608-spain-south-africa-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190608
+DTEND;VALUE=DATE:20190609
+SUMMARY:SPAIN | Women's World Cup | Grup B | 🏟️ | South Africa
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190608-spain-south-africa@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190608T160000Z
+DTEND:20190608T174500Z
+SUMMARY:Spain 3-1 South Africa
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190612-germany-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190612
+DTEND;VALUE=DATE:20190613
+SUMMARY:SPAIN | Women's World Cup | Grup B | ✈️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190612-germany-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190612T160000Z
+DTEND:20190612T174500Z
+SUMMARY:Germany 1-0 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade du Hainaut\, Valenciennes
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190617-china-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190617
+DTEND;VALUE=DATE:20190618
+SUMMARY:SPAIN | Women's World Cup | Grup B | ✈️ | China
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190617-china-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190617T160000Z
+DTEND:20190617T174500Z
+SUMMARY:China 0-0 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190624-spain-united-states-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20190624
+DTEND;VALUE=DATE:20190625
+SUMMARY:SPAIN | Women's World Cup | Vuitens de final | 🏟️ | United Sta
+ tes
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stade Auguste-Delaune\, Reims
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20190624-spain-united-states@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20190624T160000Z
+DTEND:20190624T174500Z
+SUMMARY:Spain 1-2 United States
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stade Auguste-Delaune\, Reims
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220708-spain-finland-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:SPAIN | Women's Euro | Matches | 🏟️ | Finland
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
+ ium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220708-spain-finland@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220708T160000Z
+DTEND:20220708T174500Z
+SUMMARY:Spain 4-1 Finland
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220712-germany-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220712
+DTEND;VALUE=DATE:20220713
+SUMMARY:SPAIN | Women's Euro | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Bren
+ tford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220712-germany-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220712T190000Z
+DTEND:20220712T204500Z
+SUMMARY:Germany 2-0 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Brentford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220716-denmark-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:SPAIN | Women's Euro | Matches | ✈️ | Denmark
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Bren
+ tford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220716-denmark-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220716T190000Z
+DTEND:20220716T204500Z
+SUMMARY:Denmark 0-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Brentford Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220720-england-spain-dia@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART;VALUE=DATE:20220720
+DTEND;VALUE=DATE:20220721
+SUMMARY:SPAIN | Women's Euro | Quarts de final | ✈️ | England
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Falm
+ er Stadium\, Brighton and Hove
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20220720-england-spain@sportcal
+DTSTAMP:20261218T205239Z
+DTSTART:20220720T190000Z
+DTEND:20220720T204500Z
+SUMMARY:England 2-1 Spain
+DESCRIPTION:UEFA Women's Euro
+LOCATION:Falmer Stadium\, Brighton and Hove
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230721-spain-costa-rica-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:SPAIN | Women's World Cup | Grup C | 🏟️ | Costa Rica
+DESCRIPTION:Inici: 09:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230721-spain-costa-rica@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230721T073000Z
+DTEND:20230721T091500Z
+SUMMARY:Spain 3-0 Costa Rica
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230726-spain-zambia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20230727
+SUMMARY:SPAIN | Women's World Cup | Grup C | 🏟️ | Zambia
+DESCRIPTION:Inici: 09:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230726-spain-zambia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230726T073000Z
+DTEND:20230726T091500Z
+SUMMARY:Spain 5-0 Zambia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230731-japan-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230731
+DTEND;VALUE=DATE:20230801
+SUMMARY:SPAIN | Women's World Cup | Grup C | ✈️ | Japan
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230731-japan-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230731T070000Z
+DTEND:20230731T084500Z
+SUMMARY:Japan 4-0 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230805-switzerland-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230805
+DTEND;VALUE=DATE:20230806
+SUMMARY:SPAIN | Women's World Cup | Vuitens de final | ✈️ | Switzerland
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230805-switzerland-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230805T050000Z
+DTEND:20230805T064500Z
+SUMMARY:Switzerland 1-5 Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230811-spain-netherlands-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230811
+DTEND;VALUE=DATE:20230812
+SUMMARY:SPAIN | Women's World Cup | Quarts de final | 🏟️ | Netherlands
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230811-spain-netherlands@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230811T010000Z
+DTEND:20230811T024500Z
+SUMMARY:Spain 2-1 Netherlands
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Wellington Regional Stadium\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230815-spain-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230815
+DTEND;VALUE=DATE:20230816
+SUMMARY:SPAIN | Women's World Cup | Semifinals | 🏟️ | Sweden
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230815-spain-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230815T080000Z
+DTEND:20230815T094500Z
+SUMMARY:Spain 2-1 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230820-spain-england-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230820
+DTEND;VALUE=DATE:20230821
+SUMMARY:SPAIN | Women's World Cup | Final | 🏟️ | England
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stadium Australia\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230820-spain-england@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230820T100000Z
+DTEND:20230820T114500Z
+SUMMARY:Spain 1-0 England
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stadium Australia\, Sydney
+END:VEVENT
 BEGIN:VEVENT
 UID:uwnl-20230922-sweden-spain-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -273,7 +811,7 @@ LOCATION:RCDE Stadium\, Cornellà de Llobregat
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250703-spain-portugal-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250703
 DTEND;VALUE=DATE:20250704
 SUMMARY:SPAIN | Women's Euro | Grup B | 🏟️ | Portugal
@@ -282,7 +820,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250703-spain-portugal@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250703T190000Z
 DTEND:20250703T204500Z
 SUMMARY:Spain 5-0 Portugal
@@ -291,7 +829,7 @@ LOCATION:Stadion Wankdorf\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250707-spain-belgium-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250707
 DTEND;VALUE=DATE:20250708
 SUMMARY:SPAIN | Women's Euro | Grup B | 🏟️ | Belgium
@@ -300,7 +838,7 @@ DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Aren
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250707-spain-belgium@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250707T160000Z
 DTEND:20250707T174500Z
 SUMMARY:Spain 6-2 Belgium
@@ -309,7 +847,7 @@ LOCATION:Arena Thun\, Thun
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250711-italy-spain-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250711
 DTEND;VALUE=DATE:20250712
 SUMMARY:SPAIN | Women's Euro | Grup B | ✈️ | Italy
@@ -318,7 +856,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250711-italy-spain@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250711T190000Z
 DTEND:20250711T204500Z
 SUMMARY:Italy 1-3 Spain
@@ -327,7 +865,7 @@ LOCATION:Stadion Wankdorf\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250718-spain-switzerland-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250718
 DTEND;VALUE=DATE:20250719
 SUMMARY:SPAIN | Women's Euro | Quarts de final | 🏟️ | Switzerland
@@ -336,7 +874,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250718-spain-switzerland@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250718T190000Z
 DTEND:20250718T204500Z
 SUMMARY:Spain 2-0 Switzerland
@@ -345,7 +883,7 @@ LOCATION:Stadion Wankdorf\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250723-germany-spain-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250723
 DTEND;VALUE=DATE:20250724
 SUMMARY:SPAIN | Women's Euro | Semifinals | ✈️ | Germany
@@ -354,7 +892,7 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250723-germany-spain@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250723T190000Z
 DTEND:20250723T204500Z
 SUMMARY:Germany 0-1 Spain
@@ -363,7 +901,7 @@ LOCATION:Stadion Letzigrund\, Zurich
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250727-england-spain-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART;VALUE=DATE:20250727
 DTEND;VALUE=DATE:20250728
 SUMMARY:SPAIN | Women's Euro | Final | ✈️ | England
@@ -372,7 +910,7 @@ DESCRIPTION:Inici: 18:00 (Europe/Madrid) · UEFA Women's Euro\nEstadi: St.
 END:VEVENT
 BEGIN:VEVENT
 UID:uefawomenseuro-20250727-england-spain@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T205239Z
 DTSTART:20250727T160000Z
 DTEND:20250727T174500Z
 SUMMARY:England 1-1 Spain
@@ -450,5 +988,59 @@ DTEND:20251202T191500Z
 SUMMARY:Spain 3-0 Germany
 DESCRIPTION:UEFA Women's Nations League
 LOCATION:Metropolitano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270626-spain-australia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:SPAIN | Women's World Cup | Grup C | 🏟️ | Australia
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270626-spain-australia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270626T180000Z
+DTEND:20270626T194500Z
+SUMMARY:Spain - Australia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270701-spain-malawi-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:SPAIN | Women's World Cup | Grup C | 🏟️ | Malawi
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270701-spain-malawi@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270701T170000Z
+DTEND:20270701T184500Z
+SUMMARY:Spain - Malawi
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270706-argentina-spain@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270705T220000Z
+DTEND:20270705T234500Z
+SUMMARY:Argentina - Spain
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270706-argentina-spain-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:SPAIN | Women's World Cup | Grup C | ✈️ | Argentina
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 END:VCALENDAR

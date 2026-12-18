@@ -1,0 +1,746 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Korea · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-19540617-hungary-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540617
+DTEND;VALUE=DATE:19540618
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Hungary
+DESCRIPTION:FIFA World Cup\nEstadi: Hardturm Stadium\, Zurich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540617-hungary-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540617
+DTEND;VALUE=DATE:19540618
+SUMMARY:Hungary 9-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Hardturm Stadium\, Zurich
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540620-turkiye-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540620
+DTEND;VALUE=DATE:19540621
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Türkiye
+DESCRIPTION:FIFA World Cup\nEstadi: Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19540620-turkiye-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19540620
+DTEND;VALUE=DATE:19540621
+SUMMARY:Türkiye 7-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860602-argentina-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860602
+DTEND;VALUE=DATE:19860603
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Argentina
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860602-argentina-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860602T040000Z
+DTEND:19860602T054500Z
+SUMMARY:Argentina 3-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860605-south-korea-bulgaria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860605
+DTEND;VALUE=DATE:19860606
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Bulgaria
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860605-south-korea-bulgaria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860605T080000Z
+DTEND:19860605T094500Z
+SUMMARY:South Korea 1-1 Bulgaria
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860610-south-korea-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19860610
+DTEND;VALUE=DATE:19860611
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 06:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19860610-south-korea-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19860610T040000Z
+DTEND:19860610T054500Z
+SUMMARY:South Korea 2-3 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900612-belgium-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900612
+DTEND;VALUE=DATE:19900613
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Belgium
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900612-belgium-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900612T150000Z
+DTEND:19900612T164500Z
+SUMMARY:Belgium 2-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900617-south-korea-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900617
+DTEND;VALUE=DATE:19900618
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900617-south-korea-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900617T190000Z
+DTEND:19900617T204500Z
+SUMMARY:South Korea 1-3 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-south-korea-uruguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900621
+DTEND;VALUE=DATE:19900622
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Uruguay
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900621-south-korea-uruguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900621T150000Z
+DTEND:19900621T164500Z
+SUMMARY:South Korea 0-1 Uruguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940617-spain-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940617
+DTEND;VALUE=DATE:19940618
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Cotton 
+ Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940617-spain-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940617T113000Z
+DTEND:19940617T131500Z
+SUMMARY:Spain 2-2 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940623-south-korea-bolivia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940623
+DTEND;VALUE=DATE:19940624
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Bolivia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Foxboro
+  Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940623-south-korea-bolivia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940623T113000Z
+DTEND:19940623T131500Z
+SUMMARY:South Korea 0-0 Bolivia
+DESCRIPTION:FIFA World Cup
+LOCATION:Foxboro Stadium\, Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940627-germany-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940627
+DTEND;VALUE=DATE:19940628
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Cotton 
+ Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940627-germany-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940627T080000Z
+DTEND:19940627T094500Z
+SUMMARY:Germany 3-2 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Cotton Bowl\, Dallas
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980613-south-korea-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980613
+DTEND;VALUE=DATE:19980614
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980613-south-korea-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980613T153000Z
+DTEND:19980613T171500Z
+SUMMARY:South Korea 1-3 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980620-netherlands-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980620
+DTEND;VALUE=DATE:19980621
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Netherlands
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980620-netherlands-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980620T190000Z
+DTEND:19980620T204500Z
+SUMMARY:Netherlands 5-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-belgium-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980625
+DTEND;VALUE=DATE:19980626
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Belgium
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-belgium-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980625T140000Z
+DTEND:19980625T154500Z
+SUMMARY:Belgium 1-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020604-south-korea-poland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020604
+DTEND;VALUE=DATE:20020605
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Poland
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Busan A
+ siad Main Stadium\, Busan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020604-south-korea-poland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020604T113000Z
+DTEND:20020604T131500Z
+SUMMARY:South Korea 2-0 Poland
+DESCRIPTION:FIFA World Cup
+LOCATION:Busan Asiad Main Stadium\, Busan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020610-south-korea-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020610
+DTEND;VALUE=DATE:20020611
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | United States
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daegu W
+ orld Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020610-south-korea-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020610T063000Z
+DTEND:20020610T081500Z
+SUMMARY:South Korea 1-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Daegu World Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020614-portugal-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020614
+DTEND;VALUE=DATE:20020615
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Portugal
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Incheon
+  World Cup Stadium\, Incheon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020614-portugal-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020614T113000Z
+DTEND:20020614T131500Z
+SUMMARY:Portugal 0-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Incheon World Cup Stadium\, Incheon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020618-south-korea-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020618
+DTEND;VALUE=DATE:20020619
+SUMMARY:SOUTH KOREA | World Cup | Details | 🏟️ | Italy
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daejeon
+  World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020618-south-korea-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020618T113000Z
+DTEND:20020618T131500Z
+SUMMARY:South Korea 2-1 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Daejeon World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020622-spain-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020622
+DTEND;VALUE=DATE:20020623
+SUMMARY:SOUTH KOREA | World Cup | Quarts de final | ✈️ | Spain
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Gwangju
+  World Cup Stadium\, Gwangju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020622-spain-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020622T063000Z
+DTEND:20020622T081500Z
+SUMMARY:Spain 0-0 South Korea
+DESCRIPTION:FIFA World Cup\nSouth Korea won 5–3 on penalties.
+LOCATION:Gwangju World Cup Stadium\, Gwangju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020625-germany-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020625
+DTEND;VALUE=DATE:20020626
+SUMMARY:SOUTH KOREA | World Cup | Semifinals | ✈️ | Germany
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Seoul W
+ orld Cup Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020625-germany-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020625T113000Z
+DTEND:20020625T131500Z
+SUMMARY:Germany 1-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Seoul World Cup Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020629-south-korea-turkiye-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020629
+DTEND;VALUE=DATE:20020630
+SUMMARY:SOUTH KOREA | World Cup | Match for third place | 🏟️ | Türkiy
+ e
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Daegu W
+ orld Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020629-south-korea-turkiye@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020629T110000Z
+DTEND:20020629T124500Z
+SUMMARY:South Korea 2-3 Türkiye
+DESCRIPTION:FIFA World Cup
+LOCATION:Daegu World Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060613-south-korea-togo-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060613
+DTEND;VALUE=DATE:20060614
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Togo
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Waldsta
+ dion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060613-south-korea-togo@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060613T130000Z
+DTEND:20060613T144500Z
+SUMMARY:South Korea 2-1 Togo
+DESCRIPTION:FIFA World Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060618-france-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060618
+DTEND;VALUE=DATE:20060619
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Zentral
+ stadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060618-france-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060618T190000Z
+DTEND:20060618T204500Z
+SUMMARY:France 1-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060623-switzerland-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060623
+DTEND;VALUE=DATE:20060624
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Switzerland
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nieders
+ achsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060623-switzerland-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060623T190000Z
+DTEND:20060623T204500Z
+SUMMARY:Switzerland 2-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Niedersachsenstadion\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-south-korea-greece-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100612
+DTEND;VALUE=DATE:20100613
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Greece
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Nelson 
+ Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-south-korea-greece@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100612T113000Z
+DTEND:20100612T131500Z
+SUMMARY:South Korea 2-0 Greece
+DESCRIPTION:FIFA World Cup
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100617-argentina-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100617
+DTEND;VALUE=DATE:20100618
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Argentina
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100617-argentina-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100617T113000Z
+DTEND:20100617T131500Z
+SUMMARY:Argentina 4-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100622-nigeria-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100622
+DTEND;VALUE=DATE:20100623
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Nigeria
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100622-nigeria-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100622T183000Z
+DTEND:20100622T201500Z
+SUMMARY:Nigeria 2-2 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100626-uruguay-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100626
+DTEND;VALUE=DATE:20100627
+SUMMARY:SOUTH KOREA | World Cup | Vuitens de final | ✈️ | Uruguay
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nelson 
+ Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100626-uruguay-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100626T140000Z
+DTEND:20100626T154500Z
+SUMMARY:Uruguay 2-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140618-russia-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140618
+DTEND;VALUE=DATE:20140619
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Russia
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena P
+ antanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140618-russia-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140617T220000Z
+DTEND:20140617T234500Z
+SUMMARY:Russia 1-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140622-south-korea-algeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140622
+DTEND;VALUE=DATE:20140623
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Algeria
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estádi
+ o Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140622-south-korea-algeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140622T190000Z
+DTEND:20140622T204500Z
+SUMMARY:South Korea 2-4 Algeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-south-korea-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140626
+DTEND;VALUE=DATE:20140627
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Belgium
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ e São Paulo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-south-korea-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140626T200000Z
+DTEND:20140626T214500Z
+SUMMARY:South Korea 0-1 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena de São Paulo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180618-sweden-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180618
+DTEND;VALUE=DATE:20180619
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Sweden
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Nizhny 
+ Novgorod Stadium\, Nizhny Novgorod
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180618-sweden-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180618T120000Z
+DTEND:20180618T134500Z
+SUMMARY:Sweden 1-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Nizhny Novgorod Stadium\, Nizhny Novgorod
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180623-south-korea-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180623
+DTEND;VALUE=DATE:20180624
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Rostov 
+ Arena\, Rostov-on-Don
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180623-south-korea-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180623T150000Z
+DTEND:20180623T164500Z
+SUMMARY:South Korea 1-2 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Rostov Arena\, Rostov-on-Don
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180627-south-korea-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20180627
+DTEND;VALUE=DATE:20180628
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Kazan A
+ rena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20180627-south-korea-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20180627T140000Z
+DTEND:20180627T154500Z
+SUMMARY:South Korea 2-0 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Kazan Arena\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221124-uruguay-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221124
+DTEND;VALUE=DATE:20221125
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Uruguay
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Educati
+ on City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221124-uruguay-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221124T130000Z
+DTEND:20221124T144500Z
+SUMMARY:Uruguay 0-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Education City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221128-south-korea-ghana-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221128
+DTEND;VALUE=DATE:20221129
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Ghana
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Educati
+ on City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221128-south-korea-ghana@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221128T130000Z
+DTEND:20221128T144500Z
+SUMMARY:South Korea 2-3 Ghana
+DESCRIPTION:FIFA World Cup
+LOCATION:Education City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221202-south-korea-portugal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221202
+DTEND;VALUE=DATE:20221203
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Educati
+ on City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221202-south-korea-portugal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221202T150000Z
+DTEND:20221202T164500Z
+SUMMARY:South Korea 2-1 Portugal
+DESCRIPTION:FIFA World Cup
+LOCATION:Education City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221205-brazil-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221205
+DTEND;VALUE=DATE:20221206
+SUMMARY:SOUTH KOREA | World Cup | Vuitens de final | ✈️ | Brazil
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadium
+  974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221205-brazil-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221205T190000Z
+DTEND:20221205T204500Z
+SUMMARY:Brazil 4-1 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-south-korea-czech-republic-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:SOUTH KOREA | World Cup | Matches | 🏟️ | Czech Republic
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-south-korea-czech-republic@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260611T140000Z
+DTEND:20260611T154500Z
+SUMMARY:South Korea 2-1 Czech Republic
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-mexico-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | Mexico
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-mexico-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260618T130000Z
+DTEND:20260618T144500Z
+SUMMARY:Mexico 1-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Akron\, Zapopan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-south-africa-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:SOUTH KOREA | World Cup | Matches | ✈️ | South Africa
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-south-africa-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260624T130000Z
+DTEND:20260624T144500Z
+SUMMARY:South Africa 1-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio BBVA\, Guadalupe
+END:VEVENT
+END:VCALENDAR

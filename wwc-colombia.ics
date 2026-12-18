@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colombia · Women's World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wwc-20110628-colombia-sweden-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110628
+DTEND;VALUE=DATE:20110629
+SUMMARY:COLOMBIA | Women's World Cup | Grup C | 🏟️ | Sweden
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110628-colombia-sweden@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110628T130000Z
+DTEND:20110628T144500Z
+SUMMARY:Colombia 0-1 Sweden
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110702-united-states-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110702
+DTEND;VALUE=DATE:20110703
+SUMMARY:COLOMBIA | Women's World Cup | Grup C | ✈️ | United States
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110702-united-states-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110702T160000Z
+DTEND:20110702T174500Z
+SUMMARY:United States 3-0 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Rhein-Neckar-Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110706-north-korea-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20110706
+DTEND;VALUE=DATE:20110707
+SUMMARY:COLOMBIA | Women's World Cup | Grup C | ✈️ | North Korea
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20110706-north-korea-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20110706T184500Z
+DTEND:20110706T203000Z
+SUMMARY:North Korea 0-0 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-colombia-mexico-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150609
+DTEND;VALUE=DATE:20150610
+SUMMARY:COLOMBIA | Women's World Cup | Grup F | 🏟️ | Mexico
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150609-colombia-mexico@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150609T200000Z
+DTEND:20150609T214500Z
+SUMMARY:Colombia 1-1 Mexico
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-france-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:COLOMBIA | Women's World Cup | Grup F | ✈️ | France
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150613-france-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150613T170000Z
+DTEND:20150613T184500Z
+SUMMARY:France 0-2 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Moncton Stadium\, Moncton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150617-england-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150617
+DTEND;VALUE=DATE:20150618
+SUMMARY:COLOMBIA | Women's World Cup | Grup F | ✈️ | England
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150617-england-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150617T200000Z
+DTEND:20150617T214500Z
+SUMMARY:England 2-1 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150623-united-states-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20150623
+DTEND;VALUE=DATE:20150624
+SUMMARY:COLOMBIA | Women's World Cup | Vuitens de final | ✈️ | United S
+ tates
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20150623-united-states-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20150623T000000Z
+DTEND:20150623T014500Z
+SUMMARY:United States 2-0 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Commonwealth Stadium\, Edmonton
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-colombia-south-korea-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:COLOMBIA | Women's World Cup | Grup H | 🏟️ | South Korea
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230725-colombia-south-korea@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230725T020000Z
+DTEND:20230725T034500Z
+SUMMARY:Colombia 2-0 South Korea
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-germany-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:COLOMBIA | Women's World Cup | Grup H | ✈️ | Germany
+DESCRIPTION:Inici: 11:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230730-germany-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230730T093000Z
+DTEND:20230730T111500Z
+SUMMARY:Germany 1-2 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230803-morocco-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230803
+DTEND;VALUE=DATE:20230804
+SUMMARY:COLOMBIA | Women's World Cup | Grup H | ✈️ | Morocco
+DESCRIPTION:Inici: 12:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230803-morocco-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230803T100000Z
+DTEND:20230803T114500Z
+SUMMARY:Morocco 1-0 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Perth Rectangular Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230808-colombia-jamaica-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:COLOMBIA | Women's World Cup | Vuitens de final | 🏟️ | Jamaica
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Melbourne Rectangular Stadium\, Melbourne
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230808-colombia-jamaica@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230808T080000Z
+DTEND:20230808T094500Z
+SUMMARY:Colombia 1-0 Jamaica
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Melbourne Rectangular Stadium\, Melbourne
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230812-england-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:COLOMBIA | Women's World Cup | Quarts de final | ✈️ | England
+DESCRIPTION:Inici: 12:30 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Stadium Australia\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20230812-england-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20230812T103000Z
+DTEND:20230812T121500Z
+SUMMARY:England 2-1 Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Stadium Australia\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270625-colombia-denmark-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:COLOMBIA | Women's World Cup | Grup B | 🏟️ | Denmark
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270625-colombia-denmark@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270625T160000Z
+DTEND:20270625T174500Z
+SUMMARY:Colombia - Denmark
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Elo Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-england-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:COLOMBIA | Women's World Cup | Grup B | ✈️ | England
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270630-england-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270630T210000Z
+DTEND:20270630T224500Z
+SUMMARY:England - Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-morocco-colombia-dia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:COLOMBIA | Women's World Cup | Grup B | ✈️ | Morocco
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA Women's World Cup\nEstadi:
+  Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:wwc-20270705-morocco-colombia@sportcal
+DTSTAMP:20261218T205323Z
+DTSTART:20270705T190000Z
+DTEND:20270705T204500Z
+SUMMARY:Morocco - Colombia
+DESCRIPTION:FIFA Women's World Cup
+LOCATION:Arena Pernambuco\, Recife
+END:VEVENT
+END:VCALENDAR

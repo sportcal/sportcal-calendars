@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slovakia · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-20100615-new-zealand-slovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100615
+DTEND;VALUE=DATE:20100616
+SUMMARY:SLOVAKIA | World Cup | Matches | ✈️ | New Zealand
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Royal B
+ afokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100615-new-zealand-slovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100615T113000Z
+DTEND:20100615T131500Z
+SUMMARY:New Zealand 1-1 Slovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100620-slovakia-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100620
+DTEND;VALUE=DATE:20100621
+SUMMARY:SLOVAKIA | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Free St
+ ate Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100620-slovakia-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100620T113000Z
+DTEND:20100620T131500Z
+SUMMARY:Slovakia 0-2 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Free State Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100624-slovakia-italy-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100624
+DTEND;VALUE=DATE:20100625
+SUMMARY:SLOVAKIA | World Cup | Matches | 🏟️ | Italy
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100624-slovakia-italy@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100624T140000Z
+DTEND:20100624T154500Z
+SUMMARY:Slovakia 3-2 Italy
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-netherlands-slovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100628
+DTEND;VALUE=DATE:20100629
+SUMMARY:SLOVAKIA | World Cup | Vuitens de final | ✈️ | Netherlands
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Moses M
+ abhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100628-netherlands-slovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100628T140000Z
+DTEND:20100628T154500Z
+SUMMARY:Netherlands 2-1 Slovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Moses Mabhida Stadium\, Durban
+END:VEVENT
+END:VCALENDAR

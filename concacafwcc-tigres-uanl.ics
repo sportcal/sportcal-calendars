@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tigres UANL · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20240823-tigres-uanl-monterrey-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240823
+DTEND;VALUE=DATE:20240824
+SUMMARY:TIGRES UANL | CONCACAF WCC | Fase de grups - Grup A | 🏟️ | Mon
+ terrey
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240823-tigres-uanl-monterrey@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240823T010000Z
+DTEND:20240823T024500Z
+SUMMARY:Tigres UANL 4-0 Monterrey
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240919-frazsiers-whip-tigres-uanl-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20240919
+DTEND;VALUE=DATE:20240920
+SUMMARY:TIGRES UANL | CONCACAF WCC | Fase de grups - Grup A | ✈️ | Fraz
+ siers Whip
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: National Stadium\, Kingston
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20240919-frazsiers-whip-tigres-uanl@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20240919T000000Z
+DTEND:20240919T014500Z
+SUMMARY:Frazsiers Whip 1-7 Tigres UANL
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:National Stadium\, Kingston
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241004-tigres-uanl-alajuelense-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20241004
+DTEND;VALUE=DATE:20241005
+SUMMARY:TIGRES UANL | CONCACAF WCC | Fase de grups - Grup A | 🏟️ | Ala
+ juelense
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241004-tigres-uanl-alajuelense@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20241004T010000Z
+DTEND:20241004T024500Z
+SUMMARY:Tigres UANL 3-1 Alajuelense
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241017-gotham-fc-tigres-uanl-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20241017
+DTEND;VALUE=DATE:20241018
+SUMMARY:TIGRES UANL | CONCACAF WCC | Fase de grups - Grup A | ✈️ | Goth
+ am FC
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Red Bull Arena\, Harrison
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20241017-gotham-fc-tigres-uanl@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20241017T000000Z
+DTEND:20241017T014500Z
+SUMMARY:Gotham FC 4-4 Tigres UANL
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Red Bull Arena\, Harrison
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250521-tigres-uanl-portland-thorns-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:TIGRES UANL | CONCACAF WCC | Semifinals | 🏟️ | Portland Thorns
+DESCRIPTION:CONCACAF W Champions Cup\nEstadi: Estadio Universitario\, San N
+ icolás de los Garza (Mexico)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250521-tigres-uanl-portland-thorns@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:Tigres UANL 2-0 Portland Thorns
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio Universitario\, San Nicolás de los Garza (Mexico)
+END:VEVENT
+END:VCALENDAR

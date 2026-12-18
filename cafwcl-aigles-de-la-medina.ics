@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aigles de la Médina · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20241109-as-far-aigles-de-la-medina-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:AIGLES DE LA MÉDINA | CAF WCL | Fase de grups - Grup A | ✈️ | 
+ AS FAR
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241109-as-far-aigles-de-la-medina@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20241109T170000Z
+DTEND:20241109T184500Z
+SUMMARY:AS FAR 3-0 Aigles de la Médina
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241112-uwc-ladies-aigles-de-la-medina-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20241112
+DTEND;VALUE=DATE:20241113
+SUMMARY:AIGLES DE LA MÉDINA | CAF WCL | Fase de grups - Grup A | ✈️ | 
+ UWC Ladies
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241112-uwc-ladies-aigles-de-la-medina@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20241112T140000Z
+DTEND:20241112T154500Z
+SUMMARY:UWC Ladies 2-0 Aigles de la Médina
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Ben M'Hamed El Abdi Stadium\, El Jadida
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241115-aigles-de-la-medina-tp-mazembe-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+SUMMARY:AIGLES DE LA MÉDINA | CAF WCL | Fase de grups - Grup A | 🏟️ |
+  TP Mazembe
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Larbi Zaouli Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20241115-aigles-de-la-medina-tp-mazembe@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20241115T170000Z
+DTEND:20241115T184500Z
+SUMMARY:Aigles de la Médina 0-4 TP Mazembe
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Larbi Zaouli Stadium\, Casablanca
+END:VEVENT
+END:VCALENDAR

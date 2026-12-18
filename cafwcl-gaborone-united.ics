@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gaborone United · CAF WCL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafwcl-20251109-gaborone-united-jkt-queens-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:GABORONE UNITED | CAF WCL | Fase de grups - Grup B | 🏟️ | JKT 
+ Queens
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251109-gaborone-united-jkt-queens@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251109T160000Z
+DTEND:20251109T174500Z
+SUMMARY:Gaborone United 0-0 JKT Queens
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251112-tp-mazembe-gaborone-united-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251112
+DTEND;VALUE=DATE:20251113
+SUMMARY:GABORONE UNITED | CAF WCL | Fase de grups - Grup B | ✈️ | TP Ma
+ zembe
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251112-tp-mazembe-gaborone-united@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251112T130000Z
+DTEND:20251112T144500Z
+SUMMARY:TP Mazembe 3-0 Gaborone United
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Suez Canal Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251115-asec-mimosas-gaborone-united-dia@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:GABORONE UNITED | CAF WCL | Fase de grups - Grup B | ✈️ | ASEC 
+ Mimosas
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · CAF Women's Champions League\nE
+ stadi: Right to Dream Stadium\, October Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:cafwcl-20251115-asec-mimosas-gaborone-united@sportcal
+DTSTAMP:20261218T203653Z
+DTSTART:20251115T160000Z
+DTEND:20251115T174500Z
+SUMMARY:ASEC Mimosas 4-0 Gaborone United
+DESCRIPTION:CAF Women's Champions League
+LOCATION:Right to Dream Stadium\, October Gardens
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Africa · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-19980612-france-south-africa-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980612
+DTEND;VALUE=DATE:19980613
+SUMMARY:SOUTH AFRICA | World Cup | Matches | ✈️ | France
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade V
+ élodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980612-france-south-africa@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980612T190000Z
+DTEND:19980612T204500Z
+SUMMARY:France 3-0 South Africa
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980618-south-africa-denmark-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980618
+DTEND;VALUE=DATE:19980619
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | Denmark
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e Toulouse\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980618-south-africa-denmark@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980618T153000Z
+DTEND:19980618T171500Z
+SUMMARY:South Africa 1-1 Denmark
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de Toulouse\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980624-south-africa-saudi-arabia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980624
+DTEND;VALUE=DATE:19980625
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | Saudi Arabia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc Le
+ scure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980624-south-africa-saudi-arabia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980624T140000Z
+DTEND:19980624T154500Z
+SUMMARY:South Africa 2-2 Saudi Arabia
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020602-paraguay-south-africa-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020602
+DTEND;VALUE=DATE:20020603
+SUMMARY:SOUTH AFRICA | World Cup | Matches | ✈️ | Paraguay
+DESCRIPTION:Inici: 09:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Busan A
+ siad Main Stadium\, Busan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020602-paraguay-south-africa@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020602T073000Z
+DTEND:20020602T091500Z
+SUMMARY:Paraguay 2-2 South Africa
+DESCRIPTION:FIFA World Cup
+LOCATION:Busan Asiad Main Stadium\, Busan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-south-africa-slovenia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020608
+DTEND;VALUE=DATE:20020609
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | Slovenia
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daegu W
+ orld Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020608-south-africa-slovenia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020608T063000Z
+DTEND:20020608T081500Z
+SUMMARY:South Africa 1-0 Slovenia
+DESCRIPTION:FIFA World Cup
+LOCATION:Daegu World Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020612-south-africa-spain-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020612
+DTEND;VALUE=DATE:20020613
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | Spain
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daejeon
+  World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020612-south-africa-spain@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020612T113000Z
+DTEND:20020612T131500Z
+SUMMARY:South Africa 2-3 Spain
+DESCRIPTION:FIFA World Cup
+LOCATION:Daejeon World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100611-south-africa-mexico-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100611
+DTEND;VALUE=DATE:20100612
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | Mexico
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Soccer 
+ City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100611-south-africa-mexico@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100611T140000Z
+DTEND:20100611T154500Z
+SUMMARY:South Africa 1-1 Mexico
+DESCRIPTION:FIFA World Cup
+LOCATION:Soccer City\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100616-south-africa-uruguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100616
+DTEND;VALUE=DATE:20100617
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | Uruguay
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Loftus 
+ Versfeld Stadium\, Pretoria
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100616-south-africa-uruguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100616T183000Z
+DTEND:20100616T201500Z
+SUMMARY:South Africa 0-3 Uruguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Loftus Versfeld Stadium\, Pretoria
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100622-france-south-africa-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100622
+DTEND;VALUE=DATE:20100623
+SUMMARY:SOUTH AFRICA | World Cup | Matches | ✈️ | France
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Free St
+ ate Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100622-france-south-africa@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100622T140000Z
+DTEND:20100622T154500Z
+SUMMARY:France 1-2 South Africa
+DESCRIPTION:FIFA World Cup
+LOCATION:Free State Stadium\, Bloemfontein
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-mexico-south-africa-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:SOUTH AFRICA | World Cup | Matches | ✈️ | Mexico
+DESCRIPTION:Inici: 09:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260611-mexico-south-africa@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260611T070000Z
+DTEND:20260611T084500Z
+SUMMARY:Mexico 2-0 South Africa
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-czech-republic-south-africa-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:SOUTH AFRICA | World Cup | Matches | ✈️ | Czech Republic
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Mercede
+ s-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260618-czech-republic-south-africa@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260618T160000Z
+DTEND:20260618T174500Z
+SUMMARY:Czech Republic 1-1 South Africa
+DESCRIPTION:FIFA World Cup
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-south-africa-south-korea-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | South Korea
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260624-south-africa-south-korea@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260624T130000Z
+DTEND:20260624T144500Z
+SUMMARY:South Africa 1-0 South Korea
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260628-south-africa-canada-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:SOUTH AFRICA | World Cup | Matches | 🏟️ | Canada
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: SoFi St
+ adium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260628-south-africa-canada@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260628T190000Z
+DTEND:20260628T204500Z
+SUMMARY:South Africa 0-1 Canada
+DESCRIPTION:FIFA World Cup
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+END:VCALENDAR

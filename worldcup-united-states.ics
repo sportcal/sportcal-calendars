@@ -1,0 +1,763 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:United States · World Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:worldcup-19300713-united-states-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300713
+DTEND;VALUE=DATE:19300714
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Belgium
+DESCRIPTION:Inici: 18:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300713-united-states-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300713T183000Z
+DTEND:19300713T201500Z
+SUMMARY:United States 3-0 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300717-united-states-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300717
+DTEND;VALUE=DATE:19300718
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · FIFA World Cup\nEstadi: Estadio
+  Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300717-united-states-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19300717T181500Z
+DTEND:19300717T200000Z
+SUMMARY:United States 3-0 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300726-argentina-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300726
+DTEND;VALUE=DATE:19300727
+SUMMARY:UNITED STATES | World Cup | Semifinals | ✈️ | Argentina
+DESCRIPTION:FIFA World Cup\nEstadi: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19300726-argentina-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19300726
+DTEND;VALUE=DATE:19300727
+SUMMARY:Argentina 6-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-italy-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19340527
+DTEND;VALUE=DATE:19340528
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Italy
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19340527-italy-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19340527T150000Z
+DTEND:19340527T164500Z
+SUMMARY:Italy 7-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Nazionale PNF\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500625-spain-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500625
+DTEND;VALUE=DATE:19500626
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Spain
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio Vila Capanema\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500625-spain-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500625
+DTEND;VALUE=DATE:19500626
+SUMMARY:Spain 3-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Vila Capanema\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500629-united-states-england-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500629
+DTEND;VALUE=DATE:19500630
+SUMMARY:UNITED STATES | World Cup | Details | 🏟️ | England
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio Independência\, Belo Horizont
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500629-united-states-england@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500629
+DTEND;VALUE=DATE:19500630
+SUMMARY:United States 1-0 England
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500702-chile-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500702
+DTEND;VALUE=DATE:19500703
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Chile
+DESCRIPTION:FIFA World Cup\nEstadi: Estádio Ilha do Retiro\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19500702-chile-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19500702
+DTEND;VALUE=DATE:19500703
+SUMMARY:Chile 5-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Estádio Ilha do Retiro\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-united-states-czechoslovakia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900610
+DTEND;VALUE=DATE:19900611
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Czechoslovakia
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900610-united-states-czechoslovakia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900610T150000Z
+DTEND:19900610T164500Z
+SUMMARY:United States 1-5 Czechoslovakia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900614-italy-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900614
+DTEND;VALUE=DATE:19900615
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900614-italy-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900614T190000Z
+DTEND:19900614T204500Z
+SUMMARY:Italy 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900619-austria-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19900619
+DTEND;VALUE=DATE:19900620
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Austria
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stadio 
+ Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19900619-austria-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19900619T190000Z
+DTEND:19900619T204500Z
+SUMMARY:Austria 2-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-united-states-switzerland-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940618
+DTEND;VALUE=DATE:19940619
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Switzerland
+DESCRIPTION:Inici: 17:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Pontiac
+  Silverdome\, Pontiac
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940618-united-states-switzerland@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940618T153000Z
+DTEND:19940618T171500Z
+SUMMARY:United States 1-1 Switzerland
+DESCRIPTION:FIFA World Cup
+LOCATION:Pontiac Silverdome\, Pontiac
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940622-united-states-colombia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940622
+DTEND;VALUE=DATE:19940623
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Colombia
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Rose Bo
+ wl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940622-united-states-colombia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940622T113000Z
+DTEND:19940622T131500Z
+SUMMARY:United States 2-1 Colombia
+DESCRIPTION:FIFA World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940626-united-states-romania-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940626
+DTEND;VALUE=DATE:19940627
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Romania
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Rose Bo
+ wl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940626-united-states-romania@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940626T080000Z
+DTEND:19940626T094500Z
+SUMMARY:United States 0-1 Romania
+DESCRIPTION:FIFA World Cup
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-brazil-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19940704
+DTEND;VALUE=DATE:19940705
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Brazil
+DESCRIPTION:Inici: 21:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Stanfor
+ d Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19940704-brazil-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19940704T193000Z
+DTEND:19940704T211500Z
+SUMMARY:Brazil 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Stanford Stadium\, Stanford
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980615-germany-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980615
+DTEND;VALUE=DATE:19980616
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Germany
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Parc de
+ s Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980615-germany-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980615T190000Z
+DTEND:19980615T204500Z
+SUMMARY:Germany 2-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-united-states-iran-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980621
+DTEND;VALUE=DATE:19980622
+SUMMARY:UNITED STATES | World Cup | Details | 🏟️ | Iran
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980621-united-states-iran@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980621T190000Z
+DTEND:19980621T204500Z
+SUMMARY:United States 1-2 Iran
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-united-states-fr-yugoslavia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:19980625
+DTEND;VALUE=DATE:19980626
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | FR Yugoslavia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Stade d
+ e la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-19980625-united-states-fr-yugoslavia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:19980625T190000Z
+DTEND:19980625T204500Z
+SUMMARY:United States 0-1 FR Yugoslavia
+DESCRIPTION:FIFA World Cup
+LOCATION:Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-united-states-portugal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020605
+DTEND;VALUE=DATE:20020606
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 11:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Suwon W
+ orld Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020605-united-states-portugal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020605T090000Z
+DTEND:20020605T104500Z
+SUMMARY:United States 3-2 Portugal
+DESCRIPTION:FIFA World Cup
+LOCATION:Suwon World Cup Stadium\, Suwon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020610-south-korea-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020610
+DTEND;VALUE=DATE:20020611
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | South Korea
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daegu W
+ orld Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020610-south-korea-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020610T063000Z
+DTEND:20020610T081500Z
+SUMMARY:South Korea 1-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Daegu World Cup Stadium\, Daegu
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020614-poland-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020614
+DTEND;VALUE=DATE:20020615
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Poland
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Daejeon
+  World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020614-poland-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020614T113000Z
+DTEND:20020614T131500Z
+SUMMARY:Poland 3-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Daejeon World Cup Stadium\, Daejeon
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020617-mexico-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020617
+DTEND;VALUE=DATE:20020618
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Mexico
+DESCRIPTION:Inici: 08:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Jeonju 
+ World Cup Stadium\, Jeonju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020617-mexico-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020617T063000Z
+DTEND:20020617T081500Z
+SUMMARY:Mexico 0-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Jeonju World Cup Stadium\, Jeonju
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-germany-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20020621
+DTEND;VALUE=DATE:20020622
+SUMMARY:UNITED STATES | World Cup | Quarts de final | ✈️ | Germany
+DESCRIPTION:Inici: 13:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Munsu C
+ up Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20020621-germany-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20020621T113000Z
+DTEND:20020621T131500Z
+SUMMARY:Germany 1-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Munsu Cup Stadium\, Ulsan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060612
+DTEND;VALUE=DATE:20060613
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Czech Republic
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena A
+ ufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060612-united-states-czech-republic@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060612T160000Z
+DTEND:20060612T174500Z
+SUMMARY:United States 0-3 Czech Republic
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena AufSchalke\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-italy-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060617
+DTEND;VALUE=DATE:20060618
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Italy
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Fritz-W
+ alter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060617-italy-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060617T190000Z
+DTEND:20060617T204500Z
+SUMMARY:Italy 1-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-ghana-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20060622
+DTEND;VALUE=DATE:20060623
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Ghana
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Franken
+ stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20060622-ghana-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20060622T140000Z
+DTEND:20060622T154500Z
+SUMMARY:Ghana 2-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-england-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100612
+DTEND;VALUE=DATE:20100613
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Royal B
+ afokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100612-england-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100612T183000Z
+DTEND:20100612T201500Z
+SUMMARY:England 1-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-slovenia-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100618
+DTEND;VALUE=DATE:20100619
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Slovenia
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ellis P
+ ark Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100618-slovenia-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100618T140000Z
+DTEND:20100618T154500Z
+SUMMARY:Slovenia 2-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Ellis Park Stadium\, Johannesburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-united-states-algeria-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Algeria
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Loftus 
+ Versfeld Stadium\, Pretoria
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100623-united-states-algeria@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100623T140000Z
+DTEND:20100623T154500Z
+SUMMARY:United States 1-0 Algeria
+DESCRIPTION:FIFA World Cup
+LOCATION:Loftus Versfeld Stadium\, Pretoria
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100626-united-states-ghana-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20100626
+DTEND;VALUE=DATE:20100627
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | 🏟️ | Ghana
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · FIFA World Cup\nEstadi: Royal B
+ afokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20100626-united-states-ghana@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20100626T183000Z
+DTEND:20100626T201500Z
+SUMMARY:United States 1-2 Ghana
+DESCRIPTION:FIFA World Cup
+LOCATION:Royal Bafokeng Stadium\, Rustenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140617-ghana-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140617
+DTEND;VALUE=DATE:20140618
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Ghana
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ as Dunas\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140617-ghana-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140616T220000Z
+DTEND:20140616T234500Z
+SUMMARY:Ghana 1-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena das Dunas\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-united-states-portugal-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140623
+DTEND;VALUE=DATE:20140624
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Portugal
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Arena d
+ a Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140623-united-states-portugal@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140622T220000Z
+DTEND:20140622T234500Z
+SUMMARY:United States 2-2 Portugal
+DESCRIPTION:FIFA World Cup
+LOCATION:Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-united-states-germany-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140626
+DTEND;VALUE=DATE:20140627
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Germany
+DESCRIPTION:Inici: 18:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140626-united-states-germany@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140626T160000Z
+DTEND:20140626T174500Z
+SUMMARY:United States 0-1 Germany
+DESCRIPTION:FIFA World Cup
+LOCATION:Itaipava Arena Pernambuco\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140701-belgium-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20140701
+DTEND;VALUE=DATE:20140702
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Belgium
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Itaipav
+ a Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20140701-belgium-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20140701T200000Z
+DTEND:20140701T214500Z
+SUMMARY:Belgium 2-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Itaipava Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221121-united-states-wales-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221121
+DTEND;VALUE=DATE:20221122
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Wales
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Ahmad b
+ in Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221121-united-states-wales@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221121T190000Z
+DTEND:20221121T204500Z
+SUMMARY:United States 1-1 Wales
+DESCRIPTION:FIFA World Cup
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-england-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221125
+DTEND;VALUE=DATE:20221126
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | England
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Bayt
+  Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221125-england-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221125T190000Z
+DTEND:20221125T204500Z
+SUMMARY:England 0-0 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Bayt Stadium\, Al Khor
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-iran-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221129
+DTEND;VALUE=DATE:20221130
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Iran
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Al Thum
+ ama Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221129-iran-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221129T190000Z
+DTEND:20221129T204500Z
+SUMMARY:Iran 0-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Al Thumama Stadium\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-netherlands-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | ✈️ | Netherlands
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Khalifa
+  International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20221203-netherlands-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20221203T150000Z
+DTEND:20221203T164500Z
+SUMMARY:Netherlands 3-1 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:Khalifa International Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260612-united-states-paraguay-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Paraguay
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · FIFA World Cup\nEstadi: SoFi St
+ adium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260612-united-states-paraguay@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260612T130000Z
+DTEND:20260612T144500Z
+SUMMARY:United States 4-1 Paraguay
+DESCRIPTION:FIFA World Cup
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260619-united-states-australia-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Australia
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lumen F
+ ield\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260619-united-states-australia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260619T190000Z
+DTEND:20260619T204500Z
+SUMMARY:United States 2-0 Australia
+DESCRIPTION:FIFA World Cup
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-turkiye-united-states-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:UNITED STATES | World Cup | Matches | ✈️ | Türkiye
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · FIFA World Cup\nEstadi: SoFi St
+ adium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260625-turkiye-united-states@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260625T140000Z
+DTEND:20260625T154500Z
+SUMMARY:Türkiye 3-2 United States
+DESCRIPTION:FIFA World Cup
+LOCATION:SoFi Stadium\, Inglewood
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260701-united-states-bosnia-and-herzegovina-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:UNITED STATES | World Cup | Matches | 🏟️ | Bosnia and Herzegov
+ ina
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Levi's 
+ Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260701-united-states-bosnia-and-herzegovina@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260701T120000Z
+DTEND:20260701T134500Z
+SUMMARY:United States 2-0 Bosnia and Herzegovina
+DESCRIPTION:FIFA World Cup
+LOCATION:Levi's Stadium\, Santa Clara
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260706-united-states-belgium-dia@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:UNITED STATES | World Cup | Vuitens de final | 🏟️ | Belgium
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · FIFA World Cup\nEstadi: Lumen F
+ ield\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:worldcup-20260706-united-states-belgium@sportcal
+DTSTAMP:20261218T203551Z
+DTSTART:20260706T120000Z
+DTEND:20260706T134500Z
+SUMMARY:United States 1-4 Belgium
+DESCRIPTION:FIFA World Cup
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+END:VCALENDAR

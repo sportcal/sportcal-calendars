@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vancouver Rise Academy · CONCACAF WCC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:concacafwcc-20250904-washington-spirit-vancouver-rise-academy-dia@sport
+ cal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250904
+DTEND;VALUE=DATE:20250905
+SUMMARY:VANCOUVER RISE ACADEMY | CONCACAF WCC | Fase de grups - Grup B | 
+ ✈️ | Washington Spirit
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250904-washington-spirit-vancouver-rise-academy@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250903T230000Z
+DTEND:20250904T004500Z
+SUMMARY:Washington Spirit 4-0 Vancouver Rise Academy
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250917-vancouver-rise-academy-gotham-fc-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:VANCOUVER RISE ACADEMY | CONCACAF WCC | Fase de grups - Grup B | 
+ 🏟️ | Gotham FC
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Swangard Stadium\, Burnaby
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20250917-vancouver-rise-academy-gotham-fc@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20250917T020000Z
+DTEND:20250917T034500Z
+SUMMARY:Vancouver Rise Academy 1-4 Gotham FC
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Swangard Stadium\, Burnaby
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251003-monterrey-vancouver-rise-academy-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251003
+DTEND;VALUE=DATE:20251004
+SUMMARY:VANCOUVER RISE ACADEMY | CONCACAF WCC | Fase de grups - Grup B | 
+ ✈️ | Monterrey
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Estadio BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251003-monterrey-vancouver-rise-academy@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251003T010000Z
+DTEND:20251003T024500Z
+SUMMARY:Monterrey 4-0 Vancouver Rise Academy
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Estadio BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251017-vancouver-rise-academy-alianza-dia@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART;VALUE=DATE:20251017
+DTEND;VALUE=DATE:20251018
+SUMMARY:VANCOUVER RISE ACADEMY | CONCACAF WCC | Fase de grups - Grup B | 
+ 🏟️ | Alianza
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · CONCACAF W Champions Cup\nEstad
+ i: Willoughby Community Park\, Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafwcc-20251017-vancouver-rise-academy-alianza@sportcal
+DTSTAMP:20261218T203830Z
+DTSTART:20251017T020000Z
+DTEND:20251017T034500Z
+SUMMARY:Vancouver Rise Academy 8-0 Alianza
+DESCRIPTION:CONCACAF W Champions Cup
+LOCATION:Willoughby Community Park\, Langley
+END:VEVENT
+END:VCALENDAR
