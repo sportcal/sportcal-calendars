@@ -4,14 +4,741 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Zamora CF · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Primera Federación\, Primera Federaci
- ón\, Segunda Federación\, Segunda Federación\, Segunda Federación\, Se
- gunda Federación.
-X-SPORTCAL-COMBINED:primerafederaciong1,primerafederaciong2,segundafederaci
- on-g1,segundafederacion-g2,segundafederacion-g3,segundafederacion-g5
+X-WR-CALDESC:Totes les competicions: Libertadores\, Primera Federación\, P
+ rimera Federación\, Segunda Federación\, Segunda Federación\, Segunda F
+ ederación\, Segunda Federación\, Sudamericana.
+X-SPORTCAL-COMBINED:libertadores,primerafederaciong1,primerafederaciong2,se
+ gundafederacion-g1,segundafederacion-g2,segundafederacion-g3,segundafedera
+ cion-g5,sudamericana
+BEGIN:VEVENT
+UID:libertadores-20120215-zamora-cf-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120215
+DTEND;VALUE=DATE:20120216
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | 🏟️ | Boca Juniors
+DESCRIPTION:Tòiseachadh: 01:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120215-zamora-cf-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120215T001500Z
+DTEND:20120215T020000Z
+SUMMARY:Zamora CF 0-0 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120222-arsenal-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120222
+DTEND;VALUE=DATE:20120223
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Tòiseachadh: 01:30 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120222-arsenal-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120222T003000Z
+DTEND:20120222T021500Z
+SUMMARY:Arsenal 3-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120314-fluminense-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120314
+DTEND;VALUE=DATE:20120315
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | ✈️ | Fluminense
+DESCRIPTION:Tòiseachadh: 23:45 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120314-fluminense-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120314T224500Z
+DTEND:20120315T003000Z
+SUMMARY:Fluminense 1-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120330-zamora-cf-fluminense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120330
+DTEND;VALUE=DATE:20120331
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | 🏟️ | Fluminense
+DESCRIPTION:Tòiseachadh: 03:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120330-zamora-cf-fluminense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120330T010000Z
+DTEND:20120330T024500Z
+SUMMARY:Zamora CF 0-1 Fluminense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120411-zamora-cf-arsenal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120410T234500Z
+DTEND:20120411T013000Z
+SUMMARY:Zamora CF 0-1 Arsenal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120411-zamora-cf-arsenal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Tòiseachadh: 01:45 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120419-boca-juniors-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120418T223000Z
+DTEND:20120419T001500Z
+SUMMARY:Boca Juniors 2-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alberto J. Armando (La Bombonera)\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120419-boca-juniors-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120419
+DTEND;VALUE=DATE:20120420
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | ✈️ | Boca Juniors
+DESCRIPTION:Tòiseachadh: 00:30 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Alberto J. Armando (La Bombonera)\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140212-zamora-cf-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140212
+DTEND;VALUE=DATE:20140213
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | 🏟️ | Atlético Mineiro
+DESCRIPTION:Tòiseachadh: 01:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140212-zamora-cf-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140212T001500Z
+DTEND:20140212T020000Z
+SUMMARY:Zamora CF 0-1 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140221-nacional-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140220T230000Z
+DTEND:20140221T004500Z
+SUMMARY:Nacional 1-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140221-nacional-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140221
+DTEND;VALUE=DATE:20140222
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Tòiseachadh: 00:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140313-zamora-cf-santa-fe-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140313
+DTEND;VALUE=DATE:20140314
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | 🏟️ | Santa Fe 🇨🇴
+DESCRIPTION:Tòiseachadh: 02:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140313-zamora-cf-santa-fe@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140313T010000Z
+DTEND:20140313T024500Z
+SUMMARY:Zamora CF 2-1 Santa Fe
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-santa-fe-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140319
+DTEND;VALUE=DATE:20140320
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | ✈️ | Santa Fe 🇨🇴
+DESCRIPTION:Tòiseachadh: 02:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-santa-fe-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140319T010000Z
+DTEND:20140319T024500Z
+SUMMARY:Santa Fe 2-2 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-zamora-cf-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140325T234500Z
+DTEND:20140326T013000Z
+SUMMARY:Zamora CF 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-zamora-cf-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140326
+DTEND;VALUE=DATE:20140327
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Tòiseachadh: 00:45 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140410-atletico-mineiro-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140410
+DTEND;VALUE=DATE:20140411
+SUMMARY:ZAMORA CF | Libertadores | Grup 4 | ✈️ | Atlético Mineiro
+DESCRIPTION:Tòiseachadh: 22:30 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140410-atletico-mineiro-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140410T203000Z
+DTEND:20140410T221500Z
+SUMMARY:Atlético Mineiro 1-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150217-montevideo-wanderers-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150217
+DTEND;VALUE=DATE:20150218
+SUMMARY:ZAMORA CF | Libertadores | Grup 5 | ✈️ | Montevideo Wanderers
+DESCRIPTION:Tòiseachadh: 23:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150217-montevideo-wanderers-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150217T221500Z
+DTEND:20150218T000000Z
+SUMMARY:Montevideo Wanderers 3-2 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150227-zamora-cf-palestino-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150227
+DTEND;VALUE=DATE:20150228
+SUMMARY:ZAMORA CF | Libertadores | Grup 5 | 🏟️ | Palestino
+DESCRIPTION:Tòiseachadh: 02:30 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150227-zamora-cf-palestino@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150227T013000Z
+DTEND:20150227T031500Z
+SUMMARY:Zamora CF 0-1 Palestino
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150312-boca-juniors-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150311T230000Z
+DTEND:20150312T004500Z
+SUMMARY:Boca Juniors 5-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150312-boca-juniors-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150312
+DTEND;VALUE=DATE:20150313
+SUMMARY:ZAMORA CF | Libertadores | Grup 5 | ✈️ | Boca Juniors
+DESCRIPTION:Tòiseachadh: 00:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150318-zamora-cf-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150318
+DTEND;VALUE=DATE:20150319
+SUMMARY:ZAMORA CF | Libertadores | Grup 5 | 🏟️ | Boca Juniors
+DESCRIPTION:Tòiseachadh: 02:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150318-zamora-cf-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150318T011500Z
+DTEND:20150318T030000Z
+SUMMARY:Zamora CF 1-5 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150408-palestino-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150407T230000Z
+DTEND:20150408T004500Z
+SUMMARY:Palestino 4-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150408-palestino-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150408
+DTEND;VALUE=DATE:20150409
+SUMMARY:ZAMORA CF | Libertadores | Grup 5 | ✈️ | Palestino
+DESCRIPTION:Tòiseachadh: 01:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150417-zamora-cf-montevideo-wanderers@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150416T224500Z
+DTEND:20150417T003000Z
+SUMMARY:Zamora CF 0-3 Montevideo Wanderers
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150417-zamora-cf-montevideo-wanderers-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150417
+DTEND;VALUE=DATE:20150418
+SUMMARY:ZAMORA CF | Libertadores | Grup 5 | 🏟️ | Montevideo Wanderers
+DESCRIPTION:Tòiseachadh: 00:45 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150814-zamora-cf-ldu-quito@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150813T234500Z
+DTEND:20150814T013000Z
+SUMMARY:Zamora CF 1-1 LDU Quito
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150814-zamora-cf-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150814
+DTEND;VALUE=DATE:20150815
+SUMMARY:ZAMORA CF | Sudamericana | First stage | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Tòiseachadh: 01:45 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150819-ldu-quito-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150819
+DTEND;VALUE=DATE:20150820
+SUMMARY:ZAMORA CF | Sudamericana | First stage | ✈️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Tòiseachadh: 23:30 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150819-ldu-quito-zamora-cf@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150819T213000Z
+DTEND:20150819T231500Z
+SUMMARY:LDU Quito 2-0 Zamora CF
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160811-barcelona-sc-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160811
+DTEND;VALUE=DATE:20160812
+SUMMARY:ZAMORA CF | Sudamericana | First stage | ✈️ | Barcelona SC
+DESCRIPTION:Tòiseachadh: 04:15 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160811-barcelona-sc-zamora-cf@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160811T021500Z
+DTEND:20160811T040000Z
+SUMMARY:Barcelona SC 1-1 Zamora CF
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160819-zamora-cf-barcelona-sc@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160818T220000Z
+DTEND:20160818T234500Z
+SUMMARY:Zamora CF 1-1 Barcelona SC
+DESCRIPTION:Copa Sudamericana\nZamora won 3–0 on penalties.
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160819-zamora-cf-barcelona-sc-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160819
+DTEND;VALUE=DATE:20160820
+SUMMARY:ZAMORA CF | Sudamericana | First stage | 🏟️ | Barcelona SC
+DESCRIPTION:Tòiseachadh: 00:00 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160826-zamora-cf-montevideo-wanderers-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160826
+DTEND;VALUE=DATE:20160827
+SUMMARY:ZAMORA CF | Sudamericana | Second stage | 🏟️ | Montevideo Wand
+ erers
+DESCRIPTION:Tòiseachadh: 02:45 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160826-zamora-cf-montevideo-wanderers@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160826T004500Z
+DTEND:20160826T023000Z
+SUMMARY:Zamora CF 0-1 Montevideo Wanderers
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160914-montevideo-wanderers-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160914
+DTEND;VALUE=DATE:20160915
+SUMMARY:ZAMORA CF | Sudamericana | Second stage | ✈️ | Montevideo Wande
+ rers
+DESCRIPTION:Tòiseachadh: 21:00 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160914-montevideo-wanderers-zamora-cf@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160914T190000Z
+DTEND:20160914T204500Z
+SUMMARY:Montevideo Wanderers 1-0 Zamora CF
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170309-zamora-cf-gremio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170309
+DTEND;VALUE=DATE:20170310
+SUMMARY:ZAMORA CF | Libertadores | Grup 8 | 🏟️ | Grêmio
+DESCRIPTION:Tòiseachadh: 23:30 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170309-zamora-cf-gremio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170309T223000Z
+DTEND:20170310T001500Z
+SUMMARY:Zamora CF 0-2 Grêmio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170413-guarani-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170412T223000Z
+DTEND:20170413T001500Z
+SUMMARY:Guaraní 3-1 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170413-guarani-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170413
+DTEND;VALUE=DATE:20170414
+SUMMARY:ZAMORA CF | Libertadores | Grup 8 | ✈️ | Guaraní
+DESCRIPTION:Tòiseachadh: 00:30 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170420-zamora-cf-deportes-iquique-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170420
+DTEND;VALUE=DATE:20170421
+SUMMARY:ZAMORA CF | Libertadores | Grup 8 | 🏟️ | Deportes Iquique
+DESCRIPTION:Tòiseachadh: 02:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170420-zamora-cf-deportes-iquique@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170420T000000Z
+DTEND:20170420T014500Z
+SUMMARY:Zamora CF 1-4 Deportes Iquique
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170425-deportes-iquique-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170425
+DTEND;VALUE=DATE:20170426
+SUMMARY:ZAMORA CF | Libertadores | Grup 8 | ✈️ | Deportes Iquique
+DESCRIPTION:Tòiseachadh: 22:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Zorros del Desierto\, Calama
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170425-deportes-iquique-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170425T201500Z
+DTEND:20170425T220000Z
+SUMMARY:Deportes Iquique 4-3 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Zorros del Desierto\, Calama
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170505-zamora-cf-guarani-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170505
+DTEND;VALUE=DATE:20170506
+SUMMARY:ZAMORA CF | Libertadores | Grup 8 | 🏟️ | Guaraní
+DESCRIPTION:Tòiseachadh: 02:45 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170505-zamora-cf-guarani@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170505T004500Z
+DTEND:20170505T023000Z
+SUMMARY:Zamora CF 1-3 Guaraní
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170526-gremio-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170526
+DTEND;VALUE=DATE:20170527
+SUMMARY:ZAMORA CF | Libertadores | Grup 8 | ✈️ | Grêmio
+DESCRIPTION:Tòiseachadh: 02:45 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170526-gremio-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170526T004500Z
+DTEND:20170526T023000Z
+SUMMARY:Grêmio 4-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180214-zamora-cf-colon-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180214
+DTEND;VALUE=DATE:20180215
+SUMMARY:ZAMORA CF | Sudamericana | First stage | 🏟️ | Colón
+DESCRIPTION:Tòiseachadh: 01:30 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180214-zamora-cf-colon@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180214T003000Z
+DTEND:20180214T021500Z
+SUMMARY:Zamora CF 0-2 Colón
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180307-colon-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180307
+DTEND;VALUE=DATE:20180308
+SUMMARY:ZAMORA CF | Sudamericana | First stage | ✈️ | Colón
+DESCRIPTION:Tòiseachadh: 01:45 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180307-colon-zamora-cf@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180307T004500Z
+DTEND:20180307T023000Z
+SUMMARY:Colón 1-0 Zamora CF
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190307-zamora-cf-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190307
+DTEND;VALUE=DATE:20190308
+SUMMARY:ZAMORA CF | Libertadores | Buidheann E | 🏟️ | Nacional 🇺
+ 🇾
+DESCRIPTION:Tòiseachadh: 01:30 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190307-zamora-cf-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190307T003000Z
+DTEND:20190307T021500Z
+SUMMARY:Zamora CF 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190313-cerro-porteno-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:ZAMORA CF | Libertadores | Buidheann E | ✈️ | Cerro Porteño
+DESCRIPTION:Tòiseachadh: 23:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190313-cerro-porteno-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190313T221500Z
+DTEND:20190314T000000Z
+SUMMARY:Cerro Porteño 2-1 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190404-atletico-mineiro-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190403T221500Z
+DTEND:20190404T000000Z
+SUMMARY:Atlético Mineiro 3-2 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190404-atletico-mineiro-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190404
+DTEND;VALUE=DATE:20190405
+SUMMARY:ZAMORA CF | Libertadores | Buidheann E | ✈️ | Atlético Mineiro
+DESCRIPTION:Tòiseachadh: 00:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190411-nacional-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190410T221500Z
+DTEND:20190411T000000Z
+SUMMARY:Nacional 1-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190411-nacional-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190411
+DTEND;VALUE=DATE:20190412
+SUMMARY:ZAMORA CF | Libertadores | Buidheann E | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Tòiseachadh: 00:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190425-zamora-cf-cerro-porteno-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190425
+DTEND;VALUE=DATE:20190426
+SUMMARY:ZAMORA CF | Libertadores | Buidheann E | 🏟️ | Cerro Porteño
+DESCRIPTION:Tòiseachadh: 22:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190425-zamora-cf-cerro-porteno@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190425T200000Z
+DTEND:20190425T214500Z
+SUMMARY:Zamora CF 2-1 Cerro Porteño
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190508-zamora-cf-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190507T221500Z
+DTEND:20190508T000000Z
+SUMMARY:Zamora CF 1-2 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190508-zamora-cf-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190508
+DTEND;VALUE=DATE:20190509
+SUMMARY:ZAMORA CF | Libertadores | Buidheann E | 🏟️ | Atlético Mineir
+ o
+DESCRIPTION:Tòiseachadh: 00:15 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200213-zamora-cf-plaza-colonia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200213
+DTEND;VALUE=DATE:20200214
+SUMMARY:ZAMORA CF | Sudamericana | First stage | 🏟️ | Plaza Colonia
+DESCRIPTION:Tòiseachadh: 23:15 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200213-zamora-cf-plaza-colonia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200213T221500Z
+DTEND:20200214T000000Z
+SUMMARY:Zamora CF 1-0 Plaza Colonia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200227-plaza-colonia-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200227
+DTEND;VALUE=DATE:20200228
+SUMMARY:ZAMORA CF | Sudamericana | First stage | ✈️ | Plaza Colonia
+DESCRIPTION:Tòiseachadh: 23:15 (Europe/Madrid) · Copa Sudamericana\nStaid
+ iam: Estadio Profesor Alberto Suppici\, Colonia del Sacramento
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200227-plaza-colonia-zamora-cf@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200227T221500Z
+DTEND:20200228T000000Z
+SUMMARY:Plaza Colonia 3-0 Zamora CF
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Profesor Alberto Suppici\, Colonia del Sacramento
+END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210829-zamora-cf-athletic-club-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210829
 DTEND;VALUE=DATE:20210830
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L1 | 🏟️ | Athletic
@@ -21,7 +748,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210829-zamora-cf-athletic-club-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210829
 DTEND;VALUE=DATE:20210830
 SUMMARY:Zamora CF 0-1 Athletic Club B
@@ -31,7 +758,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210904-internacional-de-madrid-zamora-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210904
 DTEND;VALUE=DATE:20210905
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L2 | ✈️ | Internaci
@@ -40,7 +767,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210904-internacional-de-madrid-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210904
 DTEND;VALUE=DATE:20210905
 SUMMARY:Internacional de Madrid 1-1 Zamora CF
@@ -48,7 +775,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210911-zamora-cf-ud-logrones-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210911
 DTEND;VALUE=DATE:20210912
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L3 | 🏟️ | UD Logro
@@ -58,7 +785,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210911-zamora-cf-ud-logrones@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210911
 DTEND;VALUE=DATE:20210912
 SUMMARY:Zamora CF 1-4 UD Logroñés
@@ -67,7 +794,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210918-cd-tudelano-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210918
 DTEND;VALUE=DATE:20210919
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L4 | ✈️ | CD Tudela
@@ -76,7 +803,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210918-cd-tudelano-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210918
 DTEND;VALUE=DATE:20210919
 SUMMARY:CD Tudelano 0-1 Zamora CF
@@ -84,7 +811,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210926-zamora-cf-racing-de-ferrol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210926
 DTEND;VALUE=DATE:20210927
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L5 | 🏟️ | Racing d
@@ -94,7 +821,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20210926-zamora-cf-racing-de-ferrol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210926
 DTEND;VALUE=DATE:20210927
 SUMMARY:Zamora CF 0-1 Racing de Ferrol
@@ -103,7 +830,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211001-celta-fortuna-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211001
 DTEND;VALUE=DATE:20211002
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L6 | ✈️ | Celta For
@@ -112,7 +839,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211001-celta-fortuna-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211001
 DTEND;VALUE=DATE:20211002
 SUMMARY:Celta Fortuna 1-0 Zamora CF
@@ -120,7 +847,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211010-zamora-cf-cf-rayo-majadahonda-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211010
 DTEND;VALUE=DATE:20211011
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L7 | 🏟️ | CF Rayo 
@@ -130,7 +857,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211010-zamora-cf-cf-rayo-majadahonda@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211010
 DTEND;VALUE=DATE:20211011
 SUMMARY:Zamora CF 0-1 CF Rayo Majadahonda
@@ -139,7 +866,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211016-sd-logrones-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211016
 DTEND;VALUE=DATE:20211017
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L8 | ✈️ | SD Logro
@@ -148,7 +875,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211016-sd-logrones-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211016
 DTEND;VALUE=DATE:20211017
 SUMMARY:SD Logroñés 2-0 Zamora CF
@@ -156,7 +883,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211024-zamora-cf-cd-calahorra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211024
 DTEND;VALUE=DATE:20211025
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L9 | 🏟️ | CD Calah
@@ -166,7 +893,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211024-zamora-cf-cd-calahorra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211024
 DTEND;VALUE=DATE:20211025
 SUMMARY:Zamora CF 1-0 CD Calahorra
@@ -175,7 +902,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211030-deportivo-la-coruna-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211030
 DTEND;VALUE=DATE:20211031
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L10 | ✈️ | Deportiv
@@ -184,7 +911,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211030-deportivo-la-coruna-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211030
 DTEND;VALUE=DATE:20211031
 SUMMARY:Deportivo La Coruña 1-0 Zamora CF
@@ -192,7 +919,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211105-zamora-cf-cd-badajoz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211105
 DTEND;VALUE=DATE:20211106
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L11 | 🏟️ | CD Bada
@@ -202,7 +929,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211105-zamora-cf-cd-badajoz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211105
 DTEND;VALUE=DATE:20211106
 SUMMARY:Zamora CF 1-1 CD Badajoz
@@ -212,7 +939,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211114-ud-san-sebastian-de-los-reyes-zamora-cf-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211114
 DTEND;VALUE=DATE:20211115
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L12 | ✈️ | UD San S
@@ -222,7 +949,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211114-ud-san-sebastian-de-los-reyes-zamora-cf@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211114
 DTEND;VALUE=DATE:20211115
 SUMMARY:UD San Sebastián de los Reyes 3-1 Zamora CF
@@ -230,7 +957,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211121-zamora-cf-racing-de-santander-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211121
 DTEND;VALUE=DATE:20211122
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L13 | 🏟️ | Racing 
@@ -240,7 +967,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211121-zamora-cf-racing-de-santander@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211121
 DTEND;VALUE=DATE:20211122
 SUMMARY:Zamora CF 0-3 Racing de Santander
@@ -249,7 +976,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211127-real-union-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211127
 DTEND;VALUE=DATE:20211128
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L14 | ✈️ | Real Uni
@@ -258,7 +985,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Stadium Gal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211127-real-union-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211127
 DTEND;VALUE=DATE:20211128
 SUMMARY:Real Unión 2-0 Zamora CF
@@ -267,7 +994,7 @@ LOCATION:Stadium Gal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211204-extremadura-ud-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211204
 DTEND;VALUE=DATE:20211205
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L15 | ✈️ | Extremad
@@ -276,7 +1003,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211204-extremadura-ud-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211204
 DTEND;VALUE=DATE:20211205
 SUMMARY:Extremadura UD 2-2 Zamora CF
@@ -284,7 +1011,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211211-zamora-cf-cultural-leonesa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211211
 DTEND;VALUE=DATE:20211212
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L16 | 🏟️ | Cultura
@@ -294,7 +1021,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211211-zamora-cf-cultural-leonesa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211211
 DTEND;VALUE=DATE:20211212
 SUMMARY:Zamora CF 2-2 Cultural Leonesa
@@ -304,7 +1031,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211219-real-valladolid-promesas-zamora-cf-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211219
 DTEND;VALUE=DATE:20211220
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L17 | ✈️ | Real Val
@@ -314,7 +1041,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20211219-real-valladolid-promesas-zamora-cf@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211219
 DTEND;VALUE=DATE:20211220
 SUMMARY:Real Valladolid Promesas 1-3 Zamora CF
@@ -323,7 +1050,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220109-zamora-cf-unionistas-de-salamanca-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220109
 DTEND;VALUE=DATE:20220110
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L18 | 🏟️ | Unionis
@@ -333,7 +1060,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220109-zamora-cf-unionistas-de-salamanca@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220109
 DTEND;VALUE=DATE:20220110
 SUMMARY:Zamora CF 2-1 Unionistas de Salamanca
@@ -343,7 +1070,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220123-cf-talavera-de-la-reina-zamora-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220123
 DTEND;VALUE=DATE:20220124
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L19 | ✈️ | CF Talav
@@ -352,7 +1079,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220123-cf-talavera-de-la-reina-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220123
 DTEND;VALUE=DATE:20220124
 SUMMARY:CF Talavera de la Reina 0-1 Zamora CF
@@ -360,7 +1087,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220126-zamora-cf-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220126
 DTEND;VALUE=DATE:20220127
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L20 | 🏟️ | Deporti
@@ -370,7 +1097,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220126-zamora-cf-deportivo-la-coruna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220126
 DTEND;VALUE=DATE:20220127
 SUMMARY:Zamora CF 0-1 Deportivo La Coruña
@@ -379,7 +1106,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220130-cd-calahorra-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220130
 DTEND;VALUE=DATE:20220131
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L21 | ✈️ | CD Calah
@@ -388,7 +1115,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220130-cd-calahorra-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220130
 DTEND;VALUE=DATE:20220131
 SUMMARY:CD Calahorra 0-0 Zamora CF
@@ -396,7 +1123,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220205-zamora-cf-sd-logrones-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220205
 DTEND;VALUE=DATE:20220206
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L22 | 🏟️ | SD Logr
@@ -406,7 +1133,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220205-zamora-cf-sd-logrones@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220205
 DTEND;VALUE=DATE:20220206
 SUMMARY:Zamora CF 0-0 SD Logroñés
@@ -415,7 +1142,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220212-athletic-club-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220212
 DTEND;VALUE=DATE:20220213
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L23 | ✈️ | Athletic
@@ -425,7 +1152,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal de L
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220212-athletic-club-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220212
 DTEND;VALUE=DATE:20220213
 SUMMARY:Athletic Club B 1-0 Zamora CF
@@ -435,7 +1162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220220-zamora-cf-ud-san-sebastian-de-los-reyes-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220220
 DTEND;VALUE=DATE:20220221
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L24 | 🏟️ | UD San 
@@ -446,7 +1173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220220-zamora-cf-ud-san-sebastian-de-los-reyes@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220220
 DTEND;VALUE=DATE:20220221
 SUMMARY:Zamora CF 0-3 UD San Sebastián de los Reyes
@@ -455,7 +1182,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220226-cd-badajoz-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220226
 DTEND;VALUE=DATE:20220227
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L25 | ✈️ | CD Badaj
@@ -464,7 +1191,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220226-cd-badajoz-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220226
 DTEND;VALUE=DATE:20220227
 SUMMARY:CD Badajoz 0-0 Zamora CF
@@ -473,7 +1200,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220306-zamora-cf-internacional-de-madrid-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220306
 DTEND;VALUE=DATE:20220307
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L26 | 🏟️ | Interna
@@ -483,7 +1210,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220306-zamora-cf-internacional-de-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220306
 DTEND;VALUE=DATE:20220307
 SUMMARY:Zamora CF 0-2 Internacional de Madrid
@@ -492,7 +1219,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220313-racing-de-santander-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220313
 DTEND;VALUE=DATE:20220314
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L27 | ✈️ | Racing d
@@ -501,7 +1228,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220313-racing-de-santander-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220313
 DTEND;VALUE=DATE:20220314
 SUMMARY:Racing de Santander 2-1 Zamora CF
@@ -509,7 +1236,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220320-zamora-cf-celta-fortuna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220320
 DTEND;VALUE=DATE:20220321
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L28 | 🏟️ | Celta F
@@ -519,7 +1246,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220320-zamora-cf-celta-fortuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220320
 DTEND;VALUE=DATE:20220321
 SUMMARY:Zamora CF 1-0 Celta Fortuna
@@ -529,7 +1256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220327-zamora-cf-cf-talavera-de-la-reina-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220327
 DTEND;VALUE=DATE:20220328
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L29 | 🏟️ | CF Tala
@@ -539,7 +1266,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220327-zamora-cf-cf-talavera-de-la-reina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220327
 DTEND;VALUE=DATE:20220328
 SUMMARY:Zamora CF 1-1 CF Talavera de la Reina
@@ -549,7 +1276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220402-unionistas-de-salamanca-zamora-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220402
 DTEND;VALUE=DATE:20220403
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L30 | ✈️ | Unionist
@@ -559,7 +1286,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal Rein
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220402-unionistas-de-salamanca-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220402
 DTEND;VALUE=DATE:20220403
 SUMMARY:Unionistas de Salamanca 2-1 Zamora CF
@@ -568,7 +1295,7 @@ LOCATION:Estadio Municipal Reina Sofía
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220410-zamora-cf-real-union-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220410
 DTEND;VALUE=DATE:20220411
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L31 | 🏟️ | Real Un
@@ -578,7 +1305,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220410-zamora-cf-real-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220410
 DTEND;VALUE=DATE:20220411
 SUMMARY:Zamora CF 0-1 Real Unión
@@ -587,7 +1314,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220415-racing-de-ferrol-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220415
 DTEND;VALUE=DATE:20220416
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L32 | ✈️ | Racing d
@@ -597,7 +1324,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Municipal Stadium of A
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220415-racing-de-ferrol-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220415
 DTEND;VALUE=DATE:20220416
 SUMMARY:Racing de Ferrol 1-3 Zamora CF
@@ -606,7 +1333,7 @@ LOCATION:Municipal Stadium of A Malata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220423-zamora-cf-cd-tudelano-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220423
 DTEND;VALUE=DATE:20220424
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L33 | 🏟️ | CD Tude
@@ -616,7 +1343,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220423-zamora-cf-cd-tudelano@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220423
 DTEND;VALUE=DATE:20220424
 SUMMARY:Zamora CF 0-0 CD Tudelano
@@ -625,7 +1352,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220501-cultural-leonesa-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220501
 DTEND;VALUE=DATE:20220502
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L34 | ✈️ | Cultural
@@ -634,7 +1361,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Reino de León
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220501-cultural-leonesa-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220501
 DTEND;VALUE=DATE:20220502
 SUMMARY:Cultural Leonesa 0-0 Zamora CF
@@ -643,7 +1370,7 @@ LOCATION:Estadio Reino de León
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220508-ud-logrones-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220508
 DTEND;VALUE=DATE:20220509
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L35 | ✈️ | UD Logro
@@ -652,7 +1379,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220508-ud-logrones-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220508
 DTEND;VALUE=DATE:20220509
 SUMMARY:UD Logroñés 4-1 Zamora CF
@@ -661,7 +1388,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220515-zamora-cf-extremadura-ud-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220515
 DTEND;VALUE=DATE:20220516
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L36 | 🏟️ | Extrema
@@ -671,7 +1398,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220515-zamora-cf-extremadura-ud@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220515
 DTEND;VALUE=DATE:20220516
 SUMMARY:Zamora CF 2-0 Extremadura UD
@@ -680,7 +1407,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220521-cf-rayo-majadahonda-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220521
 DTEND;VALUE=DATE:20220522
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L37 | ✈️ | CF Rayo 
@@ -689,7 +1416,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220521-cf-rayo-majadahonda-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220521
 DTEND;VALUE=DATE:20220522
 SUMMARY:CF Rayo Majadahonda 3-2 Zamora CF
@@ -698,7 +1425,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220528-zamora-cf-real-valladolid-promesas-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220528
 DTEND;VALUE=DATE:20220529
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L38 | 🏟️ | Real Va
@@ -709,7 +1436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20220528-zamora-cf-real-valladolid-promesas@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220528
 DTEND;VALUE=DATE:20220529
 SUMMARY:Zamora CF 2-0 Real Valladolid Promesas
@@ -718,7 +1445,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220911-cd-laredo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220911
 DTEND;VALUE=DATE:20220912
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L2 | ✈️ | CD Laredo
@@ -727,7 +1454,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220911-cd-laredo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220911
 DTEND;VALUE=DATE:20220912
 SUMMARY:CD Laredo 1-0 Zamora CF
@@ -735,7 +1462,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220918-zamora-cf-rayo-cantabria-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220918
 DTEND;VALUE=DATE:20220919
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L3 | 🏟️ | Rayo Can
@@ -744,7 +1471,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220918-zamora-cf-rayo-cantabria@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220918
 DTEND;VALUE=DATE:20220919
 SUMMARY:Zamora CF 3-1 Rayo Cantabria
@@ -753,7 +1480,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220921-zamora-cf-real-valladolid-promesas-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220921
 DTEND;VALUE=DATE:20220922
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L1 | 🏟️ | Real Val
@@ -763,7 +1490,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220921-zamora-cf-real-valladolid-promesas@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220921
 DTEND;VALUE=DATE:20220922
 SUMMARY:Zamora CF 0-4 Real Valladolid Promesas
@@ -772,7 +1499,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220925-club-marino-de-luanco-zamora-cf-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220925
 DTEND;VALUE=DATE:20220926
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L4 | ✈️ | Club Mari
@@ -782,7 +1509,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio Municipal de M
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20220925-club-marino-de-luanco-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220925
 DTEND;VALUE=DATE:20220926
 SUMMARY:Club Marino de Luanco 1-0 Zamora CF
@@ -791,7 +1518,7 @@ LOCATION:Estadio Municipal de Miramar
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221002-zamora-cf-sd-compostela-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221002
 DTEND;VALUE=DATE:20221003
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L5 | 🏟️ | SD Compo
@@ -800,7 +1527,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221002-zamora-cf-sd-compostela@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221002
 DTEND;VALUE=DATE:20221003
 SUMMARY:Zamora CF 0-3 SD Compostela
@@ -809,7 +1536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221009-burgos-c-f-promesas-zamora-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221009
 DTEND;VALUE=DATE:20221010
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L6 | ✈️ | Burgos C.
@@ -818,7 +1545,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221009-burgos-c-f-promesas-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221009
 DTEND;VALUE=DATE:20221010
 SUMMARY:Burgos C. F. Promesas 0-1 Zamora CF
@@ -826,7 +1553,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221016-zamora-cf-ourense-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221016
 DTEND;VALUE=DATE:20221017
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L7 | 🏟️ | Ourense 
@@ -835,7 +1562,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221016-zamora-cf-ourense-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221016
 DTEND;VALUE=DATE:20221017
 SUMMARY:Zamora CF 2-3 Ourense CF
@@ -843,7 +1570,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221023-up-langreo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221023
 DTEND;VALUE=DATE:20221024
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L8 | ✈️ | UP Langre
@@ -852,7 +1579,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221023-up-langreo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221023
 DTEND;VALUE=DATE:20221024
 SUMMARY:UP Langreo 0-0 Zamora CF
@@ -861,7 +1588,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221030-real-oviedo-vetusta-zamora-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221030
 DTEND;VALUE=DATE:20221031
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L9 | ✈️ | Real Ovie
@@ -871,7 +1598,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Carlos Tartiere Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221030-real-oviedo-vetusta-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221030
 DTEND;VALUE=DATE:20221031
 SUMMARY:Real Oviedo Vetusta 0-1 Zamora CF
@@ -880,7 +1607,7 @@ LOCATION:Carlos Tartiere Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221106-zamora-cf-cd-guijuelo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221106
 DTEND;VALUE=DATE:20221107
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L10 | 🏟️ | CD Guij
@@ -889,7 +1616,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221106-zamora-cf-cd-guijuelo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221106
 DTEND;VALUE=DATE:20221107
 SUMMARY:Zamora CF 3-0 CD Guijuelo
@@ -897,7 +1624,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221119-polvorin-fc-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221119
 DTEND;VALUE=DATE:20221120
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L11 | ✈️ | Polvorí
@@ -906,7 +1633,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221119-polvorin-fc-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221119
 DTEND;VALUE=DATE:20221120
 SUMMARY:Polvorín FC 0-2 Zamora CF
@@ -914,7 +1641,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221127-zamora-cf-coruxo-fc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221127
 DTEND;VALUE=DATE:20221128
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L12 | 🏟️ | Coruxo 
@@ -923,7 +1650,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221127-zamora-cf-coruxo-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221127
 DTEND;VALUE=DATE:20221128
 SUMMARY:Zamora CF 1-0 Coruxo FC
@@ -931,7 +1658,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221204-bergantinos-fc-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221204
 DTEND;VALUE=DATE:20221205
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L13 | ✈️ | Berganti
@@ -940,7 +1667,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: As Eiroas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221204-bergantinos-fc-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221204
 DTEND;VALUE=DATE:20221205
 SUMMARY:Bergantiños FC 1-3 Zamora CF
@@ -950,7 +1677,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221211-zamora-cf-gimnastica-de-torrelavega-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221211
 DTEND;VALUE=DATE:20221212
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L14 | 🏟️ | Gimnás
@@ -960,7 +1687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221211-zamora-cf-gimnastica-de-torrelavega@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221211
 DTEND;VALUE=DATE:20221212
 SUMMARY:Zamora CF 1-1 Gimnástica de Torrelavega
@@ -968,7 +1695,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221217-cd-arenteiro-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221217
 DTEND;VALUE=DATE:20221218
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L15 | ✈️ | CD Arent
@@ -977,7 +1704,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20221217-cd-arenteiro-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221217
 DTEND;VALUE=DATE:20221218
 SUMMARY:CD Arenteiro 1-1 Zamora CF
@@ -985,7 +1712,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230108-zamora-cf-real-aviles-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230108
 DTEND;VALUE=DATE:20230109
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L16 | 🏟️ | Real Av
@@ -994,7 +1721,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230108-zamora-cf-real-aviles-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230108
 DTEND;VALUE=DATE:20230109
 SUMMARY:Zamora CF 1-1 Real Avilés CF
@@ -1003,7 +1730,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230115-cd-palencia-cristo-atletico-zamora-cf-dia
  @sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230115
 DTEND;VALUE=DATE:20230116
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L17 | ✈️ | CD Palen
@@ -1013,7 +1740,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230115-cd-palencia-cristo-atletico-zamora-cf@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230115
 DTEND;VALUE=DATE:20230116
 SUMMARY:CD Palencia Cristo Atlético 1-0 Zamora CF
@@ -1022,7 +1749,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230122-real-valladolid-promesas-zamora-cf-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230122
 DTEND;VALUE=DATE:20230123
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L18 | ✈️ | Real Val
@@ -1032,7 +1759,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230122-real-valladolid-promesas-zamora-cf@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230122
 DTEND;VALUE=DATE:20230123
 SUMMARY:Real Valladolid Promesas 1-2 Zamora CF
@@ -1040,7 +1767,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230129-zamora-cf-cd-laredo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230129
 DTEND;VALUE=DATE:20230130
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L19 | 🏟️ | CD Lare
@@ -1049,7 +1776,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230129-zamora-cf-cd-laredo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230129
 DTEND;VALUE=DATE:20230130
 SUMMARY:Zamora CF 1-0 CD Laredo
@@ -1057,7 +1784,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230205-rayo-cantabria-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230205
 DTEND;VALUE=DATE:20230206
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L20 | ✈️ | Rayo Can
@@ -1067,7 +1794,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Campo Santi Gutiérrez
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230205-rayo-cantabria-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230205
 DTEND;VALUE=DATE:20230206
 SUMMARY:Rayo Cantabria 1-1 Zamora CF
@@ -1075,9 +1802,27 @@ DESCRIPTION:Segunda Federación · Grup 1
 LOCATION:Campo Santi Gutiérrez Calle
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20230210-boston-river-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230210
+DTEND;VALUE=DATE:20230211
+SUMMARY:ZAMORA CF | Libertadores | First stage | ✈️ | Boston River
+DESCRIPTION:Tòiseachadh: 01:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230210-boston-river-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230210T000000Z
+DTEND:20230210T014500Z
+SUMMARY:Boston River 3-1 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g1-20230212-zamora-cf-club-marino-de-luanco-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230212
 DTEND;VALUE=DATE:20230213
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L21 | 🏟️ | Club Ma
@@ -1086,15 +1831,33 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230212-zamora-cf-club-marino-de-luanco@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230212
 DTEND;VALUE=DATE:20230213
 SUMMARY:Zamora CF 3-2 Club Marino de Luanco
 DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20230217-zamora-cf-boston-river-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230217
+DTEND;VALUE=DATE:20230218
+SUMMARY:ZAMORA CF | Libertadores | First stage | 🏟️ | Boston River
+DESCRIPTION:Tòiseachadh: 01:00 (Europe/Madrid) · Copa Libertadores\nStaid
+ iam: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230217-zamora-cf-boston-river@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230217T000000Z
+DTEND:20230217T014500Z
+SUMMARY:Zamora CF 0-1 Boston River
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g1-20230218-sd-compostela-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230218
 DTEND;VALUE=DATE:20230219
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L22 | ✈️ | SD Compo
@@ -1104,7 +1867,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio Multiusos de S
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230218-sd-compostela-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230218
 DTEND;VALUE=DATE:20230219
 SUMMARY:SD Compostela 1-1 Zamora CF
@@ -1114,7 +1877,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230226-zamora-cf-burgos-c-f-promesas-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230226
 DTEND;VALUE=DATE:20230227
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L23 | 🏟️ | Burgos 
@@ -1123,7 +1886,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230226-zamora-cf-burgos-c-f-promesas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230226
 DTEND;VALUE=DATE:20230227
 SUMMARY:Zamora CF 2-2 Burgos C. F. Promesas
@@ -1131,7 +1894,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230305-ourense-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230305
 DTEND;VALUE=DATE:20230306
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L24 | ✈️ | Ourense 
@@ -1140,7 +1903,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230305-ourense-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230305
 DTEND;VALUE=DATE:20230306
 SUMMARY:Ourense CF 0-1 Zamora CF
@@ -1149,7 +1912,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230311-zamora-cf-up-langreo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230311
 DTEND;VALUE=DATE:20230312
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L25 | 🏟️ | UP Lang
@@ -1158,7 +1921,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230311-zamora-cf-up-langreo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230311
 DTEND;VALUE=DATE:20230312
 SUMMARY:Zamora CF 2-0 UP Langreo
@@ -1167,7 +1930,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230319-zamora-cf-real-oviedo-vetusta-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230319
 DTEND;VALUE=DATE:20230320
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L26 | 🏟️ | Real Ov
@@ -1176,7 +1939,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230319-zamora-cf-real-oviedo-vetusta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230319
 DTEND;VALUE=DATE:20230320
 SUMMARY:Zamora CF 0-2 Real Oviedo Vetusta
@@ -1184,7 +1947,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230325-cd-guijuelo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230325
 DTEND;VALUE=DATE:20230326
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L27 | ✈️ | CD Guiju
@@ -1193,7 +1956,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230325-cd-guijuelo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230325
 DTEND;VALUE=DATE:20230326
 SUMMARY:CD Guijuelo 1-0 Zamora CF
@@ -1201,7 +1964,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230402-zamora-cf-polvorin-fc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230402
 DTEND;VALUE=DATE:20230403
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L28 | 🏟️ | Polvor
@@ -1210,7 +1973,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230402-zamora-cf-polvorin-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230402
 DTEND;VALUE=DATE:20230403
 SUMMARY:Zamora CF 1-2 Polvorín FC
@@ -1218,7 +1981,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230409-coruxo-fc-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230409
 DTEND;VALUE=DATE:20230410
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L29 | ✈️ | Coruxo F
@@ -1227,7 +1990,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Campo do Vao
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230409-coruxo-fc-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230409
 DTEND;VALUE=DATE:20230410
 SUMMARY:Coruxo FC 1-1 Zamora CF
@@ -1236,7 +1999,7 @@ LOCATION:Campo do Vao
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230416-zamora-cf-bergantinos-fc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230416
 DTEND;VALUE=DATE:20230417
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L30 | 🏟️ | Bergant
@@ -1245,7 +2008,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230416-zamora-cf-bergantinos-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230416
 DTEND;VALUE=DATE:20230417
 SUMMARY:Zamora CF 1-0 Bergantiños FC
@@ -1254,7 +2017,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230423-gimnastica-de-torrelavega-zamora-cf-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230423
 DTEND;VALUE=DATE:20230424
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L31 | ✈️ | Gimnást
@@ -1264,7 +2027,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230423-gimnastica-de-torrelavega-zamora-cf@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230423
 DTEND;VALUE=DATE:20230424
 SUMMARY:Gimnástica de Torrelavega 0-0 Zamora CF
@@ -1273,7 +2036,7 @@ LOCATION:Estadio El Malecón
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230430-zamora-cf-cd-arenteiro-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230430
 DTEND;VALUE=DATE:20230501
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L32 | 🏟️ | CD Aren
@@ -1282,7 +2045,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230430-zamora-cf-cd-arenteiro@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230430
 DTEND;VALUE=DATE:20230501
 SUMMARY:Zamora CF 1-0 CD Arenteiro
@@ -1290,7 +2053,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230507-real-aviles-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230507
 DTEND;VALUE=DATE:20230508
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L33 | ✈️ | Real Avi
@@ -1299,7 +2062,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230507-real-aviles-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230507
 DTEND;VALUE=DATE:20230508
 SUMMARY:Real Avilés CF 2-1 Zamora CF
@@ -1308,7 +2071,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230514-zamora-cf-cd-palencia-cristo-atletico-dia
  @sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230514
 DTEND;VALUE=DATE:20230515
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L34 | 🏟️ | CD Pale
@@ -1318,7 +2081,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230514-zamora-cf-cd-palencia-cristo-atletico@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230514
 DTEND;VALUE=DATE:20230515
 SUMMARY:Zamora CF 1-0 CD Palencia Cristo Atlético
@@ -1326,7 +2089,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230521-zamora-cf-deportivo-alaves-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230521
 DTEND;VALUE=DATE:20230522
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | Geamannan dìbeartha - 
@@ -1336,7 +2099,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230521-zamora-cf-deportivo-alaves-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230521
 DTEND;VALUE=DATE:20230522
 SUMMARY:Zamora CF 0-0 Deportivo Alavés B
@@ -1345,7 +2108,7 @@ LOCATION:Estadio Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20230521-zamora-cf-deportivo-alaves-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230521
 DTEND;VALUE=DATE:20230522
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 2 | Geamannan dìbeartha - 
@@ -1355,7 +2118,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20230521-zamora-cf-deportivo-alaves-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230521
 DTEND;VALUE=DATE:20230522
 SUMMARY:Zamora CF 0-0 Deportivo Alavés B
@@ -1364,7 +2127,7 @@ LOCATION:Estadio Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230528-deportivo-alaves-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230528
 DTEND;VALUE=DATE:20230529
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | Geamannan dìbeartha - 
@@ -1374,7 +2137,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Ciudad deportiva José
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230528-deportivo-alaves-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230528
 DTEND;VALUE=DATE:20230529
 SUMMARY:Deportivo Alavés B 4-0 Zamora CF
@@ -1383,7 +2146,7 @@ LOCATION:Ciudad deportiva José Luis Compañón\, Vitoria
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20230528-deportivo-alaves-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230528
 DTEND;VALUE=DATE:20230529
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 2 | Geamannan dìbeartha - 
@@ -1393,7 +2156,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStaidiam: Ciudad deportiva José
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20230528-deportivo-alaves-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230528
 DTEND;VALUE=DATE:20230529
 SUMMARY:Deportivo Alavés B 4-0 Zamora CF
@@ -1402,7 +2165,7 @@ LOCATION:Ciudad deportiva José Luis Compañón\, Vitoria
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230903-zamora-cf-cd-cayon-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230903
 DTEND;VALUE=DATE:20230904
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L1 | 🏟️ | CD Cayó
@@ -1411,7 +2174,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230903-zamora-cf-cd-cayon@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230903
 DTEND;VALUE=DATE:20230904
 SUMMARY:Zamora CF 1-0 CD Cayón
@@ -1419,7 +2182,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230910-cd-covadonga-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230910
 DTEND;VALUE=DATE:20230911
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L2 | ✈️ | CD Covado
@@ -1428,7 +2191,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230910-cd-covadonga-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230910
 DTEND;VALUE=DATE:20230911
 SUMMARY:CD Covadonga 0-2 Zamora CF
@@ -1436,7 +2199,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230917-zamora-cf-cd-guijuelo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230917
 DTEND;VALUE=DATE:20230918
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L3 | 🏟️ | CD Guiju
@@ -1445,7 +2208,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230917-zamora-cf-cd-guijuelo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230917
 DTEND;VALUE=DATE:20230918
 SUMMARY:Zamora CF 1-0 CD Guijuelo
@@ -1453,7 +2216,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230924-sd-compostela-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230924
 DTEND;VALUE=DATE:20230925
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L4 | ✈️ | SD Compos
@@ -1463,7 +2226,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio Multiusos de S
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20230924-sd-compostela-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230924
 DTEND;VALUE=DATE:20230925
 SUMMARY:SD Compostela 0-1 Zamora CF
@@ -1472,7 +2235,7 @@ LOCATION:Estadio Multiusos de San Lázaro
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231001-zamora-cf-coruxo-fc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L5 | 🏟️ | Coruxo F
@@ -1481,7 +2244,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231001-zamora-cf-coruxo-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:Zamora CF 2-0 Coruxo FC
@@ -1489,7 +2252,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231007-ourense-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231007
 DTEND;VALUE=DATE:20231008
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L6 | ✈️ | Ourense C
@@ -1498,7 +2261,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231007-ourense-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231007
 DTEND;VALUE=DATE:20231008
 SUMMARY:Ourense CF 0-3 Zamora CF
@@ -1507,7 +2270,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231015-zamora-cf-pontevedra-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231015
 DTEND;VALUE=DATE:20231016
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L7 | 🏟️ | Ponteved
@@ -1516,7 +2279,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231015-zamora-cf-pontevedra-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231015
 DTEND;VALUE=DATE:20231016
 SUMMARY:Zamora CF 0-4 Pontevedra CF
@@ -1525,7 +2288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231022-rc-deportivo-fabril-zamora-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231022
 DTEND;VALUE=DATE:20231023
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L8 | ✈️ | RC Deport
@@ -1534,7 +2297,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231022-rc-deportivo-fabril-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231022
 DTEND;VALUE=DATE:20231023
 SUMMARY:RC Deportivo Fabril 0-0 Zamora CF
@@ -1543,7 +2306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231028-zamora-cf-real-oviedo-vetusta-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231028
 DTEND;VALUE=DATE:20231029
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L9 | 🏟️ | Real Ovi
@@ -1552,7 +2315,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231028-zamora-cf-real-oviedo-vetusta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231028
 DTEND;VALUE=DATE:20231029
 SUMMARY:Zamora CF 3-0 Real Oviedo Vetusta
@@ -1560,7 +2323,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231104-racing-villalbes-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231104
 DTEND;VALUE=DATE:20231105
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L10 | ✈️ | Racing V
@@ -1569,7 +2332,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231104-racing-villalbes-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231104
 DTEND;VALUE=DATE:20231105
 SUMMARY:Racing Villalbés 0-0 Zamora CF
@@ -1577,7 +2340,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231112-zamora-cf-real-aviles-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L11 | 🏟️ | Real Av
@@ -1586,7 +2349,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231112-zamora-cf-real-aviles-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:Zamora CF 1-0 Real Avilés CF
@@ -1595,7 +2358,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231119-gimnastica-de-torrelavega-zamora-cf-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231119
 DTEND;VALUE=DATE:20231120
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L12 | ✈️ | Gimnást
@@ -1605,7 +2368,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231119-gimnastica-de-torrelavega-zamora-cf@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231119
 DTEND;VALUE=DATE:20231120
 SUMMARY:Gimnástica de Torrelavega 2-1 Zamora CF
@@ -1614,7 +2377,7 @@ LOCATION:Estadio El Malecón
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231126-zamora-cf-rayo-cantabria-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231126
 DTEND;VALUE=DATE:20231127
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L13 | 🏟️ | Rayo Ca
@@ -1623,7 +2386,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231126-zamora-cf-rayo-cantabria@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231126
 DTEND;VALUE=DATE:20231127
 SUMMARY:Zamora CF 1-0 Rayo Cantabria
@@ -1632,7 +2395,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231202-real-valladolid-promesas-zamora-cf-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231202
 DTEND;VALUE=DATE:20231203
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L14 | ✈️ | Real Val
@@ -1642,7 +2405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231202-real-valladolid-promesas-zamora-cf@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231202
 DTEND;VALUE=DATE:20231203
 SUMMARY:Real Valladolid Promesas 2-1 Zamora CF
@@ -1651,7 +2414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231210-zamora-cf-club-marino-de-luanco-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231210
 DTEND;VALUE=DATE:20231211
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L15 | 🏟️ | Club Ma
@@ -1660,7 +2423,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231210-zamora-cf-club-marino-de-luanco@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231210
 DTEND;VALUE=DATE:20231211
 SUMMARY:Zamora CF 0-0 Club Marino de Luanco
@@ -1668,7 +2431,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231216-zamora-cf-up-langreo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231216
 DTEND;VALUE=DATE:20231217
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L16 | 🏟️ | UP Lang
@@ -1677,7 +2440,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20231216-zamora-cf-up-langreo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231216
 DTEND;VALUE=DATE:20231217
 SUMMARY:Zamora CF 1-1 UP Langreo
@@ -1685,7 +2448,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240110-arandina-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240110
 DTEND;VALUE=DATE:20240111
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L17 | ✈️ | Arandina
@@ -1694,7 +2457,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240110-arandina-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240110
 DTEND;VALUE=DATE:20240111
 SUMMARY:Arandina CF 0-0 Zamora CF
@@ -1702,7 +2465,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240114-cd-cayon-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240114
 DTEND;VALUE=DATE:20240115
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L18 | ✈️ | CD Cayó
@@ -1711,7 +2474,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240114-cd-cayon-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240114
 DTEND;VALUE=DATE:20240115
 SUMMARY:CD Cayón 0-1 Zamora CF
@@ -1719,7 +2482,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240121-zamora-cf-cd-covadonga-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240121
 DTEND;VALUE=DATE:20240122
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L19 | 🏟️ | CD Cova
@@ -1728,7 +2491,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240121-zamora-cf-cd-covadonga@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240121
 DTEND;VALUE=DATE:20240122
 SUMMARY:Zamora CF 2-0 CD Covadonga
@@ -1736,7 +2499,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240127-cd-guijuelo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240127
 DTEND;VALUE=DATE:20240128
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L20 | ✈️ | CD Guiju
@@ -1745,7 +2508,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240127-cd-guijuelo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240127
 DTEND;VALUE=DATE:20240128
 SUMMARY:CD Guijuelo 0-0 Zamora CF
@@ -1753,7 +2516,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240204-zamora-cf-sd-compostela-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240204
 DTEND;VALUE=DATE:20240205
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L21 | 🏟️ | SD Comp
@@ -1762,7 +2525,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240204-zamora-cf-sd-compostela@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240204
 DTEND;VALUE=DATE:20240205
 SUMMARY:Zamora CF 2-1 SD Compostela
@@ -1770,7 +2533,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240211-coruxo-fc-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240211
 DTEND;VALUE=DATE:20240212
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L22 | ✈️ | Coruxo F
@@ -1779,7 +2542,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Campo do Vao
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240211-coruxo-fc-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240211
 DTEND;VALUE=DATE:20240212
 SUMMARY:Coruxo FC 1-2 Zamora CF
@@ -1788,7 +2551,7 @@ LOCATION:Campo do Vao
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240218-zamora-cf-ourense-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240218
 DTEND;VALUE=DATE:20240219
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L23 | 🏟️ | Ourense
@@ -1797,7 +2560,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240218-zamora-cf-ourense-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240218
 DTEND;VALUE=DATE:20240219
 SUMMARY:Zamora CF 0-0 Ourense CF
@@ -1805,7 +2568,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240225-pontevedra-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240225
 DTEND;VALUE=DATE:20240226
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L24 | ✈️ | Ponteved
@@ -1814,7 +2577,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240225-pontevedra-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240225
 DTEND;VALUE=DATE:20240226
 SUMMARY:Pontevedra CF 1-3 Zamora CF
@@ -1823,7 +2586,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240303-zamora-cf-rc-deportivo-fabril-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L25 | 🏟️ | RC Depo
@@ -1832,7 +2595,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240303-zamora-cf-rc-deportivo-fabril@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:Zamora CF 1-2 RC Deportivo Fabril
@@ -1841,7 +2604,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240310-real-oviedo-vetusta-zamora-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L26 | ✈️ | Real Ovi
@@ -1851,7 +2614,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Carlos Tartiere Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240310-real-oviedo-vetusta-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:Real Oviedo Vetusta 1-1 Zamora CF
@@ -1860,7 +2623,7 @@ LOCATION:Carlos Tartiere Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240317-zamora-cf-racing-villalbes-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240317
 DTEND;VALUE=DATE:20240318
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L27 | 🏟️ | Racing 
@@ -1869,7 +2632,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240317-zamora-cf-racing-villalbes@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240317
 DTEND;VALUE=DATE:20240318
 SUMMARY:Zamora CF 1-1 Racing Villalbés
@@ -1877,7 +2640,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240324-real-aviles-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240324
 DTEND;VALUE=DATE:20240325
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L28 | ✈️ | Real Avi
@@ -1886,7 +2649,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240324-real-aviles-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240324
 DTEND;VALUE=DATE:20240325
 SUMMARY:Real Avilés CF 0-1 Zamora CF
@@ -1895,7 +2658,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240331-zamora-cf-gimnastica-de-torrelavega-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240331
 DTEND;VALUE=DATE:20240401
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L29 | 🏟️ | Gimnás
@@ -1905,7 +2668,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240331-zamora-cf-gimnastica-de-torrelavega@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240331
 DTEND;VALUE=DATE:20240401
 SUMMARY:Zamora CF 4-0 Gimnástica de Torrelavega
@@ -1913,7 +2676,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240406-rayo-cantabria-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240406
 DTEND;VALUE=DATE:20240407
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L30 | ✈️ | Rayo Can
@@ -1923,7 +2686,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Campo Santi Gutiérrez
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240406-rayo-cantabria-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240406
 DTEND;VALUE=DATE:20240407
 SUMMARY:Rayo Cantabria 0-0 Zamora CF
@@ -1933,7 +2696,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240414-zamora-cf-real-valladolid-promesas-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240414
 DTEND;VALUE=DATE:20240415
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L31 | 🏟️ | Real Va
@@ -1943,7 +2706,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240414-zamora-cf-real-valladolid-promesas@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240414
 DTEND;VALUE=DATE:20240415
 SUMMARY:Zamora CF 1-1 Real Valladolid Promesas
@@ -1952,7 +2715,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240421-club-marino-de-luanco-zamora-cf-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240421
 DTEND;VALUE=DATE:20240422
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L32 | ✈️ | Club Mar
@@ -1962,7 +2725,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio Municipal de M
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240421-club-marino-de-luanco-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240421
 DTEND;VALUE=DATE:20240422
 SUMMARY:Club Marino de Luanco 2-0 Zamora CF
@@ -1971,7 +2734,7 @@ LOCATION:Estadio Municipal de Miramar
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240428-up-langreo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L33 | ✈️ | UP Langr
@@ -1980,7 +2743,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240428-up-langreo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:UP Langreo 1-1 Zamora CF
@@ -1988,7 +2751,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240505-zamora-cf-arandina-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240505
 DTEND;VALUE=DATE:20240506
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | L34 | 🏟️ | Arandin
@@ -1997,7 +2760,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240505-zamora-cf-arandina-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240505
 DTEND;VALUE=DATE:20240506
 SUMMARY:Zamora CF 4-1 Arandina CF
@@ -2005,7 +2768,7 @@ DESCRIPTION:Segunda Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240512-ue-sant-andreu-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | Geamannan dìbeartha - 
@@ -2015,7 +2778,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio Narcís Sala\,
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240512-ue-sant-andreu-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:UE Sant Andreu 2-0 Zamora CF
@@ -2024,7 +2787,7 @@ LOCATION:Estadio Narcís Sala\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20240512-ue-sant-andreu-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 3 | Geamannan dìbeartha - 
@@ -2034,7 +2797,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nStaidiam: Estadio Narcís Sala\,
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20240512-ue-sant-andreu-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:UE Sant Andreu 2-0 Zamora CF
@@ -2043,7 +2806,7 @@ LOCATION:Estadio Narcís Sala\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240519-zamora-cf-ue-sant-andreu-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | Geamannan dìbeartha - 
@@ -2053,7 +2816,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240519-zamora-cf-ue-sant-andreu@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 SUMMARY:Zamora CF 2-0 UE Sant Andreu
@@ -2062,7 +2825,7 @@ LOCATION:Estadio Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20240519-zamora-cf-ue-sant-andreu-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 3 | Geamannan dìbeartha - 
@@ -2072,7 +2835,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20240519-zamora-cf-ue-sant-andreu@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 SUMMARY:Zamora CF 2-0 UE Sant Andreu
@@ -2082,7 +2845,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240526-zamora-cf-ud-san-sebastian-de-los-reyes-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240526
 DTEND;VALUE=DATE:20240527
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | Geamannan dìbeartha - 
@@ -2093,7 +2856,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240526-zamora-cf-ud-san-sebastian-de-los-reyes@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240526
 DTEND;VALUE=DATE:20240527
 SUMMARY:Zamora CF 1-1 UD San Sebastián de los Reyes
@@ -2103,7 +2866,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20240526-zamora-cf-ud-san-sebastian-de-los-reyes-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240526
 DTEND;VALUE=DATE:20240527
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 5 | Geamannan dìbeartha - 
@@ -2114,7 +2877,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20240526-zamora-cf-ud-san-sebastian-de-los-reyes@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240526
 DTEND;VALUE=DATE:20240527
 SUMMARY:Zamora CF 1-1 UD San Sebastián de los Reyes
@@ -2124,7 +2887,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240602-ud-san-sebastian-de-los-reyes-zamora-cf-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 1 | Geamannan dìbeartha - 
@@ -2135,7 +2898,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20240602-ud-san-sebastian-de-los-reyes-zamora-cf@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:UD San Sebastián de los Reyes 0-1 Zamora CF
@@ -2146,7 +2909,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20240602-ud-san-sebastian-de-los-reyes-zamora-cf-d
  ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:ZAMORA CF | Segunda Federación · Grup 5 | Geamannan dìbeartha - 
@@ -2157,7 +2920,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20240602-ud-san-sebastian-de-los-reyes-zamora-cf@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:UD San Sebastián de los Reyes 0-1 Zamora CF
@@ -2167,7 +2930,7 @@ LOCATION:Estadio Municipal Nuevo Matapiñonera\, San Sebastián de los Reye
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240824-ca-osasuna-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240824
 DTEND;VALUE=DATE:20240825
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L1 | ✈️ | CA Osasun
@@ -2176,7 +2939,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240824-ca-osasuna-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240824
 DTEND;VALUE=DATE:20240825
 SUMMARY:CA Osasuna B 1-0 Zamora CF
@@ -2184,7 +2947,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240901-zamora-cf-sd-tarazona-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240901
 DTEND;VALUE=DATE:20240902
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L2 | 🏟️ | SD Taraz
@@ -2194,7 +2957,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240901-zamora-cf-sd-tarazona@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240901
 DTEND;VALUE=DATE:20240902
 SUMMARY:Zamora CF 0-1 SD Tarazona
@@ -2203,7 +2966,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240907-athletic-club-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240907
 DTEND;VALUE=DATE:20240908
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L3 | ✈️ | Athletic 
@@ -2213,7 +2976,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal de L
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240907-athletic-club-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240907
 DTEND;VALUE=DATE:20240908
 SUMMARY:Athletic Club B 3-3 Zamora CF
@@ -2222,7 +2985,7 @@ LOCATION:Estadio Municipal de La Pintana
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240915-zamora-cf-cultural-leonesa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240915
 DTEND;VALUE=DATE:20240916
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L4 | 🏟️ | Cultural
@@ -2232,7 +2995,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240915-zamora-cf-cultural-leonesa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240915
 DTEND;VALUE=DATE:20240916
 SUMMARY:Zamora CF 0-1 Cultural Leonesa
@@ -2242,7 +3005,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240921-fc-barcelona-atletic-zamora-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L5 | ✈️ | FC Barcel
@@ -2251,7 +3014,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240921-fc-barcelona-atletic-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:FC Barcelona Atlètic 1-0 Zamora CF
@@ -2259,7 +3022,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240929-zamora-cf-sd-amorebieta-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240929
 DTEND;VALUE=DATE:20240930
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L6 | 🏟️ | SD Amore
@@ -2269,7 +3032,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20240929-zamora-cf-sd-amorebieta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240929
 DTEND;VALUE=DATE:20240930
 SUMMARY:Zamora CF 5-0 SD Amorebieta
@@ -2279,7 +3042,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241006-gimnastica-segoviana-zamora-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L7 | ✈️ | Gimnásti
@@ -2288,7 +3051,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241006-gimnastica-segoviana-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:Gimnástica Segoviana 1-1 Zamora CF
@@ -2296,7 +3059,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241012-zamora-cf-fc-andorra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241012
 DTEND;VALUE=DATE:20241013
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L8 | 🏟️ | FC Andor
@@ -2306,7 +3069,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241012-zamora-cf-fc-andorra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241012
 DTEND;VALUE=DATE:20241013
 SUMMARY:Zamora CF 2-0 FC Andorra
@@ -2315,7 +3078,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241018-barakaldo-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241018
 DTEND;VALUE=DATE:20241019
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L9 | ✈️ | Barakaldo
@@ -2325,7 +3088,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Nuevo Lasesarr
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241018-barakaldo-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241018
 DTEND;VALUE=DATE:20241019
 SUMMARY:Barakaldo CF 0-3 Zamora CF
@@ -2334,7 +3097,7 @@ LOCATION:Estadio Nuevo Lasesarre
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241027-zamora-cf-sestao-river-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L10 | 🏟️ | Sestao 
@@ -2344,7 +3107,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241027-zamora-cf-sestao-river@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:Zamora CF 1-2 Sestao River
@@ -2353,7 +3116,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241103-sd-ponferradina-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241103
 DTEND;VALUE=DATE:20241104
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L11 | ✈️ | SD Ponfe
@@ -2362,7 +3125,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio El Toralín
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241103-sd-ponferradina-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241103
 DTEND;VALUE=DATE:20241104
 SUMMARY:SD Ponferradina 2-2 Zamora CF
@@ -2371,7 +3134,7 @@ LOCATION:Estadio El Toralín
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241110-zamora-cf-real-sociedad-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L12 | 🏟️ | Real So
@@ -2381,7 +3144,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241110-zamora-cf-real-sociedad-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:Zamora CF 1-0 Real Sociedad B
@@ -2391,7 +3154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241116-unionistas-de-salamanca-zamora-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241116
 DTEND;VALUE=DATE:20241117
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L13 | ✈️ | Unionist
@@ -2401,7 +3164,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal Rein
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241116-unionistas-de-salamanca-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241116
 DTEND;VALUE=DATE:20241117
 SUMMARY:Unionistas de Salamanca 1-1 Zamora CF
@@ -2410,7 +3173,7 @@ LOCATION:Estadio Municipal Reina Sofía
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241122-zamora-cf-cd-lugo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241122
 DTEND;VALUE=DATE:20241123
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L14 | 🏟️ | CD Lugo
@@ -2420,7 +3183,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241122-zamora-cf-cd-lugo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241122
 DTEND;VALUE=DATE:20241123
 SUMMARY:Zamora CF 2-0 CD Lugo
@@ -2429,7 +3192,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241201-celta-fortuna-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241201
 DTEND;VALUE=DATE:20241202
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L15 | ✈️ | Celta Fo
@@ -2438,7 +3201,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241201-celta-fortuna-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241201
 DTEND;VALUE=DATE:20241202
 SUMMARY:Celta Fortuna 2-0 Zamora CF
@@ -2446,7 +3209,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241207-zamora-cf-ourense-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241207
 DTEND;VALUE=DATE:20241208
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L16 | 🏟️ | Ourense
@@ -2456,7 +3219,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241207-zamora-cf-ourense-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241207
 DTEND;VALUE=DATE:20241208
 SUMMARY:Zamora CF 1-1 Ourense CF
@@ -2466,7 +3229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241214-gimnastic-de-tarragona-zamora-cf-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241214
 DTEND;VALUE=DATE:20241215
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L17 | ✈️ | Gimnàst
@@ -2475,7 +3238,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241214-gimnastic-de-tarragona-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241214
 DTEND;VALUE=DATE:20241215
 SUMMARY:Gimnàstic de Tarragona 1-0 Zamora CF
@@ -2483,7 +3246,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241222-zamora-cf-cd-arenteiro-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241222
 DTEND;VALUE=DATE:20241223
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L18 | 🏟️ | CD Aren
@@ -2493,7 +3256,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20241222-zamora-cf-cd-arenteiro@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241222
 DTEND;VALUE=DATE:20241223
 SUMMARY:Zamora CF 3-0 CD Arenteiro
@@ -2502,7 +3265,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250112-real-union-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250112
 DTEND;VALUE=DATE:20250113
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L19 | ✈️ | Real Uni
@@ -2511,7 +3274,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Stadium Gal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250112-real-union-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250112
 DTEND;VALUE=DATE:20250113
 SUMMARY:Real Unión 1-2 Zamora CF
@@ -2520,7 +3283,7 @@ LOCATION:Stadium Gal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250119-zamora-cf-ca-osasuna-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250119
 DTEND;VALUE=DATE:20250120
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L20 | 🏟️ | CA Osas
@@ -2530,7 +3293,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250119-zamora-cf-ca-osasuna-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250119
 DTEND;VALUE=DATE:20250120
 SUMMARY:Zamora CF 1-0 CA Osasuna B
@@ -2539,7 +3302,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250126-sd-tarazona-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250126
 DTEND;VALUE=DATE:20250127
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L21 | ✈️ | SD Taraz
@@ -2548,7 +3311,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250126-sd-tarazona-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250126
 DTEND;VALUE=DATE:20250127
 SUMMARY:SD Tarazona 1-0 Zamora CF
@@ -2556,7 +3319,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250201-zamora-cf-athletic-club-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L22 | 🏟️ | Athleti
@@ -2566,7 +3329,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250201-zamora-cf-athletic-club-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:Zamora CF 0-2 Athletic Club B
@@ -2575,7 +3338,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250208-sestao-river-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250208
 DTEND;VALUE=DATE:20250209
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L23 | ✈️ | Sestao R
@@ -2584,7 +3347,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250208-sestao-river-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250208
 DTEND;VALUE=DATE:20250209
 SUMMARY:Sestao River 1-1 Zamora CF
@@ -2593,7 +3356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250215-zamora-cf-fc-barcelona-atletic-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250215
 DTEND;VALUE=DATE:20250216
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L24 | 🏟️ | FC Barc
@@ -2603,7 +3366,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250215-zamora-cf-fc-barcelona-atletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250215
 DTEND;VALUE=DATE:20250216
 SUMMARY:Zamora CF 1-0 FC Barcelona Atlètic
@@ -2612,7 +3375,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250223-fc-andorra-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250223
 DTEND;VALUE=DATE:20250224
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L25 | ✈️ | FC Andor
@@ -2621,7 +3384,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250223-fc-andorra-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250223
 DTEND;VALUE=DATE:20250224
 SUMMARY:FC Andorra 2-1 Zamora CF
@@ -2629,7 +3392,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250302-zamora-cf-barakaldo-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250302
 DTEND;VALUE=DATE:20250303
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L26 | 🏟️ | Barakal
@@ -2639,7 +3402,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250302-zamora-cf-barakaldo-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250302
 DTEND;VALUE=DATE:20250303
 SUMMARY:Zamora CF 2-1 Barakaldo CF
@@ -2648,7 +3411,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250309-cultural-leonesa-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L27 | ✈️ | Cultural
@@ -2657,7 +3420,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Reino de León
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250309-cultural-leonesa-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:Cultural Leonesa 1-1 Zamora CF
@@ -2666,7 +3429,7 @@ LOCATION:Estadio Reino de León
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250315-real-sociedad-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250315
 DTEND;VALUE=DATE:20250316
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L28 | ✈️ | Real Soc
@@ -2675,7 +3438,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250315-real-sociedad-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250315
 DTEND;VALUE=DATE:20250316
 SUMMARY:Real Sociedad B 0-1 Zamora CF
@@ -2684,7 +3447,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250322-zamora-cf-gimnastic-de-tarragona-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250322
 DTEND;VALUE=DATE:20250323
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L29 | 🏟️ | Gimnàs
@@ -2694,7 +3457,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250322-zamora-cf-gimnastic-de-tarragona@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250322
 DTEND;VALUE=DATE:20250323
 SUMMARY:Zamora CF 1-1 Gimnàstic de Tarragona
@@ -2704,7 +3467,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250330-zamora-cf-unionistas-de-salamanca-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L30 | 🏟️ | Unionis
@@ -2714,7 +3477,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250330-zamora-cf-unionistas-de-salamanca@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
 SUMMARY:Zamora CF 1-0 Unionistas de Salamanca
@@ -2723,7 +3486,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250406-ourense-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250406
 DTEND;VALUE=DATE:20250407
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L31 | ✈️ | Ourense 
@@ -2732,7 +3495,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250406-ourense-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250406
 DTEND;VALUE=DATE:20250407
 SUMMARY:Ourense CF 1-0 Zamora CF
@@ -2740,7 +3503,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250412-zamora-cf-sd-ponferradina-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250413
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L32 | 🏟️ | SD Ponf
@@ -2750,7 +3513,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250412-zamora-cf-sd-ponferradina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250413
 SUMMARY:Zamora CF 1-2 SD Ponferradina
@@ -2759,7 +3522,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250420-sd-amorebieta-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250420
 DTEND;VALUE=DATE:20250421
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L33 | ✈️ | SD Amore
@@ -2768,7 +3531,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250420-sd-amorebieta-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250420
 DTEND;VALUE=DATE:20250421
 SUMMARY:SD Amorebieta 0-2 Zamora CF
@@ -2776,7 +3539,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250427-zamora-cf-celta-fortuna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250427
 DTEND;VALUE=DATE:20250428
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L34 | 🏟️ | Celta F
@@ -2786,7 +3549,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250427-zamora-cf-celta-fortuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250427
 DTEND;VALUE=DATE:20250428
 SUMMARY:Zamora CF 1-1 Celta Fortuna
@@ -2795,7 +3558,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250503-cd-arenteiro-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250503
 DTEND;VALUE=DATE:20250504
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L35 | ✈️ | CD Arent
@@ -2804,7 +3567,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250503-cd-arenteiro-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250503
 DTEND;VALUE=DATE:20250504
 SUMMARY:CD Arenteiro 1-1 Zamora CF
@@ -2812,7 +3575,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250511-zamora-cf-real-union-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L36 | 🏟️ | Real Un
@@ -2822,7 +3585,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250511-zamora-cf-real-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:Zamora CF 1-0 Real Unión
@@ -2831,7 +3594,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250517-cd-lugo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250517
 DTEND;VALUE=DATE:20250518
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L37 | ✈️ | CD Lugo 
@@ -2840,7 +3603,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Anxo Carro
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250517-cd-lugo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250517
 DTEND;VALUE=DATE:20250518
 SUMMARY:CD Lugo 2-0 Zamora CF
@@ -2850,7 +3613,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250524-zamora-cf-gimnastica-segoviana-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20250525
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L38 | 🏟️ | Gimnás
@@ -2860,7 +3623,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250524-zamora-cf-gimnastica-segoviana@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20250525
 SUMMARY:Zamora CF 1-1 Gimnástica Segoviana
@@ -2869,7 +3632,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250830-zamora-cf-celta-fortuna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250830
 DTEND;VALUE=DATE:20250831
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L1 | 🏟️ | Celta Fo
@@ -2879,7 +3642,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250830-zamora-cf-celta-fortuna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250830
 DTEND;VALUE=DATE:20250831
 SUMMARY:Zamora CF 0-0 Celta Fortuna
@@ -2888,7 +3651,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250906-barakaldo-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250906
 DTEND;VALUE=DATE:20250907
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L2 | ✈️ | Barakaldo
@@ -2898,7 +3661,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Nuevo Lasesarr
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250906-barakaldo-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250906
 DTEND;VALUE=DATE:20250907
 SUMMARY:Barakaldo CF 1-1 Zamora CF
@@ -2907,7 +3670,7 @@ LOCATION:Estadio Nuevo Lasesarre
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250914-zamora-cf-cd-lugo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250914
 DTEND;VALUE=DATE:20250915
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L3 | 🏟️ | CD Lugo 
@@ -2917,7 +3680,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250914-zamora-cf-cd-lugo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250914
 DTEND;VALUE=DATE:20250915
 SUMMARY:Zamora CF 1-0 CD Lugo
@@ -2926,7 +3689,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250920-cd-arenteiro-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250920
 DTEND;VALUE=DATE:20250921
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L4 | ✈️ | CD Arente
@@ -2935,7 +3698,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250920-cd-arenteiro-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250920
 DTEND;VALUE=DATE:20250921
 SUMMARY:CD Arenteiro 0-0 Zamora CF
@@ -2943,7 +3706,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250928-zamora-cf-ad-merida-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250928
 DTEND;VALUE=DATE:20250929
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L5 | 🏟️ | AD Méri
@@ -2953,7 +3716,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20250928-zamora-cf-ad-merida@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250928
 DTEND;VALUE=DATE:20250929
 SUMMARY:Zamora CF 3-0 AD Mérida
@@ -2962,7 +3725,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251004-tenerife-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251004
 DTEND;VALUE=DATE:20251005
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L6 | ✈️ | Tenerife 
@@ -2971,7 +3734,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251004-tenerife-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251004
 DTEND;VALUE=DATE:20251005
 SUMMARY:Tenerife 3-1 Zamora CF
@@ -2979,7 +3742,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251012-zamora-cf-real-aviles-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251012
 DTEND;VALUE=DATE:20251013
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L7 | 🏟️ | Real Avi
@@ -2989,7 +3752,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251012-zamora-cf-real-aviles-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251012
 DTEND;VALUE=DATE:20251013
 SUMMARY:Zamora CF 2-3 Real Avilés CF
@@ -2998,7 +3761,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251019-sd-ponferradina-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251019
 DTEND;VALUE=DATE:20251020
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L8 | ✈️ | SD Ponfer
@@ -3007,7 +3770,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio El Toralín
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251019-sd-ponferradina-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251019
 DTEND;VALUE=DATE:20251020
 SUMMARY:SD Ponferradina 2-0 Zamora CF
@@ -3016,7 +3779,7 @@ LOCATION:Estadio El Toralín
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251026-zamora-cf-athletic-club-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251026
 DTEND;VALUE=DATE:20251027
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L9 | 🏟️ | Athletic
@@ -3026,7 +3789,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251026-zamora-cf-athletic-club-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251026
 DTEND;VALUE=DATE:20251027
 SUMMARY:Zamora CF 4-1 Athletic Club B
@@ -3035,7 +3798,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251101-pontevedra-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251101
 DTEND;VALUE=DATE:20251102
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L10 | ✈️ | Ponteved
@@ -3044,7 +3807,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Pasarón Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251101-pontevedra-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251101
 DTEND;VALUE=DATE:20251102
 SUMMARY:Pontevedra CF 4-1 Zamora CF
@@ -3053,7 +3816,7 @@ LOCATION:Pasarón Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251112-zamora-cf-ourense-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251112
 DTEND;VALUE=DATE:20251113
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L11 | 🏟️ | Ourense
@@ -3063,7 +3826,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251112-zamora-cf-ourense-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251112
 DTEND;VALUE=DATE:20251113
 SUMMARY:Zamora CF 0-0 Ourense CF
@@ -3072,7 +3835,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251116-racing-de-ferrol-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251116
 DTEND;VALUE=DATE:20251117
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L12 | ✈️ | Racing d
@@ -3082,7 +3845,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Municipal Stadium of A
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251116-racing-de-ferrol-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251116
 DTEND;VALUE=DATE:20251117
 SUMMARY:Racing de Ferrol 1-0 Zamora CF
@@ -3092,7 +3855,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251123-zamora-cf-cf-talavera-de-la-reina-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251123
 DTEND;VALUE=DATE:20251124
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L13 | 🏟️ | CF Tala
@@ -3102,7 +3865,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251123-zamora-cf-cf-talavera-de-la-reina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251123
 DTEND;VALUE=DATE:20251124
 SUMMARY:Zamora CF 2-1 CF Talavera de la Reina
@@ -3111,7 +3874,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251130-ca-osasuna-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251130
 DTEND;VALUE=DATE:20251201
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L14 | ✈️ | CA Osasu
@@ -3120,7 +3883,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251130-ca-osasuna-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251130
 DTEND;VALUE=DATE:20251201
 SUMMARY:CA Osasuna B 1-3 Zamora CF
@@ -3129,7 +3892,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251207-zamora-cf-real-madrid-castilla-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251207
 DTEND;VALUE=DATE:20251208
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L15 | 🏟️ | Real Ma
@@ -3139,7 +3902,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251207-zamora-cf-real-madrid-castilla@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251207
 DTEND;VALUE=DATE:20251208
 SUMMARY:Zamora CF 2-2 Real Madrid Castilla
@@ -3148,7 +3911,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251212-cp-cacereno-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251212
 DTEND;VALUE=DATE:20251213
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L16 | ✈️ | CP Cacer
@@ -3158,7 +3921,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Príncipe Feli
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251212-cp-cacereno-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251212
 DTEND;VALUE=DATE:20251213
 SUMMARY:CP Cacereño 0-2 Zamora CF
@@ -3167,7 +3930,7 @@ LOCATION:Estadio Príncipe Felipe
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251221-cd-guadalajara-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251221
 DTEND;VALUE=DATE:20251222
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L17 | ✈️ | CD Guada
@@ -3176,7 +3939,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20251221-cd-guadalajara-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251221
 DTEND;VALUE=DATE:20251222
 SUMMARY:CD Guadalajara 2-3 Zamora CF
@@ -3184,7 +3947,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260104-zamora-cf-arenas-de-getxo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260104
 DTEND;VALUE=DATE:20260105
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L18 | 🏟️ | Arenas 
@@ -3194,7 +3957,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260104-zamora-cf-arenas-de-getxo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260104
 DTEND;VALUE=DATE:20260105
 SUMMARY:Zamora CF 1-0 Arenas de Getxo
@@ -3204,7 +3967,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260111-unionistas-de-salamanca-zamora-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260111
 DTEND;VALUE=DATE:20260112
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L19 | ✈️ | Unionist
@@ -3214,7 +3977,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal Rein
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260111-unionistas-de-salamanca-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260111
 DTEND;VALUE=DATE:20260112
 SUMMARY:Unionistas de Salamanca 0-0 Zamora CF
@@ -3223,7 +3986,7 @@ LOCATION:Estadio Municipal Reina Sofía
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260117-zamora-cf-tenerife-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260117
 DTEND;VALUE=DATE:20260118
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L20 | 🏟️ | Tenerif
@@ -3233,7 +3996,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260117-zamora-cf-tenerife@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260117
 DTEND;VALUE=DATE:20260118
 SUMMARY:Zamora CF 0-1 Tenerife
@@ -3242,7 +4005,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260123-celta-fortuna-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260123
 DTEND;VALUE=DATE:20260124
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L21 | ✈️ | Celta Fo
@@ -3251,7 +4014,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260123-celta-fortuna-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260123
 DTEND;VALUE=DATE:20260124
 SUMMARY:Celta Fortuna 3-3 Zamora CF
@@ -3259,7 +4022,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260131-zamora-cf-racing-de-ferrol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L22 | 🏟️ | Racing 
@@ -3269,7 +4032,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260131-zamora-cf-racing-de-ferrol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 SUMMARY:Zamora CF 1-0 Racing de Ferrol
@@ -3278,7 +4041,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260208-ad-merida-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L23 | ✈️ | AD Méri
@@ -3287,7 +4050,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Romano
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260208-ad-merida-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:AD Mérida 2-0 Zamora CF
@@ -3296,7 +4059,7 @@ LOCATION:Estadio Romano
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260215-zamora-cf-barakaldo-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260216
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L24 | 🏟️ | Barakal
@@ -3306,7 +4069,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260215-zamora-cf-barakaldo-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260216
 SUMMARY:Zamora CF 2-2 Barakaldo CF
@@ -3315,7 +4078,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260221-athletic-club-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260221
 DTEND;VALUE=DATE:20260222
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L25 | ✈️ | Athletic
@@ -3325,7 +4088,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal de L
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260221-athletic-club-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260221
 DTEND;VALUE=DATE:20260222
 SUMMARY:Athletic Club B 1-0 Zamora CF
@@ -3334,7 +4097,7 @@ LOCATION:Estadio Municipal de La Pintana
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260301-zamora-cf-cd-guadalajara-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260301
 DTEND;VALUE=DATE:20260302
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L26 | 🏟️ | CD Guad
@@ -3344,7 +4107,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260301-zamora-cf-cd-guadalajara@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260301
 DTEND;VALUE=DATE:20260302
 SUMMARY:Zamora CF 1-1 CD Guadalajara
@@ -3353,7 +4116,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260308-real-aviles-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L27 | ✈️ | Real Avi
@@ -3363,7 +4126,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Román Suárez
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260308-real-aviles-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:Real Avilés CF 0-2 Zamora CF
@@ -3372,7 +4135,7 @@ LOCATION:Estadio Román Suárez Puerta
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260314-zamora-cf-cd-arenteiro-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L28 | 🏟️ | CD Aren
@@ -3382,7 +4145,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260314-zamora-cf-cd-arenteiro@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
 SUMMARY:Zamora CF 1-0 CD Arenteiro
@@ -3392,7 +4155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260321-real-madrid-castilla-zamora-cf-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L29 | ✈️ | Real Mad
@@ -3401,7 +4164,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260321-real-madrid-castilla-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Real Madrid Castilla 2-2 Zamora CF
@@ -3409,7 +4172,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260328-zamora-cf-pontevedra-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L30 | 🏟️ | Ponteve
@@ -3419,7 +4182,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260328-zamora-cf-pontevedra-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:Zamora CF 2-1 Pontevedra CF
@@ -3429,7 +4192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260405-zamora-cf-unionistas-de-salamanca-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L31 | 🏟️ | Unionis
@@ -3439,7 +4202,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260405-zamora-cf-unionistas-de-salamanca@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:Zamora CF 2-3 Unionistas de Salamanca
@@ -3449,7 +4212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260412-cf-talavera-de-la-reina-zamora-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L32 | ✈️ | CF Talav
@@ -3458,7 +4221,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260412-cf-talavera-de-la-reina-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:CF Talavera de la Reina 0-1 Zamora CF
@@ -3466,7 +4229,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260419-zamora-cf-ca-osasuna-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L33 | 🏟️ | CA Osas
@@ -3476,7 +4239,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260419-zamora-cf-ca-osasuna-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:Zamora CF 1-0 CA Osasuna B
@@ -3485,7 +4248,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260426-ourense-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L34 | ✈️ | Ourense 
@@ -3494,7 +4257,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260426-ourense-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:Ourense CF 1-2 Zamora CF
@@ -3502,7 +4265,7 @@ DESCRIPTION:Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260502-zamora-cf-sd-ponferradina-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L35 | 🏟️ | SD Ponf
@@ -3512,7 +4275,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260502-zamora-cf-sd-ponferradina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Zamora CF 3-0 SD Ponferradina
@@ -3521,7 +4284,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260510-cd-lugo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L36 | ✈️ | CD Lugo 
@@ -3530,7 +4293,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Anxo Carro
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260510-cd-lugo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:CD Lugo 1-3 Zamora CF
@@ -3539,7 +4302,7 @@ LOCATION:Estadio Anxo Carro
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260517-zamora-cf-cp-cacereno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L37 | 🏟️ | CP Cace
@@ -3549,7 +4312,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260517-zamora-cf-cp-cacereno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Zamora CF 1-2 CP Cacereño
@@ -3558,7 +4321,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260523-arenas-de-getxo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L38 | ✈️ | Arenas d
@@ -3568,7 +4331,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Campo Municipal de Gob
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260523-arenas-de-getxo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Arenas de Getxo 1-0 Zamora CF
@@ -3577,7 +4340,7 @@ LOCATION:Campo Municipal de Gobela
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260531-villarreal-cf-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | Geamannan dìbeartha - 
@@ -3587,7 +4350,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Ciudad Deportiva José
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260531-villarreal-cf-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:Villarreal CF B 2-0 Zamora CF
@@ -3596,7 +4359,7 @@ LOCATION:Ciudad Deportiva José Manuel Llaneza\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260531-villarreal-cf-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:ZAMORA CF | Primera Federación · Grup 2 | Geamannan dìbeartha - 
@@ -3606,7 +4369,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStaidiam: Ciudad Deportiva José
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260531-villarreal-cf-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:Villarreal CF B 2-0 Zamora CF
@@ -3615,7 +4378,7 @@ LOCATION:Ciudad Deportiva José Manuel Llaneza\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260607-zamora-cf-villarreal-cf-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260607
 DTEND;VALUE=DATE:20260608
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | Geamannan dìbeartha - 
@@ -3625,7 +4388,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260607-zamora-cf-villarreal-cf-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260607
 DTEND;VALUE=DATE:20260608
 SUMMARY:Zamora CF 2-0 Villarreal CF B
@@ -3634,7 +4397,7 @@ LOCATION:Estadio Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260607-zamora-cf-villarreal-cf-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260607
 DTEND;VALUE=DATE:20260608
 SUMMARY:ZAMORA CF | Primera Federación · Grup 2 | Geamannan dìbeartha - 
@@ -3644,7 +4407,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260607-zamora-cf-villarreal-cf-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260607
 DTEND;VALUE=DATE:20260608
 SUMMARY:Zamora CF 2-0 Villarreal CF B
@@ -3653,7 +4416,7 @@ LOCATION:Estadio Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260613-zamora-cf-sabadell-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | Geamannan dìbeartha - 
@@ -3663,7 +4426,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260613-zamora-cf-sabadell@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Zamora CF 1-0 Sabadell
@@ -3672,7 +4435,7 @@ LOCATION:Estadio Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260613-zamora-cf-sabadell-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:ZAMORA CF | Primera Federación · Grup 2 | Geamannan dìbeartha - 
@@ -3682,7 +4445,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260613-zamora-cf-sabadell@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Zamora CF 1-0 Sabadell
@@ -3691,7 +4454,7 @@ LOCATION:Estadio Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260619-sabadell-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | Geamannan dìbeartha - 
@@ -3701,7 +4464,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Nova Creu Alta\, Sabad
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260619-sabadell-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Sabadell 4-0 Zamora CF
@@ -3710,7 +4473,7 @@ LOCATION:Nova Creu Alta\, Sabadell
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260619-sabadell-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:ZAMORA CF | Primera Federación · Grup 2 | Geamannan dìbeartha - 
@@ -3720,7 +4483,7 @@ DESCRIPTION:Primera Federación · Grup 2\nStaidiam: Nova Creu Alta\, Sabad
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong2-20260619-sabadell-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Sabadell 4-0 Zamora CF
@@ -3729,7 +4492,7 @@ LOCATION:Nova Creu Alta\, Sabadell
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260829-zamora-cf-athletic-club-b-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L1 | 🏟️ | Athletic
@@ -3739,7 +4502,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260829-zamora-cf-athletic-club-b@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Zamora CF 1-1 Athletic Club B
@@ -3748,7 +4511,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260906-zamora-cf-ud-logrones-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L2 | 🏟️ | UD Logro
@@ -3758,7 +4521,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260906-zamora-cf-ud-logrones@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Zamora CF 1-2 UD Logroñés
@@ -3767,7 +4530,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260913-arenas-de-getxo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L3 | ✈️ | Arenas de
@@ -3777,7 +4540,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Campo Municipal de Gob
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260913-arenas-de-getxo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Arenas de Getxo 1-2 Zamora CF
@@ -3786,7 +4549,7 @@ LOCATION:Campo Municipal de Gobela
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260920-zamora-cf-cd-lugo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L4 | 🏟️ | CD Lugo 
@@ -3796,7 +4559,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260920-zamora-cf-cd-lugo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Zamora CF 1-2 CD Lugo
@@ -3805,7 +4568,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260926-cd-extremadura-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L5 | ✈️ | CD Extrem
@@ -3815,7 +4578,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Francisco de l
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20260926-cd-extremadura-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:CD Extremadura 0-1 Zamora CF
@@ -3824,7 +4587,7 @@ LOCATION:Estadio Francisco de la Hera
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261004-zamora-cf-cd-coria-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L6 | 🏟️ | CD Coria
@@ -3834,7 +4597,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261004-zamora-cf-cd-coria@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Zamora CF 2-0 CD Coria
@@ -3843,7 +4606,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261010-cd-mirandes-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L7 | ✈️ | CD Mirand
@@ -3853,7 +4616,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal de A
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261010-cd-mirandes-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:CD Mirandés 1-1 Zamora CF
@@ -3862,7 +4625,7 @@ LOCATION:Estadio Municipal de Anduva
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261017-zamora-cf-sd-ponferradina-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L8 | 🏟️ | SD Ponfe
@@ -3872,7 +4635,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261017-zamora-cf-sd-ponferradina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Zamora CF 1-1 SD Ponferradina
@@ -3881,7 +4644,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261024-cp-cacereno-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L9 | ✈️ | CP Cacere
@@ -3891,7 +4654,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Príncipe Feli
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261024-cp-cacereno-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CP Cacereño 1-0 Zamora CF
@@ -3900,7 +4663,7 @@ LOCATION:Estadio Príncipe Felipe
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261101-zamora-cf-rc-deportivo-fabril-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L10 | 🏟️ | RC Depo
@@ -3910,7 +4673,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261101-zamora-cf-rc-deportivo-fabril@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Zamora CF 1-3 RC Deportivo Fabril
@@ -3920,7 +4683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261107-unionistas-de-salamanca-zamora-cf-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L11 | ✈️ | Unionist
@@ -3930,7 +4693,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Municipal Rein
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261107-unionistas-de-salamanca-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Unionistas de Salamanca 1-0 Zamora CF
@@ -3939,7 +4702,7 @@ LOCATION:Estadio Municipal Reina Sofía
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261115-zamora-cf-real-aviles-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L12 | 🏟️ | Real Av
@@ -3949,7 +4712,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261115-zamora-cf-real-aviles-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Zamora CF 2-2 Real Avilés CF
@@ -3958,7 +4721,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261122-cultural-leonesa-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L13 | ✈️ | Cultural
@@ -3967,7 +4730,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Reino de León
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261122-cultural-leonesa-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Cultural Leonesa 2-0 Zamora CF
@@ -3976,7 +4739,7 @@ LOCATION:Estadio Reino de León
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261128-zamora-cf-pontevedra-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L14 | 🏟️ | Ponteve
@@ -3986,7 +4749,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Ruta de la Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261128-zamora-cf-pontevedra-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Zamora CF 2-0 Pontevedra CF
@@ -3995,7 +4758,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261207-ad-merida-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L15 | ✈️ | AD Méri
@@ -4004,7 +4767,7 @@ DESCRIPTION:Primera Federación · Grup 1\nStaidiam: Estadio Romano
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261207-ad-merida-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:AD Mérida 0-1 Zamora CF
@@ -4013,7 +4776,7 @@ LOCATION:Estadio Romano
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261220-racing-de-ferrol-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L17 | ✈️ | Racing d
@@ -4022,7 +4785,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20261220-racing-de-ferrol-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Racing de Ferrol - Zamora CF · TBD
@@ -4032,7 +4795,7 @@ LOCATION:Municipal Stadium of A Malata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270103-zamora-cf-real-union-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L18 | 🏟️ | Real Un
@@ -4041,7 +4804,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270103-zamora-cf-real-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Zamora CF - Real Unión · TBD
@@ -4051,7 +4814,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270110-ud-ourense-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L19 | ✈️ | UD Ouren
@@ -4060,7 +4823,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270110-ud-ourense-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:UD Ourense - Zamora CF · TBD
@@ -4070,7 +4833,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270117-zamora-cf-cp-cacereno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L20 | 🏟️ | CP Cace
@@ -4079,7 +4842,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270117-zamora-cf-cp-cacereno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Zamora CF - CP Cacereño · TBD
@@ -4089,7 +4852,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270124-ud-logrones-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L21 | ✈️ | UD Logro
@@ -4098,7 +4861,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270124-ud-logrones-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:UD Logroñés - Zamora CF · TBD
@@ -4108,7 +4871,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270131-zamora-cf-cd-mirandes-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L22 | 🏟️ | CD Mira
@@ -4117,7 +4880,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270131-zamora-cf-cd-mirandes@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Zamora CF - CD Mirandés · TBD
@@ -4127,7 +4890,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270206-cd-lugo-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L23 | ✈️ | CD Lugo 
@@ -4136,7 +4899,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270206-cd-lugo-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CD Lugo - Zamora CF · TBD
@@ -4146,7 +4909,7 @@ LOCATION:Estadio Anxo Carro
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270214-sd-ponferradina-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L24 | ✈️ | SD Ponfe
@@ -4155,7 +4918,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270214-sd-ponferradina-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SD Ponferradina - Zamora CF · TBD
@@ -4165,7 +4928,7 @@ LOCATION:Estadio El Toralín
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270221-zamora-cf-cd-extremadura-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L25 | 🏟️ | CD Extr
@@ -4174,7 +4937,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270221-zamora-cf-cd-extremadura@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Zamora CF - CD Extremadura · TBD
@@ -4184,7 +4947,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270228-zamora-cf-cultural-leonesa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L26 | 🏟️ | Cultura
@@ -4193,7 +4956,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270228-zamora-cf-cultural-leonesa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Zamora CF - Cultural Leonesa · TBD
@@ -4203,7 +4966,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270307-real-aviles-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L27 | ✈️ | Real Avi
@@ -4212,7 +4975,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270307-real-aviles-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Real Avilés CF - Zamora CF · TBD
@@ -4222,7 +4985,7 @@ LOCATION:Estadio Román Suárez Puerta
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270314-zamora-cf-ad-merida-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L28 | 🏟️ | AD Mér
@@ -4231,7 +4994,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270314-zamora-cf-ad-merida@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Zamora CF - AD Mérida · TBD
@@ -4241,7 +5004,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270321-barakaldo-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L29 | ✈️ | Barakald
@@ -4250,7 +5013,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270321-barakaldo-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Barakaldo CF - Zamora CF · TBD
@@ -4260,7 +5023,7 @@ LOCATION:Estadio Nuevo Lasesarre
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270328-cd-coria-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L30 | ✈️ | CD Coria
@@ -4269,7 +5032,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270328-cd-coria-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:CD Coria - Zamora CF · TBD
@@ -4280,7 +5043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270404-zamora-cf-unionistas-de-salamanca-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L31 | 🏟️ | Unionis
@@ -4289,7 +5052,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270404-zamora-cf-unionistas-de-salamanca@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Zamora CF - Unionistas de Salamanca · TBD
@@ -4299,7 +5062,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270411-rc-deportivo-fabril-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L32 | ✈️ | RC Depor
@@ -4308,7 +5071,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270411-rc-deportivo-fabril-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:RC Deportivo Fabril - Zamora CF · TBD
@@ -4318,7 +5081,7 @@ LOCATION:Cidade Deportiva de Abegondo
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270418-zamora-cf-arenas-de-getxo-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L33 | 🏟️ | Arenas 
@@ -4327,7 +5090,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270418-zamora-cf-arenas-de-getxo@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Zamora CF - Arenas de Getxo · TBD
@@ -4337,7 +5100,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270425-real-union-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L34 | ✈️ | Real Uni
@@ -4346,7 +5109,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270425-real-union-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Real Unión - Zamora CF · TBD
@@ -4356,7 +5119,7 @@ LOCATION:Stadium Gal
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270502-pontevedra-cf-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L35 | ✈️ | Ponteved
@@ -4365,7 +5128,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270502-pontevedra-cf-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Pontevedra CF - Zamora CF · TBD
@@ -4375,7 +5138,7 @@ LOCATION:Pasarón Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270509-zamora-cf-ud-ourense-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L36 | 🏟️ | UD Oure
@@ -4384,7 +5147,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270509-zamora-cf-ud-ourense@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Zamora CF - UD Ourense · TBD
@@ -4394,7 +5157,7 @@ LOCATION:Estadio Ruta de la Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270516-athletic-club-b-zamora-cf-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L37 | ✈️ | Athletic
@@ -4403,7 +5166,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270516-athletic-club-b-zamora-cf@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Athletic Club B - Zamora CF · TBD
@@ -4413,7 +5176,7 @@ LOCATION:Estadio Municipal de La Pintana
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270523-zamora-cf-racing-de-ferrol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:ZAMORA CF | Primera Federación · Grup 1 | L38 | 🏟️ | Racing 
@@ -4422,7 +5185,7 @@ DESCRIPTION:Uair ri dhearbhadh · Primera Federación · Grup 1
 END:VEVENT
 BEGIN:VEVENT
 UID:primerafederaciong1-20270523-zamora-cf-racing-de-ferrol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Zamora CF - Racing de Ferrol · TBD

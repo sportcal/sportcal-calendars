@@ -4,8 +4,46 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:San Lorenzo · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa Argentina.
-X-SPORTCAL-COMBINED:clubworldcup,copaargentina
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa Argentina\, Libe
+ rtadores\, Recopa\, Sudamericana.
+X-SPORTCAL-COMBINED:clubworldcup,copaargentina,libertadores,recopasud,sudam
+ ericana
+BEGIN:VEVENT
+UID:sudamericana-20130823-san-lorenzo-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130822T224000Z
+DTEND:20130823T002500Z
+SUMMARY:San Lorenzo 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130823-san-lorenzo-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130823
+DTEND;VALUE=DATE:20130824
+SUMMARY:SAN LORENZO | Sudamericana | Second stage | 🏟️ | River Plate
+DESCRIPTION:Inici: 00:40 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130906-river-plate-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130906
+DTEND;VALUE=DATE:20130907
+SUMMARY:SAN LORENZO | Sudamericana | Second stage | ✈️ | River Plate
+DESCRIPTION:Inici: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130906-river-plate-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130906T001500Z
+DTEND:20130906T020000Z
+SUMMARY:River Plate 0-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20131017-san-lorenzo-arsenal@sportcal
 DTSTAMP:20261217T075950Z
@@ -23,6 +61,190 @@ DTEND;VALUE=DATE:20131018
 SUMMARY:SAN LORENZO | Copa Argentina | Final | 🏟️ | Arsenal 🇬🇧
 DESCRIPTION:Inici: 01:10 (Europe/Madrid) · Copa Argentina\nEstadi: Estadio
   Bicentenario Ciudad de Catamarca\, Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140211-botafogo-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140211
+DTEND;VALUE=DATE:20140212
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | ✈️ | Botafogo
+DESCRIPTION:Inici: 23:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Est
+ ádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140211-botafogo-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140211T220000Z
+DTEND:20140211T234500Z
+SUMMARY:Botafogo 2-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140227-san-lorenzo-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140227
+DTEND;VALUE=DATE:20140228
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | 🏟️ | Independiente del V
+ alle 🇪🇨
+DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140227-san-lorenzo-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140227T223000Z
+DTEND:20140228T001500Z
+SUMMARY:San Lorenzo 1-0 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140312-san-lorenzo-union-espanola-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140312
+DTEND;VALUE=DATE:20140313
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | 🏟️ | Unión Española
+DESCRIPTION:Inici: 23:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140312-san-lorenzo-union-espanola@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140312T224500Z
+DTEND:20140313T003000Z
+SUMMARY:San Lorenzo 1-1 Unión Española
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140321-union-espanola-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140321
+DTEND;VALUE=DATE:20140322
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | ✈️ | Unión Española
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140321-union-espanola-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140321T010000Z
+DTEND:20140321T024500Z
+SUMMARY:Unión Española 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140328-independiente-del-valle-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140327T234500Z
+DTEND:20140328T013000Z
+SUMMARY:Independiente del Valle 1-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140328-independiente-del-valle-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140328
+DTEND;VALUE=DATE:20140329
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | ✈️ | Independiente del Va
+ lle 🇪🇨
+DESCRIPTION:Inici: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140410-san-lorenzo-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140410
+DTEND;VALUE=DATE:20140411
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | 🏟️ | Botafogo
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140410-san-lorenzo-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140410T010000Z
+DTEND:20140410T024500Z
+SUMMARY:San Lorenzo 3-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140424-san-lorenzo-gremio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | 🏟️ | Grêmio
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140424-san-lorenzo-gremio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140424T010000Z
+DTEND:20140424T024500Z
+SUMMARY:San Lorenzo 1-0 Grêmio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140501-gremio-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140501
+DTEND;VALUE=DATE:20140502
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | ✈️ | Grêmio
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Aren
+ a do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140501-gremio-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140501T010000Z
+DTEND:20140501T024500Z
+SUMMARY:Grêmio 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140508-san-lorenzo-cruzeiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140508
+DTEND;VALUE=DATE:20140509
+SUMMARY:SAN LORENZO | Libertadores | Quarts de final | 🏟️ | Cruzeiro 
+ 🇧🇷
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140508-san-lorenzo-cruzeiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140508T010000Z
+DTEND:20140508T024500Z
+SUMMARY:San Lorenzo 1-0 Cruzeiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140515-cruzeiro-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140515
+DTEND;VALUE=DATE:20140516
+SUMMARY:SAN LORENZO | Libertadores | Quarts de final | ✈️ | Cruzeiro 
+ 🇧🇷
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Mine
+ irão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140515-cruzeiro-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140515T010000Z
+DTEND:20140515T024500Z
+SUMMARY:Cruzeiro 1-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20140718-san-lorenzo-almirante-brown@sportcal
@@ -43,6 +265,80 @@ SUMMARY:SAN LORENZO | Copa Argentina | Setzens de final | 🏟️ | Almiran
  te Brown 🇦🇷
 DESCRIPTION:Inici: 00:30 (Europe/Madrid) · Copa Argentina\nEstadi: Estadio
   Provincial Juan Gilberto Funes\, La Punta\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140724-san-lorenzo-bolivar@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140723T224500Z
+DTEND:20140724T003000Z
+SUMMARY:San Lorenzo 5-0 Bolívar
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140724-san-lorenzo-bolivar-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140724
+DTEND;VALUE=DATE:20140725
+SUMMARY:SAN LORENZO | Libertadores | Semifinals | 🏟️ | Bolívar 🇧
+ 🇴
+DESCRIPTION:Inici: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140731-bolivar-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140731
+DTEND;VALUE=DATE:20140801
+SUMMARY:SAN LORENZO | Libertadores | Semifinals | ✈️ | Bolívar 🇧
+ 🇴
+DESCRIPTION:Inici: 02:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140731-bolivar-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140731T001500Z
+DTEND:20140731T020000Z
+SUMMARY:Bolívar 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140807-nacional-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140807
+DTEND;VALUE=DATE:20140808
+SUMMARY:SAN LORENZO | Libertadores | Final | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inici: 02:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140807-nacional-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140807T001500Z
+DTEND:20140807T020000Z
+SUMMARY:Nacional 1-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140814-san-lorenzo-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140814
+DTEND;VALUE=DATE:20140815
+SUMMARY:SAN LORENZO | Libertadores | Final | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inici: 02:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140814-san-lorenzo-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140814T001500Z
+DTEND:20140814T020000Z
+SUMMARY:San Lorenzo 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20140918-san-lorenzo-defensa-y-justicia@sportcal
@@ -98,6 +394,151 @@ DTEND;VALUE=DATE:20141221
 SUMMARY:Real Madrid 2-0 San Lorenzo
 DESCRIPTION:FIFA Club World Cup
 LOCATION:Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150207-river-plate-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20150207
+DTEND;VALUE=DATE:20150208
+SUMMARY:SAN LORENZO | Recopa | Anada | ✈️ | River Plate
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Recopa Sudamericana\nEstadi: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150207-river-plate-san-lorenzo@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20150207T000000Z
+DTEND:20150207T014500Z
+SUMMARY:River Plate 1-0 San Lorenzo
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150212-san-lorenzo-river-plate-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:SAN LORENZO | Recopa | Tornada | 🏟️ | River Plate
+DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Recopa Sudamericana\nEstadi: Es
+ tadio Nuevo Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150212-san-lorenzo-river-plate@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20150212T000000Z
+DTEND:20150212T014500Z
+SUMMARY:San Lorenzo 0-1 River Plate
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Nuevo Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150219-danubio-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150219
+DTEND;VALUE=DATE:20150220
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | ✈️ | Danubio
+DESCRIPTION:Inici: 23:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150219-danubio-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150219T224500Z
+DTEND:20150220T003000Z
+SUMMARY:Danubio 1-2 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150305-san-lorenzo-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150305
+DTEND;VALUE=DATE:20150306
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150305-san-lorenzo-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150305T010000Z
+DTEND:20150305T024500Z
+SUMMARY:San Lorenzo 0-1 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150319-sao-paulo-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150319
+DTEND;VALUE=DATE:20150320
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | ✈️ | São Paulo
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Est
+ ádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150319-sao-paulo-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150319T010000Z
+DTEND:20150319T024500Z
+SUMMARY:São Paulo 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150402-san-lorenzo-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150401T224500Z
+DTEND:20150402T003000Z
+SUMMARY:San Lorenzo 1-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150402-san-lorenzo-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150402
+DTEND;VALUE=DATE:20150403
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | 🏟️ | São Paulo
+DESCRIPTION:Inici: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150417-corinthians-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150417
+DTEND;VALUE=DATE:20150418
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Aren
+ a Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150417-corinthians-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150417T010000Z
+DTEND:20150417T024500Z
+SUMMARY:Corinthians 0-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150423-san-lorenzo-danubio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150423
+DTEND;VALUE=DATE:20150424
+SUMMARY:SAN LORENZO | Libertadores | Grup 2 | 🏟️ | Danubio
+DESCRIPTION:Inici: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150423-san-lorenzo-danubio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150423T010000Z
+DTEND:20150423T024500Z
+SUMMARY:San Lorenzo 0-1 Danubio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150521-san-lorenzo-viale-foot-ball-club-dia@sportcal
@@ -176,6 +617,114 @@ DESCRIPTION:Inici: 01:10 (Europe/Madrid) · Copa Argentina\nEstadi: Estadio
   Único\, La Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20160223-ldu-quito-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160223
+DTEND;VALUE=DATE:20160224
+SUMMARY:SAN LORENZO | Libertadores | Grup 6 | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160223-ldu-quito-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160223T223000Z
+DTEND:20160224T001500Z
+SUMMARY:LDU Quito 2-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-san-lorenzo-toluca-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:SAN LORENZO | Libertadores | Grup 6 | 🏟️ | Toluca
+DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-san-lorenzo-toluca@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160302T223000Z
+DTEND:20160303T001500Z
+SUMMARY:San Lorenzo 1-1 Toluca
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-gremio-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160310
+DTEND;VALUE=DATE:20160311
+SUMMARY:SAN LORENZO | Libertadores | Grup 6 | ✈️ | Grêmio
+DESCRIPTION:Inici: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Aren
+ a do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-gremio-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160310T004500Z
+DTEND:20160310T023000Z
+SUMMARY:Grêmio 1-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-san-lorenzo-gremio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:SAN LORENZO | Libertadores | Grup 6 | 🏟️ | Grêmio
+DESCRIPTION:Inici: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-san-lorenzo-gremio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160316T004500Z
+DTEND:20160316T023000Z
+SUMMARY:San Lorenzo 1-1 Grêmio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160413-toluca-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:SAN LORENZO | Libertadores | Grup 6 | ✈️ | Toluca
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160413-toluca-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160413T004500Z
+DTEND:20160413T023000Z
+SUMMARY:Toluca 2-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160420-san-lorenzo-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:SAN LORENZO | Libertadores | Grup 6 | 🏟️ | LDU Quito 🇪🇨
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160420-san-lorenzo-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160420T004500Z
+DTEND:20160420T023000Z
+SUMMARY:San Lorenzo 1-1 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20160730-san-lorenzo-union-s-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160730
@@ -214,6 +763,80 @@ DESCRIPTION:Copa Argentina
 LOCATION:Estadio Antonio Romero\, Formosa\, Pcia. de Formosa
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20160824-banfield-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160823T221500Z
+DTEND:20160824T000000Z
+SUMMARY:Banfield 2-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160824-banfield-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+SUMMARY:SAN LORENZO | Sudamericana | Second stage | ✈️ | Banfield
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160914-san-lorenzo-banfield@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160913T221500Z
+DTEND:20160914T000000Z
+SUMMARY:San Lorenzo 4-1 Banfield
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160914-san-lorenzo-banfield-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160914
+DTEND;VALUE=DATE:20160915
+SUMMARY:SAN LORENZO | Sudamericana | Second stage | 🏟️ | Banfield
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160923-san-lorenzo-deportivo-la-guaira@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160922T221500Z
+DTEND:20160923T000000Z
+SUMMARY:San Lorenzo 2-1 Deportivo La Guaira
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160923-san-lorenzo-deportivo-la-guaira-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160923
+DTEND;VALUE=DATE:20160924
+SUMMARY:SAN LORENZO | Sudamericana | Vuitens de final | 🏟️ | Deportivo
+  La Guaira
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160930-deportivo-la-guaira-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160929T221500Z
+DTEND:20160930T000000Z
+SUMMARY:Deportivo La Guaira 0-2 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160930-deportivo-la-guaira-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160930
+DTEND;VALUE=DATE:20161001
+SUMMARY:SAN LORENZO | Sudamericana | Vuitens de final | ✈️ | Deportivo 
+ La Guaira
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Metropolitano de Lara\, Barquisimeto
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20161013-godoy-cruz-san-lorenzo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161013
@@ -233,6 +856,60 @@ DESCRIPTION:Copa Argentina
 LOCATION:Estadio Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20161021-san-lorenzo-palestino-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20161021
+DTEND;VALUE=DATE:20161022
+SUMMARY:SAN LORENZO | Sudamericana | Quarts de final | 🏟️ | Palestino
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20161021-san-lorenzo-palestino@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20161021T000000Z
+DTEND:20161021T014500Z
+SUMMARY:San Lorenzo 2-0 Palestino
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20161028-palestino-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20161028
+DTEND;VALUE=DATE:20161029
+SUMMARY:SAN LORENZO | Sudamericana | Quarts de final | ✈️ | Palestino
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20161028-palestino-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20161028T000000Z
+DTEND:20161028T014500Z
+SUMMARY:Palestino 1-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20161103-san-lorenzo-chapecoense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20161102T234500Z
+DTEND:20161103T013000Z
+SUMMARY:San Lorenzo 1-1 Chapecoense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20161103-san-lorenzo-chapecoense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20161103
+DTEND;VALUE=DATE:20161104
+SUMMARY:SAN LORENZO | Sudamericana | Semifinals | 🏟️ | Chapecoense
+DESCRIPTION:Inici: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20161118-gimnasia-y-esgrima-lp-san-lorenzo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161118
@@ -250,6 +927,171 @@ DTEND:20161118T015500Z
 SUMMARY:Gimnasia y Esgrima (LP) 2-2 San Lorenzo
 DESCRIPTION:Copa Argentina\nGimnasia y Esgrima (LP) won 4–2 on penalties.
 LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20161124-chapecoense-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20161123T234500Z
+DTEND:20161124T013000Z
+SUMMARY:Chapecoense 0-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20161124-chapecoense-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20161124
+DTEND;VALUE=DATE:20161125
+SUMMARY:SAN LORENZO | Sudamericana | Semifinals | ✈️ | Chapecoense
+DESCRIPTION:Inici: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadi: Aren
+ a Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170309-flamengo-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170309
+DTEND;VALUE=DATE:20170310
+SUMMARY:SAN LORENZO | Libertadores | Grup 4 | ✈️ | Flamengo
+DESCRIPTION:Inici: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Est
+ ádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170309-flamengo-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170309T004500Z
+DTEND:20170309T023000Z
+SUMMARY:Flamengo 4-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170315-san-lorenzo-athletico-paranaense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:SAN LORENZO | Libertadores | Grup 4 | 🏟️ | Athletico Paranaens
+ e
+DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170315-san-lorenzo-athletico-paranaense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170315T223000Z
+DTEND:20170316T001500Z
+SUMMARY:San Lorenzo 0-1 Athletico Paranaense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170413-universidad-catolica-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170413
+DTEND;VALUE=DATE:20170414
+SUMMARY:SAN LORENZO | Libertadores | Grup 4 | ✈️ | Universidad Católic
+ a
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio San Carlos de Apoquindo\, Las Condes
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170413-universidad-catolica-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170413T000000Z
+DTEND:20170413T014500Z
+SUMMARY:Universidad Católica 1-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio San Carlos de Apoquindo\, Las Condes
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170426-san-lorenzo-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:SAN LORENZO | Libertadores | Grup 4 | 🏟️ | Universidad Católi
+ ca
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170426-san-lorenzo-universidad-catolica@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170426T000000Z
+DTEND:20170426T014500Z
+SUMMARY:San Lorenzo 2-1 Universidad Católica
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170504-athletico-paranaense-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170504
+DTEND;VALUE=DATE:20170505
+SUMMARY:SAN LORENZO | Libertadores | Grup 4 | ✈️ | Athletico Paranaense
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Aren
+ a da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170504-athletico-paranaense-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170504T000000Z
+DTEND:20170504T014500Z
+SUMMARY:Athletico Paranaense 0-3 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170518-san-lorenzo-flamengo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170518
+DTEND;VALUE=DATE:20170519
+SUMMARY:SAN LORENZO | Libertadores | Grup 4 | 🏟️ | Flamengo
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170518-san-lorenzo-flamengo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170518T004500Z
+DTEND:20170518T023000Z
+SUMMARY:San Lorenzo 2-1 Flamengo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170707-emelec-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170707
+DTEND;VALUE=DATE:20170708
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | ✈️ | Emelec
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170707-emelec-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170707T004500Z
+DTEND:20170707T023000Z
+SUMMARY:Emelec 0-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170811-san-lorenzo-emelec-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | 🏟️ | Emelec
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170811-san-lorenzo-emelec@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170811T004500Z
+DTEND:20170811T023000Z
+SUMMARY:San Lorenzo 0-1 Emelec
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170815-san-lorenzo-cipolletti-dia@sportcal
@@ -290,6 +1132,80 @@ DESCRIPTION:Copa Argentina
 LOCATION:Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170914-san-lorenzo-lanus@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170913T221500Z
+DTEND:20170914T000000Z
+SUMMARY:San Lorenzo 2-0 Lanús
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170914-san-lorenzo-lanus-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:SAN LORENZO | Libertadores | Quarts de final | 🏟️ | Lanús
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170922-lanus-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170922
+DTEND;VALUE=DATE:20170923
+SUMMARY:SAN LORENZO | Libertadores | Quarts de final | ✈️ | Lanús
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170922-lanus-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170922T004500Z
+DTEND:20170922T023000Z
+SUMMARY:Lanús 2-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180412-san-lorenzo-atletico-mineiro@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180411T221500Z
+DTEND:20180412T000000Z
+SUMMARY:San Lorenzo 1-0 Atlético Mineiro
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180412-san-lorenzo-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180412
+DTEND;VALUE=DATE:20180413
+SUMMARY:SAN LORENZO | Sudamericana | First stage | 🏟️ | Atlético Mine
+ iro
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180509-atletico-mineiro-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:SAN LORENZO | Sudamericana | First stage | ✈️ | Atlético Minei
+ ro
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Sudamericana\nEstadi: Est
+ ádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180509-atletico-mineiro-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180509T004500Z
+DTEND:20180509T023000Z
+SUMMARY:Atlético Mineiro 0-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20180717-san-lorenzo-racing-c-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180717
@@ -309,6 +1225,63 @@ DESCRIPTION:Copa Argentina
 LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20180727-san-lorenzo-deportes-temuco-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180727
+DTEND;VALUE=DATE:20180728
+SUMMARY:SAN LORENZO | Sudamericana | Second stage | 🏟️ | Deportes Temu
+ co
+DESCRIPTION:Inici: 02:45 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180727-san-lorenzo-deportes-temuco@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180727T004500Z
+DTEND:20180727T023000Z
+SUMMARY:San Lorenzo 3-0 Deportes Temuco
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180816-deportes-temuco-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180815T223000Z
+DTEND:20180816T001500Z
+SUMMARY:Deportes Temuco 1-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Municipal Germán Becker\, Temuco
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180816-deportes-temuco-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180816
+DTEND;VALUE=DATE:20180817
+SUMMARY:SAN LORENZO | Sudamericana | Second stage | ✈️ | Deportes Temuc
+ o
+DESCRIPTION:Inici: 00:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Municipal Germán Becker\, Temuco
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180823-san-lorenzo-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180822T223000Z
+DTEND:20180823T001500Z
+SUMMARY:San Lorenzo 3-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180823-san-lorenzo-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180823
+DTEND;VALUE=DATE:20180824
+SUMMARY:SAN LORENZO | Sudamericana | Vuitens de final | 🏟️ | Nacional 
+ 🇺🇾
+DESCRIPTION:Inici: 00:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20180908-san-lorenzo-colon-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180908
@@ -326,6 +1299,25 @@ DTEND:20180908T015500Z
 SUMMARY:San Lorenzo 2-2 Colón
 DESCRIPTION:Copa Argentina\nSan Lorenzo won 3–1 on penalties.
 LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180926-nacional-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:SAN LORENZO | Sudamericana | Vuitens de final | ✈️ | Nacional 
+ 🇺🇾
+DESCRIPTION:Inici: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180926-nacional-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180926T001500Z
+DTEND:20180926T020000Z
+SUMMARY:Nacional 2-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20181003-estudiantes-lp-san-lorenzo-dia@sportcal
@@ -366,6 +1358,114 @@ DESCRIPTION:Copa Argentina\nTemperley won 4–1 on penalties.
 LOCATION:Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20190305-melgar-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190305
+DTEND;VALUE=DATE:20190306
+SUMMARY:SAN LORENZO | Libertadores | Grup F | ✈️ | Melgar
+DESCRIPTION:Inici: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190305-melgar-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190305T221500Z
+DTEND:20190306T000000Z
+SUMMARY:Melgar 0-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190313-san-lorenzo-junior-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:SAN LORENZO | Libertadores | Grup F | 🏟️ | Junior
+DESCRIPTION:Inici: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190313-san-lorenzo-junior@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190313T221500Z
+DTEND:20190314T000000Z
+SUMMARY:San Lorenzo 1-0 Junior
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190403-san-lorenzo-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190402T221500Z
+DTEND:20190403T000000Z
+SUMMARY:San Lorenzo 1-0 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190403-san-lorenzo-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:SAN LORENZO | Libertadores | Grup F | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190410-san-lorenzo-melgar-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:SAN LORENZO | Libertadores | Grup F | 🏟️ | Melgar
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190410-san-lorenzo-melgar@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190410T003000Z
+DTEND:20190410T021500Z
+SUMMARY:San Lorenzo 2-0 Melgar
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190426-junior-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190426
+DTEND;VALUE=DATE:20190427
+SUMMARY:SAN LORENZO | Libertadores | Grup F | ✈️ | Junior
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Metropolitano Roberto Meléndez\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190426-junior-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190426T000000Z
+DTEND:20190426T014500Z
+SUMMARY:Junior 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Metropolitano Roberto Meléndez\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190509-palmeiras-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190509
+DTEND;VALUE=DATE:20190510
+SUMMARY:SAN LORENZO | Libertadores | Grup F | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Alli
+ anz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190509-palmeiras-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190509T003000Z
+DTEND:20190509T021500Z
+SUMMARY:Palmeiras 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20190523-san-lorenzo-estudiantes-sl-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190523
@@ -383,6 +1483,44 @@ DTEND:20190523T015500Z
 SUMMARY:San Lorenzo 0-2 Estudiantes (SL)
 DESCRIPTION:Copa Argentina
 LOCATION:15 de Abril\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190725-san-lorenzo-cerro-porteno@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190724T221500Z
+DTEND:20190725T000000Z
+SUMMARY:San Lorenzo 0-0 Cerro Porteño
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190725-san-lorenzo-cerro-porteno-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190725
+DTEND;VALUE=DATE:20190726
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | 🏟️ | Cerro Por
+ teño
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190801-cerro-porteno-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190731T221500Z
+DTEND:20190801T000000Z
+SUMMARY:Cerro Porteño 2-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190801-cerro-porteno-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190801
+DTEND;VALUE=DATE:20190802
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | ✈️ | Cerro Port
+ eño
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio General Pablo Rojas\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210219-san-lorenzo-liniers-dia@sportcal
@@ -404,6 +1542,44 @@ DESCRIPTION:Copa Argentina
 LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20210311-universidad-de-chile-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210311
+DTEND;VALUE=DATE:20210312
+SUMMARY:SAN LORENZO | Libertadores | Second stage | ✈️ | Universidad de
+  Chile 🇨🇱
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210311-universidad-de-chile-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210311T003000Z
+DTEND:20210311T021500Z
+SUMMARY:Universidad de Chile 1-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210318-san-lorenzo-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210318
+DTEND;VALUE=DATE:20210319
+SUMMARY:SAN LORENZO | Libertadores | Second stage | 🏟️ | Universidad d
+ e Chile 🇨🇱
+DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210318-san-lorenzo-universidad-de-chile@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210318T003000Z
+DTEND:20210318T021500Z
+SUMMARY:San Lorenzo 2-0 Universidad de Chile
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20210325-san-lorenzo-defensa-y-justicia-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210325
@@ -421,6 +1597,150 @@ DTEND:20210325T235500Z
 SUMMARY:San Lorenzo 0-2 Defensa y Justicia
 DESCRIPTION:Copa Argentina
 LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210407-san-lorenzo-santos-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:SAN LORENZO | Libertadores | Third stage | 🏟️ | Santos
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210407-san-lorenzo-santos@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210407T003000Z
+DTEND:20210407T021500Z
+SUMMARY:San Lorenzo 1-3 Santos
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210414-santos-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210414
+DTEND;VALUE=DATE:20210415
+SUMMARY:SAN LORENZO | Libertadores | Third stage | ✈️ | Santos
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Est
+ ádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210414-santos-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210414T003000Z
+DTEND:20210414T021500Z
+SUMMARY:Santos 2-2 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210422-san-lorenzo-huachipato@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210421T221500Z
+DTEND:20210422T000000Z
+SUMMARY:San Lorenzo 0-1 Huachipato
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210422-san-lorenzo-huachipato-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210422
+DTEND;VALUE=DATE:20210423
+SUMMARY:SAN LORENZO | Sudamericana | Grup A | 🏟️ | Huachipato
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210429-rosario-central-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210429
+DTEND;VALUE=DATE:20210430
+SUMMARY:SAN LORENZO | Sudamericana | Grup A | ✈️ | Rosario Central
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210429-rosario-central-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210429T003000Z
+DTEND:20210429T021500Z
+SUMMARY:Rosario Central 2-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210507-san-lorenzo-12-de-octubre-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210507
+DTEND;VALUE=DATE:20210508
+SUMMARY:SAN LORENZO | Sudamericana | Grup A | 🏟️ | 12 de Octubre
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210507-san-lorenzo-12-de-octubre@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210507T003000Z
+DTEND:20210507T021500Z
+SUMMARY:San Lorenzo 1-1 12 de Octubre
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210513-san-lorenzo-rosario-central-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210513
+DTEND;VALUE=DATE:20210514
+SUMMARY:SAN LORENZO | Sudamericana | Grup A | 🏟️ | Rosario Central
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210513-san-lorenzo-rosario-central@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210513T003000Z
+DTEND:20210513T021500Z
+SUMMARY:San Lorenzo 1-2 Rosario Central
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210521-12-de-octubre-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210520T221500Z
+DTEND:20210521T000000Z
+SUMMARY:12 de Octubre 0-2 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210521-12-de-octubre-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210521
+DTEND;VALUE=DATE:20210522
+SUMMARY:SAN LORENZO | Sudamericana | Grup A | ✈️ | 12 de Octubre
+DESCRIPTION:Inici: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-huachipato-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210527
+DTEND;VALUE=DATE:20210528
+SUMMARY:SAN LORENZO | Sudamericana | Grup A | ✈️ | Huachipato
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-huachipato-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210527T003000Z
+DTEND:20210527T021500Z
+SUMMARY:Huachipato 0-3 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Sausalito\, Viña del Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220414-san-lorenzo-racing-c-dia@sportcal
@@ -461,6 +1781,154 @@ DESCRIPTION:Copa Argentina
 LOCATION:Brigadier General Estanislao López\, Santa Fe\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20230405-estudiantes-de-merida-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:SAN LORENZO | Sudamericana | Grup H | ✈️ | Estudiantes de Méri
+ da
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Metropolitano\, Mérida
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230405-estudiantes-de-merida-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230405T000000Z
+DTEND:20230405T014500Z
+SUMMARY:Estudiantes de Mérida 0-1 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Metropolitano\, Mérida
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230421-san-lorenzo-fortaleza@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230420T220000Z
+DTEND:20230420T234500Z
+SUMMARY:San Lorenzo 0-2 Fortaleza
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230421-san-lorenzo-fortaleza-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230421
+DTEND;VALUE=DATE:20230422
+SUMMARY:SAN LORENZO | Sudamericana | Grup H | 🏟️ | Fortaleza
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230504-palestino-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230503T220000Z
+DTEND:20230503T234500Z
+SUMMARY:Palestino 0-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230504-palestino-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230504
+DTEND;VALUE=DATE:20230505
+SUMMARY:SAN LORENZO | Sudamericana | Grup H | ✈️ | Palestino
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230525-fortaleza-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230524T220000Z
+DTEND:20230524T234500Z
+SUMMARY:Fortaleza 3-2 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230525-fortaleza-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230525
+DTEND;VALUE=DATE:20230526
+SUMMARY:SAN LORENZO | Sudamericana | Grup H | ✈️ | Fortaleza
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Cast
+ elão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230609-san-lorenzo-palestino-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230609
+DTEND;VALUE=DATE:20230610
+SUMMARY:SAN LORENZO | Sudamericana | Grup H | 🏟️ | Palestino
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230609-san-lorenzo-palestino@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230609T000000Z
+DTEND:20230609T014500Z
+SUMMARY:San Lorenzo 0-0 Palestino
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230628-san-lorenzo-estudiantes-de-merida@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230627T220000Z
+DTEND:20230627T234500Z
+SUMMARY:San Lorenzo 4-1 Estudiantes de Mérida
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230628-san-lorenzo-estudiantes-de-merida-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:SAN LORENZO | Sudamericana | Grup H | 🏟️ | Estudiantes de Mér
+ ida
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230713-independiente-medellin-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230713
+DTEND;VALUE=DATE:20230714
+SUMMARY:SAN LORENZO | Sudamericana | Play-offs eliminatoris | ✈️ | Inde
+ pendiente Medellín
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230713-independiente-medellin-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230713T000000Z
+DTEND:20230713T014500Z
+SUMMARY:Independiente Medellín 0-1 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230720-san-lorenzo-independiente-medellin-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230720
+DTEND;VALUE=DATE:20230721
+SUMMARY:SAN LORENZO | Sudamericana | Play-offs eliminatoris | 🏟️ | Ind
+ ependiente Medellín
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230720-san-lorenzo-independiente-medellin@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230720T000000Z
+DTEND:20230720T014500Z
+SUMMARY:San Lorenzo 2-0 Independiente Medellín
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20230727-san-lorenzo-platense-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230727
@@ -479,6 +1947,43 @@ SUMMARY:San Lorenzo 0-0 Platense
 DESCRIPTION:Copa Argentina\nSan Lorenzo won 4–3 on penalties.
 LOCATION:Ciudad de Lanús – Néstor Díaz Pérez\, Lanús\, Pcia. de Buen
  os Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230804-san-lorenzo-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230803T220000Z
+DTEND:20230803T234500Z
+SUMMARY:San Lorenzo 1-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230804-san-lorenzo-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230804
+DTEND;VALUE=DATE:20230805
+SUMMARY:SAN LORENZO | Sudamericana | Vuitens de final | 🏟️ | São Paul
+ o
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230811-sao-paulo-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230810T220000Z
+DTEND:20230810T234500Z
+SUMMARY:São Paulo 2-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230811-sao-paulo-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230811
+DTEND;VALUE=DATE:20230812
+SUMMARY:SAN LORENZO | Sudamericana | Vuitens de final | ✈️ | São Paulo
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Est
+ ádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20230830-san-lorenzo-belgrano-dia@sportcal
@@ -558,6 +2063,116 @@ DESCRIPTION:Copa Argentina
 LOCATION:Centenario Ciudad de Quilmes\, Quilmes\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20240404-san-lorenzo-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:SAN LORENZO | Libertadores | Grup F | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240404-san-lorenzo-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240404T003000Z
+DTEND:20240404T021500Z
+SUMMARY:San Lorenzo 1-1 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240411-independiente-del-valle-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240410T220000Z
+DTEND:20240410T234500Z
+SUMMARY:Independiente del Valle 2-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240411-independiente-del-valle-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240411
+DTEND;VALUE=DATE:20240412
+SUMMARY:SAN LORENZO | Libertadores | Grup F | ✈️ | Independiente del Va
+ lle 🇪🇨
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240424-liverpool-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:SAN LORENZO | Libertadores | Grup F | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240424-liverpool-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240424T000000Z
+DTEND:20240424T014500Z
+SUMMARY:Liverpool 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240510-san-lorenzo-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240509T220000Z
+DTEND:20240509T234500Z
+SUMMARY:San Lorenzo 2-0 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240510-san-lorenzo-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240510
+DTEND;VALUE=DATE:20240511
+SUMMARY:SAN LORENZO | Libertadores | Grup F | 🏟️ | Independiente del V
+ alle 🇪🇨
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240517-san-lorenzo-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:SAN LORENZO | Libertadores | Grup F | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240517-san-lorenzo-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240517T000000Z
+DTEND:20240517T014500Z
+SUMMARY:San Lorenzo 3-2 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240531-palmeiras-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240530T220000Z
+DTEND:20240530T234500Z
+SUMMARY:Palmeiras 0-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240531-palmeiras-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240531
+DTEND;VALUE=DATE:20240601
+SUMMARY:SAN LORENZO | Libertadores | Grup F | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Alli
+ anz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20240608-san-lorenzo-chacarita-juniors@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20240607T230000Z
@@ -594,6 +2209,44 @@ DTEND:20240807T015500Z
 SUMMARY:San Lorenzo 1-3 Vélez Sarsfield
 DESCRIPTION:Copa Argentina
 LOCATION:Libertadores de América\, Avellaneda\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240814-san-lorenzo-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | 🏟️ | Atlético
+  Mineiro
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240814-san-lorenzo-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240814T003000Z
+DTEND:20240814T021500Z
+SUMMARY:San Lorenzo 1-1 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240821-atletico-mineiro-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:SAN LORENZO | Libertadores | Vuitens de final | ✈️ | Atlético 
+ Mineiro
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadi: Aren
+ a MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240821-atletico-mineiro-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240821T003000Z
+DTEND:20240821T021500Z
+SUMMARY:Atlético Mineiro 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena MRV\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250323-san-lorenzo-sportivo-las-parejas-dia@sportcal
@@ -672,6 +2325,114 @@ DTEND:20260321T020000Z
 SUMMARY:San Lorenzo 5-0 Deportivo Rincón
 DESCRIPTION:Copa Argentina
 LOCATION:Centenario Ciudad de Quilmes\, Quilmes\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260409-recoleta-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260408T220000Z
+DTEND:20260408T234500Z
+SUMMARY:Recoleta 1-1 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260409-recoleta-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:SAN LORENZO | Sudamericana | Grup D | ✈️ | Recoleta
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260417-san-lorenzo-deportivo-cuenca-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:SAN LORENZO | Sudamericana | Grup D | 🏟️ | Deportivo Cuenca
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260417-san-lorenzo-deportivo-cuenca@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260417T003000Z
+DTEND:20260417T021500Z
+SUMMARY:San Lorenzo 2-0 Deportivo Cuenca
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260429-san-lorenzo-santos@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260428T220000Z
+DTEND:20260428T234500Z
+SUMMARY:San Lorenzo 1-1 Santos
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260429-san-lorenzo-santos-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:SAN LORENZO | Sudamericana | Grup D | 🏟️ | Santos
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260506-deportivo-cuenca-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:SAN LORENZO | Sudamericana | Grup D | ✈️ | Deportivo Cuenca
+DESCRIPTION:Inici: 04:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Alejandro Serrano Aguilar\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260506-deportivo-cuenca-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260506T020000Z
+DTEND:20260506T034500Z
+SUMMARY:Deportivo Cuenca 0-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-santos-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260520T220000Z
+DTEND:20260520T234500Z
+SUMMARY:Santos 2-2 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Urbano Caldeira\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-santos-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:SAN LORENZO | Sudamericana | Grup D | ✈️ | Santos
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadi: Est
+ ádio Urbano Caldeira\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260527-san-lorenzo-recoleta-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:SAN LORENZO | Sudamericana | Grup D | 🏟️ | Recoleta
+DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadi: Esta
+ dio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260527-san-lorenzo-recoleta@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260527T003000Z
+DTEND:20260527T021500Z
+SUMMARY:San Lorenzo 0-1 Recoleta
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260717-san-lorenzo-deportivo-riestra-dia@sportcal
