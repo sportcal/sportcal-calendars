@@ -4736,6 +4736,24 @@ DESCRIPTION:Coppa Italia
 LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
+UID:supercoppait-20130818-juventus-s-s-lazio-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20130818
+DTEND;VALUE=DATE:20130819
+SUMMARY:LAZIO | Supercoppa | Final | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Supercoppa Italiana\nEstadi: St
+ adio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20130818-juventus-s-s-lazio@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20130818T190000Z
+DTEND:20130818T204500Z
+SUMMARY:Juventus 4-0 S.S. Lazio
+DESCRIPTION:Supercoppa Italiana
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
 UID:seriea-20130825-s-s-lazio-udinese-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130825
@@ -6409,6 +6427,24 @@ DTEND:20150531T203000Z
 SUMMARY:Napoli 2-4 S.S. Lazio
 DESCRIPTION:Serie A
 LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20150808-juventus-s-s-lazio-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20150808
+DTEND;VALUE=DATE:20150809
+SUMMARY:LAZIO | Supercoppa | Final | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Supercoppa Italiana\nEstadi: Sh
+ anghai Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20150808-juventus-s-s-lazio@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20150808T120000Z
+DTEND:20150808T134500Z
+SUMMARY:Juventus 2-0 S.S. Lazio
+DESCRIPTION:Supercoppa Italiana
+LOCATION:Shanghai Stadium\, Shanghai
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20150822-s-s-lazio-bologna-dia@sportcal
@@ -8111,6 +8147,24 @@ DTEND:20170805T201500Z
 SUMMARY:Malaga 0-1 S.S. Lazio
 DESCRIPTION:Trofeo Costa del Sol
 LOCATION:La Rosaleda Stadium\, Málaga\, Spain
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20170813-juventus-s-s-lazio-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20170813
+DTEND;VALUE=DATE:20170814
+SUMMARY:LAZIO | Supercoppa | Final | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Supercoppa Italiana\nEstadi: St
+ adio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20170813-juventus-s-s-lazio@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20170813T184500Z
+DTEND:20170813T203000Z
+SUMMARY:Juventus 2-3 S.S. Lazio
+DESCRIPTION:Supercoppa Italiana
+LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20170820-s-s-lazio-spal-dia@sportcal
@@ -10406,6 +10460,24 @@ DTEND:20191216T213000Z
 SUMMARY:Cagliari 1-2 S.S. Lazio
 DESCRIPTION:Serie A
 LOCATION:Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20191222-juventus-s-s-lazio-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20191222
+DTEND;VALUE=DATE:20191223
+SUMMARY:LAZIO | Supercoppa | Final | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Inici: 17:45 (Europe/Madrid) · Supercoppa Italiana\nEstadi: Ki
+ ng Saud University Stadium\, Riyadh (Saudi Arabia)
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20191222-juventus-s-s-lazio@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20191222T164500Z
+DTEND:20191222T183000Z
+SUMMARY:Juventus 1-3 S.S. Lazio
+DESCRIPTION:Supercoppa Italiana
+LOCATION:King Saud University Stadium\, Riyadh (Saudi Arabia)
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20200105-brescia-s-s-lazio-dia@sportcal
@@ -13929,6 +14001,24 @@ DESCRIPTION:Serie A
 LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
+UID:supercoppait-20240119-inter-s-s-lazio-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20240119
+DTEND;VALUE=DATE:20240120
+SUMMARY:LAZIO | Supercoppa | Semifinals | ✈️ | Inter 🇮🇹
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Supercoppa Italiana\nEstadi: Ki
+ ng Saud University Stadium\, Riyadh
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20240119-inter-s-s-lazio@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20240119T190000Z
+DTEND:20240119T204500Z
+SUMMARY:Inter 3-0 S.S. Lazio
+DESCRIPTION:Supercoppa Italiana
+LOCATION:King Saud University Stadium\, Riyadh
+END:VEVENT
+BEGIN:VEVENT
 UID:seriea-20240128-s-s-lazio-napoli-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240128
@@ -16331,11 +16421,29 @@ DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Supercoppa Italiana\nEstadi: Sa
  n Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
+UID:supercoppait-20261222-inter-s-s-lazio-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:LAZIO | Supercoppa | Final | ✈️ | Inter 🇮🇹
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Supercoppa Italiana\nEstadi: Sa
+ n Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
 UID:supercoppait-20261222-inter-lazio@sportcal
 DTSTAMP:20261214T075615Z
 DTSTART:20261222T200000Z
 DTEND:20261222T214500Z
 SUMMARY:Inter - Lazio
+DESCRIPTION:Supercoppa Italiana
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20261222-inter-s-s-lazio@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261222T200000Z
+DTEND:20261222T214500Z
+SUMMARY:Inter - S.S. Lazio
 DESCRIPTION:Supercoppa Italiana
 LOCATION:San Siro\, Milan
 END:VEVENT

@@ -4,11 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Boavista · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Copa do Brasil\, Cup Winne
- rs' Cup\, Europa League\, Primeira Liga\, Taça da Liga\, Taça de Portuga
- l.
-X-SPORTCAL-COMBINED:champions,copadobrasil,cupwinnerscup,europa,primeira,ta
- cadaliga,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Primeira Liga\, Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,primeira,tacadaliga,taca
+ deportugal
 BEGIN:VEVENT
 UID:europa-19770914-boavista-s-s-lazio-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -1463,44 +1462,6 @@ DESCRIPTION:UEFA Europa League
 LOCATION:Estádio do Bessa\, Porto
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20140402-boavista-america-de-natal-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20140402
-DTEND;VALUE=DATE:20140403
-SUMMARY:BOAVISTA | Copa do Brasil | Primera ronda | 🏟️ | América de N
- atal 🇧🇷
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Eucy de Resende\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140402-boavista-america-de-natal@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20140402T190000Z
-DTEND:20140402T204500Z
-SUMMARY:Boavista 1-2 América de Natal
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Eucy de Resende\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140424-america-de-natal-boavista@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20140423T223000Z
-DTEND:20140424T001500Z
-SUMMARY:América de Natal 2-0 Boavista
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena das Dunas\, Natal
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140424-america-de-natal-boavista-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20140424
-DTEND;VALUE=DATE:20140425
-SUMMARY:BOAVISTA | Copa do Brasil | Primera ronda | ✈️ | América de Na
- tal 🇧🇷
-DESCRIPTION:Inici: 00:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Arena d
- as Dunas\, Natal
-END:VEVENT
-BEGIN:VEVENT
 UID:tacadaliga-20141228-boavista-belenenses-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141228
@@ -1577,42 +1538,6 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20150304-boavista-abc-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20150304
-DTEND;VALUE=DATE:20150305
-SUMMARY:BOAVISTA | Copa do Brasil | Primera ronda | 🏟️ | ABC 🇧🇷
-DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Eucy de Resende\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150304-boavista-abc@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20150304T190000Z
-DTEND:20150304T204500Z
-SUMMARY:Boavista 0-1 ABC
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Eucy de Resende\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150319-abc-boavista-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20150319
-DTEND;VALUE=DATE:20150320
-SUMMARY:BOAVISTA | Copa do Brasil | Primera ronda | ✈️ | ABC 🇧🇷
-DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Frasque
- irão\, Natal
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150319-abc-boavista@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20150319T223000Z
-DTEND:20150320T001500Z
-SUMMARY:ABC 2-0 Boavista
-DESCRIPTION:Copa do Brasil
-LOCATION:Frasqueirão\, Natal
-END:VEVENT
-BEGIN:VEVENT
 UID:tacadaliga-20151012-feirense-boavista-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20151012
@@ -1651,81 +1576,6 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio do Bessa\, Porto
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20170215-boavista-ceara-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20170215
-DTEND;VALUE=DATE:20170216
-SUMMARY:BOAVISTA | Copa do Brasil | Primera ronda | 🏟️ | Ceará 🇧
- 🇷
-DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20170215-boavista-ceara@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20170215T180000Z
-DTEND:20170215T194500Z
-SUMMARY:Boavista 1-0 Ceará
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20170222-portuguesa-boavista-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20170222
-DTEND;VALUE=DATE:20170223
-SUMMARY:BOAVISTA | Copa do Brasil | Segona ronda | ✈️ | Portuguesa 🇧
- 🇷
-DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o do Canindé\, São Paulo
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20170222-portuguesa-boavista@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20170222T223000Z
-DTEND:20170223T001500Z
-SUMMARY:Portuguesa 0-2 Boavista
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio do Canindé\, São Paulo
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20170309-boavista-sport-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20170309
-DTEND;VALUE=DATE:20170310
-SUMMARY:BOAVISTA | Copa do Brasil | Tercera ronda | 🏟️ | Sport 🇧
- 🇷
-DESCRIPTION:Inici: 01:45 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20170309-boavista-sport@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20170309T004500Z
-DTEND:20170309T023000Z
-SUMMARY:Boavista 0-3 Sport
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20170316-sport-boavista-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20170316
-DTEND;VALUE=DATE:20170317
-SUMMARY:BOAVISTA | Copa do Brasil | Tercera ronda | ✈️ | Sport 🇧🇷
-DESCRIPTION:Inici: 01:45 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Ilha do Retiro\, Recife
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20170316-sport-boavista@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20170316T004500Z
-DTEND:20170316T023000Z
-SUMMARY:Sport 1-0 Boavista
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Ilha do Retiro\, Recife
-END:VEVENT
-BEGIN:VEVENT
 UID:tacadaliga-20170903-boavista-braga-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170903
@@ -1742,25 +1592,6 @@ DTEND:20170903T194500Z
 SUMMARY:Boavista 1-2 Braga
 DESCRIPTION:Taça da Liga
 LOCATION:Estádio do Bessa\, Porto
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20180131-boavista-internacional-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20180131
-DTEND;VALUE=DATE:20180201
-SUMMARY:BOAVISTA | Copa do Brasil | First Stage | 🏟️ | Internacional 
- 🇧🇷
-DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Olímpico Regional Arnaldo Busatto\, Cascavel
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20180131-boavista-internacional@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20180131T223000Z
-DTEND:20180201T001500Z
-SUMMARY:Boavista 1-1 Internacional
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Olímpico Regional Arnaldo Busatto\, Cascavel
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20180729-nacional-boavista-dia@sportcal
@@ -2175,25 +2006,6 @@ DTSTART:20190210T150000Z
 DTEND:20190210T164500Z
 SUMMARY:Boavista 1-0 Santa Clara
 DESCRIPTION:Primeira Liga
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20190214-boavista-figueirense@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20190213T233000Z
-DTEND:20190214T011500Z
-SUMMARY:Boavista 1-2 Figueirense
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20190214-boavista-figueirense-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20190214
-DTEND;VALUE=DATE:20190215
-SUMMARY:BOAVISTA | Copa do Brasil | First Stage | 🏟️ | Figueirense 
- 🇧🇷
-DESCRIPTION:Inici: 00:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Elcyr Resende de Mendonça\, Saquarema
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20190217-gd-chaves-boavista-dia@sportcal
@@ -2864,25 +2676,6 @@ SUMMARY:Boavista 1-2 Belenenses SAD
 DESCRIPTION:Primeira Liga
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20200219-boavista-chapecoense-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20200219
-DTEND;VALUE=DATE:20200220
-SUMMARY:BOAVISTA | Copa do Brasil | First Stage | 🏟️ | Chapecoense 
- 🇧🇷
-DESCRIPTION:Inici: 23:15 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20200219-boavista-chapecoense@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20200219T221500Z
-DTEND:20200220T000000Z
-SUMMARY:Boavista 0-2 Chapecoense
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
 UID:primeira-20200223-sporting-cp-boavista-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200223
@@ -3405,24 +3198,6 @@ SUMMARY:Boavista 3-0 FC Famalicão
 DESCRIPTION:Primeira Liga
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20210312-boavista-goias-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210312
-DTEND;VALUE=DATE:20210313
-SUMMARY:BOAVISTA | Copa do Brasil | Matches | 🏟️ | Goiás 🇧🇷
-DESCRIPTION:Inici: 01:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20210312-boavista-goias@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20210312T003000Z
-DTEND:20210312T021500Z
-SUMMARY:Boavista 3-1 Goiás
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
 UID:primeira-20210313-sl-benfica-boavista-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210313
@@ -3469,24 +3244,6 @@ DTSTART:20210404T140000Z
 DTEND:20210404T154500Z
 SUMMARY:Belenenses SAD 0-2 Boavista
 DESCRIPTION:Primeira Liga
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20210407-picos-boavista-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210407
-DTEND;VALUE=DATE:20210408
-SUMMARY:BOAVISTA | Copa do Brasil | Matches | ✈️ | Picos 🇧🇷
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Helvídio Nunes\, Picos
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20210407-picos-boavista@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20210407T190000Z
-DTEND:20210407T204500Z
-SUMMARY:Picos 0-1 Boavista
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Helvídio Nunes\, Picos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20210410-boavista-rio-ave-dia@sportcal
@@ -3632,44 +3389,6 @@ DTSTART:20210519T190000Z
 DTEND:20210519T204500Z
 SUMMARY:Gil Vicente 1-2 Boavista
 DESCRIPTION:Primeira Liga
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20210602-boavista-vasco-da-gama-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210602
-DTEND;VALUE=DATE:20210603
-SUMMARY:BOAVISTA | Copa do Brasil | Matches | 🏟️ | Vasco da Gama 🇧
- 🇷
-DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20210602-boavista-vasco-da-gama@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20210602T003000Z
-DTEND:20210602T021500Z
-SUMMARY:Boavista 0-1 Vasco da Gama
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20210609-vasco-da-gama-boavista-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210609
-DTEND;VALUE=DATE:20210610
-SUMMARY:BOAVISTA | Copa do Brasil | Matches | ✈️ | Vasco da Gama 🇧
- 🇷
-DESCRIPTION:Inici: 21:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Estádi
- o São Januário\, Rio de Janeiro
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20210609-vasco-da-gama-boavista@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20210609T193000Z
-DTEND:20210609T211500Z
-SUMMARY:Vasco da Gama 1-1 Boavista
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20210725-maritimo-boavista-dia@sportcal
@@ -5011,42 +4730,5 @@ DTEND;VALUE=DATE:20241021
 SUMMARY:Varzim 1-0 Boavista
 DESCRIPTION:Taça de Portugal
 LOCATION:Estádio do Varzim Sport Club
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20250219-boavista-csa-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250219
-DTEND;VALUE=DATE:20250220
-SUMMARY:BOAVISTA | Copa do Brasil | Primera ronda | 🏟️ | CSA 🇧🇷
-DESCRIPTION:Inici: 23:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Elcyr R
- esende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20250219-boavista-csa@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20250219T223000Z
-DTEND:20250220T001500Z
-SUMMARY:Boavista 0-2 CSA
-DESCRIPTION:Copa do Brasil
-LOCATION:Elcyr Resende de Mendonça\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20260224-boavista-maringa-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260224
-DTEND;VALUE=DATE:20260225
-SUMMARY:BOAVISTA | Copa do Brasil | Segona ronda | 🏟️ | Maringá 🇧
- 🇷
-DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa do Brasil\nEstadi: Elcyr R
- esende\, Saquarema
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20260224-boavista-maringa@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20260224T193000Z
-DTEND:20260224T211500Z
-SUMMARY:Boavista 2-3 Maringá
-DESCRIPTION:Copa do Brasil
-LOCATION:Elcyr Resende\, Saquarema
 END:VEVENT
 END:VCALENDAR

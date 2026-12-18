@@ -3546,6 +3546,25 @@ DESCRIPTION:Resultat: 5 - 1 · Estadi: Anoeta · LaLiga
 LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20131218-real-betis-lleida-esportiu-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20131218
+DTEND;VALUE=DATE:20131219
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Tornada | 🏟️ | Lleid
+ a Esportiu 🇪🇸
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131218-real-betis-lleida-esportiu@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20131218T183000Z
+DTEND:20131218T201500Z
+SUMMARY:Real Betis 2-2 Lleida Esportiu
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20131221-real-betis-ud-almeria-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20131221
@@ -3581,6 +3600,25 @@ DESCRIPTION:Resultat: 0 - 0 · Estadi: José Zorrilla · LaLiga
 LOCATION:José Zorrilla\, Valladolid
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20140108-real-betis-athletic-bilbao-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20140108
+DTEND;VALUE=DATE:20140109
+SUMMARY:BETIS | Copa del Rey | Vuitens de final - Anada | 🏟️ | Athleti
+ c Club 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140108-real-betis-athletic-bilbao@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20140108T190000Z
+DTEND:20140108T204500Z
+SUMMARY:Real Betis 1-0 Athletic Club
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20140112-real-betis-ca-osasuna-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20140112
@@ -3597,6 +3635,25 @@ DTEND:20140112T180000Z
 SUMMARY:Real Betis 1-2 CA Osasuna
 DESCRIPTION:Resultat: 1 - 2 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140115-athletic-bilbao-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20140115
+DTEND;VALUE=DATE:20140116
+SUMMARY:BETIS | Copa del Rey | Vuitens de final - Tornada | ✈️ | Athlet
+ ic Club 🇪🇸
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Copa del Rey\nEstadi: San Mamé
+ s Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140115-athletic-bilbao-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20140115T183000Z
+DTEND:20140115T201500Z
+SUMMARY:Athletic Club 2-0 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:San Mamés Stadium\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20140118-real-betis-real-madrid-dia@sportcal
@@ -4057,6 +4114,24 @@ SUMMARY:SD Ponferradina 4-1 Real Betis
 DESCRIPTION:LaLiga 2
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20140910-real-betis-llagostera-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20140910
+DTEND;VALUE=DATE:20140911
+SUMMARY:BETIS | Copa del Rey | Segona ronda | 🏟️ | Llagostera 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-real-betis-llagostera@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20140910T180000Z
+DTEND:20140910T194500Z
+SUMMARY:Real Betis 2-0 Llagostera
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga2-20140914-real-betis-albacete-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140914
@@ -4135,6 +4210,24 @@ DTSTART:20141012T100000Z
 DTEND:20141012T114500Z
 SUMMARY:Real Betis 0-0 Las Palmas
 DESCRIPTION:LaLiga 2
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141015-real-betis-lugo-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20141015
+DTEND;VALUE=DATE:20141016
+SUMMARY:BETIS | Copa del Rey | Tercera ronda | 🏟️ | Lugo 🇪🇸
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio B
+ enito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141015-real-betis-lugo@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20141015T200000Z
+DTEND:20141015T214500Z
+SUMMARY:Real Betis 0-0 Lugo
+DESCRIPTION:Copa del Rey\nReal Betis won 5–4 on penalties.
+LOCATION:Estadio Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga2-20141019-leganes-real-betis-dia@sportcal
@@ -4249,6 +4342,25 @@ SUMMARY:UE Llagostera 0-2 Real Betis
 DESCRIPTION:LaLiga 2
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20141205-real-betis-almeria-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20141205
+DTEND;VALUE=DATE:20141206
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Anada | 🏟️ | Almerí
+ a 🇪🇸
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141205-real-betis-almeria@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20141205T210000Z
+DTEND:20141205T224500Z
+SUMMARY:Real Betis 3-4 Almería
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga2-20141208-real-betis-mallorca-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141208
@@ -4279,6 +4391,25 @@ DTSTART:20141213T171500Z
 DTEND:20141213T190000Z
 SUMMARY:CD Lugo 0-1 Real Betis
 DESCRIPTION:LaLiga 2
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141216-almeria-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20141216
+DTEND;VALUE=DATE:20141217
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Tornada | ✈️ | Almer
+ ía 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Juegos Me
+ diterráneos\, Almería
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141216-almeria-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20141216T190000Z
+DTEND:20141216T204500Z
+SUMMARY:Almería 2-1 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Juegos Mediterráneos\, Almería
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga2-20141221-real-betis-racing-de-santander-dia@sportcal
@@ -4913,6 +5044,25 @@ DESCRIPTION:Resultat: 0 - 1 · Estadi: Ciutat de València · LaLiga
 LOCATION:Ciutat de València\, Valencia
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20151202-real-betis-sporting-gijon-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Anada | 🏟️ | Sportin
+ g de Gijón 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151202-real-betis-sporting-gijon@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20151202T200000Z
+DTEND:20151202T214500Z
+SUMMARY:Real Betis 2-0 Sporting de Gijón
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20151205-real-betis-celta-de-vigo-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20151205
@@ -4946,6 +5096,25 @@ DTEND:20151212T230500Z
 SUMMARY:UD Las Palmas 1-0 Real Betis
 DESCRIPTION:Resultat: 1 - 0 · Estadi: Gran Canaria · LaLiga
 LOCATION:Gran Canaria
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151215-sporting-gijon-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20151215
+DTEND;VALUE=DATE:20151216
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Tornada | ✈️ | Sporti
+ ng de Gijón 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Molin
+ ón\, Gijón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151215-sporting-gijon-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20151215T190000Z
+DTEND:20151215T204500Z
+SUMMARY:Sporting de Gijón 3-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:El Molinón\, Gijón
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20151219-real-betis-sevilla-fc-dia@sportcal
@@ -5001,6 +5170,25 @@ DESCRIPTION:Resultat: 0 - 4 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20160106-real-betis-sevilla-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160106
+DTEND;VALUE=DATE:20160107
+SUMMARY:BETIS | Copa del Rey | Vuitens de final - Anada | 🏟️ | Sevilla
+  FC 🇪🇸
+DESCRIPTION:Inici: 18:15 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Sevilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160106-real-betis-sevilla@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20160106T171500Z
+DTEND:20160106T190000Z
+SUMMARY:Real Betis 0-2 Sevilla FC
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Sevilla
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20160109-getafe-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20160109
@@ -5017,6 +5205,25 @@ DTEND:20160109T191500Z
 SUMMARY:Getafe 1-0 Real Betis
 DESCRIPTION:Resultat: 1 - 0 · Estadi: Coliseum Alfonso Pérez · LaLiga
 LOCATION:Coliseum Alfonso Pérez\, Getafe
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160112-sevilla-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160112
+DTEND;VALUE=DATE:20160113
+SUMMARY:BETIS | Copa del Rey | Vuitens de final - Tornada | ✈️ | Sevill
+ a FC 🇪🇸
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa del Rey\nEstadi: Ramón S
+ ánchez Pizjuán\, Sevilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160112-sevilla-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20160112T193000Z
+DTEND:20160112T211500Z
+SUMMARY:Sevilla FC 4-0 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Ramón Sánchez Pizjuán\, Sevilla
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20160116-villarreal-real-betis-dia@sportcal
@@ -5577,6 +5784,25 @@ DESCRIPTION:Resultat: 3 – 1 · Estadi: Ipurúa · LaLiga
 LOCATION:Ipurúa\, Eibar
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20161129-real-betis-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Anada | 🏟️ | Deporti
+ vo La Coruña 🇪🇸
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161129-real-betis-deportivo-la-coruna@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20161129T210000Z
+DTEND:20161129T224500Z
+SUMMARY:Real Betis 1-0 Deportivo La Coruña
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20161204-real-betis-celta-de-vigo-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20161204
@@ -5626,6 +5852,25 @@ DTEND:20161216T214500Z
 SUMMARY:Deportivo Alavés 1-0 Real Betis
 DESCRIPTION:Resultat: 1 – 0 · Estadi: Mendizorroza · LaLiga
 LOCATION:Mendizorroza\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161221-deportivo-la-coruna-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20161221
+DTEND;VALUE=DATE:20161222
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Tornada | ✈️ | Deport
+ ivo La Coruña 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Riazor\, 
+ A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161221-deportivo-la-coruna-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20161221T200000Z
+DTEND:20161221T214500Z
+SUMMARY:Deportivo La Coruña 3-1 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20170108-real-betis-cd-leganes-dia@sportcal
@@ -6156,6 +6401,25 @@ DESCRIPTION:Resultat: 2 – 0 · Estadi: Villamarín · LaLiga
 LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20171024-cadiz-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Anada | ✈️ | Cádiz C
+ F 🇪🇸
+DESCRIPTION:Inici: 21:30 (Europe/Madrid) · Copa del Rey\nEstadi: Ramón de
+  Carranza\, Cádiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20171024-cadiz-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20171024T193000Z
+DTEND:20171024T211500Z
+SUMMARY:Cádiz CF 1-2 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Ramón de Carranza\, Cádiz
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20171030-espanyol-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20171030
@@ -6222,6 +6486,25 @@ DTEND:20171125T193000Z
 SUMMARY:Real Betis 2-2 Girona FC
 DESCRIPTION:Resultat: 2 – 2 · Estadi: Villamarín · LaLiga
 LOCATION:Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20171130-real-betis-cadiz-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20171130
+DTEND;VALUE=DATE:20171201
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Tornada | 🏟️ | Cádi
+ z CF 🇪🇸
+DESCRIPTION:Inici: 21:30 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20171130-real-betis-cadiz@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20171130T203000Z
+DTEND:20171130T221500Z
+SUMMARY:Real Betis 3-5 Cádiz CF
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20171203-ud-las-palmas-real-betis-dia@sportcal
@@ -6877,6 +7160,25 @@ DESCRIPTION:Resultat: 2 – 0 · Estadi: Alfonso Pérez · LaLiga
 LOCATION:Alfonso Pérez\, Getafe
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20181101-racing-santander-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20181101
+DTEND;VALUE=DATE:20181102
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Anada | ✈️ | Racing d
+ e Santander 🇪🇸
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Copa del Rey\nEstadi: El Sardin
+ ero\, Santander
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20181101-racing-santander-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20181101T194500Z
+DTEND:20181101T213000Z
+SUMMARY:Racing de Santander 0-1 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:El Sardinero\, Santander
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20181104-real-betis-celta-de-vigo-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20181104
@@ -6981,6 +7283,25 @@ DESCRIPTION:Resultat: 1 – 0 · Estadi: Villamarín · LaLiga
 LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20181206-real-betis-racing-santander-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20181206
+DTEND;VALUE=DATE:20181207
+SUMMARY:BETIS | Copa del Rey | Setzens de final - Tornada | 🏟️ | Racin
+ g de Santander 🇪🇸
+DESCRIPTION:Inici: 20:45 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20181206-real-betis-racing-santander@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20181206T194500Z
+DTEND:20181206T213000Z
+SUMMARY:Real Betis 4-0 Racing de Santander
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20181209-real-betis-rayo-vallecano-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20181209
@@ -7067,6 +7388,25 @@ DESCRIPTION:Resultat: 2 – 1 · Estadi: El Alcoraz · LaLiga
 LOCATION:El Alcoraz
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20190110-real-betis-real-sociedad-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190110
+DTEND;VALUE=DATE:20190111
+SUMMARY:BETIS | Copa del Rey | Vuitens de final - Anada | 🏟️ | Real So
+ ciedad 🇪🇸
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190110-real-betis-real-sociedad@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190110T193000Z
+DTEND:20190110T211500Z
+SUMMARY:Real Betis 0-0 Real Sociedad
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20190113-real-betis-real-madrid-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20190113
@@ -7082,6 +7422,25 @@ DTEND:20190113T214500Z
 SUMMARY:Real Betis 1-2 Real Madrid
 DESCRIPTION:Resultat: 1 – 2 · Estadi: Villamarín · LaLiga
 LOCATION:Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190117-real-sociedad-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190117
+DTEND;VALUE=DATE:20190118
+SUMMARY:BETIS | Copa del Rey | Vuitens de final - Tornada | ✈️ | Real S
+ ociedad 🇪🇸
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Copa del Rey\nEstadi: Anoeta\, 
+ San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190117-real-sociedad-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190117T183000Z
+DTEND:20190117T201500Z
+SUMMARY:Real Sociedad 2-2 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20190120-real-betis-girona-fc-dia@sportcal
@@ -7101,6 +7460,25 @@ DESCRIPTION:Resultat: 3 – 2 · Estadi: Villamarín · LaLiga
 LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20190124-espanyol-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190124
+DTEND;VALUE=DATE:20190125
+SUMMARY:BETIS | Copa del Rey | Quarts de final - Anada | ✈️ | Espanyol 
+ 🇪🇸
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Copa del Rey\nEstadi: RCDE Stad
+ ium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190124-espanyol-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190124T183000Z
+DTEND:20190124T201500Z
+SUMMARY:Espanyol 1-1 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:RCDE Stadium\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20190127-athletic-de-bilbao-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20190127
@@ -7118,6 +7496,25 @@ DESCRIPTION:Resultat: 1 – 0 · Estadi: San Mamés · LaLiga
 LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20190130-real-betis-espanyol-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190130
+DTEND;VALUE=DATE:20190131
+SUMMARY:BETIS | Copa del Rey | Quarts de final - Tornada | 🏟️ | Espany
+ ol 🇪🇸
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190130-real-betis-espanyol@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190130T183000Z
+DTEND:20190130T201500Z
+SUMMARY:Real Betis 3-1 Espanyol
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20190203-real-betis-atletico-madrid-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20190203
@@ -7133,6 +7530,25 @@ DTEND:20190203T171500Z
 SUMMARY:Real Betis 1-0 Atlético de Madrid
 DESCRIPTION:Resultat: 1 – 0 · Estadi: Villamarín · LaLiga
 LOCATION:Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190207-real-betis-valencia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:BETIS | Copa del Rey | Semifinals - Anada | 🏟️ | Valencia 🇪
+ 🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190207-real-betis-valencia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190207T200000Z
+DTEND:20190207T214500Z
+SUMMARY:Real Betis 2-2 Valencia
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20190210-cd-leganes-real-betis-dia@sportcal
@@ -7222,6 +7638,25 @@ DTEND:20190224T193000Z
 SUMMARY:Real Valladolid 0-2 Real Betis
 DESCRIPTION:Resultat: 0 – 2 · Estadi: José Zorrilla · LaLiga
 LOCATION:José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190228-valencia-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190228
+DTEND;VALUE=DATE:20190301
+SUMMARY:BETIS | Copa del Rey | Semifinals - Tornada | ✈️ | Valencia 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Mestalla\
+ , Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20190228-valencia-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190228T200000Z
+DTEND:20190228T214500Z
+SUMMARY:Valencia 1-0 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Mestalla\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20190303-real-betis-getafe-dia@sportcal
@@ -7766,6 +8201,25 @@ DESCRIPTION:Resultat: 2 – 2 · Estadi: RCDE Stadium · LaLiga
 LOCATION:RCDE Stadium\, Cornellà de Llobregat
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20191219-atletico-antoniano-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20191219
+DTEND;VALUE=DATE:20191220
+SUMMARY:BETIS | Copa del Rey | Primera ronda | ✈️ | Atlético Antoniano
+  🇪🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191219-atletico-antoniano-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20191219T180000Z
+DTEND:20191219T194500Z
+SUMMARY:Atlético Antoniano 0-4 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20191222-real-betis-atletico-madrid-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20191222
@@ -7801,6 +8255,24 @@ DESCRIPTION:Resultat: 1 – 1 · Estadi: Mendizorroza · LaLiga
 LOCATION:Mendizorroza\, Vitoria-Gasteiz
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20200111-portugalete-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20200111
+DTEND;VALUE=DATE:20200112
+SUMMARY:BETIS | Copa del Rey | Segona ronda | ✈️ | Portugalete 🇪🇸
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Copa del Rey\nEstadi: La Florid
+ a\, Portugalete
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200111-portugalete-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20200111T150000Z
+DTEND:20200111T164500Z
+SUMMARY:Portugalete 0-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:La Florida\, Portugalete
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20200119-real-betis-real-sociedad-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20200119
@@ -7817,6 +8289,25 @@ DTEND:20200119T150000Z
 SUMMARY:Real Betis 3-0 Real Sociedad
 DESCRIPTION:Resultat: 3 – 0 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200123-rayo-vallecano-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20200123
+DTEND;VALUE=DATE:20200124
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | Rayo Vallecano 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Vallecas\
+ , Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200123-rayo-vallecano-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20200123T200000Z
+DTEND:20200123T214500Z
+SUMMARY:Rayo Vallecano 2-2 Real Betis
+DESCRIPTION:Copa del Rey\nRayo Vallecano won 4–2 on penalties.
+LOCATION:Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20200126-getafe-real-betis-dia@sportcal
@@ -8364,6 +8855,25 @@ DESCRIPTION:Resultat: 1 – 1 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20201217-ucam-murcia-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:BETIS | Copa del Rey | Primera ronda | ✈️ | UCAM Murcia 🇪
+ 🇸
+DESCRIPTION:Inici: 19:30 (Europe/Madrid) · Copa del Rey\nEstadi: La Condom
+ ina\, Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201217-ucam-murcia-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20201217T183000Z
+DTEND:20201217T201500Z
+SUMMARY:UCAM Murcia 0-2 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:La Condomina\, Murcia
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20201220-granada-cf-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20201220
@@ -8435,6 +8945,24 @@ DESCRIPTION:Resultat: 1 – 1 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20210106-mutilvera-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210106
+DTEND;VALUE=DATE:20210107
+SUMMARY:BETIS | Copa del Rey | Segona ronda | ✈️ | Mutilvera 🇪🇸
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · Copa del Rey\nEstadi: Mutilnova
+ \, Aranguren
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20210106-mutilvera-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210106T160000Z
+DTEND:20210106T174500Z
+SUMMARY:Mutilvera 1-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Mutilnova\, Aranguren
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20210111-sd-huesca-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20210111
@@ -8450,6 +8978,25 @@ DTEND:20210111T220000Z
 SUMMARY:SD Huesca 0-2 Real Betis
 DESCRIPTION:Resultat: 0 – 2 · Estadi: El Alcoraz · LaLiga
 LOCATION:El Alcoraz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20210117-sporting-gijon-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210117
+DTEND;VALUE=DATE:20210118
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | Sporting de Gij
+ ón 🇪🇸
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Molin
+ ón\, Gijón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20210117-sporting-gijon-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210117T150000Z
+DTEND:20210117T164500Z
+SUMMARY:Sporting de Gijón 0-2 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:El Molinón\, Gijón
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20210120-real-betis-celta-de-vigo-dia@sportcal
@@ -8487,6 +9034,25 @@ DESCRIPTION:Resultat: 2 – 2 · Estadi: Reale Arena · LaLiga
 LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20210126-real-betis-real-sociedad-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210126
+DTEND;VALUE=DATE:20210127
+SUMMARY:BETIS | Copa del Rey | Vuitens de final | 🏟️ | Real Sociedad 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20210126-real-betis-real-sociedad@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210126T200000Z
+DTEND:20210126T214500Z
+SUMMARY:Real Betis 3-1 Real Sociedad
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20210201-real-betis-ca-osasuna-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20210201
@@ -8502,6 +9068,25 @@ DTSTART:20210201T200000Z
 DTEND:20210201T220000Z
 SUMMARY:Real Betis 1-0 CA Osasuna
 DESCRIPTION:Resultat: 1 – 0 · Estadi: Benito Villamarín · LaLiga
+LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20210204-real-betis-athletic-bilbao-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210204
+DTEND;VALUE=DATE:20210205
+SUMMARY:BETIS | Copa del Rey | Quarts de final | 🏟️ | Athletic Club 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20210204-real-betis-athletic-bilbao@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210204T200000Z
+DTEND:20210204T214500Z
+SUMMARY:Real Betis 1-1 Athletic Club
+DESCRIPTION:Copa del Rey\nAthletic Club won 4–1 on penalties.
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
@@ -9158,6 +9743,24 @@ DESCRIPTION:Resultat: 3 – 1 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20211201-alicante-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:BETIS | Copa del Rey | Primera ronda | ✈️ | Alicante 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Collao
+ \, Alcoy
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-alicante-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20211201T200000Z
+DTEND:20211201T214500Z
+SUMMARY:Alicante 0-4 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:El Collao\, Alcoy
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20211204-fc-barcelona-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20211204
@@ -9211,6 +9814,24 @@ DESCRIPTION:Resultat: 4 – 0 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20211216-talavera-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20211216
+DTEND;VALUE=DATE:20211217
+SUMMARY:BETIS | Copa del Rey | Segona ronda | ✈️ | Talavera 🇪🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Prado\
+ , Talavera de la Reina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211216-talavera-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20211216T180000Z
+DTEND:20211216T194500Z
+SUMMARY:Talavera 2-4 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:El Prado\, Talavera de la Reina
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20211219-athletic-de-bilbao-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20211219
@@ -9246,6 +9867,25 @@ DESCRIPTION:Resultat: 0 – 2 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20220105-valladolid-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220105
+DTEND;VALUE=DATE:20220106
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | Real Valladolid 
+ 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: José Zor
+ rilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220105-valladolid-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220105T190000Z
+DTEND:20220105T204500Z
+SUMMARY:Real Valladolid 0-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20220109-rayo-vallecano-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20220109
@@ -9261,6 +9901,25 @@ DTEND:20220109T150000Z
 SUMMARY:Rayo Vallecano 1-1 Real Betis
 DESCRIPTION:Resultat: 1 – 1 · Estadi: Vallecas · LaLiga
 LOCATION:Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220116-real-betis-sevilla-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220116
+DTEND;VALUE=DATE:20220117
+SUMMARY:BETIS | Copa del Rey | Vuitens de final | 🏟️ | Sevilla FC 🇪
+ 🇸
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220116-real-betis-sevilla@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220116T150000Z
+DTEND:20220116T164500Z
+SUMMARY:Real Betis 2-1 Sevilla FC
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20220118-real-betis-deportivo-alaves-dia@sportcal
@@ -9298,6 +9957,25 @@ DESCRIPTION:Resultat: 1 – 4 · Estadi: RCDE Stadium · LaLiga
 LOCATION:RCDE Stadium\, Cornellà de Llobregat
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20220203-real-sociedad-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220203
+DTEND;VALUE=DATE:20220204
+SUMMARY:BETIS | Copa del Rey | Quarts de final | ✈️ | Real Sociedad 
+ 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Anoeta\, 
+ San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220203-real-sociedad-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220203T190000Z
+DTEND:20220203T204500Z
+SUMMARY:Real Sociedad 0-4 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20220206-real-betis-villarreal-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20220206
@@ -9314,6 +9992,25 @@ DTEND:20220206T193000Z
 SUMMARY:Real Betis 0-2 Villarreal
 DESCRIPTION:Resultat: 0 – 2 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220209-rayo-vallecano-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220209
+DTEND;VALUE=DATE:20220210
+SUMMARY:BETIS | Copa del Rey | Semifinals | ✈️ | Rayo Vallecano 🇪
+ 🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Campo de 
+ Fútbol de Vallecas\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220209-rayo-vallecano-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220209T200000Z
+DTEND:20220209T214500Z
+SUMMARY:Rayo Vallecano 1-2 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Campo de Fútbol de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20220213-levante-real-betis-dia@sportcal
@@ -9401,6 +10098,25 @@ DTEND:20220227T171500Z
 SUMMARY:Sevilla FC 2-1 Real Betis
 DESCRIPTION:Resultat: 2 – 1 · Estadi: Ramón Sánchez-Pizjuán · LaLiga
 LOCATION:Ramón Sánchez-Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220303-real-betis-rayo-vallecano-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220303
+DTEND;VALUE=DATE:20220304
+SUMMARY:BETIS | Copa del Rey | Semifinals | 🏟️ | Rayo Vallecano 🇪
+ 🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220303-real-betis-rayo-vallecano@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220303T200000Z
+DTEND:20220303T214500Z
+SUMMARY:Real Betis 1-1 Rayo Vallecano
+DESCRIPTION:Copa del Rey
+LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20220306-real-betis-atletico-madrid-dia@sportcal
@@ -9560,6 +10276,24 @@ DTEND:20220419T210000Z
 SUMMARY:Real Betis 0-1 Elche CF
 DESCRIPTION:Resultat: 0 – 1 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220423-real-betis-valencia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:BETIS | Copa del Rey | Final | 🏟️ | Valencia 🇪🇸
+DESCRIPTION:Inici: 22:00 (Europe/Madrid) · Copa del Rey\nEstadi: La Cartuj
+ a\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20220423-real-betis-valencia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220423T200000Z
+DTEND:20220423T214500Z
+SUMMARY:Real Betis 1-1 Valencia
+DESCRIPTION:Copa del Rey\nReal Betis won 5–4 on penalties.
+LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20220502-getafe-real-betis-dia@sportcal
@@ -10015,6 +10749,25 @@ DESCRIPTION:Resultat: 0 – 0 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20230105-ibiza-islas-pitiusas-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20230105
+DTEND;VALUE=DATE:20230106
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | Ibiza Islas Piti
+ usas 🇪🇸
+DESCRIPTION:Inici: 16:00 (Europe/Madrid) · Copa del Rey\nEstadi: Can Misse
+ s 3\, Ibiza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20230105-ibiza-islas-pitiusas-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20230105T150000Z
+DTEND:20230105T164500Z
+SUMMARY:Ibiza Islas Pitiusas 1-4 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Can Misses 3\, Ibiza
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20230108-rayo-vallecano-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20230108
@@ -10048,6 +10801,25 @@ DTEND:20230112T204500Z
 SUMMARY:Real Betis 2-2 FC Barcelona
 DESCRIPTION:Supercopa de España\nFC Barcelona won 4–2 on penalties.
 LOCATION:King Fahd International Stadium\, Riyadh
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20230118-real-betis-osasuna-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20230118
+DTEND;VALUE=DATE:20230119
+SUMMARY:BETIS | Copa del Rey | Vuitens de final | 🏟️ | CA Osasuna 🇪
+ 🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Benito Vi
+ llamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20230118-real-betis-osasuna@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20230118T200000Z
+DTEND:20230118T214500Z
+SUMMARY:Real Betis 2-2 CA Osasuna
+DESCRIPTION:Copa del Rey\nCA Osasuna won 4–2 on penalties.
+LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20230121-espanyol-real-betis-dia@sportcal
@@ -10716,6 +11488,25 @@ DESCRIPTION:Resultat: 2–1 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20231101-hernan-cortes-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:BETIS | Copa del Rey | Primera ronda | ✈️ | Hernán Cortés 
+ 🇪🇸
+DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa del Rey\nEstadi: Francisco
+  de la Hera\, Almendralejo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-hernan-cortes-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20231101T193000Z
+DTEND:20231101T211500Z
+SUMMARY:Hernán Cortés 1-12 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Francisco de la Hera\, Almendralejo
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20231104-real-betis-rcd-mallorca-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20231104
@@ -10822,6 +11613,25 @@ DESCRIPTION:Resultat: 0–0 · Estadi: Power Horse Stadium · LaLiga
 LOCATION:Power Horse Stadium
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20231206-villanovense-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:BETIS | Copa del Rey | Segona ronda | ✈️ | Villanovense 🇪
+ 🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio R
+ omero Cuerda\, Villanueva de la Serena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231206-villanovense-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20231206T180000Z
+DTEND:20231206T194500Z
+SUMMARY:Villanovense 1-2 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio Romero Cuerda\, Villanueva de la Serena
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20231209-real-betis-real-madrid-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20231209
@@ -10907,6 +11717,25 @@ DTEND:20240103T201500Z
 SUMMARY:Celta de Vigo 2-1 Real Betis
 DESCRIPTION:Resultat: 2–1 · Estadi: Abanca-Balaídos · LaLiga
 LOCATION:Abanca-Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20240106-alaves-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | Deportivo Alavé
+ s 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Mendizorr
+ otza\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20240106-alaves-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20240106T190000Z
+DTEND:20240106T204500Z
+SUMMARY:Deportivo Alavés 1-0 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20240113-real-betis-granada-cf-dia@sportcal
@@ -11530,6 +12359,24 @@ DESCRIPTION:Resultat: 1 – 0 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20241031-gevora-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:BETIS | Copa del Rey | Primera ronda | ✈️ | Gévora 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio F
+ rancisco de la Hera\, Almendralejo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241031-gevora-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20241031T200000Z
+DTEND:20241031T214500Z
+SUMMARY:Gévora 1-6 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio Francisco de la Hera\, Almendralejo
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20241103-athletic-de-bilbao-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20241103
@@ -11631,6 +12478,24 @@ DESCRIPTION:Resultat: 2 – 0 · Estadi: Reale Arena · LaLiga
 LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20241204-sant-andreu-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:BETIS | Copa del Rey | Segona ronda | ✈️ | Sant Andreu 🇪🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Narcís S
+ ala\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241204-sant-andreu-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20241204T180000Z
+DTEND:20241204T194500Z
+SUMMARY:Sant Andreu 1-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Narcís Sala\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20241207-real-betis-fc-barcelona-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20241207
@@ -11716,6 +12581,25 @@ DESCRIPTION:Resultat: 1 – 1 · Estadi: Benito Villamarín · LaLiga
 LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20250104-huesca-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | SD Huesca 🇪
+ 🇸
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · Copa del Rey\nEstadi: El Alcora
+ z\, Huesca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250104-huesca-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20250104T143000Z
+DTEND:20250104T161500Z
+SUMMARY:SD Huesca 0-1 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:El Alcoraz\, Huesca
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20250111-real-valladolid-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20250111
@@ -11731,6 +12615,25 @@ DTEND:20250111T171500Z
 SUMMARY:Real Valladolid 1-0 Real Betis
 DESCRIPTION:Resultat: 1 – 0 · Estadi: José Zorrilla · LaLiga
 LOCATION:José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250115-barcelona-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+SUMMARY:BETIS | Copa del Rey | Vuitens de final | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadi Ol
+ ímpic Lluís Companys\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250115-barcelona-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20250115T200000Z
+DTEND:20250115T214500Z
+SUMMARY:FC Barcelona 5-1 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Estadi Olímpic Lluís Companys\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20250118-real-betis-deportivo-alaves-dia@sportcal
@@ -12449,6 +13352,25 @@ DESCRIPTION:Resultat: 0 – 2 · Estadi: La Cartuja · LaLiga
 LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20251030-atletico-palma-del-rio-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:BETIS | Copa del Rey | Primera ronda - Grup 3 | ✈️ | Atlético 
+ Palma del Río 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio S
+ ergio León\, Palma del Río
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251030-atletico-palma-del-rio-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20251030T200000Z
+DTEND:20251030T214500Z
+SUMMARY:Atlético Palma del Río 1-7 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio Sergio León\, Palma del Río
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20251102-real-betis-rcd-mallorca-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20251102
@@ -12554,6 +13476,25 @@ DESCRIPTION:Resultat: 0 – 2 · Estadi: Ramón Sánchez-Pizjuán · LaLiga
 LOCATION:Ramón Sánchez-Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20251203-torrent-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:BETIS | Copa del Rey | Segona ronda - Grup 2 | ✈️ | Torrent 
+ 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio C
+ iutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251203-torrent-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20251203T200000Z
+DTEND:20251203T214500Z
+SUMMARY:Torrent 1-4 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20251206-real-betis-fc-barcelona-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20251206
@@ -12607,6 +13548,24 @@ DESCRIPTION:Resultat: 0 – 0 · Estadi: Estadio de Vallecas · LaLiga
 LOCATION:Estadio de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20251218-murcia-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | Murcia 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Nueva Con
+ domina\, Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251218-murcia-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20251218T200000Z
+DTEND:20251218T214500Z
+SUMMARY:Murcia 0-2 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Nueva Condomina\, Murcia
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20251221-real-betis-getafe-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20251221
@@ -12657,6 +13616,25 @@ DTEND:20260110T150000Z
 SUMMARY:Real Oviedo 1-1 Real Betis
 DESCRIPTION:Resultat: 1 – 1 · Estadi: Carlos Tartiere · LaLiga
 LOCATION:Carlos Tartiere\, Oviedo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260114-real-betis-elche-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:BETIS | Copa del Rey | Vuitens de final | 🏟️ | Elche CF 🇪
+ 🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: La Cartuj
+ a\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260114-real-betis-elche@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20260114T200000Z
+DTEND:20260114T214500Z
+SUMMARY:Real Betis 2-1 Elche CF
+DESCRIPTION:Copa del Rey
+LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20260117-real-betis-villarreal-dia@sportcal
@@ -12743,6 +13721,25 @@ DTSTART:20260201T151500Z
 DTEND:20260201T171500Z
 SUMMARY:Real Betis 2-1 Valencia
 DESCRIPTION:Resultat: 2 – 1 · Estadi: La Cartuja · LaLiga
+LOCATION:La Cartuja\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260205-real-betis-atletico-madrid-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:BETIS | Copa del Rey | Quarts de final | 🏟️ | Atlético de Mad
+ rid 🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: La Cartuj
+ a\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260205-real-betis-atletico-madrid@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20260205T200000Z
+DTEND:20260205T214500Z
+SUMMARY:Real Betis 0-5 Atlético de Madrid
+DESCRIPTION:Copa del Rey
 LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
@@ -13432,6 +14429,25 @@ DESCRIPTION:Resultat: 0 – 2 · Estadi: Martínez Valero · LaLiga
 LOCATION:Martínez Valero\, Elche
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20261112-navalcarnero-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:BETIS | Copa del Rey | Primera ronda - Grup 4 | ✈️ | Navalcarne
+ ro 🇪🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Santo Dom
+ ingo\, Alcorcón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261112-navalcarnero-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261112T180000Z
+DTEND:20261112T194500Z
+SUMMARY:Navalcarnero 2-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Santo Domingo\, Alcorcón
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20261121-sevilla-fc-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20261121
@@ -13485,6 +14501,25 @@ DESCRIPTION:Resultat: 0 – 1 · Estadi: La Cartuja · LaLiga
 LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:copadelrey-20261201-extremadura-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:BETIS | Copa del Rey | Segona ronda - Grup 2 | ✈️ | Extremadura
+  🇪🇸
+DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio F
+ rancisco de la Hera\, Almendralejo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261201-extremadura-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261201T200000Z
+DTEND:20261201T214500Z
+SUMMARY:Extremadura 1-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Estadio Francisco de la Hera\, Almendralejo
+END:VEVENT
+BEGIN:VEVENT
 UID:laliga-hist-20261206-atletico-madrid-real-betis-dia@sportcal
 DTSTAMP:20261218T083702Z
 DTSTART;VALUE=DATE:20261206
@@ -13536,6 +14571,25 @@ DTEND:20261212T220000Z
 SUMMARY:Real Betis 1-1 Racing de Santander
 DESCRIPTION:Resultat: 1 – 1 · Estadi: La Cartuja · LaLiga
 LOCATION:La Cartuja\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261215-zamora-real-betis-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:BETIS | Copa del Rey | Setzens de final | ✈️ | Zamora CF 🇪
+ 🇸
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Ruta de l
+ a Plata\, Zamora
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261215-zamora-real-betis@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261215T180000Z
+DTEND:20261215T194500Z
+SUMMARY:Zamora CF 0-3 Real Betis
+DESCRIPTION:Copa del Rey
+LOCATION:Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-20261220-athletic-de-bilbao-real-betis-dia@sportcal

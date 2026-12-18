@@ -292,6 +292,41 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Mithat Paşa Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19700915-spartak-trnava-olympique-marseille-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:19700915
+DTEND;VALUE=DATE:19700916
+SUMMARY:SPARTAK TRNAVA | Fairs Cup | Primera ronda | 🏟️ | Olympique Ma
+ rseille 🇫🇷
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Spartak\, Trnava
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700915-spartak-trnava-olympique-marseille@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:19700915
+DTEND;VALUE=DATE:19700916
+SUMMARY:Spartak Trnava 2-0 Olympique Marseille
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Spartak\, Trnava
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-olympique-marseille-spartak-trnava-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:SPARTAK TRNAVA | Fairs Cup | Primera ronda | ✈️ | Olympique Mar
+ seille 🇫🇷
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-olympique-marseille-spartak-trnava@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Olympique Marseille 2-0 Spartak Trnava
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
 UID:fairscup-19701021-hertha-bsc-fc-spartak-trnava-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19701021
@@ -322,6 +357,24 @@ DTSTART;VALUE=DATE:19701028
 DTEND;VALUE=DATE:19701029
 SUMMARY:FC Spartak Trnava 3-1 Hertha BSC
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701125-spartak-trnava-1-fc-koln-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:19701125
+DTEND;VALUE=DATE:19701126
+SUMMARY:SPARTAK TRNAVA | Fairs Cup | Tercera ronda | 🏟️ | 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadi: Anton Malatinský Stadium\, Trn
+ ava
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19701125-spartak-trnava-1-fc-koln@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:19701125
+DTEND;VALUE=DATE:19701126
+SUMMARY:Spartak Trnava 0-1 1. FC Köln
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Anton Malatinský Stadium\, Trnava
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701209-1-fc-koln-fc-spartak-trnava-dia@sportcal

@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Las Palmas · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Carranza\, Copa Argentina\, Copa del R
- ey\, Europa League\, LaLiga 2.
-X-SPORTCAL-COMBINED:carranza,copaargentina,copadelrey,europa,laliga2
+X-WR-CALDESC:Totes les competicions: Carranza\, Copa del Rey\, Europa Leagu
+ e\, LaLiga 2.
+X-SPORTCAL-COMBINED:carranza,copadelrey,europa,laliga2
 BEGIN:VEVENT
 UID:europa-19720913-torino-las-palmas-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -1222,25 +1222,6 @@ SUMMARY:Sporting de Gijón 2-3 Las Palmas
 DESCRIPTION:LaLiga 2
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20131030-las-palmas-argentino-penarol-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131030
-DTEND;VALUE=DATE:20131031
-SUMMARY:LAS PALMAS | Copa Argentina | Regional Preliminary Round I | 🏟
- ️ | Argentino Peñarol 🇦🇷
-DESCRIPTION:Copa Argentina\nEstadi: Las Palmas\, Córdoba\, Pcia. de Córdo
- ba
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131030-las-palmas-argentino-penarol@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131030
-DTEND;VALUE=DATE:20131031
-SUMMARY:Las Palmas 2-0 Argentino Peñarol
-DESCRIPTION:Copa Argentina
-LOCATION:Las Palmas\, Córdoba\, Pcia. de Córdoba
-END:VEVENT
-BEGIN:VEVENT
 UID:laliga2-20131102-las-palmas-ad-alcorcon-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20131102
@@ -1289,25 +1270,6 @@ SUMMARY:Las Palmas 3-1 CD Mirandés
 DESCRIPTION:LaLiga 2
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20131120-las-palmas-racing-c-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131120
-DTEND;VALUE=DATE:20131121
-SUMMARY:LAS PALMAS | Copa Argentina | Regional Preliminary Round II | 🏟
- ️ | Racing (C) 🇦🇷
-DESCRIPTION:Copa Argentina\nEstadi: Las Palmas\, Córdoba\, Pcia. de Córdo
- ba
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131120-las-palmas-racing-c@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131120
-DTEND;VALUE=DATE:20131121
-SUMMARY:Las Palmas 3-0 Racing (C)
-DESCRIPTION:Copa Argentina
-LOCATION:Las Palmas\, Córdoba\, Pcia. de Córdoba
-END:VEVENT
-BEGIN:VEVENT
 UID:laliga2-20131123-fc-barcelona-b-las-palmas-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20131123
@@ -1322,25 +1284,6 @@ DTSTART:20131123T173000Z
 DTEND:20131123T191500Z
 SUMMARY:FC Barcelona B 1-2 Las Palmas
 DESCRIPTION:LaLiga 2
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131127-las-palmas-alumni-vm-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131127
-DTEND;VALUE=DATE:20131128
-SUMMARY:LAS PALMAS | Copa Argentina | Regional Preliminary Round III | 🏟
- ️ | Alumni (VM) 🇦🇷
-DESCRIPTION:Copa Argentina\nEstadi: Las Palmas\, Córdoba\, Pcia. de Córdo
- ba
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131127-las-palmas-alumni-vm@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20131127
-DTEND;VALUE=DATE:20131128
-SUMMARY:Las Palmas 2-2 Alumni (VM)
-DESCRIPTION:Copa Argentina\nAlumni (VM) won 4–2 on penalties.
-LOCATION:Las Palmas\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga2-20131130-las-palmas-real-zaragoza-dia@sportcal
@@ -1963,16 +1906,6 @@ SUMMARY:Real Betis 0-0 Las Palmas
 DESCRIPTION:LaLiga 2
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20141016-racing-c-las-palmas-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20141016
-DTEND;VALUE=DATE:20141017
-SUMMARY:LAS PALMAS | Copa Argentina | Round I | ✈️ | Racing (C) 🇦
- 🇷
-DESCRIPTION:Inici: 02:30 (Europe/Madrid) · Copa Argentina\nEstadi: Miguel 
- Sancho\, Córdoba\, Pcia. de Córdoba
-END:VEVENT
-BEGIN:VEVENT
 UID:copadelrey-20141016-las-palmas-numancia-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20141016
@@ -1981,15 +1914,6 @@ SUMMARY:LAS PALMAS | Copa del Rey | Tercera ronda | 🏟️ | Numancia 🇪
  🇸
 DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio G
  ran Canaria\, Las Palmas de Gran Canaria
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20141016-racing-c-las-palmas@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20141016T003000Z
-DTEND:20141016T021500Z
-SUMMARY:Racing (C) 2-1 Las Palmas
-DESCRIPTION:Copa Argentina
-LOCATION:Miguel Sancho\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20141016-las-palmas-numancia@sportcal

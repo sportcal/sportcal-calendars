@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Al Ahli · Totes les competicions
-X-WR-CALDESC:Totes les competicions: AFC CL Elite\, AFC CL Two\, CAF CC\, C
- lub World Cup\, Intercontinental Cup.
-X-SPORTCAL-COMBINED:afccl,afccltwo,cafcc,clubworldcup,intercontinental
+X-WR-CALNAME:Al-Ahli · Totes les competicions
+X-WR-CALDESC:Totes les competicions: AFC CL Elite\, AFC CL Two\, Club World
+  Cup\, Intercontinental Cup.
+X-SPORTCAL-COMBINED:afccl,afccltwo,clubworldcup,intercontinental
 BEGIN:VEVENT
 UID:clubworldcup-20091209-al-ahli-auckland-city-dia@sportcal
 DTSTAMP:20261218T081318Z
@@ -2614,42 +2614,6 @@ DESCRIPTION:FIFA Intercontinental Cup
 LOCATION:King Abdullah Sports City\, Jeddah
 END:VEVENT
 BEGIN:VEVENT
-UID:cafcc-20260905-kmkm-al-ahli-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260906
-SUMMARY:AL AHLI | CAF CC | Primera ronda | ✈️ | KMKM
-DESCRIPTION:Inici: 15:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
- Amaan Stadium\, Zanzibar City
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20260905-kmkm-al-ahli@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20260905T130000Z
-DTEND:20260905T144500Z
-SUMMARY:KMKM 0-3 Al Ahli
-DESCRIPTION:CAF Confederation Cup
-LOCATION:Amaan Stadium\, Zanzibar City
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20260912-al-ahli-kmkm-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260912
-DTEND;VALUE=DATE:20260913
-SUMMARY:AL AHLI | CAF CC | Primera ronda | 🏟️ | KMKM
-DESCRIPTION:Inici: 19:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
- Tripoli Stadium\, Tripoli
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20260912-al-ahli-kmkm@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20260912T170000Z
-DTEND:20260912T184500Z
-SUMMARY:Al Ahli 4-0 KMKM
-DESCRIPTION:CAF Confederation Cup
-LOCATION:Tripoli Stadium\, Tripoli
-END:VEVENT
-BEGIN:VEVENT
 UID:afccl-20260914-al-ahli-pakhtakor-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260914
@@ -2703,24 +2667,6 @@ DTEND:20261012T174500Z
 SUMMARY:Al-Wasl 1-3 Al-Ahli
 DESCRIPTION:AFC Champions League Elite
 LOCATION:Zabeel Stadium\, Dubai
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20261024-al-ahli-welwalo-adigrat-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:AL AHLI | CAF CC | Segona ronda | 🏟️ | Welwalo Adigrat
-DESCRIPTION:Inici: 19:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
- Tripoli Stadium\, Tripoli
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20261024-al-ahli-welwalo-adigrat@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20261024T170000Z
-DTEND:20261024T184500Z
-SUMMARY:Al Ahli 4-1 Welwalo Adigrat
-DESCRIPTION:CAF Confederation Cup
-LOCATION:Tripoli Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:afccl-20261026-al-ahli-al-gharafa-dia@sportcal
@@ -2777,42 +2723,6 @@ DESCRIPTION:AFC Champions League Elite
 LOCATION:Al Bayt Stadium\, Al Khor
 END:VEVENT
 BEGIN:VEVENT
-UID:cafcc-20261127-azam-al-ahli-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:AL AHLI | CAF CC | Grup B | ✈️ | Azam
-DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
- Amaan Stadium\, Zanzibar City (Zanzibar)
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20261127-azam-al-ahli@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20261127T130000Z
-DTEND:20261127T144500Z
-SUMMARY:Azam 1-2 Al Ahli
-DESCRIPTION:CAF Confederation Cup
-LOCATION:Amaan Stadium\, Zanzibar City (Zanzibar)
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20261205-al-ahli-as-far-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:AL AHLI | CAF CC | Grup B | 🏟️ | AS FAR
-DESCRIPTION:Inici: 20:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
- Tripoli Stadium\, Tripoli
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20261205-al-ahli-as-far@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20261205T190000Z
-DTEND:20261205T204500Z
-SUMMARY:Al Ahli 2-0 AS FAR
-DESCRIPTION:CAF Confederation Cup
-LOCATION:Tripoli Stadium\, Tripoli
-END:VEVENT
-BEGIN:VEVENT
 UID:afccl-20261208-al-ahli-shabab-al-ahli-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261208
@@ -2829,24 +2739,6 @@ DTEND:20261208T200000Z
 SUMMARY:Al-Ahli 4-0 Shabab Al-Ahli
 DESCRIPTION:AFC Champions League Elite
 LOCATION:Prince Abdullah Al-Faisal Sports City Stadium\, Jeddah
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20261219-durban-city-al-ahli-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:AL AHLI | CAF CC | Grup B | ✈️ | Durban City
-DESCRIPTION:Inici: 17:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
- Moses Mabhida Stadium\, Durban
-END:VEVENT
-BEGIN:VEVENT
-UID:cafcc-20261219-durban-city-al-ahli@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20261219T160000Z
-DTEND:20261219T174500Z
-SUMMARY:Durban City - Al Ahli
-DESCRIPTION:CAF Confederation Cup
-LOCATION:Moses Mabhida Stadium\, Durban
 END:VEVENT
 BEGIN:VEVENT
 UID:afccl-20270209-neftchi-al-ahli-dia@sportcal

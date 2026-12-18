@@ -82,15 +82,6 @@ DESCRIPTION:CAF Confederation Cup
 LOCATION:Fayoum Stadium\, Fayoum
 END:VEVENT
 BEGIN:VEVENT
-UID:cafcc-20160620-fus-rabat-al-ahli-tripoli-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20160620
-DTEND;VALUE=DATE:20160621
-SUMMARY:AL-AHLI TRIPOLI | CAF CC | Grup B | ✈️ | FUS Rabat
-DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
- Stade de FUS\, Rabat
-END:VEVENT
-BEGIN:VEVENT
 UID:cafcc-20160620-fus-rabat-al-ahli-tripoli@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART:20160619T220000Z
@@ -98,6 +89,15 @@ DTEND:20160619T234500Z
 SUMMARY:FUS Rabat 1-0 Al-Ahli Tripoli
 DESCRIPTION:CAF Confederation Cup
 LOCATION:Stade de FUS\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20160620-fus-rabat-al-ahli-tripoli-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20160620
+DTEND;VALUE=DATE:20160621
+SUMMARY:AL-AHLI TRIPOLI | CAF CC | Grup B | ✈️ | FUS Rabat
+DESCRIPTION:Inici: 00:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
+ Stade de FUS\, Rabat
 END:VEVENT
 BEGIN:VEVENT
 UID:cafcc-20160628-al-ahli-tripoli-kawkab-marrakech-dia@sportcal
@@ -515,5 +515,113 @@ DTEND:20240915T184500Z
 SUMMARY:Al-Ahli Tripoli 0-0 Simba
 DESCRIPTION:CAF Confederation Cup
 LOCATION:Tripoli Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260905-kmkm-al-ahli-tripoli-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:AL-AHLI TRIPOLI | CAF CC | Primera ronda | ✈️ | KMKM
+DESCRIPTION:Inici: 15:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
+ Amaan Stadium\, Zanzibar City
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260905-kmkm-al-ahli-tripoli@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20260905T130000Z
+DTEND:20260905T144500Z
+SUMMARY:KMKM 0-3 Al-Ahli Tripoli
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Amaan Stadium\, Zanzibar City
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260912-al-ahli-tripoli-kmkm-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:AL-AHLI TRIPOLI | CAF CC | Primera ronda | 🏟️ | KMKM
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
+ Tripoli Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260912-al-ahli-tripoli-kmkm@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20260912T170000Z
+DTEND:20260912T184500Z
+SUMMARY:Al-Ahli Tripoli 4-0 KMKM
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Tripoli Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261024-al-ahli-tripoli-welwalo-adigrat-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:AL-AHLI TRIPOLI | CAF CC | Segona ronda | 🏟️ | Welwalo Adigrat
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
+ Tripoli Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261024-al-ahli-tripoli-welwalo-adigrat@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261024T170000Z
+DTEND:20261024T184500Z
+SUMMARY:Al-Ahli Tripoli 4-1 Welwalo Adigrat
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Tripoli Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261127-azam-al-ahli-tripoli-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:AL-AHLI TRIPOLI | CAF CC | Grup B | ✈️ | Azam
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
+ Amaan Stadium\, Zanzibar City (Zanzibar)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261127-azam-al-ahli-tripoli@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261127T130000Z
+DTEND:20261127T144500Z
+SUMMARY:Azam 1-2 Al-Ahli Tripoli
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Amaan Stadium\, Zanzibar City (Zanzibar)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261205-al-ahli-tripoli-as-far-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:AL-AHLI TRIPOLI | CAF CC | Grup B | 🏟️ | AS FAR
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
+ Tripoli Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261205-al-ahli-tripoli-as-far@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261205T190000Z
+DTEND:20261205T204500Z
+SUMMARY:Al-Ahli Tripoli 2-0 AS FAR
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Tripoli Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261219-durban-city-al-ahli-tripoli-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:AL-AHLI TRIPOLI | CAF CC | Grup B | ✈️ | Durban City
+DESCRIPTION:Inici: 17:00 (Europe/Madrid) · CAF Confederation Cup\nEstadi: 
+ Moses Mabhida Stadium\, Durban
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20261219-durban-city-al-ahli-tripoli@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261219T160000Z
+DTEND:20261219T174500Z
+SUMMARY:Durban City - Al-Ahli Tripoli
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Moses Mabhida Stadium\, Durban
 END:VEVENT
 END:VCALENDAR

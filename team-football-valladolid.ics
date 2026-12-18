@@ -6195,6 +6195,16 @@ DESCRIPTION:LaLiga 2
 LOCATION:El Molinón\, Gijón
 END:VEVENT
 BEGIN:VEVENT
+UID:ciudaddevalladolid-20261111-real-valladolid-cd-santa-clara-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:REAL VALLADOLID | Ciudad de Valladolid | Final | 🏟️ | CD Santa
+  Clara 🇪🇸
+DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Trofeo Ciudad de Valladolid\nEs
+ tadi: José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
 UID:ciudaddevalladolid-20261111-valladolid-cd-santa-clara-dia@sportcal
 DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261111
@@ -6203,6 +6213,15 @@ SUMMARY:VALLADOLID | Ciudad de Valladolid | Final | 🏟️ | CD Santa Clar
  a 🇪🇸
 DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Trofeo Ciudad de Valladolid\nEs
  tadi: José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:ciudaddevalladolid-20261111-real-valladolid-cd-santa-clara@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20261111T190000Z
+DTEND:20261111T204500Z
+SUMMARY:Real Valladolid 2-2 CD Santa Clara
+DESCRIPTION:Trofeo Ciudad de Valladolid\nValladolid won 3–2 on penalties.
+LOCATION:José Zorrilla\, Valladolid
 END:VEVENT
 BEGIN:VEVENT
 UID:ciudaddevalladolid-20261111-valladolid-cd-santa-clara@sportcal

@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chinese Taipei · Asian Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcasiancup-19601016-chinese-taipei-south-vietnam-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19601016
+DTEND;VALUE=DATE:19601017
+SUMMARY:CHINESE TAIPEI | Asian Cup | Results | 🏟️ | South Vietnam
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Hyochang
+  Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19601016-chinese-taipei-south-vietnam@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19601016T060000Z
+DTEND:19601016T074500Z
+SUMMARY:Chinese Taipei 2-0 South Vietnam
+DESCRIPTION:AFC Asian Cup
+LOCATION:Hyochang Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19601021-south-korea-chinese-taipei-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19601021
+DTEND;VALUE=DATE:19601022
+SUMMARY:CHINESE TAIPEI | Asian Cup | Results | ✈️ | South Korea
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Hyochang
+  Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19601021-south-korea-chinese-taipei@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19601021T060000Z
+DTEND:19601021T074500Z
+SUMMARY:South Korea 1-0 Chinese Taipei
+DESCRIPTION:AFC Asian Cup
+LOCATION:Hyochang Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19601023-israel-chinese-taipei-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19601023
+DTEND;VALUE=DATE:19601024
+SUMMARY:CHINESE TAIPEI | Asian Cup | Results | ✈️ | Israel
+DESCRIPTION:Inici: 07:00 (Europe/Madrid) · AFC Asian Cup\nEstadi: Hyochang
+  Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19601023-israel-chinese-taipei@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19601023T060000Z
+DTEND:19601023T074500Z
+SUMMARY:Israel 1-0 Chinese Taipei
+DESCRIPTION:AFC Asian Cup
+LOCATION:Hyochang Stadium\, Seoul
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680511-chinese-taipei-myanmar-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19680511
+DTEND;VALUE=DATE:19680512
+SUMMARY:CHINESE TAIPEI | Asian Cup | Results | 🏟️ | Myanmar
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · AFC Asian Cup\nEstadi: Amjadieh
+  Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680511-chinese-taipei-myanmar@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19680511T143000Z
+DTEND:19680511T161500Z
+SUMMARY:Chinese Taipei 1-1 Myanmar
+DESCRIPTION:AFC Asian Cup
+LOCATION:Amjadieh Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680513-iran-chinese-taipei-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19680513
+DTEND;VALUE=DATE:19680514
+SUMMARY:CHINESE TAIPEI | Asian Cup | Results | ✈️ | Iran
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · AFC Asian Cup\nEstadi: Amjadieh
+  Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680513-iran-chinese-taipei@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19680513T143000Z
+DTEND:19680513T161500Z
+SUMMARY:Iran 4-0 Chinese Taipei
+DESCRIPTION:AFC Asian Cup
+LOCATION:Amjadieh Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680515-hong-kong-chinese-taipei-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19680515
+DTEND;VALUE=DATE:19680516
+SUMMARY:CHINESE TAIPEI | Asian Cup | Results | ✈️ | Hong Kong
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · AFC Asian Cup\nEstadi: Amjadieh
+  Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680515-hong-kong-chinese-taipei@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19680515T143000Z
+DTEND:19680515T161500Z
+SUMMARY:Hong Kong 1-1 Chinese Taipei
+DESCRIPTION:AFC Asian Cup
+LOCATION:Amjadieh Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680517-israel-chinese-taipei-dia@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART;VALUE=DATE:19680517
+DTEND;VALUE=DATE:19680518
+SUMMARY:CHINESE TAIPEI | Asian Cup | Results | ✈️ | Israel
+DESCRIPTION:Inici: 15:30 (Europe/Madrid) · AFC Asian Cup\nEstadi: Amjadieh
+  Stadium\, Tehran
+END:VEVENT
+BEGIN:VEVENT
+UID:afcasiancup-19680517-israel-chinese-taipei@sportcal
+DTSTAMP:20261218T205004Z
+DTSTART:19680517T143000Z
+DTEND:19680517T161500Z
+SUMMARY:Israel 4-1 Chinese Taipei
+DESCRIPTION:AFC Asian Cup
+LOCATION:Amjadieh Stadium\, Tehran
+END:VEVENT
+END:VCALENDAR

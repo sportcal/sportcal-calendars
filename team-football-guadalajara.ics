@@ -4,69 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Guadalajara · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Club World Cup\, Champions Cup\, Copa 
- del Rey\, Leagues Cup\, Libertadores.
-X-SPORTCAL-COMBINED:clubworldcup,concacafcc,copadelrey,leaguescup,libertado
- res
-BEGIN:VEVENT
-UID:copadelrey-20100825-pontevedra-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20100825
-DTEND;VALUE=DATE:20100826
-SUMMARY:GUADALAJARA | Copa del Rey | Primera ronda | ✈️ | Pontevedra 
- 🇪🇸
-DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Copa del Rey\nEstadi: Pasarón\
- , Pontevedra
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100825-pontevedra-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20100825T160000Z
-DTEND:20100825T174500Z
-SUMMARY:Pontevedra 0-1 Guadalajara
-DESCRIPTION:Copa del Rey
-LOCATION:Pasarón\, Pontevedra
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100901-ceuta-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20100901
-DTEND;VALUE=DATE:20100902
-SUMMARY:GUADALAJARA | Copa del Rey | Segona ronda | ✈️ | Ceuta 🇪🇸
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio A
- lfonso Murube\, Ceuta
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100901-ceuta-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20100901T190000Z
-DTEND:20100901T204500Z
-SUMMARY:Ceuta 2-1 Guadalajara
-DESCRIPTION:Copa del Rey
-LOCATION:Estadio Alfonso Murube\, Ceuta
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20110907-almeria-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20110907
-DTEND;VALUE=DATE:20110908
-SUMMARY:GUADALAJARA | Copa del Rey | Segona ronda | ✈️ | Almería 🇪
- 🇸
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Juegos de
- l Mediterráneo\, Almería
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20110907-almeria-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20110907T190000Z
-DTEND:20110907T204500Z
-SUMMARY:Almería 2-0 Guadalajara
-DESCRIPTION:Copa del Rey
-LOCATION:Juegos del Mediterráneo\, Almería
-END:VEVENT
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Champions Cup\, Leagu
+ es Cup\, Libertadores.
+X-SPORTCAL-COMBINED:clubworldcup,concacafcc,leaguescup,libertadores
 BEGIN:VEVENT
 UID:libertadores-20120208-guadalajara-deportivo-quito-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20120208
 DTEND;VALUE=DATE:20120209
 SUMMARY:GUADALAJARA | Libertadores | Grup 7 | 🏟️ | Deportivo Quito
@@ -75,7 +18,7 @@ DESCRIPTION:Inici: 03:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120208-guadalajara-deportivo-quito@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART:20120208T021500Z
 DTEND:20120208T040000Z
 SUMMARY:Guadalajara 1-1 Deportivo Quito
@@ -84,7 +27,7 @@ LOCATION:Estadio Omnilife\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120223-velez-sarsfield-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:GUADALAJARA | Libertadores | Grup 7 | ✈️ | Vélez Sarsfield
@@ -93,7 +36,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120223-velez-sarsfield-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART:20120223T010000Z
 DTEND:20120223T024500Z
 SUMMARY:Vélez Sarsfield 3-0 Guadalajara
@@ -102,7 +45,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120314-guadalajara-defensor-sporting-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20120314
 DTEND;VALUE=DATE:20120315
 SUMMARY:GUADALAJARA | Libertadores | Grup 7 | 🏟️ | Defensor Sporting
@@ -111,7 +54,7 @@ DESCRIPTION:Inici: 04:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120314-guadalajara-defensor-sporting@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART:20120314T031500Z
 DTEND:20120314T050000Z
 SUMMARY:Guadalajara 1-0 Defensor Sporting
@@ -120,7 +63,7 @@ LOCATION:Estadio Omnilife\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120329-defensor-sporting-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART:20120328T224500Z
 DTEND:20120329T003000Z
 SUMMARY:Defensor Sporting 1-0 Guadalajara
@@ -129,7 +72,7 @@ LOCATION:Estadio Luis Franzini\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120329-defensor-sporting-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20120329
 DTEND;VALUE=DATE:20120330
 SUMMARY:GUADALAJARA | Libertadores | Grup 7 | ✈️ | Defensor Sporting
@@ -138,7 +81,7 @@ DESCRIPTION:Inici: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120412-guadalajara-velez-sarsfield@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART:20120411T224500Z
 DTEND:20120412T003000Z
 SUMMARY:Guadalajara 0-2 Vélez Sarsfield
@@ -147,7 +90,7 @@ LOCATION:Estadio Omnilife\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120412-guadalajara-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20120412
 DTEND;VALUE=DATE:20120413
 SUMMARY:GUADALAJARA | Libertadores | Grup 7 | 🏟️ | Vélez Sarsfield
@@ -156,7 +99,7 @@ DESCRIPTION:Inici: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120418-deportivo-quito-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART:20120417T231500Z
 DTEND:20120418T010000Z
 SUMMARY:Deportivo Quito 5-0 Guadalajara
@@ -165,7 +108,7 @@ LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120418-deportivo-quito-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20120418
 DTEND;VALUE=DATE:20120419
 SUMMARY:GUADALAJARA | Libertadores | Grup 7 | ✈️ | Deportivo Quito
@@ -174,7 +117,7 @@ DESCRIPTION:Inici: 01:15 (Europe/Madrid) · Copa Libertadores\nEstadi: Esta
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20120822-xelaju-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20120822
 DTEND;VALUE=DATE:20120823
 SUMMARY:GUADALAJARA | Champions Cup | Grup 8 | ✈️ | Xelajú
@@ -183,7 +126,7 @@ DESCRIPTION:Inici: 06:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20120822-xelaju-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20120822T040000Z
 DTEND:20120822T054500Z
 SUMMARY:Xelajú 1-0 Guadalajara
@@ -192,7 +135,7 @@ LOCATION:Estadio Mario Camposeco\, Quetzaltenango
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20120830-guadalajara-w-connection-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20120830
 DTEND;VALUE=DATE:20120831
 SUMMARY:GUADALAJARA | Champions Cup | Grup 8 | 🏟️ | W Connection
@@ -201,7 +144,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20120830-guadalajara-w-connection@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20120830T010000Z
 DTEND:20120830T024500Z
 SUMMARY:Guadalajara 4-0 W Connection
@@ -209,27 +152,8 @@ DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Omnilife\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20120912-huesca-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20120912
-DTEND;VALUE=DATE:20120913
-SUMMARY:GUADALAJARA | Copa del Rey | Segona ronda | ✈️ | SD Huesca 🇪
- 🇸
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: El Alcora
- z\, Huesca
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20120912-huesca-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20120912T190000Z
-DTEND:20120912T204500Z
-SUMMARY:SD Huesca 2-1 Guadalajara
-DESCRIPTION:Copa del Rey
-LOCATION:El Alcoraz\, Huesca
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcc-20120927-w-connection-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20120927
 DTEND;VALUE=DATE:20120928
 SUMMARY:GUADALAJARA | Champions Cup | Grup 8 | ✈️ | W Connection
@@ -238,7 +162,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20120927-w-connection-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20120927T000000Z
 DTEND:20120927T014500Z
 SUMMARY:W Connection 1-1 Guadalajara
@@ -247,7 +171,7 @@ LOCATION:Ato Boldon Stadium\, Couva
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20121026-guadalajara-xelaju-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20121026
 DTEND;VALUE=DATE:20121027
 SUMMARY:GUADALAJARA | Champions Cup | Grup 8 | 🏟️ | Xelajú
@@ -256,7 +180,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20121026-guadalajara-xelaju@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20121026T030000Z
 DTEND:20121026T044500Z
 SUMMARY:Guadalajara 2-1 Xelajú
@@ -264,65 +188,8 @@ DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Omnilife\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20130904-cartagena-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20130904
-DTEND;VALUE=DATE:20130905
-SUMMARY:GUADALAJARA | Copa del Rey | Primera ronda | ✈️ | FC Cartagena 
- 🇪🇸
-DESCRIPTION:Inici: 20:30 (Europe/Madrid) · Copa del Rey\nEstadi: Cartagono
- va\, Cartagena
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20130904-cartagena-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20130904T183000Z
-DTEND:20130904T201500Z
-SUMMARY:FC Cartagena 2-1 Guadalajara
-DESCRIPTION:Copa del Rey
-LOCATION:Cartagonova\, Cartagena
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20140910-lleida-esportiu-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20140910
-DTEND;VALUE=DATE:20140911
-SUMMARY:GUADALAJARA | Copa del Rey | Segona ronda | ✈️ | Lleida Esporti
- u 🇪🇸
-DESCRIPTION:Inici: 21:00 (Europe/Madrid) · Copa del Rey\nEstadi: Camp d'Es
- ports\, Lleida
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20140910-lleida-esportiu-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20140910T190000Z
-DTEND:20140910T204500Z
-SUMMARY:Lleida Esportiu 3-0 Guadalajara
-DESCRIPTION:Copa del Rey
-LOCATION:Camp d'Esports\, Lleida
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20150902-guadalajara-talavera-de-la-reina-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20150902
-DTEND;VALUE=DATE:20150903
-SUMMARY:GUADALAJARA | Copa del Rey | Primera ronda | 🏟️ | Talavera de 
- la Reina 🇪🇸
-DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Pedro Esc
- artín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20150902-guadalajara-talavera-de-la-reina@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20150902T180000Z
-DTEND:20150902T194500Z
-SUMMARY:Guadalajara 0-2 Talavera de la Reina
-DESCRIPTION:Copa del Rey
-LOCATION:Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcc-20180223-cibao-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180223
 DTEND;VALUE=DATE:20180224
 SUMMARY:GUADALAJARA | Champions Cup | Vuitens de final | ✈️ | Cibao
@@ -331,7 +198,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180223-cibao-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180223T000000Z
 DTEND:20180223T014500Z
 SUMMARY:Cibao 0-2 Guadalajara
@@ -340,7 +207,7 @@ LOCATION:Estadio Cibao FC\, Santiago de los Caballeros
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180301-guadalajara-cibao-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180301
 DTEND;VALUE=DATE:20180302
 SUMMARY:GUADALAJARA | Champions Cup | Vuitens de final | 🏟️ | Cibao
@@ -349,7 +216,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180301-guadalajara-cibao@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180301T020000Z
 DTEND:20180301T034500Z
 SUMMARY:Guadalajara 5-0 Cibao
@@ -358,7 +225,7 @@ LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180308-seattle-sounders-fc-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180308
 DTEND;VALUE=DATE:20180309
 SUMMARY:GUADALAJARA | Champions Cup | Quarts de final | ✈️ | Seattle So
@@ -368,7 +235,7 @@ DESCRIPTION:Inici: 07:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180308-seattle-sounders-fc-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180308T060000Z
 DTEND:20180308T074500Z
 SUMMARY:Seattle Sounders FC 1-0 Guadalajara
@@ -377,7 +244,7 @@ LOCATION:CenturyLink Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180315-guadalajara-seattle-sounders-fc-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180315
 DTEND;VALUE=DATE:20180316
 SUMMARY:GUADALAJARA | Champions Cup | Quarts de final | 🏟️ | Seattle S
@@ -387,7 +254,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180315-guadalajara-seattle-sounders-fc@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180315T040000Z
 DTEND:20180315T054500Z
 SUMMARY:Guadalajara 3-0 Seattle Sounders FC
@@ -396,7 +263,7 @@ LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180405-guadalajara-new-york-red-bulls-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180405
 DTEND;VALUE=DATE:20180406
 SUMMARY:GUADALAJARA | Champions Cup | Semifinals | 🏟️ | New York Red B
@@ -406,7 +273,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180405-guadalajara-new-york-red-bulls@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180405T030000Z
 DTEND:20180405T044500Z
 SUMMARY:Guadalajara 1-0 New York Red Bulls
@@ -415,7 +282,7 @@ LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180411-new-york-red-bulls-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180411
 DTEND;VALUE=DATE:20180412
 SUMMARY:GUADALAJARA | Champions Cup | Semifinals | ✈️ | New York Red Bu
@@ -425,7 +292,7 @@ DESCRIPTION:Inici: 02:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180411-new-york-red-bulls-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180411T000000Z
 DTEND:20180411T014500Z
 SUMMARY:New York Red Bulls 0-0 Guadalajara
@@ -434,7 +301,7 @@ LOCATION:Red Bull Arena\, Harrison
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180418-toronto-fc-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180418
 DTEND;VALUE=DATE:20180419
 SUMMARY:GUADALAJARA | Champions Cup | Anada | ✈️ | Toronto FC
@@ -443,7 +310,7 @@ DESCRIPTION:Inici: 02:15 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180418-toronto-fc-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180418T001500Z
 DTEND:20180418T020000Z
 SUMMARY:Toronto FC 1-2 Guadalajara
@@ -452,7 +319,7 @@ LOCATION:BMO Field\, Toronto
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180426-guadalajara-toronto-fc-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20180426
 DTEND;VALUE=DATE:20180427
 SUMMARY:GUADALAJARA | Champions Cup | Tornada | 🏟️ | Toronto FC
@@ -461,7 +328,7 @@ DESCRIPTION:Inici: 04:30 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180426-guadalajara-toronto-fc@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20180426T023000Z
 DTEND:20180426T041500Z
 SUMMARY:Guadalajara 1-2 Toronto FC
@@ -508,44 +375,6 @@ DESCRIPTION:FIFA Club World Cup\nEspérance de Tunis won 6–5 on penalties
 LOCATION:Hazza bin Zayed Stadium\, Al Ain
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20221112-guadalajara-ponferradina-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221112
-DTEND;VALUE=DATE:20221113
-SUMMARY:GUADALAJARA | Copa del Rey | Primera ronda | 🏟️ | SD Ponferrad
- ina 🇪🇸
-DESCRIPTION:Inici: 18:00 (Europe/Madrid) · Copa del Rey\nEstadi: Pedro Esc
- artín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221112-guadalajara-ponferradina@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20221112T170000Z
-DTEND:20221112T184500Z
-SUMMARY:Guadalajara 2-1 SD Ponferradina
-DESCRIPTION:Copa del Rey
-LOCATION:Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221220-guadalajara-elche-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221220
-DTEND;VALUE=DATE:20221221
-SUMMARY:GUADALAJARA | Copa del Rey | Segona ronda | 🏟️ | Elche CF 🇪
- 🇸
-DESCRIPTION:Inici: 19:00 (Europe/Madrid) · Copa del Rey\nEstadi: Pedro Esc
- artín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221220-guadalajara-elche@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20221220T180000Z
-DTEND:20221220T194500Z
-SUMMARY:Guadalajara 0-3 Elche CF
-DESCRIPTION:Copa del Rey
-LOCATION:Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
 UID:leaguescup-20230728-guadalajara-fc-cincinnati-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230728
@@ -583,7 +412,7 @@ LOCATION:Children's Mercy Park\, Kansas City\, Kansas
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240208-forge-fc-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20240208
 DTEND;VALUE=DATE:20240209
 SUMMARY:GUADALAJARA | Champions Cup | Round one | ✈️ | Forge FC
@@ -592,7 +421,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240208-forge-fc-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20240208T000000Z
 DTEND:20240208T014500Z
 SUMMARY:Forge FC 1-3 Guadalajara
@@ -601,7 +430,7 @@ LOCATION:Tim Hortons Field\, Hamilton
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240214-guadalajara-forge-fc-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20240214
 DTEND;VALUE=DATE:20240215
 SUMMARY:GUADALAJARA | Champions Cup | Round one | 🏟️ | Forge FC
@@ -610,7 +439,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240214-guadalajara-forge-fc@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20240214T040000Z
 DTEND:20240214T054500Z
 SUMMARY:Guadalajara 2-1 Forge FC
@@ -619,7 +448,7 @@ LOCATION:Estadio Akron\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240307-guadalajara-club-america-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20240307
 DTEND;VALUE=DATE:20240308
 SUMMARY:GUADALAJARA | Champions Cup | Vuitens de final | 🏟️ | Club Am
@@ -629,7 +458,7 @@ DESCRIPTION:Inici: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240307-guadalajara-club-america@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20240307T040000Z
 DTEND:20240307T054500Z
 SUMMARY:Guadalajara 0-3 Club América
@@ -638,7 +467,7 @@ LOCATION:Estadio Akron\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240314-club-america-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20240314
 DTEND;VALUE=DATE:20240315
 SUMMARY:GUADALAJARA | Champions Cup | Vuitens de final | ✈️ | Club Amé
@@ -648,7 +477,7 @@ DESCRIPTION:Inici: 05:30 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240314-club-america-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20240314T043000Z
 DTEND:20240314T061500Z
 SUMMARY:Club América 2-3 Guadalajara
@@ -693,7 +522,7 @@ LOCATION:Dignity Health Sports Park\, Carson\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250207-cibao-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20250207
 DTEND;VALUE=DATE:20250208
 SUMMARY:GUADALAJARA | Champions Cup | Round one | ✈️ | Cibao
@@ -702,7 +531,7 @@ DESCRIPTION:Inici: 01:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250207-cibao-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20250207T000000Z
 DTEND:20250207T014500Z
 SUMMARY:Cibao 1-1 Guadalajara
@@ -711,7 +540,7 @@ LOCATION:Estadio Cibao FC\, Santiago de los Caballeros
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250213-guadalajara-cibao-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:GUADALAJARA | Champions Cup | Round one | 🏟️ | Cibao
@@ -720,7 +549,7 @@ DESCRIPTION:Inici: 03:00 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250213-guadalajara-cibao@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20250213T020000Z
 DTEND:20250213T034500Z
 SUMMARY:Guadalajara 3-0 Cibao
@@ -729,7 +558,7 @@ LOCATION:Estadio Akron\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250306-guadalajara-club-america-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:GUADALAJARA | Champions Cup | Vuitens de final | 🏟️ | Club Am
@@ -739,7 +568,7 @@ DESCRIPTION:Inici: 03:30 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250306-guadalajara-club-america@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20250306T023000Z
 DTEND:20250306T041500Z
 SUMMARY:Guadalajara 1-0 Club América
@@ -748,7 +577,7 @@ LOCATION:Estadio Akron\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250313-club-america-guadalajara-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:GUADALAJARA | Champions Cup | Vuitens de final | ✈️ | Club Amé
@@ -758,7 +587,7 @@ DESCRIPTION:Inici: 05:30 (Europe/Madrid) · CONCACAF Champions Cup\nEstadi:
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20250313-club-america-guadalajara@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T015731Z
 DTSTART:20250313T043000Z
 DTEND:20250313T061500Z
 SUMMARY:Club América 4-0 Guadalajara
@@ -818,62 +647,5 @@ DTEND;VALUE=DATE:20250809
 SUMMARY:GUADALAJARA | Leagues Cup | J3 | ✈️ | FC Cincinnati
 DESCRIPTION:Inici: 01:00 (Europe/Madrid) · Leagues Cup\nEstadi: TQL Stadiu
  m\, Cincinnati\, Ohio
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251028-guadalajara-cacereno-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251028
-DTEND;VALUE=DATE:20251029
-SUMMARY:GUADALAJARA | Copa del Rey | Primera ronda - Grup 4 | 🏟️ | Cac
- ereño 🇪🇸
-DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio P
- edro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251028-guadalajara-cacereno@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20251028T190000Z
-DTEND:20251028T204500Z
-SUMMARY:Guadalajara 2-1 Cacereño
-DESCRIPTION:Copa del Rey
-LOCATION:Estadio Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251202-guadalajara-ceuta-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251202
-DTEND;VALUE=DATE:20251203
-SUMMARY:GUADALAJARA | Copa del Rey | Segona ronda - Grup 2 | 🏟️ | Ceut
- a 🇪🇸
-DESCRIPTION:Inici: 20:00 (Europe/Madrid) · Copa del Rey\nEstadi: Estadio P
- edro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251202-guadalajara-ceuta@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20251202T190000Z
-DTEND:20251202T204500Z
-SUMMARY:Guadalajara 1-0 Ceuta
-DESCRIPTION:Copa del Rey
-LOCATION:Estadio Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251216-guadalajara-barcelona-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251216
-DTEND;VALUE=DATE:20251217
-SUMMARY:GUADALAJARA | Copa del Rey | Setzens de final | 🏟️ | FC Barcel
- ona 🇪🇸
-DESCRIPTION:Inici: 21:30 (Europe/Madrid) · Copa del Rey\nEstadi: Pedro Esc
- artín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251216-guadalajara-barcelona@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20251216T203000Z
-DTEND:20251216T221500Z
-SUMMARY:Guadalajara 0-2 FC Barcelona
-DESCRIPTION:Copa del Rey
-LOCATION:Pedro Escartín\, Guadalajara
 END:VEVENT
 END:VCALENDAR

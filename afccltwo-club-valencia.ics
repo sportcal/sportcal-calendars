@@ -81,4 +81,22 @@ SUMMARY:Mohun Bagan 4-1 Club Valencia
 DESCRIPTION:AFC Champions League Two
 LOCATION:Rabindra Sarobar Stadium\, Kolkata
 END:VEVENT
+BEGIN:VEVENT
+UID:afccltwo-20220405-club-valencia-paro-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220405
+DTEND;VALUE=DATE:20220406
+SUMMARY:CLUB VALENCIA | AFC CL Two | South Asia Zone | 🏟️ | Paro
+DESCRIPTION:Inici: 19:00 (Europe/Madrid) · AFC Champions League Two\nEstad
+ i: National Football Stadium\, Malé
+END:VEVENT
+BEGIN:VEVENT
+UID:afccltwo-20220405-club-valencia-paro@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220405T170000Z
+DTEND:20220405T184500Z
+SUMMARY:Club Valencia 2-1 Paro
+DESCRIPTION:AFC Champions League Two
+LOCATION:National Football Stadium\, Malé
+END:VEVENT
 END:VCALENDAR

@@ -299,6 +299,43 @@ DESCRIPTION:Kazakhstan Cup
 LOCATION:Gani Muratbayev Stadium\, Kyzylorda
 END:VEVENT
 BEGIN:VEVENT
+UID:kazsupercup-20210303-tobol-kairat-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210303
+DTEND;VALUE=DATE:20210304
+SUMMARY:TOBOL | Kazakhstan Super Cup | Semifinals | 🏟️ | Kairat 🇰
+ 🇿
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · Kazakhstan Super Cup\nEstadi: T
+ urkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20210303-tobol-kairat@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210303T090000Z
+DTEND:20210303T104500Z
+SUMMARY:Tobol 3-3 Kairat
+DESCRIPTION:Kazakhstan Super Cup\nTobol won 4–2 on penalties.
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20210306-tobol-astana-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210306
+DTEND;VALUE=DATE:20210307
+SUMMARY:TOBOL | Kazakhstan Super Cup | Final | 🏟️ | Astana 🇰🇿
+DESCRIPTION:Inici: 10:00 (Europe/Madrid) · Kazakhstan Super Cup\nEstadi: T
+ urkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20210306-tobol-astana@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210306T090000Z
+DTEND:20210306T104500Z
+SUMMARY:Tobol 1-1 Astana
+DESCRIPTION:Kazakhstan Super Cup\nTobol won 5–4 on penalties.
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
 UID:kazcup-20210710-taraz-tobol-dia@sportcal
 DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210710
@@ -487,6 +524,24 @@ DTEND:20211121T114500Z
 SUMMARY:Tobol 0-2 Shakhter Karagandy
 DESCRIPTION:Kazakhstan Cup
 LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20220302-tobol-kairat-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:TOBOL | Kazakhstan Super Cup | Final | 🏟️ | Kairat 🇰🇿
+DESCRIPTION:Inici: 14:30 (Europe/Madrid) · Kazakhstan Super Cup\nEstadi: A
+ stana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20220302-tobol-kairat@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20220302T133000Z
+DTEND:20220302T151500Z
+SUMMARY:Tobol 2-1 Kairat
+DESCRIPTION:Kazakhstan Super Cup
+LOCATION:Astana Arena\, Nur-Sultan
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20220709-taraz-tobol-dia@sportcal
@@ -728,6 +783,43 @@ DTSTART:20231104T100000Z
 DTEND:20231104T114500Z
 SUMMARY:Ordabasy 0-1 Tobol
 DESCRIPTION:Kazakhstan Cup
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20240225-ordabasy-tobol-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:TOBOL | Kazakhstan Super Cup | Final | ✈️ | Ordabasy 🇰🇿
+DESCRIPTION:Inici: 13:00 (Europe/Madrid) · Kazakhstan Super Cup\nEstadi: M
+ ardan Sports Complex\, Aksu
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20240225-ordabasy-tobol@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20240225T120000Z
+DTEND:20240225T134500Z
+SUMMARY:Ordabasy 1-1 Tobol
+DESCRIPTION:Kazakhstan Super Cup\nTobol won 5–4 on penalties.
+LOCATION:Mardan Sports Complex\, Aksu
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20260228-kairat-almaty-tobol-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:TOBOL | Kazakhstan Super Cup | Final | ✈️ | Kairat Almaty 🇰
+ 🇿
+DESCRIPTION:Inici: 14:00 (Europe/Madrid) · Kazakhstan Super Cup\nEstadi: A
+ stana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20260228-kairat-almaty-tobol@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20260228T130000Z
+DTEND:20260228T144500Z
+SUMMARY:Kairat Almaty 2-2 Tobol
+DESCRIPTION:Kazakhstan Super Cup\nTobol won 5–4 on penalties.
 LOCATION:Astana Arena\, Astana
 END:VEVENT
 BEGIN:VEVENT
