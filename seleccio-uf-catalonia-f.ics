@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Catalonia · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Catalonia (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20071227-galicia-catalonia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20071227
+DTEND;VALUE=DATE:20071228
+SUMMARY:Galicia 1-6 Catalonia
+DESCRIPTION:Amistós\nVigo\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20141227-basque-country-catalonia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20141227
+DTEND;VALUE=DATE:20141228
+SUMMARY:Basque Country 1-1 Catalonia
+DESCRIPTION:2015 Centenary Trophy\nBarakaldo\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20151226-catalonia-basque-country@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20151226
+DTEND;VALUE=DATE:20151227
+SUMMARY:Catalonia 1-1 Basque Country
+DESCRIPTION:2015 Centenary Trophy\nBarcelona\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20161222-galicia-catalonia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20161222
+DTEND;VALUE=DATE:20161223
+SUMMARY:Galicia 0-5 Catalonia
+DESCRIPTION:Amistós\nVilagarcia de Arousa\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Vilagarcia de Arousa
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20171222-navarre-catalonia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20171222
+DTEND;VALUE=DATE:20171223
+SUMMARY:Navarre 1-3 Catalonia
+DESCRIPTION:Amistós\nPamplona\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Pamplona
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20190121-catalonia-chile@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20190121
+DTEND;VALUE=DATE:20190122
+SUMMARY:Catalonia 0-0 Chile
+DESCRIPTION:Amistós\nL'Hospitalet de Llobregat\nFont: Viquipèdia (CC BY-S
+ A)
+LOCATION:L'Hospitalet de Llobregat
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20240407-catalonia-paraguay@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:Catalonia 5-1 Paraguay
+DESCRIPTION:Amistós\nPalamós\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Palamós
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20250601-catalonia-chile@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250601
+DTEND;VALUE=DATE:20250602
+SUMMARY:Catalonia 2-3 Chile
+DESCRIPTION:Amistós\nSant Joan Despí\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Sant Joan Despí
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-catalonia-f-20261128-catalonia-south-korea@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Catalonia 2-2 South Korea
+DESCRIPTION:Amistós\nBarcelona\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Barcelona
+END:VEVENT
+END:VCALENDAR

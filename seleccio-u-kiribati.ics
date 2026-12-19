@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kiribati · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Kiribati (selecció no oficial): amistosos i tornejos no oficials. Font: martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:oceania
+BEGIN:VEVENT
+UID:unofficial-kiribati-19790830-fiji-kiribati@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19790830
+DTEND;VALUE=DATE:19790831
+SUMMARY:Fiji 24-0 Kiribati
+DESCRIPTION:South Pacific Games\nNausori\, Fiji\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Nausori\, Fiji
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-19790831-kiribati-papua-new-guinea@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19790831
+DTEND;VALUE=DATE:19790901
+SUMMARY:Kiribati 0-13 Papua New Guinea
+DESCRIPTION:South Pacific Games\nSuva\, Fiji\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Suva\, Fiji
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-19790905-kiribati-tuvalu@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19790905
+DTEND;VALUE=DATE:19790906
+SUMMARY:Kiribati 3-3 Tuvalu
+DESCRIPTION:South Pacific Games\nNausori\, Fiji\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Nausori\, Fiji
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20030630-tuvalu-kiribati@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030630
+DTEND;VALUE=DATE:20030701
+SUMMARY:Tuvalu 3-2 Kiribati
+DESCRIPTION:South Pacific Games\nSuva\, Fiji\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Suva\, Fiji
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20030703-solomon-islands-kiribati@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030703
+DTEND;VALUE=DATE:20030704
+SUMMARY:Solomon Islands 7-0 Kiribati
+DESCRIPTION:South Pacific Games\nSuva\, Fiji\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Suva\, Fiji
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20030705-fiji-kiribati@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030705
+DTEND;VALUE=DATE:20030706
+SUMMARY:Fiji 12-0 Kiribati
+DESCRIPTION:South Pacific Games\nNausori\, Fiji\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Nausori\, Fiji
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20030707-kiribati-vanuatu@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030707
+DTEND;VALUE=DATE:20030708
+SUMMARY:Kiribati 0-18 Vanuatu
+DESCRIPTION:South Pacific Games\nLautoka\, Fiji\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Lautoka\, Fiji
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20110830-fiji-kiribati@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110830
+DTEND;VALUE=DATE:20110831
+SUMMARY:Fiji 9-0 Kiribati
+DESCRIPTION:Pacific Games\nBoulari\, New Caledonia\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Boulari\, New Caledonia
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20110901-cook-islands-kiribati@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110901
+DTEND;VALUE=DATE:20110902
+SUMMARY:Cook Islands 3-0 Kiribati
+DESCRIPTION:Pacific Games\nBoulari\, New Caledonia\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Boulari\, New Caledonia
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20110903-kiribati-papua-new-guinea@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110903
+DTEND;VALUE=DATE:20110904
+SUMMARY:Kiribati 1-17 Papua New Guinea
+DESCRIPTION:Pacific Games\nBoulari\, New Caledonia\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Boulari\, New Caledonia
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20110905-kiribati-tahiti@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110905
+DTEND;VALUE=DATE:20110906
+SUMMARY:Kiribati 1-17 Tahiti
+DESCRIPTION:Pacific Games\nBoulari\, New Caledonia\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Boulari\, New Caledonia
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-kiribati-20270125-kiribati-tuvalu@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Kiribati - Tuvalu
+DESCRIPTION:Four Nations Cup\nAuckland\, New Zealand\nFont: martj42/interna
+ tional_results (CC0)
+LOCATION:Auckland\, New Zealand
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basque Country · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Basque Country (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20060902-basque-country-argentina@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20060902
+DTEND;VALUE=DATE:20060903
+SUMMARY:Basque Country 2-4 Argentina
+DESCRIPTION:Amistós\nIrun\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Irun
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20070406-argentina-basque-country@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20070406
+DTEND;VALUE=DATE:20070407
+SUMMARY:Argentina 4-2 Basque Country
+DESCRIPTION:Amistós\nBuenos Aires\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20080621-basque-country-chile-under-20@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20080621
+DTEND;VALUE=DATE:20080622
+SUMMARY:Basque Country 2-1 Chile under-20
+DESCRIPTION:Amistós\nIrun\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Irun
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20120623-basque-country-slovakia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20120623
+DTEND;VALUE=DATE:20120624
+SUMMARY:Basque Country 1-0 Slovakia
+DESCRIPTION:Amistós\nSan Sebastián\nFont: Viquipèdia (CC BY-SA)
+LOCATION:San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20140510-basque-country-republic-of-ireland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20140510
+DTEND;VALUE=DATE:20140511
+SUMMARY:Basque Country 2-0 Republic of Ireland
+DESCRIPTION:Amistós\nAzpeitia\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Azpeitia
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20141227-basque-country-catalonia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20141227
+DTEND;VALUE=DATE:20141228
+SUMMARY:Basque Country 1-1 Catalonia
+DESCRIPTION:Centenary Trophy\nBarakaldo\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20150523-estonia-basque-country@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150523
+DTEND;VALUE=DATE:20150524
+SUMMARY:Estonia 0-5 Basque Country
+DESCRIPTION:Amistós\nTallinn\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20151226-catalonia-basque-country@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20151226
+DTEND;VALUE=DATE:20151227
+SUMMARY:Catalonia 1-1 Basque Country
+DESCRIPTION:Centenary Trophy\nBarcelona\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20161126-republic-of-ireland-basque-country@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20161126
+DTEND;VALUE=DATE:20161127
+SUMMARY:Republic of Ireland 2-1 Basque Country
+DESCRIPTION:Amistós\nDublin\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20171125-basque-country-czech-republic@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20171125
+DTEND;VALUE=DATE:20171126
+SUMMARY:Basque Country 2-1 Czech Republic
+DESCRIPTION:Amistós\nEibar\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Eibar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20210411-basque-country-xi-argentina-xi@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:Basque Country XI 1-0 Argentina XI
+DESCRIPTION:Basque County International Women's Cup\nSan Sebastián\nFont: 
+ Viquipèdia (CC BY-SA)
+LOCATION:San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20210411-basque-country-xi-venezuela-xi@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:Basque Country XI 0-0 Venezuela XI
+DESCRIPTION:Basque County International Women's Cup\nSan Sebastián\nFont: 
+ Viquipèdia (CC BY-SA)
+LOCATION:San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-basque-country-f-20221220-basque-country-chile@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:Basque Country 3-0 Chile
+DESCRIPTION:Amistós\nVitoria-Gasteiz\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Vitoria-Gasteiz
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tibet · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Tibet (selecció no oficial): amistosos i tornejos no oficials. Font: martj42/womens-international-results (Unlicense).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:asia
+BEGIN:VEVENT
+UID:unofficial-tibet-f-20220701-tibet-sapmi@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20220701
+DTEND;VALUE=DATE:20220702
+SUMMARY:Tibet 1-13 Sápmi
+DESCRIPTION:CONIFA World Cup\nPaonta Sahib\, India\nFont: martj42/womens-in
+ ternational-results (Unlicense)
+LOCATION:Paonta Sahib\, India
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-tibet-f-20220703-sapmi-tibet@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20220703
+DTEND;VALUE=DATE:20220704
+SUMMARY:Sápmi 9-0 Tibet
+DESCRIPTION:CONIFA World Cup\nPaonta Sahib\, India\nFont: martj42/womens-in
+ ternational-results (Unlicense)
+LOCATION:Paonta Sahib\, India
+END:VEVENT
+END:VCALENDAR

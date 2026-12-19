@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gozo · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Gozo (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA) + martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:unofficial-gozo-f-20100603-gozo-padania@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20100603
+DTEND;VALUE=DATE:20100604
+SUMMARY:Gozo 0-4 Padania
+DESCRIPTION:2010 Viva World Cup Final – 1st leg\nXewkija\, Gozo\nFont: Vi
+ quipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Xewkija\, Gozo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-f-20100605-gozo-padania@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20100605
+DTEND;VALUE=DATE:20100606
+SUMMARY:Gozo 0-3 Padania
+DESCRIPTION:2010 Viva World Cup Final – 2nd leg\nXewkija\, Gozo\nFont: Vi
+ quipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Xewkija\, Gozo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-f-20250713-isle-of-man-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:Isle of Man 0-0 Gozo
+DESCRIPTION:2025 Island Games\, Group Stage\nDounby\, Orkney\nFont: Viquip
+ èdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Dounby\, Orkney
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-f-20250714-orkney-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250714
+DTEND;VALUE=DATE:20250715
+SUMMARY:Orkney 0-2 Gozo
+DESCRIPTION:2025 Island Games\, Group Stage\nKirkstall\, Orkney\nFont: Viqu
+ ipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Kirkstall\, Orkney
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-f-20250715-gozo-froya@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250715
+DTEND;VALUE=DATE:20250716
+SUMMARY:Gozo 2-0 Frøya
+DESCRIPTION:2025 Island Games\, Group Stage\nFirth\, Orkney\nFont: Viquipè
+ dia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Firth\, Orkney
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-f-20250717-bermuda-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250717
+DTEND;VALUE=DATE:20250718
+SUMMARY:Bermuda 3-0 Gozo
+DESCRIPTION:2025 Island Games\, Semi Final\nKirkwall\, Orkney\nFont: Viquip
+ èdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Kirkwall\, Orkney
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-f-20250718-western-isles-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250718
+DTEND;VALUE=DATE:20250719
+SUMMARY:Western Isles 3-0 Gozo
+DESCRIPTION:2025 Island Games\, Bronze Medal Game\nKirkwall\, Orkney\nFont:
+  Viquipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Kirkwall\, Orkney
+END:VEVENT
+END:VCALENDAR

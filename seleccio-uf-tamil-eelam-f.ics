@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tamil Eelam · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Tamil Eelam (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA) + martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:asia
+BEGIN:VEVENT
+UID:unofficial-tamil-eelam-f-20240604-tamil-eelam-szekely-land@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20240604
+DTEND;VALUE=DATE:20240605
+SUMMARY:Tamil Eelam 2-2 Székely Land
+DESCRIPTION:CONIFA World Cup\nBodø\, Norway\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+LOCATION:Bodø\, Norway
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-tamil-eelam-f-20240605-szekely-land-tamil-eelam@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20240605
+DTEND;VALUE=DATE:20240606
+SUMMARY:Székely Land 0-1 Tamil Eelam
+DESCRIPTION:CONIFA World Cup\nBodø\, Norway\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+LOCATION:Bodø\, Norway
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-tamil-eelam-f-20240605-sapmi-tamil-eelam@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20240605
+DTEND;VALUE=DATE:20240606
+SUMMARY:Sápmi 2-0 Tamil Eelam
+DESCRIPTION:CONIFA World Cup\nBodø\, Norway\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+LOCATION:Bodø\, Norway
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-tamil-eelam-f-20240606-sapmi-tamil-eelam@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20240606
+DTEND;VALUE=DATE:20240607
+SUMMARY:Sápmi 8-0 Tamil Eelam
+DESCRIPTION:CONIFA World Cup\nBodø\, Norway\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+LOCATION:Bodø\, Norway
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-tamil-eelam-f-20240608-sapmi-tamil-eelam@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20240608
+DTEND;VALUE=DATE:20240609
+SUMMARY:Sápmi 2-1 Tamil Eelam
+DESCRIPTION:CONIFA World Cup\nBodø\, Norway\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+LOCATION:Bodø\, Norway
+END:VEVENT
+END:VCALENDAR

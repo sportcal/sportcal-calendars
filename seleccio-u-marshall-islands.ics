@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marshall Islands · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Marshall Islands (selecció no oficial): amistosos i tornejos no oficials. Font: martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:oceania
+BEGIN:VEVENT
+UID:unofficial-marshall-islands-20250814-marshall-islands-united-states-virgin-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250814
+DTEND;VALUE=DATE:20250815
+SUMMARY:Marshall Islands 0-4 United States Virgin Islands
+DESCRIPTION:Outrigger Challenge Cup\nSpringdale\, United States\nFont: mart
+ j42/international_results (CC0)
+LOCATION:Springdale\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-marshall-islands-20250816-turks-and-caicos-islands-marshall-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250816
+DTEND;VALUE=DATE:20250817
+SUMMARY:Turks and Caicos Islands 3-2 Marshall Islands
+DESCRIPTION:Outrigger Challenge Cup\nSpringdale\, United States\nFont: mart
+ j42/international_results (CC0)
+LOCATION:Springdale\, United States
+END:VEVENT
+END:VCALENDAR

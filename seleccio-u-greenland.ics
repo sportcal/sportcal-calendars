@@ -1,0 +1,811 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Greenland · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Greenland (selecció no oficial): amistosos i tornejos no oficials. Font: martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:north-america
+BEGIN:VEVENT
+UID:unofficial-greenland-19800702-faroe-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19800702
+DTEND;VALUE=DATE:19800703
+SUMMARY:Faroe Islands 6-0 Greenland
+DESCRIPTION:Amistós\nSauðárkrókur\, Iceland\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Sauðárkrókur\, Iceland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19800703-iceland-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19800703
+DTEND;VALUE=DATE:19800704
+SUMMARY:Iceland 4-1 Greenland
+DESCRIPTION:Amistós\nHúsavík\, Iceland\nFont: martj42/international_resu
+ lts (CC0)
+LOCATION:Húsavík\, Iceland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19830629-greenland-faroe-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19830629
+DTEND;VALUE=DATE:19830630
+SUMMARY:Greenland 0-0 Faroe Islands
+DESCRIPTION:Amistós\nNuuk\, Greenland\nFont: martj42/international_results
+  (CC0)
+LOCATION:Nuuk\, Greenland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19830703-greenland-faroe-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19830703
+DTEND;VALUE=DATE:19830704
+SUMMARY:Greenland 2-3 Faroe Islands
+DESCRIPTION:Amistós\nNuuk\, Greenland\nFont: martj42/international_results
+  (CC0)
+LOCATION:Nuuk\, Greenland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19840803-greenland-iceland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19840803
+DTEND;VALUE=DATE:19840804
+SUMMARY:Greenland 0-1 Iceland
+DESCRIPTION:Amistós\nFuglafjørður\, Faroe Islands\nFont: martj42/interna
+ tional_results (CC0)
+LOCATION:Fuglafjørður\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19840805-faroe-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19840805
+DTEND;VALUE=DATE:19840806
+SUMMARY:Faroe Islands 1-0 Greenland
+DESCRIPTION:Amistós\nKlaksvík\, Faroe Islands\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Klaksvík\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19840807-faroe-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19840807
+DTEND;VALUE=DATE:19840808
+SUMMARY:Faroe Islands 4-2 Greenland
+DESCRIPTION:Amistós\nTórshavn\, Faroe Islands\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Tórshavn\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19890706-greenland-shetland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890706
+DTEND;VALUE=DATE:19890707
+SUMMARY:Greenland 4-1 Shetland
+DESCRIPTION:Island Games\nVágur\, Faroe Islands\nFont: martj42/internation
+ al_results (CC0)
+LOCATION:Vágur\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19890709-faroe-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890709
+DTEND;VALUE=DATE:19890710
+SUMMARY:Faroe Islands 3-0 Greenland
+DESCRIPTION:Island Games\nFuglafjørður\, Faroe Islands\nFont: martj42/int
+ ernational_results (CC0)
+LOCATION:Fuglafjørður\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19890711-aland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890711
+DTEND;VALUE=DATE:19890712
+SUMMARY:Åland Islands 3-0 Greenland
+DESCRIPTION:Island Games\nSandur\, Faroe Islands\nFont: martj42/internation
+ al_results (CC0)
+LOCATION:Sandur\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19890712-ynys-mon-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890712
+DTEND;VALUE=DATE:19890713
+SUMMARY:Ynys Môn 1-0 Greenland
+DESCRIPTION:Island Games\nKlaksvík\, Faroe Islands\nFont: martj42/internat
+ ional_results (CC0)
+LOCATION:Klaksvík\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19910624-jersey-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910624
+DTEND;VALUE=DATE:19910625
+SUMMARY:Jersey 4-3 Greenland
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: martj42/international_res
+ ults (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19910625-faroe-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910625
+DTEND;VALUE=DATE:19910626
+SUMMARY:Faroe Islands 3-2 Greenland
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: martj42/international_res
+ ults (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19910626-shetland-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910626
+DTEND;VALUE=DATE:19910627
+SUMMARY:Shetland 5-2 Greenland
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: martj42/international_res
+ ults (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19910628-isle-of-wight-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910628
+DTEND;VALUE=DATE:19910629
+SUMMARY:Isle of Wight 3-1 Greenland
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: martj42/international_res
+ ults (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19930704-ynys-mon-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930704
+DTEND;VALUE=DATE:19930705
+SUMMARY:Ynys Môn 0-1 Greenland
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19930705-jersey-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930705
+DTEND;VALUE=DATE:19930706
+SUMMARY:Jersey 4-2 Greenland
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19930706-greenland-gibraltar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930706
+DTEND;VALUE=DATE:19930707
+SUMMARY:Greenland 5-0 Gibraltar
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19930709-greenland-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930709
+DTEND;VALUE=DATE:19930710
+SUMMARY:Greenland 1-2 Åland Islands
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19950716-gibraltar-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950716
+DTEND;VALUE=DATE:19950717
+SUMMARY:Gibraltar 0-1 Greenland
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19950717-greenland-ynys-mon@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:Greenland 1-2 Ynys Môn
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19950718-greenland-isle-of-man@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950718
+DTEND;VALUE=DATE:19950719
+SUMMARY:Greenland 4-0 Isle of Man
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19950720-greenland-isle-of-wight@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950720
+DTEND;VALUE=DATE:19950721
+SUMMARY:Greenland 1-2 Isle of Wight
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19970630-jersey-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19970630
+DTEND;VALUE=DATE:19970701
+SUMMARY:Jersey 2-1 Greenland
+DESCRIPTION:Island Games\nSt. Peter\, Jersey\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:St. Peter\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19970701-guernsey-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19970701
+DTEND;VALUE=DATE:19970702
+SUMMARY:Guernsey 0-0 Greenland
+DESCRIPTION:Island Games\nSt Helier\, Jersey\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:St Helier\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19970702-gibraltar-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19970702
+DTEND;VALUE=DATE:19970703
+SUMMARY:Gibraltar 5-1 Greenland
+DESCRIPTION:Island Games\nSt. Lawrence\, Jersey\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:St. Lawrence\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19970703-froya-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19970703
+DTEND;VALUE=DATE:19970704
+SUMMARY:Frøya 2-1 Greenland
+DESCRIPTION:Island Games\nGrouville\, Jersey\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Grouville\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19990627-greenland-saare-county@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990627
+DTEND;VALUE=DATE:19990628
+SUMMARY:Greenland 4-1 Saare County
+DESCRIPTION:Island Games\nVäskinde\, Sweden\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Väskinde\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19990628-froya-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990628
+DTEND;VALUE=DATE:19990629
+SUMMARY:Frøya 1-3 Greenland
+DESCRIPTION:Island Games\nDalhem\, Sweden\nFont: martj42/international_resu
+ lts (CC0)
+LOCATION:Dalhem\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19990629-isle-of-wight-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990629
+DTEND;VALUE=DATE:19990630
+SUMMARY:Isle of Wight 7-2 Greenland
+DESCRIPTION:Island Games\nVäskinde\, Sweden\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Väskinde\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19990701-greenland-rhodes@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990701
+DTEND;VALUE=DATE:19990702
+SUMMARY:Greenland 0-2 Rhodes
+DESCRIPTION:Island Games\nFårösund\, Sweden\nFont: martj42/international_
+ results (CC0)
+LOCATION:Fårösund\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-19990701-gotland-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990701
+DTEND;VALUE=DATE:19990702
+SUMMARY:Gotland 7-2 Greenland
+DESCRIPTION:Island Games\nNorrbacka\, Sweden\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Norrbacka\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20010630-greenland-tibet@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20010630
+DTEND;VALUE=DATE:20010701
+SUMMARY:Greenland 4-1 Tibet
+DESCRIPTION:Amistós\nCopenhagen\, Denmark\nFont: martj42/international_res
+ ults (CC0)
+LOCATION:Copenhagen\, Denmark
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20010708-isle-of-wight-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20010708
+DTEND;VALUE=DATE:20010709
+SUMMARY:Isle of Wight 0-0 Greenland
+DESCRIPTION:Island Games\nPeel\, Isle of Man\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Peel\, Isle of Man
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20010709-greenland-rhodes@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20010709
+DTEND;VALUE=DATE:20010710
+SUMMARY:Greenland 0-2 Rhodes
+DESCRIPTION:Island Games\nRamsey\, Isle of Man\nFont: martj42/international
+ _results (CC0)
+LOCATION:Ramsey\, Isle of Man
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20010712-greenland-falkland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20010712
+DTEND;VALUE=DATE:20010713
+SUMMARY:Greenland 4-0 Falkland Islands
+DESCRIPTION:Island Games\nBraddan\, Isle of Man\nFont: martj42/internationa
+ l_results (CC0)
+LOCATION:Braddan\, Isle of Man
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20010713-greenland-saare-county@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20010713
+DTEND;VALUE=DATE:20010714
+SUMMARY:Greenland 2-0 Saare County
+DESCRIPTION:Island Games\nRamsey\, Isle of Man\nFont: martj42/international
+ _results (CC0)
+LOCATION:Ramsey\, Isle of Man
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20030629-isle-of-wight-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030629
+DTEND;VALUE=DATE:20030630
+SUMMARY:Isle of Wight 1-2 Greenland
+DESCRIPTION:Island Games\nSaint Martin\, Guernsey\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Saint Martin\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20030630-gibraltar-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030630
+DTEND;VALUE=DATE:20030701
+SUMMARY:Gibraltar 2-0 Greenland
+DESCRIPTION:Island Games\nSaint Martin\, Guernsey\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Saint Martin\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20030701-greenland-sark@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030701
+DTEND;VALUE=DATE:20030702
+SUMMARY:Greenland 16-0 Sark
+DESCRIPTION:Island Games\nSaint Martin\, Guernsey\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Saint Martin\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20030703-alderney-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030703
+DTEND;VALUE=DATE:20030704
+SUMMARY:Alderney 0-3 Greenland
+DESCRIPTION:Island Games\nSaint Sampson\, Guernsey\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20030704-gotland-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20030704
+DTEND;VALUE=DATE:20030705
+SUMMARY:Gotland 2-1 Greenland
+DESCRIPTION:Island Games\nSaint Sampson\, Guernsey\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20050710-greenland-ynys-mon@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20050710
+DTEND;VALUE=DATE:20050711
+SUMMARY:Greenland 0-0 Ynys Môn
+DESCRIPTION:Island Games\nShetland\, Scotland\nFont: martj42/international_
+ results (CC0)
+LOCATION:Shetland\, Scotland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20050711-orkney-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20050711
+DTEND;VALUE=DATE:20050712
+SUMMARY:Orkney 1-2 Greenland
+DESCRIPTION:Island Games\nShetland\, Scotland\nFont: martj42/international_
+ results (CC0)
+LOCATION:Shetland\, Scotland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20050712-western-isles-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20050712
+DTEND;VALUE=DATE:20050713
+SUMMARY:Western Isles 4-4 Greenland
+DESCRIPTION:Island Games\nShetland\, Scotland\nFont: martj42/international_
+ results (CC0)
+LOCATION:Shetland\, Scotland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20050713-greenland-guernsey@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20050713
+DTEND;VALUE=DATE:20050714
+SUMMARY:Greenland 0-6 Guernsey
+DESCRIPTION:Island Games\nShetland\, Scotland\nFont: martj42/international_
+ results (CC0)
+LOCATION:Shetland\, Scotland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20050715-aland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20050715
+DTEND;VALUE=DATE:20050716
+SUMMARY:Åland Islands 3-2 Greenland
+DESCRIPTION:Island Games\nShetland\, Scotland\nFont: martj42/international_
+ results (CC0)
+LOCATION:Shetland\, Scotland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20060529-northern-cyprus-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20060529
+DTEND;VALUE=DATE:20060530
+SUMMARY:Northern Cyprus 1-0 Greenland
+DESCRIPTION:FIFI Wild Cup\nHamburg\, Germany\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Hamburg\, Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20060531-greenland-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20060531
+DTEND;VALUE=DATE:20060601
+SUMMARY:Greenland 2-4 Zanzibar
+DESCRIPTION:FIFI Wild Cup\nHamburg\, Germany\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Hamburg\, Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20061119-gagauzia-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20061119
+DTEND;VALUE=DATE:20061120
+SUMMARY:Găgăuzia 0-2 Greenland
+DESCRIPTION:ELF Cup\nKyrenia\, Northern Cyprus\nFont: martj42/international
+ _results (CC0)
+LOCATION:Kyrenia\, Northern Cyprus
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20061120-greenland-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20061120
+DTEND;VALUE=DATE:20061121
+SUMMARY:Greenland 1-1 Zanzibar
+DESCRIPTION:ELF Cup\nGazimağusa\, Northern Cyprus\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Gazimağusa\, Northern Cyprus
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20061121-greenland-kyrgyzstan@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20061121
+DTEND;VALUE=DATE:20061122
+SUMMARY:Greenland 0-1 Kyrgyzstan
+DESCRIPTION:ELF Cup\nKyrenia\, Northern Cyprus\nFont: martj42/international
+ _results (CC0)
+LOCATION:Kyrenia\, Northern Cyprus
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20090628-aland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090628
+DTEND;VALUE=DATE:20090629
+SUMMARY:Åland Islands 4-2 Greenland
+DESCRIPTION:Island Games\nMariehamn\, Finland\nFont: martj42/international_
+ results (CC0)
+LOCATION:Mariehamn\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20090629-menorca-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090629
+DTEND;VALUE=DATE:20090630
+SUMMARY:Menorca 6-0 Greenland
+DESCRIPTION:Island Games\nSund\, Finland\nFont: martj42/international_resul
+ ts (CC0)
+LOCATION:Sund\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20090630-greenland-shetland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090630
+DTEND;VALUE=DATE:20090701
+SUMMARY:Greenland 3-1 Shetland
+DESCRIPTION:Island Games\nSund\, Finland\nFont: martj42/international_resul
+ ts (CC0)
+LOCATION:Sund\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20090702-gotland-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090702
+DTEND;VALUE=DATE:20090703
+SUMMARY:Gotland 4-2 Greenland
+DESCRIPTION:Island Games\nJomala\, Finland\nFont: martj42/international_res
+ ults (CC0)
+LOCATION:Jomala\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20110626-rhodes-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110626
+DTEND;VALUE=DATE:20110627
+SUMMARY:Rhodes 2-1 Greenland
+DESCRIPTION:Island Games\nBrading\, England\nFont: martj42/international_re
+ sults (CC0)
+LOCATION:Brading\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20110627-greenland-menorca@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110627
+DTEND;VALUE=DATE:20110628
+SUMMARY:Greenland 2-3 Menorca
+DESCRIPTION:Island Games\nEast Cowes\, England\nFont: martj42/international
+ _results (CC0)
+LOCATION:East Cowes\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20110628-greenland-jersey@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110628
+DTEND;VALUE=DATE:20110629
+SUMMARY:Greenland 1-2 Jersey
+DESCRIPTION:Island Games\nFreshwater\, England\nFont: martj42/international
+ _results (CC0)
+LOCATION:Freshwater\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20110630-greenland-western-isles@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110630
+DTEND;VALUE=DATE:20110701
+SUMMARY:Greenland 1-0 Western Isles
+DESCRIPTION:Island Games\nShanklin\, England\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Shanklin\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20130714-bermuda-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20130714
+DTEND;VALUE=DATE:20130715
+SUMMARY:Bermuda 3-0 Greenland
+DESCRIPTION:Island Games\nHamilton\, Bermuda\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Hamilton\, Bermuda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20130715-greenland-froya@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20130715
+DTEND;VALUE=DATE:20130716
+SUMMARY:Greenland 12-0 Frøya
+DESCRIPTION:Island Games\nHamilton\, Bermuda\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Hamilton\, Bermuda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20130717-falkland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20130717
+DTEND;VALUE=DATE:20130718
+SUMMARY:Falkland Islands 0-9 Greenland
+DESCRIPTION:Island Games\nHamilton\, Bermuda\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Hamilton\, Bermuda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20130718-bermuda-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20130718
+DTEND;VALUE=DATE:20130719
+SUMMARY:Bermuda 1-0 Greenland
+DESCRIPTION:Island Games\nHamilton\, Bermuda\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Hamilton\, Bermuda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20150628-greenland-menorca@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150628
+DTEND;VALUE=DATE:20150629
+SUMMARY:Greenland 2-2 Menorca
+DESCRIPTION:Island Games\nGrouville\, Jersey\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Grouville\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20150629-aland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150629
+DTEND;VALUE=DATE:20150630
+SUMMARY:Åland Islands 0-2 Greenland
+DESCRIPTION:Island Games\nSt. Clement\, Jersey\nFont: martj42/international
+ _results (CC0)
+LOCATION:St. Clement\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20150630-greenland-saare-county@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150630
+DTEND;VALUE=DATE:20150701
+SUMMARY:Greenland 2-1 Saare County
+DESCRIPTION:Island Games\nGrouville\, Jersey\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Grouville\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20150702-isle-of-wight-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150702
+DTEND;VALUE=DATE:20150703
+SUMMARY:Isle of Wight 1-2 Greenland
+DESCRIPTION:Island Games\nSt. Clement\, Jersey\nFont: martj42/international
+ _results (CC0)
+LOCATION:St. Clement\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20170625-western-isles-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170625
+DTEND;VALUE=DATE:20170626
+SUMMARY:Western Isles 0-3 Greenland
+DESCRIPTION:Island Games\nDalhem\, Sweden\nFont: martj42/international_resu
+ lts (CC0)
+LOCATION:Dalhem\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20170626-froya-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170626
+DTEND;VALUE=DATE:20170627
+SUMMARY:Frøya 2-2 Greenland
+DESCRIPTION:Island Games\nHemse\, Sweden\nFont: martj42/international_resul
+ ts (CC0)
+LOCATION:Hemse\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20170627-gotland-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170627
+DTEND;VALUE=DATE:20170628
+SUMMARY:Gotland 0-1 Greenland
+DESCRIPTION:Island Games\nVisby\, Sweden\nFont: martj42/international_resul
+ ts (CC0)
+LOCATION:Visby\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20170629-greenland-menorca@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170629
+DTEND;VALUE=DATE:20170630
+SUMMARY:Greenland 1-1 Menorca
+DESCRIPTION:Island Games\nVäskinde\, Sweden\nFont: martj42/international_r
+ esults (CC0)
+LOCATION:Väskinde\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20170630-greenland-isle-of-man@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170630
+DTEND;VALUE=DATE:20170701
+SUMMARY:Greenland 0-6 Isle of Man
+DESCRIPTION:Island Games\nVisby\, Sweden\nFont: martj42/international_resul
+ ts (CC0)
+LOCATION:Visby\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20230709-orkney-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230709
+DTEND;VALUE=DATE:20230710
+SUMMARY:Orkney 2-2 Greenland
+DESCRIPTION:Island Games\nSaint Martin\, Guernsey\nFont: martj42/internatio
+ nal_results (CC0)
+LOCATION:Saint Martin\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20230710-greenland-froya@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:Greenland 2-0 Frøya
+DESCRIPTION:Island Games\nSaint Sampson\, Guernsey\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20230713-shetland-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230713
+DTEND;VALUE=DATE:20230714
+SUMMARY:Shetland 5-1 Greenland
+DESCRIPTION:Island Games\nSaint Sampson\, Guernsey\nFont: martj42/internati
+ onal_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20240601-greenland-turkmenistan@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20240601
+DTEND;VALUE=DATE:20240602
+SUMMARY:Greenland 0-5 Turkmenistan
+DESCRIPTION:Amistós\nAntalya\, Turkey\nFont: martj42/international_results
+  (CC0)
+LOCATION:Antalya\, Turkey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20260603-padania-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:Padania 3-1 Greenland
+DESCRIPTION:CONIFA European Football Cup\nCarate Brianza\, Italy\nFont: mar
+ tj42/international_results (CC0)
+LOCATION:Carate Brianza\, Italy
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20260604-raetia-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:Raetia 1-4 Greenland
+DESCRIPTION:CONIFA European Football Cup\nCarate Brianza\, Italy\nFont: mar
+ tj42/international_results (CC0)
+LOCATION:Carate Brianza\, Italy
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-greenland-20260606-greenland-canton-ticino@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+SUMMARY:Greenland 3-2 Canton Ticino
+DESCRIPTION:CONIFA European Football Cup\nCarate Brianza\, Italy\nFont: mar
+ tj42/international_results (CC0)
+LOCATION:Carate Brianza\, Italy
+END:VEVENT
+END:VCALENDAR

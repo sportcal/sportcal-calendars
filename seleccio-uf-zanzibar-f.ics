@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zanzibar · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Zanzibar (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA) + martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:F
+X-SPORTCAL-CONTINENT:africa
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20160911-zanzibar-burundi@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20160911
+DTEND;VALUE=DATE:20160912
+SUMMARY:Zanzibar 1-10 Burundi
+DESCRIPTION:CECAFA Championship\nJinja\, Uganda\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Jinja\, Uganda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20160913-uganda-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20160913
+DTEND;VALUE=DATE:20160914
+SUMMARY:Uganda 9-0 Zanzibar
+DESCRIPTION:CECAFA Championship\nJinja\, Uganda\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Jinja\, Uganda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20160915-kenya-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20160915
+DTEND;VALUE=DATE:20160916
+SUMMARY:Kenya 11-0 Zanzibar
+DESCRIPTION:CECAFA Championship\nJinja\, Uganda\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Jinja\, Uganda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20191116-burundi-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:Burundi 5-0 Zanzibar
+DESCRIPTION:CECAFA Championship\nMbagala\, Tanzania\nFont: Viquipèdia (CC 
+ BY-SA) + martj42/international_results (CC0)
+LOCATION:Mbagala\, Tanzania
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20191118-south-sudan-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20191118
+DTEND;VALUE=DATE:20191119
+SUMMARY:South Sudan 5-0 Zanzibar
+DESCRIPTION:CECAFA Championship\nMbagala\, Tanzania\nFont: Viquipèdia (CC 
+ BY-SA) + martj42/international_results (CC0)
+LOCATION:Mbagala\, Tanzania
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20191120-tanzania-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20191120
+DTEND;VALUE=DATE:20191121
+SUMMARY:Tanzania 7-0 Zanzibar
+DESCRIPTION:CECAFA Championship\nMbagala\, Tanzania\nFont: Viquipèdia (CC 
+ BY-SA) + martj42/international_results (CC0)
+LOCATION:Mbagala\, Tanzania
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20220602-zanzibar-ethiopia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20220602
+DTEND;VALUE=DATE:20220603
+SUMMARY:Zanzibar 0-5 Ethiopia
+DESCRIPTION:CECAFA Championship\nNjeru\, Uganda\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Njeru\, Uganda
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20220604-south-sudan-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20220604
+DTEND;VALUE=DATE:20220605
+SUMMARY:South Sudan 1-0 Zanzibar
+DESCRIPTION:CECAFA Women's Championship 2022\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-zanzibar-f-20220606-tanzania-zanzibar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20220606
+DTEND;VALUE=DATE:20220607
+SUMMARY:Tanzania 12-0 Zanzibar
+DESCRIPTION:CECAFA Championship\nNjeru\, Uganda\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Njeru\, Uganda
+END:VEVENT
+END:VCALENDAR

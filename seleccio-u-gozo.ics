@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gozo · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Gozo (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA) + martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:unofficial-gozo-20090622-provence-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090622
+DTEND;VALUE=DATE:20090623
+SUMMARY:Provence 3-1 Gozo
+DESCRIPTION:2009 Viva World Cup\nNovara\, Italy\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Novara\, Italy
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20090624-sapmi-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090624
+DTEND;VALUE=DATE:20090625
+SUMMARY:Sápmi 7-2 Gozo
+DESCRIPTION:2009 Viva World Cup\nBrescia\, Italy\nFont: Viquipèdia (CC BY-
+ SA) + martj42/international_results (CC0)
+LOCATION:Brescia\, Italy
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20090626-occitania-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090626
+DTEND;VALUE=DATE:20090627
+SUMMARY:Occitania 0-2 Gozo
+DESCRIPTION:2009 Viva World Cup\nBrescia\, Italy\nFont: Viquipèdia (CC BY-
+ SA) + martj42/international_results (CC0)
+LOCATION:Brescia\, Italy
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20100531-gozo-padania@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20100531
+DTEND;VALUE=DATE:20100601
+SUMMARY:Gozo 1-2 Padania
+DESCRIPTION:2010 Viva World Cup\nXewkija\, Gozo\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Xewkija\, Gozo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20100602-gozo-occitania@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20100602
+DTEND;VALUE=DATE:20100603
+SUMMARY:Gozo 0-5 Occitania
+DESCRIPTION:2010 Viva World Cup\nXewkija\, Gozo\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Xewkija\, Gozo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20100604-gozo-provence@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20100604
+DTEND;VALUE=DATE:20100605
+SUMMARY:Gozo 2-1 Provence
+DESCRIPTION:2010 Viva World Cup\nXewkija\, Gozo\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Xewkija\, Gozo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20100923-two-sicilies-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20100923
+DTEND;VALUE=DATE:20100924
+SUMMARY:Two Sicilies 2-1 Gozo
+DESCRIPTION:2010 Mediterranean Trophy\nMercogliano\, Italy\nFont: Viquipèd
+ ia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Mercogliano\, Italy
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20120114-gozo-raetia@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20120114
+DTEND;VALUE=DATE:20120115
+SUMMARY:Gozo 17-1 Raetia
+DESCRIPTION:Amistós\nXewkija\, Gozo\nFont: Viquipèdia (CC BY-SA) + martj4
+ 2/international_results (CC0)
+LOCATION:Xewkija\, Gozo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20121228-gozo-cilento@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20121228
+DTEND;VALUE=DATE:20121229
+SUMMARY:Gozo 1-0 Cilento
+DESCRIPTION:2012 Gozo Cup semi-final\nXewkija\, Gozo\nFont: Viquipèdia (CC
+  BY-SA) + martj42/international_results (CC0)
+LOCATION:Xewkija\, Gozo
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20230709-jersey-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230709
+DTEND;VALUE=DATE:20230710
+SUMMARY:Jersey 1-0 Gozo
+DESCRIPTION:2023 Island Games\, Group Stage\nSaint Sampson\, Guernsey\nFont
+ : Viquipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20230710-gozo-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:Gozo 3-0 Saint Helena
+DESCRIPTION:2023 Island Games\, Group Stage\nSaint Sampson\, Guernsey\nFont
+ : Viquipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20230711-menorca-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230711
+DTEND;VALUE=DATE:20230712
+SUMMARY:Menorca 0-1 Gozo
+DESCRIPTION:2023 Island Games\, Group Stage\nSaint Martin\, Guernsey\nFont:
+  Viquipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Martin\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20230713-guernsey-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230713
+DTEND;VALUE=DATE:20230714
+SUMMARY:Guernsey 1-0 Gozo
+DESCRIPTION:2023 Island Games\, 5th place play-off\nSaint Martin\, Guernsey
+ \nFont: Viquipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Martin\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20250713-gozo-shetland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:Gozo 0-0 Shetland
+DESCRIPTION:2025 Island Games\, Group Stage\nKirkwall\, Orkney\nFont: Viqui
+ pèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Kirkwall\, Orkney
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20250714-jersey-gozo@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250714
+DTEND;VALUE=DATE:20250715
+SUMMARY:Jersey 2-0 Gozo
+DESCRIPTION:2025 Island Games\, Group Stage\nHolm\, Orkney\nFont: Viquipèd
+ ia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Holm\, Orkney
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-gozo-20250717-gozo-western-isles@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20250717
+DTEND;VALUE=DATE:20250718
+SUMMARY:Gozo 3-3 Western Isles
+DESCRIPTION:2025 Island Games\, 7th place play-off\nDounby\, Orkney\nFont: 
+ Viquipèdia (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Dounby\, Orkney
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saint Helena · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Saint Helena (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:africa
+BEGIN:VEVENT
+UID:unofficial-saint-helena-19491112-lockheed-leamington-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19491112
+DTEND;VALUE=DATE:19491113
+SUMMARY:Lockheed Leamington 15-3 Saint Helena
+DESCRIPTION:Amistós\nLeamington\, England\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Leamington\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20190610-holyhead-hotspur-reserves-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20190610
+DTEND;VALUE=DATE:20190611
+SUMMARY:Holyhead Hotspur Reserves 0-2 Saint Helena
+DESCRIPTION:Amistós\nBangor\, Wales\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Bangor\, Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20190612-anglesey-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20190612
+DTEND;VALUE=DATE:20190613
+SUMMARY:Anglesey 7-2 Saint Helena
+DESCRIPTION:Amistós\nAnglesey\, Wales\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Anglesey\, Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20190616-shetland-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20190616
+DTEND;VALUE=DATE:20190617
+SUMMARY:Shetland 6-1 Saint Helena
+DESCRIPTION:Inter Games Football Tournament\nAnglesey\, Wales\nFont: Viquip
+ èdia (CC BY-SA)
+LOCATION:Anglesey\, Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20190618-guernsey-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20190618
+DTEND;VALUE=DATE:20190619
+SUMMARY:Guernsey 9-0 Saint Helena
+DESCRIPTION:Inter Games Football Tournament\nAnglesey\, Wales\nFont: Viquip
+ èdia (CC BY-SA)
+LOCATION:Anglesey\, Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20190620-western-isles-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20190620
+DTEND;VALUE=DATE:20190621
+SUMMARY:Western Isles 2-1 Saint Helena
+DESCRIPTION:Inter Games Football Tournament\nAnglesey\, Wales\nFont: Viquip
+ èdia (CC BY-SA)
+LOCATION:Anglesey\, Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20230709-menorca-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230709
+DTEND;VALUE=DATE:20230710
+SUMMARY:Menorca 5-0 Saint Helena
+DESCRIPTION:Island Games\nGuernsey\, Guernsey\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Guernsey\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20230710-gozo-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:Gozo 3-0 Saint Helena
+DESCRIPTION:Island Games\nGuernsey\, Guernsey\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Guernsey\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20230711-jersey-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230711
+DTEND;VALUE=DATE:20230712
+SUMMARY:Jersey 5-0 Saint Helena
+DESCRIPTION:Island Games\nGuernsey\, Guernsey\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Guernsey\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-saint-helena-20230713-froya-saint-helena@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230713
+DTEND;VALUE=DATE:20230714
+SUMMARY:Frøya 4-2 Saint Helena
+DESCRIPTION:Island Games\nGuernsey\, Guernsey\nFont: Viquipèdia (CC BY-SA)
+LOCATION:Guernsey\, Guernsey
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,507 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Åland · Seleccions no oficials
+X-WR-CALDESC:Tots els partits de Åland (selecció no oficial): amistosos i tornejos no oficials. Font: Viquipèdia (CC BY-SA) + martj42/international_results (CC0).
+X-SPORTCAL-KIND:unofficial-national-team
+X-SPORTCAL-SEX:M
+X-SPORTCAL-CONTINENT:europe
+BEGIN:VEVENT
+UID:unofficial-aland-19890708-aland-islands-ynys-mon@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890708
+DTEND;VALUE=DATE:19890709
+SUMMARY:Åland Islands 4-5 Ynys Môn
+DESCRIPTION:Island Games\nSandavágur\, Faroe Islands\nFont: Viquipèdia (C
+ C BY-SA) + martj42/international_results (CC0)
+LOCATION:Sandavágur\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19890709-aland-islands-shetland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890709
+DTEND;VALUE=DATE:19890710
+SUMMARY:Åland Islands 2-0 Shetland
+DESCRIPTION:Island Games\nKlaksvík\, Faroe Islands\nFont: Viquipèdia (CC 
+ BY-SA) + martj42/international_results (CC0)
+LOCATION:Klaksvík\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19890711-aland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890711
+DTEND;VALUE=DATE:19890712
+SUMMARY:Åland Islands 3-0 Greenland
+DESCRIPTION:Island Games\nSandur\, Faroe Islands\nFont: Viquipèdia (CC BY-
+ SA) + martj42/international_results (CC0)
+LOCATION:Sandur\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19890712-faroe-islands-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19890712
+DTEND;VALUE=DATE:19890713
+SUMMARY:Faroe Islands 7-1 Åland Islands
+DESCRIPTION:Island Games\nTórshavn\, Faroe Islands\nFont: Viquipèdia (CC 
+ BY-SA) + martj42/international_results (CC0)
+LOCATION:Tórshavn\, Faroe Islands
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19910624-aland-islands-isle-of-wight@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910624
+DTEND;VALUE=DATE:19910625
+SUMMARY:Åland Islands 1-0 Isle of Wight
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: Viquipèdia (CC BY-SA) + 
+ martj42/international_results (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19910625-aland-islands-guernsey@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910625
+DTEND;VALUE=DATE:19910626
+SUMMARY:Åland Islands 2-0 Guernsey
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: Viquipèdia (CC BY-SA) + 
+ martj42/international_results (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19910626-aland-islands-ynys-mon@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910626
+DTEND;VALUE=DATE:19910627
+SUMMARY:Åland Islands 0-1 Ynys Môn
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: Viquipèdia (CC BY-SA) + 
+ martj42/international_results (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19910628-aland-islands-jersey@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19910628
+DTEND;VALUE=DATE:19910629
+SUMMARY:Åland Islands 0-2 Jersey
+DESCRIPTION:Island Games\nÅland\, Finland\nFont: Viquipèdia (CC BY-SA) + 
+ martj42/international_results (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19930704-aland-islands-shetland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930704
+DTEND;VALUE=DATE:19930705
+SUMMARY:Åland Islands 3-1 Shetland
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: Viquipèdia (CC BY
+ -SA) + martj42/international_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19930705-isle-of-man-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930705
+DTEND;VALUE=DATE:19930706
+SUMMARY:Isle of Man 2-0 Åland Islands
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: Viquipèdia (CC BY
+ -SA) + martj42/international_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19930706-isle-of-wight-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930706
+DTEND;VALUE=DATE:19930707
+SUMMARY:Isle of Wight 0-2 Åland Islands
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: Viquipèdia (CC BY
+ -SA) + martj42/international_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19930709-greenland-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19930709
+DTEND;VALUE=DATE:19930710
+SUMMARY:Greenland 1-2 Åland Islands
+DESCRIPTION:Island Games\nIsle of Wight\, England\nFont: Viquipèdia (CC BY
+ -SA) + martj42/international_results (CC0)
+LOCATION:Isle of Wight\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19950716-aland-islands-guernsey@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950716
+DTEND;VALUE=DATE:19950717
+SUMMARY:Åland Islands 2-2 Guernsey
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19950717-aland-islands-isle-of-wight@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950717
+DTEND;VALUE=DATE:19950718
+SUMMARY:Åland Islands 0-5 Isle of Wight
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19950718-jersey-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950718
+DTEND;VALUE=DATE:19950719
+SUMMARY:Jersey 3-1 Åland Islands
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19950721-aland-islands-isle-of-man@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19950721
+DTEND;VALUE=DATE:19950722
+SUMMARY:Åland Islands 4-1 Isle of Man
+DESCRIPTION:Island Games\nGibraltar\, Gibraltar\nFont: Viquipèdia (CC BY-S
+ A) + martj42/international_results (CC0)
+LOCATION:Gibraltar\, Gibraltar
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19990627-jersey-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990627
+DTEND;VALUE=DATE:19990628
+SUMMARY:Jersey 1-0 Åland Islands
+DESCRIPTION:Island Games\nVisby\, Sweden\nFont: Viquipèdia (CC BY-SA) + ma
+ rtj42/international_results (CC0)
+LOCATION:Visby\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19990628-aland-islands-gibraltar@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990628
+DTEND;VALUE=DATE:19990629
+SUMMARY:Åland Islands 2-1 Gibraltar
+DESCRIPTION:Island Games\nVäskinde\, Sweden\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+LOCATION:Väskinde\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19990701-gotland-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990701
+DTEND;VALUE=DATE:19990702
+SUMMARY:Gotland 1-4 Åland Islands
+DESCRIPTION:Island Games\nFardhem\, Sweden\nFont: Viquipèdia (CC BY-SA) + 
+ martj42/international_results (CC0)
+LOCATION:Fardhem\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-19990702-rhodes-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:19990702
+DTEND;VALUE=DATE:19990703
+SUMMARY:Rhodes 3-2 Åland Islands
+DESCRIPTION:Island Games\nVisby\, Sweden\nFont: Viquipèdia (CC BY-SA) + ma
+ rtj42/international_results (CC0)
+LOCATION:Visby\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20040515-aland-islands-sealand@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20040515
+DTEND;VALUE=DATE:20040516
+SUMMARY:Åland Islands 2-2 Sealand
+DESCRIPTION:Amistós\nÅland\, Finland\nFont: Viquipèdia (CC BY-SA) + mart
+ j42/international_results (CC0)
+LOCATION:Åland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20070701-aland-bermuda-u23@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20070701
+DTEND;VALUE=DATE:20070702
+SUMMARY:Åland 0-2 Bermuda U23
+DESCRIPTION:Island Games 2007\nFont: Viquipèdia (CC BY-SA) + martj42/inter
+ national_results (CC0)
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20070701-aland-islands-bermuda@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20070701
+DTEND;VALUE=DATE:20070702
+SUMMARY:Åland Islands 0-2 Bermuda
+DESCRIPTION:Island Games\nRhodes\, Greece\nFont: Viquipèdia (CC BY-SA) + m
+ artj42/international_results (CC0)
+LOCATION:Rhodes\, Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20070702-ynys-mon-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20070702
+DTEND;VALUE=DATE:20070703
+SUMMARY:Ynys Môn 0-2 Åland Islands
+DESCRIPTION:Island Games\nRhodes\, Greece\nFont: Viquipèdia (CC BY-SA) + m
+ artj42/international_results (CC0)
+LOCATION:Rhodes\, Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20070704-jersey-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20070704
+DTEND;VALUE=DATE:20070705
+SUMMARY:Jersey 1-0 Åland Islands
+DESCRIPTION:Island Games\nRhodes\, Greece\nFont: Viquipèdia (CC BY-SA) + m
+ artj42/international_results (CC0)
+LOCATION:Rhodes\, Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20070705-aland-islands-froya@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20070705
+DTEND;VALUE=DATE:20070706
+SUMMARY:Åland Islands 3-1 Frøya
+DESCRIPTION:Island Games\nRhodes\, Greece\nFont: Viquipèdia (CC BY-SA) + m
+ artj42/international_results (CC0)
+LOCATION:Rhodes\, Greece
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20090628-aland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090628
+DTEND;VALUE=DATE:20090629
+SUMMARY:Åland Islands 4-2 Greenland
+DESCRIPTION:Island Games\nMariehamn\, Finland\nFont: Viquipèdia (CC BY-SA)
+  + martj42/international_results (CC0)
+LOCATION:Mariehamn\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20090629-shetland-islands-aland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090629
+DTEND;VALUE=DATE:20090630
+SUMMARY:Shetland Islands 1-2 Åland
+DESCRIPTION:Island Games 2009\nFont: Viquipèdia (CC BY-SA) + martj42/inter
+ national_results (CC0)
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20090629-aland-islands-shetland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090629
+DTEND;VALUE=DATE:20090630
+SUMMARY:Åland Islands 2-1 Shetland
+DESCRIPTION:Island Games\nHammarland\, Finland\nFont: Viquipèdia (CC BY-SA
+ ) + martj42/international_results (CC0)
+LOCATION:Hammarland\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20090630-aland-minorca@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090630
+DTEND;VALUE=DATE:20090701
+SUMMARY:Åland 1-1 Minorca
+DESCRIPTION:Island Games 2009\nFont: Viquipèdia (CC BY-SA) + martj42/inter
+ national_results (CC0)
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20090630-aland-islands-menorca@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090630
+DTEND;VALUE=DATE:20090701
+SUMMARY:Åland Islands 1-1 Menorca
+DESCRIPTION:Island Games\nFinström\, Finland\nFont: Viquipèdia (CC BY-SA)
+  + martj42/international_results (CC0)
+LOCATION:Finström\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20090702-aland-islands-isle-of-man@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090702
+DTEND;VALUE=DATE:20090703
+SUMMARY:Åland Islands 2-1 Isle of Man
+DESCRIPTION:Island Games\nJomala\, Finland\nFont: Viquipèdia (CC BY-SA) + 
+ martj42/international_results (CC0)
+LOCATION:Jomala\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20090703-aland-islands-jersey@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20090703
+DTEND;VALUE=DATE:20090704
+SUMMARY:Åland Islands 1-2 Jersey
+DESCRIPTION:Island Games\nMariehamn\, Finland\nFont: Viquipèdia (CC BY-SA)
+  + martj42/international_results (CC0)
+LOCATION:Mariehamn\, Finland
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20110626-aland-islands-saare-county@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110626
+DTEND;VALUE=DATE:20110627
+SUMMARY:Åland Islands 3-3 Saare County
+DESCRIPTION:Island Games\nEast Cowes\, England\nFont: Viquipèdia (CC BY-SA
+ ) + martj42/international_results (CC0)
+LOCATION:East Cowes\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20110627-western-isles-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110627
+DTEND;VALUE=DATE:20110628
+SUMMARY:Western Isles 0-2 Åland Islands
+DESCRIPTION:Island Games\nNewport\, England\nFont: Viquipèdia (CC BY-SA) +
+  martj42/international_results (CC0)
+LOCATION:Newport\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20110629-saaremaa-aland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:Saaremaa 3-4 Åland
+DESCRIPTION:Island Games 2011\nFont: Viquipèdia (CC BY-SA) + martj42/inter
+ national_results (CC0)
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20110630-guernsey-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110630
+DTEND;VALUE=DATE:20110701
+SUMMARY:Guernsey 3-2 Åland Islands
+DESCRIPTION:Island Games\nBrading\, England\nFont: Viquipèdia (CC BY-SA) +
+  martj42/international_results (CC0)
+LOCATION:Brading\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20110701-jersey-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20110701
+DTEND;VALUE=DATE:20110702
+SUMMARY:Jersey 5-1 Åland Islands
+DESCRIPTION:Island Games\nBrading\, England\nFont: Viquipèdia (CC BY-SA) +
+  martj42/international_results (CC0)
+LOCATION:Brading\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20150628-saare-county-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150628
+DTEND;VALUE=DATE:20150629
+SUMMARY:Saare County 1-2 Åland Islands
+DESCRIPTION:Island Games\nGrouville\, Jersey\nFont: Viquipèdia (CC BY-SA) 
+ + martj42/international_results (CC0)
+LOCATION:Grouville\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20150629-aland-islands-greenland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150629
+DTEND;VALUE=DATE:20150630
+SUMMARY:Åland Islands 0-2 Greenland
+DESCRIPTION:Island Games\nSt. Clement\, Jersey\nFont: Viquipèdia (CC BY-SA
+ ) + martj42/international_results (CC0)
+LOCATION:St. Clement\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20150630-aland-islands-menorca@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150630
+DTEND;VALUE=DATE:20150701
+SUMMARY:Åland Islands 1-3 Menorca
+DESCRIPTION:Island Games\nSt. Clement\, Jersey\nFont: Viquipèdia (CC BY-SA
+ ) + martj42/international_results (CC0)
+LOCATION:St. Clement\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20150702-gibraltar-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20150702
+DTEND;VALUE=DATE:20150703
+SUMMARY:Gibraltar 0-0 Åland Islands
+DESCRIPTION:Island Games\nSt. Brelade\, Jersey\nFont: Viquipèdia (CC BY-SA
+ ) + martj42/international_results (CC0)
+LOCATION:St. Brelade\, Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20170625-guernsey-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170625
+DTEND;VALUE=DATE:20170626
+SUMMARY:Guernsey 1-1 Åland Islands
+DESCRIPTION:Island Games\nDalhem\, Sweden\nFont: Viquipèdia (CC BY-SA) + m
+ artj42/international_results (CC0)
+LOCATION:Dalhem\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20170626-aland-islands-saare-county@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170626
+DTEND;VALUE=DATE:20170627
+SUMMARY:Åland Islands 0-0 Saare County
+DESCRIPTION:Island Games\nFardhem\, Sweden\nFont: Viquipèdia (CC BY-SA) + 
+ martj42/international_results (CC0)
+LOCATION:Fardhem\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20170627-aland-islands-shetland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170627
+DTEND;VALUE=DATE:20170628
+SUMMARY:Åland Islands 2-1 Shetland
+DESCRIPTION:Island Games\nVisby\, Sweden\nFont: Viquipèdia (CC BY-SA) + ma
+ rtj42/international_results (CC0)
+LOCATION:Visby\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20170629-ynys-mon-aland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20170629
+DTEND;VALUE=DATE:20170630
+SUMMARY:Ynys Môn 0-2 Åland Islands
+DESCRIPTION:Island Games\nFårösund\, Sweden\nFont: Viquipèdia (CC BY-SA)
+  + martj42/international_results (CC0)
+LOCATION:Fårösund\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20230709-aland-isle-of-wight@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230709
+DTEND;VALUE=DATE:20230710
+SUMMARY:Åland 0-2 Isle of Wight
+DESCRIPTION:Island Games 2023\nSaint Sampson\, Guernsey\nFont: Viquipèdia 
+ (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20230710-guernsey-aland@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230710
+DTEND;VALUE=DATE:20230711
+SUMMARY:Guernsey 4-1 Åland
+DESCRIPTION:Island Games 2023\nSaint Sampson\, Guernsey\nFont: Viquipèdia 
+ (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20230711-aland-western-isles@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230711
+DTEND;VALUE=DATE:20230712
+SUMMARY:Åland 0-2 Western Isles
+DESCRIPTION:Island Games 2023\nSaint Sampson\, Guernsey\nFont: Viquipèdia 
+ (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+BEGIN:VEVENT
+UID:unofficial-aland-20230713-aland-falkland-islands@sportcal
+DTSTAMP:20261218T224707Z
+DTSTART;VALUE=DATE:20230713
+DTEND;VALUE=DATE:20230714
+SUMMARY:Åland 1-1 Falkland Islands
+DESCRIPTION:Island Games 2023\nSaint Sampson\, Guernsey\nFont: Viquipèdia 
+ (CC BY-SA) + martj42/international_results (CC0)
+LOCATION:Saint Sampson\, Guernsey
+END:VEVENT
+END:VCALENDAR
